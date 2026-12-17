@@ -1,0 +1,934 @@
+{
+ "selected": [
+  {
+   "text": "法國的巴黎聖母院發生大火（圖），造成木質結構屋頂完全被燒毀。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2019年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2019年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q25274",
+     "titles": {
+      "canonical": "2019年",
+      "normalized": "2019年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2019年</span></span>"
+     },
+     "pageid": 186386,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96028541",
+     "tid": "0ce82f00-fa1b-11f1-b84e-2bec2982819c",
+     "timestamp": "2026-12-08T14:15:16Z",
+     "description": "2010年代的第10個年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2019%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2019%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2019%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2019%E5%B9%B4"
+      }
+     },
+     "extract": "2019年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>2019年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "2019年"
+    },
+    {
+     "type": "standard",
+     "title": "巴黎聖母院",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎聖母院</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2981",
+     "titles": {
+      "canonical": "巴黎聖母院",
+      "normalized": "巴黎聖母院",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎聖母院</span></span>"
+     },
+     "pageid": 74706,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/330px-Notre-Dame_de_Paris%2C_4_October_2017.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 218
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/3840px-Notre-Dame_de_Paris%2C_4_October_2017.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4938,
+      "height": 3261
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95952405",
+     "tid": "07d12430-fa3a-11f1-8404-46e639b06f38",
+     "timestamp": "2026-12-02T14:06:26Z",
+     "description": "天主教巴黎總教區的主教座堂",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.853,
+      "lon": 2.3498
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E8%81%96%E6%AF%8D%E9%99%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E8%81%96%E6%AF%8D%E9%99%A2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E8%81%96%E6%AF%8D%E9%99%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E%E8%81%96%E6%AF%8D%E9%99%A2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E8%81%96%E6%AF%8D%E9%99%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E9%BB%8E%E8%81%96%E6%AF%8D%E9%99%A2",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E8%81%96%E6%AF%8D%E9%99%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E%E8%81%96%E6%AF%8D%E9%99%A2"
+      }
+     },
+     "extract": "巴黎聖母院，正式名稱為巴黎聖母主教座堂，是位於法國巴黎第四区西堤島的天主教會教堂，也是天主教巴黎总教区的主教座堂，約建造於1163年到1250年間，屬於哥特式建筑，是法蘭西島地區的哥特式教堂群中具有代表意義的一座，並以其開創性地使用的尖肋骨拱和飛扶壁，巨大而多彩的玫瑰窗，以及豐富雕塑而聞名。其為巴黎代表性的歷史古蹟、觀光名勝與宗教場所更是法國最廣為人知的象徵之一，每年約有1,200萬人次參觀，使其成為巴黎最多人造訪的觀光景點。\n",
+     "extract_html": "<p><b>巴黎聖母院</b>，正式名稱為<b>巴黎聖母主教座堂</b>，是位於法國巴黎第四区西堤島的天主教會教堂，也是天主教巴黎总教区的主教座堂，約建造於1163年到1250年間，屬於哥特式建筑，是法蘭西島地區的哥特式教堂群中具有代表意義的一座，並以其開創性地使用的尖肋骨拱和飛扶壁，巨大而多彩的玫瑰窗，以及豐富雕塑而聞名。其為巴黎代表性的歷史古蹟、觀光名勝與宗教場所更是法國最廣為人知的象徵之一，每年約有1,200萬人次參觀，使其成為巴黎最多人造訪的觀光景點。\n</p>",
+     "normalizedtitle": "巴黎聖母院"
+    },
+    {
+     "type": "standard",
+     "title": "巴黎圣母院大火",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎圣母院大火</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q63167656",
+     "titles": {
+      "canonical": "巴黎圣母院大火",
+      "normalized": "巴黎圣母院大火",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎圣母院大火</span></span>"
+     },
+     "pageid": 6553923,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Incendie_Notre_Dame_de_Paris.jpg/330px-Incendie_Notre_Dame_de_Paris.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Incendie_Notre_Dame_de_Paris.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3024,
+      "height": 4032
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95506815",
+     "tid": "07ce16f0-fa3a-11f1-abab-1ad3d18d00cb",
+     "timestamp": "2026-11-10T11:58:34Z",
+     "description": "2019年4月15日發生於法國巴黎聖母院的大火",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.853,
+      "lon": 2.3498
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%AF%8D%E9%99%A2%E5%A4%A7%E7%81%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%AF%8D%E9%99%A2%E5%A4%A7%E7%81%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%AF%8D%E9%99%A2%E5%A4%A7%E7%81%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%AF%8D%E9%99%A2%E5%A4%A7%E7%81%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%AF%8D%E9%99%A2%E5%A4%A7%E7%81%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%AF%8D%E9%99%A2%E5%A4%A7%E7%81%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%AF%8D%E9%99%A2%E5%A4%A7%E7%81%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E%E5%9C%A3%E6%AF%8D%E9%99%A2%E5%A4%A7%E7%81%AB"
+      }
+     },
+     "extract": "巴黎圣母院大火是指法國巴黎圣母院于2019年4月15日18时50分左右发生的大火，失火点位于教堂阁楼处。大火导致其尖顶坍塌，中后部的木质屋顶完全被烧毁，而其石制的拱顶大部分得以保存。几百名消防员彻夜扑救，直至第二天黎明，大火得以扑灭，挽救了建筑物的整体结构。\n",
+     "extract_html": "<p><b>巴黎圣母院大火</b>是指法國巴黎圣母院于2019年4月15日18时50分左右发生的大火，失火点位于教堂阁楼处。大火导致其尖顶坍塌，中后部的木质屋顶完全被烧毁，而其石制的拱顶大部分得以保存。几百名消防员彻夜扑救，直至第二天黎明，大火得以扑灭，挽救了建筑物的整体结构。\n</p>",
+     "normalizedtitle": "巴黎圣母院大火"
+    }
+   ],
+   "year": 2019
+  },
+  {
+   "text": "中华人民共和国政治人物胡耀邦逝世。他在4月8日因病入院，因為心肌梗死。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1989年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1989年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2425",
+     "titles": {
+      "canonical": "1989年",
+      "normalized": "1989年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1989年</span></span>"
+     },
+     "pageid": 5161,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95453129",
+     "tid": "e219e120-fa5f-11f1-94e8-c3d577154f10",
+     "timestamp": "2026-11-08T03:26:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1989%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1989%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1989%E5%B9%B4"
+      }
+     },
+     "extract": "1989年是一個平年，第一天是星期日。\n",
+     "extract_html": "<p><b>1989年</b>是一個平年，第一天是星期日。\n</p>",
+     "normalizedtitle": "1989年"
+    },
+    {
+     "type": "standard",
+     "title": "胡耀邦之死",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">胡耀邦之死</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q51885025",
+     "titles": {
+      "canonical": "胡耀邦之死",
+      "normalized": "胡耀邦之死",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">胡耀邦之死</span></span>"
+     },
+     "pageid": 6117262,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/6/61/Huge_Hu_Yaobang_printing_in_Tiananmen_Sq.png/330px-Huge_Hu_Yaobang_printing_in_Tiananmen_Sq.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/6/61/Huge_Hu_Yaobang_printing_in_Tiananmen_Sq.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 360,
+      "height": 270
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95951834",
+     "tid": "8e377420-f85a-11f1-ab12-6d3094f1f012",
+     "timestamp": "2026-12-02T12:52:33Z",
+     "description": "前中共中央主席，原中共中央总书记胡耀邦同志因病医治无效于1989年4月15日在北京去世",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%83%A1%E8%80%80%E9%82%A6%E4%B9%8B%E6%AD%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%83%A1%E8%80%80%E9%82%A6%E4%B9%8B%E6%AD%BB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%83%A1%E8%80%80%E9%82%A6%E4%B9%8B%E6%AD%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%83%A1%E8%80%80%E9%82%A6%E4%B9%8B%E6%AD%BB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%83%A1%E8%80%80%E9%82%A6%E4%B9%8B%E6%AD%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%83%A1%E8%80%80%E9%82%A6%E4%B9%8B%E6%AD%BB",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%83%A1%E8%80%80%E9%82%A6%E4%B9%8B%E6%AD%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%83%A1%E8%80%80%E9%82%A6%E4%B9%8B%E6%AD%BB"
+      }
+     },
+     "extract": "1989年4月8日，中共中央原總書記胡耀邦因心臟病突然发作住进北京医院。4月15日7時53分，在北京病逝，享年74岁，他的死是“六四天安门事件”的导火线。\n",
+     "extract_html": "<p>1989年4月8日，中共中央原總書記胡耀邦因心臟病突然发作住进北京医院。4月15日7時53分，在北京病逝，享年74岁，他的死是“六四天安门事件”的导火线。\n</p>",
+     "normalizedtitle": "胡耀邦之死"
+    },
+    {
+     "type": "standard",
+     "title": "心肌梗死",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">心肌梗死</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12152",
+     "titles": {
+      "canonical": "心肌梗死",
+      "normalized": "心肌梗死",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">心肌梗死</span></span>"
+     },
+     "pageid": 161198,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/AMI_scheme.png/330px-AMI_scheme.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 427
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/AMI_scheme.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 580,
+      "height": 750
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95545119",
+     "tid": "3ffac8b0-f93c-11f1-8ba0-7060bf149acb",
+     "timestamp": "2026-11-12T07:29:54Z",
+     "description": "中斷部分心臟的血液供應",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BF%83%E8%82%8C%E6%A2%97%E6%AD%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BF%83%E8%82%8C%E6%A2%97%E6%AD%BB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BF%83%E8%82%8C%E6%A2%97%E6%AD%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BF%83%E8%82%8C%E6%A2%97%E6%AD%BB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BF%83%E8%82%8C%E6%A2%97%E6%AD%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BF%83%E8%82%8C%E6%A2%97%E6%AD%BB",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BF%83%E8%82%8C%E6%A2%97%E6%AD%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BF%83%E8%82%8C%E6%A2%97%E6%AD%BB"
+      }
+     },
+     "extract": "心肌梗死 又稱心肌梗塞、心梗，俗稱心臟病發作，是冠状动脉血流减少或停止时，对心肌造成的损伤；由于常为急性且严重，常称为急性心肌梗死 、急性心梗。\n",
+     "extract_html": "<p><b>心肌梗死</b> 又稱<b>心肌梗塞</b>、<b>心梗</b>，俗稱<b>心臟病發作</b>，是冠状动脉血流减少或停止时，对心肌造成的损伤；由于常为急性且严重，常称为<b>急性心肌梗死</b> 、<b>急性心梗</b>。\n</p>",
+     "normalizedtitle": "心肌梗死"
+    }
+   ],
+   "year": 1989
+  },
+  {
+   "text": "英國球場舉行的英格蘭球賽發生踩踏事故，造成97人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1989年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1989年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2425",
+     "titles": {
+      "canonical": "1989年",
+      "normalized": "1989年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1989年</span></span>"
+     },
+     "pageid": 5161,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95453129",
+     "tid": "e219e120-fa5f-11f1-94e8-c3d577154f10",
+     "timestamp": "2026-11-08T03:26:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1989%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1989%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1989%E5%B9%B4"
+      }
+     },
+     "extract": "1989年是一個平年，第一天是星期日。\n",
+     "extract_html": "<p><b>1989年</b>是一個平年，第一天是星期日。\n</p>",
+     "normalizedtitle": "1989年"
+    },
+    {
+     "type": "standard",
+     "title": "谢菲尔德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">谢菲尔德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q42448",
+     "titles": {
+      "canonical": "谢菲尔德",
+      "normalized": "谢菲尔德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">谢菲尔德</span></span>"
+     },
+     "pageid": 323524,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Skyline_view_of_Velocity_Tower_from_the_south.jpg/330px-Skyline_view_of_Velocity_Tower_from_the_south.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Skyline_view_of_Velocity_Tower_from_the_south.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 768
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93373773",
+     "tid": "3b1994f0-f72c-11f1-bba9-90384cae28ae",
+     "timestamp": "2026-07-08T21:48:04Z",
+     "description": "英國南約克郡的城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 53.38583333,
+      "lon": -1.46944444
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E8%8F%B2%E5%B0%94%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E8%8F%B2%E5%B0%94%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E8%8F%B2%E5%B0%94%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B0%A2%E8%8F%B2%E5%B0%94%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E8%8F%B2%E5%B0%94%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B0%A2%E8%8F%B2%E5%B0%94%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E8%8F%B2%E5%B0%94%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B0%A2%E8%8F%B2%E5%B0%94%E5%BE%B7"
+      }
+     },
+     "extract": "谢菲尔德 是一座位于英國英格蘭約克郡-亨伯區域南约克郡的都市自治市，得名于流經该市的雪菲河。该市人口约有577,800人（2017年中），是伦敦以外英格兰最大的八座城市之一。該市的都會圈向南延伸至德比郡北部的切斯特菲爾德和打比郡河谷，以及向北擴展至唐卡斯特，都會圈的總人口達到1,569,000人，在英格蘭内僅次於伯明罕和里茲。\n",
+     "extract_html": "<p><b>谢菲尔德</b> 是一座位于英國英格蘭約克郡-亨伯區域南约克郡的都市自治市，得名于流經该市的雪菲河。该市人口约有577,800人（2017年中），是伦敦以外英格兰最大的八座城市之一。該市的都會圈向南延伸至德比郡北部的切斯特菲爾德和打比郡河谷，以及向北擴展至唐卡斯特，都會圈的總人口達到1,569,000人，在英格蘭内僅次於伯明罕和里茲。\n</p>",
+     "normalizedtitle": "谢菲尔德"
+    },
+    {
+     "type": "standard",
+     "title": "希爾斯堡球場",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">希爾斯堡球場</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q642557",
+     "titles": {
+      "canonical": "希爾斯堡球場",
+      "normalized": "希爾斯堡球場",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">希爾斯堡球場</span></span>"
+     },
+     "pageid": 1526683,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/SWFC_Stadium_from_Shirecliffe.jpg/330px-SWFC_Stadium_from_Shirecliffe.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 207
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0e/SWFC_Stadium_from_Shirecliffe.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1779,
+      "height": 1116
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94500001",
+     "tid": "888292e0-f94e-11f1-8919-a72a466e0b41",
+     "timestamp": "2026-09-22T14:40:33Z",
+     "coordinates": {
+      "lat": 53.41138889,
+      "lon": -1.50055556
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E7%90%83%E5%A0%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E7%90%83%E5%A0%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E7%90%83%E5%A0%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E7%90%83%E5%A0%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E7%90%83%E5%A0%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E7%90%83%E5%A0%B4",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E7%90%83%E5%A0%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E7%90%83%E5%A0%B4"
+      }
+     },
+     "extract": "希爾斯堡球場 是位于英格兰南约克郡的城市谢菲尔德的全坐席足球運動場，為谢周三足球俱乐部的主場球場。錫周三由舊主場「橄欖園」 遷移至此，自球場在1899年9月2日揭幕進行首場球賽一直佔用至今。目前球场共有39,812个座位，成为该市最大的球场。球場內大部分座位有遮蓋。它位於市郊的奥拿顿（Owlerton），但以所在地的議會選區「谢菲尔德希爾斯堡」 命名。\n",
+     "extract_html": "<p><b>希爾斯堡球場</b> 是位于英格兰南约克郡的城市谢菲尔德的全坐席足球<span class=\"mw-disambig\">運動場</span>，為谢周三足球俱乐部的主場球場。錫周三由舊主場「橄欖園」 遷移至此，自球場在1899年9月2日揭幕進行首場球賽一直佔用至今。目前球场共有39,812个座位，成为该市最大的球场。球場內大部分座位有遮蓋。它位於市郊的奥拿顿（Owlerton），但以所在地的議會選區「谢菲尔德希爾斯堡」 命名。\n</p>",
+     "normalizedtitle": "希爾斯堡球場"
+    },
+    {
+     "type": "standard",
+     "title": "英格蘭足總盃",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭足總盃</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11151",
+     "titles": {
+      "canonical": "英格蘭足總盃",
+      "normalized": "英格蘭足總盃",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭足總盃</span></span>"
+     },
+     "pageid": 115770,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/d/d5/FA_Cup_logo_%282020%29.svg/langzh-330px-FA_Cup_logo_%282020%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 445
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/d/d5/FA_Cup_logo_%282020%29.svg/langzh-330px-FA_Cup_logo_%282020%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 272,
+      "height": 367
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96020538",
+     "tid": "7b9f70e0-f843-11f1-b8c2-2b3b4892257e",
+     "timestamp": "2026-12-08T00:28:54Z",
+     "description": "杯賽",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E8%B6%B3%E7%B8%BD%E7%9B%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E8%B6%B3%E7%B8%BD%E7%9B%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E8%B6%B3%E7%B8%BD%E7%9B%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E8%B6%B3%E7%B8%BD%E7%9B%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E8%B6%B3%E7%B8%BD%E7%9B%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E6%A0%BC%E8%98%AD%E8%B6%B3%E7%B8%BD%E7%9B%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E8%B6%B3%E7%B8%BD%E7%9B%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E8%B6%B3%E7%B8%BD%E7%9B%83"
+      }
+     },
+     "extract": "足球總會挑戰盃，简称足總盃，是由英格蘭足球總會命名并主办的一项男子淘汰制足球盃赛。\n",
+     "extract_html": "<p><b>足球總會挑戰盃</b>，简称<b>足總盃</b>，是由英格蘭足球總會命名并主办的一项男子淘汰制足球盃赛。\n</p>",
+     "normalizedtitle": "英格蘭足總盃"
+    },
+    {
+     "type": "standard",
+     "title": "希爾斯堡慘劇",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">希爾斯堡慘劇</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q234132",
+     "titles": {
+      "canonical": "希爾斯堡慘劇",
+      "normalized": "希爾斯堡慘劇",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">希爾斯堡慘劇</span></span>"
+     },
+     "pageid": 575767,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/e/ef/Hillsborough_disaster_from_BBC.webp/330px-Hillsborough_disaster_from_BBC.webp?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 186
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/e/ef/Hillsborough_disaster_from_BBC.webp?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 421,
+      "height": 237
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95873445",
+     "tid": "888503e0-f94e-11f1-a08a-c3aead2afded",
+     "timestamp": "2026-11-28T05:30:22Z",
+     "description": "1989年英國人踩人事件",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 53.4115,
+      "lon": -1.5016
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E6%85%98%E5%8A%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E6%85%98%E5%8A%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E6%85%98%E5%8A%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E6%85%98%E5%8A%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E6%85%98%E5%8A%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E6%85%98%E5%8A%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E6%85%98%E5%8A%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%8C%E7%88%BE%E6%96%AF%E5%A0%A1%E6%85%98%E5%8A%87"
+      }
+     },
+     "extract": "希爾斯堡慘劇 指1989年4月15日在英格蘭谢菲尔德的希爾斯堡球場發生的踩踏事故，造成97名利物浦球迷死亡。事件起因是由於大量球迷在短時間內同時由球場其中一個入口湧進場內兩個區域，區域內位置較後的人群不斷將前面的人擠向看台前方的鐵絲網，部份球迷因此被擠壓或踐踏而死亡。負責調查事件的法官泰勒 在其報告中歸咎事件於警方控制不力以及球場安全欠佳。此報告導致英國所有足球場改建成全座位球場，並拆除看台與球場之間的鐵絲網。\n",
+     "extract_html": "<p><b>希爾斯堡慘劇</b> 指1989年4月15日在英格蘭谢菲尔德的希爾斯堡球場發生的踩踏事故，造成97名利物浦球迷死亡。事件起因是由於大量球迷在短時間內同時由球場其中一個入口湧進場內兩個區域，區域內位置較後的人群不斷將前面的人擠向看台前方的鐵絲網，部份球迷因此被擠壓或踐踏而死亡。負責調查事件的法官泰勒 在其報告中歸咎事件於警方控制不力以及球場安全欠佳。此報告導致英國所有足球場改建成全座位球場，並拆除看台與球場之間的鐵絲網。\n</p>",
+     "normalizedtitle": "希爾斯堡慘劇"
+    }
+   ],
+   "year": 1989
+  },
+  {
+   "text": "瑞典國王古斯塔夫二世·阿道夫的軍隊在賴恩戰役中擊敗神聖羅馬帝國軍隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1632年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1632年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6865",
+     "titles": {
+      "canonical": "1632年",
+      "normalized": "1632年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1632年</span></span>"
+     },
+     "pageid": 15157,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856355",
+     "tid": "a857bac0-f8ca-11f1-8458-a3932780e629",
+     "timestamp": "2026-05-30T14:26:09Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1632%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1632%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1632%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1632%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1632%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1632%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1632%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1632%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1632年"
+    },
+    {
+     "type": "standard",
+     "title": "古斯塔夫二世·阿道夫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">古斯塔夫二世·阿道夫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q52938",
+     "titles": {
+      "canonical": "古斯塔夫二世·阿道夫",
+      "normalized": "古斯塔夫二世·阿道夫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">古斯塔夫二世·阿道夫</span></span>"
+     },
+     "pageid": 324343,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Gustav_II_of_Sweden.jpg/330px-Gustav_II_of_Sweden.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 453
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Gustav_II_of_Sweden.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 843,
+      "height": 1157
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95938996",
+     "tid": "077c7480-fa3a-11f1-9f7e-57ce2c6dae93",
+     "timestamp": "2026-12-01T10:52:59Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E6%96%AF%E5%A1%94%E5%A4%AB%E4%BA%8C%E4%B8%96%C2%B7%E9%98%BF%E9%81%93%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E6%96%AF%E5%A1%94%E5%A4%AB%E4%BA%8C%E4%B8%96%C2%B7%E9%98%BF%E9%81%93%E5%A4%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E6%96%AF%E5%A1%94%E5%A4%AB%E4%BA%8C%E4%B8%96%C2%B7%E9%98%BF%E9%81%93%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%A4%E6%96%AF%E5%A1%94%E5%A4%AB%E4%BA%8C%E4%B8%96%C2%B7%E9%98%BF%E9%81%93%E5%A4%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E6%96%AF%E5%A1%94%E5%A4%AB%E4%BA%8C%E4%B8%96%C2%B7%E9%98%BF%E9%81%93%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8F%A4%E6%96%AF%E5%A1%94%E5%A4%AB%E4%BA%8C%E4%B8%96%C2%B7%E9%98%BF%E9%81%93%E5%A4%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E6%96%AF%E5%A1%94%E5%A4%AB%E4%BA%8C%E4%B8%96%C2%B7%E9%98%BF%E9%81%93%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%A4%E6%96%AF%E5%A1%94%E5%A4%AB%E4%BA%8C%E4%B8%96%C2%B7%E9%98%BF%E9%81%93%E5%A4%AB"
+      }
+     },
+     "extract": "古斯塔夫二世·阿道夫，是1611年至1632年間在位的瑞典國王。其曾在戰爭中運用早期的聯合兵種作戰，使瑞典位列歐洲強國之列，死後被國會追授為「大帝」，亦被新教徒敬稱為「北方雄獅」。\n",
+     "extract_html": "<p><b>古斯塔夫二世·阿道夫</b>，是1611年至1632年間在位的瑞典國王。其曾在戰爭中運用早期的聯合兵種作戰，使瑞典位列歐洲強國之列，死後被國會追授為「大帝」，亦被新教徒敬稱為「北方雄獅」。\n</p>",
+     "normalizedtitle": "古斯塔夫二世·阿道夫"
+    },
+    {
+     "type": "standard",
+     "title": "瑞典國防軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">瑞典國防軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q783911",
+     "titles": {
+      "canonical": "瑞典國防軍",
+      "normalized": "瑞典國防軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">瑞典國防軍</span></span>"
+     },
+     "pageid": 1475449,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Naval_ensign_of_Sweden.svg/langzh-330px-Naval_ensign_of_Sweden.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Naval_ensign_of_Sweden.svg/langzh-960px-Naval_ensign_of_Sweden.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 600,
+      "height": 300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94973602",
+     "tid": "8e25e7f0-f85a-11f1-83df-d487928ed009",
+     "timestamp": "2026-10-12T12:50:12Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%B8%E5%9C%8B%E9%98%B2%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%B8%E5%9C%8B%E9%98%B2%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%B8%E5%9C%8B%E9%98%B2%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%91%9E%E5%85%B8%E5%9C%8B%E9%98%B2%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%B8%E5%9C%8B%E9%98%B2%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%91%9E%E5%85%B8%E5%9C%8B%E9%98%B2%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%B8%E5%9C%8B%E9%98%B2%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%91%9E%E5%85%B8%E5%9C%8B%E9%98%B2%E8%BB%8D"
+      }
+     },
+     "extract": "瑞典國防軍 是瑞典王國的陸海空三軍部隊，其名稱由瑞典語中的「國防」（försvar）和「武力」（makt）合併而成。最高軍階為四星上將，常備部队约有16.5万人。瑞典實行義務兵與志願兵相結合的兵役制。\n",
+     "extract_html": "<p><b>瑞典國防軍</b> 是瑞典王國的陸海空三軍部隊，其名稱由瑞典語中的「國防」（försvar）和「武力」（makt）合併而成。最高軍階為四星上將，常備部队约有16.5万人。瑞典實行義務兵與志願兵相結合的兵役制。\n</p>",
+     "normalizedtitle": "瑞典國防軍"
+    },
+    {
+     "type": "standard",
+     "title": "賴恩之戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">賴恩之戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q703436",
+     "titles": {
+      "canonical": "賴恩之戰",
+      "normalized": "賴恩之戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">賴恩之戰</span></span>"
+     },
+     "pageid": 8680204,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92289645",
+     "tid": "8e1b1280-f85a-11f1-bbe0-bebf45e0ecb9",
+     "timestamp": "2026-04-15T08:40:58Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B3%B4%E6%81%A9%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B3%B4%E6%81%A9%E4%B9%8B%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B3%B4%E6%81%A9%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B3%B4%E6%81%A9%E4%B9%8B%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B3%B4%E6%81%A9%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B3%B4%E6%81%A9%E4%B9%8B%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B3%B4%E6%81%A9%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B3%B4%E6%81%A9%E4%B9%8B%E6%88%B0"
+      }
+     },
+     "extract": "賴恩之戰 又被稱為萊希河之戰，是指1632年4月15日，在巴伐利亞選侯國赖恩的萊希河附近發生的一場會戰。這場會戰屬於三十年戰爭的一部分，交戰雙方分別是由瑞典國王古斯塔夫二世·阿道夫領導的瑞典-德國軍隊，以及由蒂利伯爵約翰·塞爾克拉斯領導的天主教聯盟／神聖羅馬帝國軍隊。這場會戰是繼布賴滕費爾德之戰之後，古斯塔夫二世·阿道夫與約翰·塞爾克拉斯第二度在戰場上交手。最終是瑞典軍隊取得勝利，而約翰·塞爾克拉斯則在過程中受到重傷，並在後來傷重不治。\n",
+     "extract_html": "<p><b>賴恩之戰</b> 又被稱為<b>萊希河之戰</b>，是指1632年4月15日，在巴伐利亞選侯國赖恩的萊希河附近發生的一場會戰。這場會戰屬於三十年戰爭的一部分，交戰雙方分別是由瑞典國王古斯塔夫二世·阿道夫領導的瑞典-德國軍隊，以及由蒂利伯爵約翰·塞爾克拉斯領導的天主教聯盟／神聖羅馬帝國軍隊。這場會戰是繼布賴滕費爾德之戰之後，古斯塔夫二世·阿道夫與約翰·塞爾克拉斯第二度在戰場上交手。最終是瑞典軍隊取得勝利，而約翰·塞爾克拉斯則在過程中受到重傷，並在後來傷重不治。\n</p>",
+     "normalizedtitle": "賴恩之戰"
+    },
+    {
+     "type": "standard",
+     "title": "神聖羅馬帝國軍隊",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神聖羅馬帝國軍隊</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q520220",
+     "titles": {
+      "canonical": "神聖羅馬帝國軍隊",
+      "normalized": "神聖羅馬帝國軍隊",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神聖羅馬帝國軍隊</span></span>"
+     },
+     "pageid": 8060685,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg/langzh-330px-Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg/langzh-960px-Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94755062",
+     "tid": "88f0be00-f94e-11f1-9457-9d975f51dd1b",
+     "timestamp": "2026-10-04T14:56:32Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B%E8%BB%8D%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B%E8%BB%8D%E9%9A%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B%E8%BB%8D%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B%E8%BB%8D%E9%9A%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B%E8%BB%8D%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B%E8%BB%8D%E9%9A%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B%E8%BB%8D%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B%E8%BB%8D%E9%9A%8A"
+      }
+     },
+     "extract": "神聖羅馬帝國軍隊 創建於1422年，並在1806年因拿破崙戰爭而隨神聖羅馬帝國本身被解散。\n",
+     "extract_html": "<p><b>神聖羅馬帝國軍隊</b> 創建於1422年，並在1806年因拿破崙戰爭而隨神聖羅馬帝國本身被解散。\n</p>",
+     "normalizedtitle": "神聖羅馬帝國軍隊"
+    }
+   ],
+   "year": 1632
+  },
+  {
+   "text": "法蘭西王國和布列塔尼公國的軍隊在福爾米尼戰役中擊敗英格蘭王國的軍隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1450年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1450年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6452",
+     "titles": {
+      "canonical": "1450年",
+      "normalized": "1450年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1450年</span></span>"
+     },
+     "pageid": 14970,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92854900",
+     "tid": "35d45780-fa67-11f1-94a7-5274baeb9baa",
+     "timestamp": "2026-05-30T12:17:35Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1450%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1450%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1450%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1450%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1450%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1450%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1450%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1450%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1450年"
+    },
+    {
+     "type": "standard",
+     "title": "法蘭西王國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法蘭西王國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q70972",
+     "titles": {
+      "canonical": "法蘭西王國",
+      "normalized": "法蘭西王國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法蘭西王國</span></span>"
+     },
+     "pageid": 530277,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Royal_Standard_of_the_King_of_France.svg/langzh-330px-Royal_Standard_of_the_King_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Royal_Standard_of_the_King_of_France.svg/langzh-1280px-Royal_Standard_of_the_King_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95235139",
+     "tid": "f0c48cf0-fa1b-11f1-b469-a1ad72d90a48",
+     "timestamp": "2026-10-24T10:47:12Z",
+     "description": "西歐國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B"
+      }
+     },
+     "extract": "法蘭西王國 是中世纪及近世時期法國各個政治實體的總稱。該國自建國至1848年二月革命，一直是歐洲最富強的國家之一，在文化、艺术、科学方面影響深遠，並於17世紀憑藉冠絕全歐的軍事、人口及中央集权的政府，成為超级大国與歐洲霸主，致其語言法语和文化成為當時的國際通用語和上流風尚。\n",
+     "extract_html": "<p><b>法蘭西王國</b> 是中世纪及近世時期法國各個政治實體的總稱。該國自建國至1848年二月革命，一直是歐洲最富強的國家之一，在文化、艺术、科学方面影響深遠，並於17世紀憑藉冠絕全歐的軍事、人口及中央集权的政府，成為超级大国與歐洲霸主，致其語言法语和文化成為當時的國際通用語和上流風尚。\n</p>",
+     "normalizedtitle": "法蘭西王國"
+    },
+    {
+     "type": "standard",
+     "title": "英格蘭王國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭王國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q179876",
+     "titles": {
+      "canonical": "英格蘭王國",
+      "normalized": "英格蘭王國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭王國</span></span>"
+     },
+     "pageid": 330539,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/langzh-330px-Flag_of_England.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/langzh-960px-Flag_of_England.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 800,
+      "height": 480
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94646395",
+     "tid": "4d643bc0-f915-11f1-9abf-42698d384793",
+     "timestamp": "2026-09-29T14:42:47Z",
+     "description": "不列顛群島歷史主權王國（927-1649; 1660-1707）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B"
+      }
+     },
+     "extract": "英格兰王国 是西欧历史上的一个国家，地处大不列顛島南部，包含现今的英格兰与威尔士。王室的首要居所原本是汉普郡的温切斯特，但伦敦和格洛斯特被授予同样的地位——特别是伦敦，从1066年开始已经成为英格兰王国以及1707年聯合法令生效以来的英国事实上的首都。\n",
+     "extract_html": "<p><b>英格兰王国</b> 是西欧历史上的一个国家，地处大不列顛島南部，包含现今的英格兰与威尔士。王室的首要居所原本是汉普郡的温切斯特，但伦敦和格洛斯特被授予同样的地位——特别是伦敦，从1066年开始已经成为英格兰王国以及1707年聯合法令生效以来的英国事实上的首都。\n</p>",
+     "normalizedtitle": "英格蘭王國"
+    }
+   ],
+   "year": 1450
+  }
+ ]
+}

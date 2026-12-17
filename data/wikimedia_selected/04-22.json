@@ -1,0 +1,1128 @@
+{
+ "selected": [
+  {
+   "text": "德國軍隊在第二次伊珀爾戰役使用氯氣攻擊協約國聯軍，為首次大規模化學武器攻擊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1915年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1915年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2084",
+     "titles": {
+      "canonical": "1915年",
+      "normalized": "1915年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1915年</span></span>"
+     },
+     "pageid": 19533,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95849428",
+     "tid": "ee360ab0-f82a-11f1-9156-1b42779f9b27",
+     "timestamp": "2026-11-27T01:05:29Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1915%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1915%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1915%E5%B9%B4"
+      }
+     },
+     "extract": "1915年是一個平年，第一天從星期五開始。\n",
+     "extract_html": "<p><b>1915年</b>是一個平年，第一天從星期五開始。\n</p>",
+     "normalizedtitle": "1915年"
+    },
+    {
+     "type": "standard",
+     "title": "德意志帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德意志帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q43287",
+     "titles": {
+      "canonical": "德意志帝國",
+      "normalized": "德意志帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德意志帝國</span></span>"
+     },
+     "pageid": 102411,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Germany_%281867%E2%80%931918%29.svg/langzh-330px-Flag_of_Germany_%281867%E2%80%931918%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Germany_%281867%E2%80%931918%29.svg/langzh-960px-Flag_of_Germany_%281867%E2%80%931918%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927068",
+     "tid": "4b9face0-fa1c-11f1-a5cd-004fd89f76a4",
+     "timestamp": "2026-11-30T14:59:58Z",
+     "description": "1871年普鲁士王國建立的德意志第二帝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "德意志帝國，正式國號德意志國，史稱「第二帝國」，是指從在普法戰爭之後的1871年1月18日，普魯士的德皇威廉一世在凡爾賽登基並宣佈統一德意志，且被授予德意志的皇帝頭銜之時，到1918年11月9日霍亨索倫王朝末任皇帝威廉二世宣佈退位為止，這47年間的德國。\n",
+     "extract_html": "<p><b>德意志帝國</b>，正式國號<b>德意志國</b>，史稱「<b>第二帝國</b>」，是指從在普法戰爭之後的1871年1月18日，普魯士的德皇威廉一世在凡爾賽登基並宣佈統一德意志，且被授予德意志的皇帝頭銜之時，到1918年11月9日霍亨索倫王朝末任皇帝威廉二世宣佈退位為止，這47年間的德國。\n</p>",
+     "normalizedtitle": "德意志帝國"
+    },
+    {
+     "type": "standard",
+     "title": "第二次伊普爾戰役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第二次伊普爾戰役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q233219",
+     "titles": {
+      "canonical": "第二次伊普爾戰役",
+      "normalized": "第二次伊普爾戰役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第二次伊普爾戰役</span></span>"
+     },
+     "pageid": 6539157,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/RJB18_%E2%80%93_Ypernbogen.jpg/330px-RJB18_%E2%80%93_Ypernbogen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 395
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/RJB18_%E2%80%93_Ypernbogen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 973,
+      "height": 1165
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93403545",
+     "tid": "c31caa30-f6e7-11f1-9a25-1c13271d3ab2",
+     "timestamp": "2026-07-10T17:25:50Z",
+     "coordinates": {
+      "lat": 50.891,
+      "lon": 2.979
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BC%8A%E6%99%AE%E7%88%BE%E6%88%B0%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BC%8A%E6%99%AE%E7%88%BE%E6%88%B0%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BC%8A%E6%99%AE%E7%88%BE%E6%88%B0%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BC%8A%E6%99%AE%E7%88%BE%E6%88%B0%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BC%8A%E6%99%AE%E7%88%BE%E6%88%B0%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BC%8A%E6%99%AE%E7%88%BE%E6%88%B0%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BC%8A%E6%99%AE%E7%88%BE%E6%88%B0%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%BC%8A%E6%99%AE%E7%88%BE%E6%88%B0%E5%BD%B9"
+      }
+     },
+     "extract": "第二次伊珀尔战役是第一次世界大战西线战场的一次战役，发生于1915年4月22日至5月25日，参战方为协约国英国、法国、比利时和德意志帝国，双方为争夺比利时西部重镇伊珀尔而展开争夺。1914年秋双方曾爆发第一次伊珀尔战役。此次战役是人类历史上第一次大規模使用化学武器的战例。德国使用了由知名化学家弗里茨·哈伯开发并亲自指导使用的毒气，造成协约国5000名法国和比利时士兵死亡。此次战役不分胜负。\n",
+     "extract_html": "<p><b>第二次伊珀尔战役</b>是第一次世界大战西线战场的一次战役，发生于1915年4月22日至5月25日，参战方为协约国英国、法国、比利时和德意志帝国，双方为争夺比利时西部重镇伊珀尔而展开争夺。1914年秋双方曾爆发第一次伊珀尔战役。此次战役是人类历史上第一次大規模使用化学武器的战例。德国使用了由知名化学家弗里茨·哈伯开发并亲自指导使用的毒气，造成协约国5000名法国和比利时士兵死亡。此次战役不分胜负。\n</p>",
+     "normalizedtitle": "第二次伊普爾戰役"
+    },
+    {
+     "type": "standard",
+     "title": "氯气",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">氯气</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1904422",
+     "titles": {
+      "canonical": "氯气",
+      "normalized": "氯气",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">氯气</span></span>"
+     },
+     "pageid": 22872,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Dichlorine-2D-dimensions.png/330px-Dichlorine-2D-dimensions.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 221
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/Dichlorine-2D-dimensions.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 838,
+      "height": 560
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "86450131",
+     "tid": "4d40e060-f985-11f1-bfdc-66c913ab7500",
+     "timestamp": "2025-03-15T12:34:12Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E6%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E6%B0%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E6%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B0%AF%E6%B0%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E6%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B0%AF%E6%B0%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E6%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B0%AF%E6%B0%94"
+      }
+     },
+     "extract": "氯气是卤族元素氯的单质形式，化学式为。氯元素在元素周期表中位于氟和溴之间，氯气的性质也大多处于氟单质和溴单质之间。\n",
+     "extract_html": "<p><b>氯气</b>是卤族元素氯的单质形式，化学式为。氯元素在元素周期表中位于氟和溴之间，氯气的性质也大多处于氟单质和溴单质之间。\n</p>",
+     "normalizedtitle": "氯气"
+    },
+    {
+     "type": "standard",
+     "title": "協約國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">協約國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q215669",
+     "titles": {
+      "canonical": "協約國",
+      "normalized": "協約國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">協約國</span></span>"
+     },
+     "pageid": 221378,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Le_grande_pavois_des_Allies_%28cropped%29.jpg/330px-Le_grande_pavois_des_Allies_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 224
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Le_grande_pavois_des_Allies_%28cropped%29.jpg/3840px-Le_grande_pavois_des_Allies_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 6437,
+      "height": 4374
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95749190",
+     "tid": "80b0ba50-fa1c-11f1-bf25-e3c253c94a7f",
+     "timestamp": "2026-11-22T02:06:19Z",
+     "description": "第一次世界大戰的戰勝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%94%E7%B4%84%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%94%E7%B4%84%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%94%E7%B4%84%E5%9C%8B"
+      }
+     },
+     "extract": "協約國，或稱盟軍，是法蘭西共和國、大英帝国、俄罗斯帝国、義大利王國和美國領導的國際軍事聯盟，曾在第一次世界大戰期間與德意志帝國、奧匈帝國、鄂圖曼帝國和保加利亞王國組成的同盟國交戰。\n",
+     "extract_html": "<p><b>協約國</b>，或稱<b>盟軍</b>，是法蘭西共和國、大英帝国、俄罗斯帝国、義大利王國和美國領導的國際軍事聯盟，曾在第一次世界大戰期間與德意志帝國、奧匈帝國、鄂圖曼帝國和保加利亞王國組成的同盟國交戰。\n</p>",
+     "normalizedtitle": "協約國"
+    },
+    {
+     "type": "standard",
+     "title": "化学武器",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">化学武器</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3639228",
+     "titles": {
+      "canonical": "化学武器",
+      "normalized": "化学武器",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">化学武器</span></span>"
+     },
+     "pageid": 483034,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Construction_Electrician_Andrew_Zonis%2C_assigned_to_U.S._Naval_Mobile_Construction_Battalion_1%2C_participates_in_a_chemical%2C_biological_and_radiological_warfare_drill_Oct_081028-N-OA833-008.jpg/330px-thumbnail.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 236
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Construction_Electrician_Andrew_Zonis%2C_assigned_to_U.S._Naval_Mobile_Construction_Battalion_1%2C_participates_in_a_chemical%2C_biological_and_radiological_warfare_drill_Oct_081028-N-OA833-008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2100,
+      "height": 1500
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94269351",
+     "tid": "eeae1390-fa1c-11f1-9be0-9d72532354a8",
+     "timestamp": "2026-09-09T23:08:56Z",
+     "description": "武器分類",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%96%E5%AD%A6%E6%AD%A6%E5%99%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8C%96%E5%AD%A6%E6%AD%A6%E5%99%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%96%E5%AD%A6%E6%AD%A6%E5%99%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%96%E5%AD%A6%E6%AD%A6%E5%99%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%96%E5%AD%A6%E6%AD%A6%E5%99%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8C%96%E5%AD%A6%E6%AD%A6%E5%99%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%96%E5%AD%A6%E6%AD%A6%E5%99%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%96%E5%AD%A6%E6%AD%A6%E5%99%A8"
+      }
+     },
+     "extract": "化学武器，簡稱化武，指在化学战時利用具有毒性的化學物質作为武器。该类武器与核武器及生物武器同属于“大规模杀伤性武器”，均不属于常规武器，使用它们通常會導致嚴重後果。通过适当的保护装备、培训和排除污染措施，化学武器的主要作用能够得到有效抑制。然而至今仍有许多国家拥有大量武器化的化学制剂库存作备战之用。",
+     "extract_html": "<p><b>化学武器</b>，簡稱<b>化武</b>，指在化学战時利用具有毒性的化學物質作为武器。该类武器与核武器及生物武器同属于“大规模杀伤性武器”，均不属于常规武器，使用它们通常會導致嚴重後果。通过适当的保护装备、培训和排除污染措施，化学武器的主要作用能够得到有效抑制。然而至今仍有许多国家拥有大量武器化的化学制剂库存作备战之用。</p>",
+     "normalizedtitle": "化学武器"
+    }
+   ],
+   "year": 1915
+  },
+  {
+   "text": "葡萄牙探險家佩德羅·卡布拉爾率領的船隊到達巴西（圖），並宣布該地屬於葡萄牙。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1500年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1500年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6126",
+     "titles": {
+      "canonical": "1500年",
+      "normalized": "1500年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1500年</span></span>"
+     },
+     "pageid": 15025,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855399",
+     "tid": "d77202d0-f888-11f1-83db-6c14049c3a21",
+     "timestamp": "2026-05-30T13:04:50Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1500%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1500%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1500%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1500%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1500%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1500%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1500%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1500%E5%B9%B4"
+      }
+     },
+     "extract": "公元 1500 年是儒略歷從星期三開始的閏年。 1500 年在公曆中不是閏年。\n",
+     "extract_html": "<p>公元 1500 年是儒略歷從星期三開始的閏年。 1500 年在公曆中不是閏年。\n</p>",
+     "normalizedtitle": "1500年"
+    },
+    {
+     "type": "standard",
+     "title": "葡萄牙帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">葡萄牙帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q200464",
+     "titles": {
+      "canonical": "葡萄牙帝國",
+      "normalized": "葡萄牙帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">葡萄牙帝國</span></span>"
+     },
+     "pageid": 387794,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Portugallia_et_Algarbia.jpg/330px-Portugallia_et_Algarbia.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 252
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/62/Portugallia_et_Algarbia.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 610
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95943376",
+     "tid": "8c907090-fa2b-11f1-bffa-369c8687a697",
+     "timestamp": "2026-12-01T19:14:48Z",
+     "description": "15至20世纪葡萄牙管理的所有海外领土",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%91%A1%E8%90%84%E7%89%99%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%91%A1%E8%90%84%E7%89%99%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%91%A1%E8%90%84%E7%89%99%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "葡萄牙帝國，又稱海外葡萄牙 、葡萄牙殖民帝國，是歷史上第一個也是最後一個全球性殖民帝國。\n",
+     "extract_html": "<p><b>葡萄牙帝國</b>，又稱<b>海外葡萄牙</b> 、<b>葡萄牙殖民帝國</b>，是歷史上第一個也是最後一個全球性殖民帝國。\n</p>",
+     "normalizedtitle": "葡萄牙帝國"
+    },
+    {
+     "type": "standard",
+     "title": "佩德罗·阿尔瓦雷斯·卡布拉尔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">佩德罗·阿尔瓦雷斯·卡布拉尔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q174432",
+     "titles": {
+      "canonical": "佩德罗·阿尔瓦雷斯·卡布拉尔",
+      "normalized": "佩德罗·阿尔瓦雷斯·卡布拉尔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">佩德罗·阿尔瓦雷斯·卡布拉尔</span></span>"
+     },
+     "pageid": 746261,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Pedro_%C3%81lvares_Cabral.jpg/330px-Pedro_%C3%81lvares_Cabral.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 488
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Pedro_%C3%81lvares_Cabral.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 972,
+      "height": 1438
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94258203",
+     "tid": "7161ae40-fa0a-11f1-a250-2205c2a3645a",
+     "timestamp": "2026-09-09T07:29:05Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%BE%B7%E7%BD%97%C2%B7%E9%98%BF%E5%B0%94%E7%93%A6%E9%9B%B7%E6%96%AF%C2%B7%E5%8D%A1%E5%B8%83%E6%8B%89%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%BE%B7%E7%BD%97%C2%B7%E9%98%BF%E5%B0%94%E7%93%A6%E9%9B%B7%E6%96%AF%C2%B7%E5%8D%A1%E5%B8%83%E6%8B%89%E5%B0%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%BE%B7%E7%BD%97%C2%B7%E9%98%BF%E5%B0%94%E7%93%A6%E9%9B%B7%E6%96%AF%C2%B7%E5%8D%A1%E5%B8%83%E6%8B%89%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BD%A9%E5%BE%B7%E7%BD%97%C2%B7%E9%98%BF%E5%B0%94%E7%93%A6%E9%9B%B7%E6%96%AF%C2%B7%E5%8D%A1%E5%B8%83%E6%8B%89%E5%B0%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%BE%B7%E7%BD%97%C2%B7%E9%98%BF%E5%B0%94%E7%93%A6%E9%9B%B7%E6%96%AF%C2%B7%E5%8D%A1%E5%B8%83%E6%8B%89%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BD%A9%E5%BE%B7%E7%BD%97%C2%B7%E9%98%BF%E5%B0%94%E7%93%A6%E9%9B%B7%E6%96%AF%C2%B7%E5%8D%A1%E5%B8%83%E6%8B%89%E5%B0%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BD%A9%E5%BE%B7%E7%BD%97%C2%B7%E9%98%BF%E5%B0%94%E7%93%A6%E9%9B%B7%E6%96%AF%C2%B7%E5%8D%A1%E5%B8%83%E6%8B%89%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BD%A9%E5%BE%B7%E7%BD%97%C2%B7%E9%98%BF%E5%B0%94%E7%93%A6%E9%9B%B7%E6%96%AF%C2%B7%E5%8D%A1%E5%B8%83%E6%8B%89%E5%B0%94"
+      }
+     },
+     "extract": "佩德罗·阿尔瓦雷斯·卡布拉尔，是一名出生於贝尔蒙蒂的葡萄牙航海家、探险家，被普遍认为是最早到达巴西的欧洲人（1500年4月22日）。\n",
+     "extract_html": "<p><b>佩德罗·阿尔瓦雷斯·卡布拉尔</b>，是一名出生於贝尔蒙蒂的葡萄牙航海家、探险家，被普遍认为是最早到达巴西的欧洲人（1500年4月22日）。\n</p>",
+     "normalizedtitle": "佩德罗·阿尔瓦雷斯·卡布拉尔"
+    },
+    {
+     "type": "standard",
+     "title": "巴西",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴西</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q155",
+     "titles": {
+      "canonical": "巴西",
+      "normalized": "巴西",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴西</span></span>"
+     },
+     "pageid": 3444,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langzh-330px-Flag_of_Brazil.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 231
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/langzh-1280px-Flag_of_Brazil.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 700
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95357571",
+     "tid": "788f82a0-f910-11f1-87d2-54ca47a36f48",
+     "timestamp": "2026-11-01T02:40:37Z",
+     "description": "南美洲國家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -15.78333333,
+      "lon": -47.86666667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E8%A5%BF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E8%A5%BF",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E8%A5%BF"
+      }
+     },
+     "extract": "巴西联邦共和国，通稱巴西（Brasil），是南美洲國家，位於南美東部，東臨大西洋，人口2.15億，居世界第7。其國土大部分介于赤道和南回归线之间，面積851萬平方公里，占全南美洲約一半，是拉美最大、世界第五大，僅次於俄、加、中、美。除了智利及厄瓜多爾以外，巴西和南美所有其餘國家均接壤，其陆上鄰國有乌拉圭、阿根廷、巴拉圭、玻利维亚、秘鲁、哥伦比亚、委内瑞拉、圭亚那、苏里南、法属圭亚那。\n",
+     "extract_html": "<p><b>巴西联邦共和国</b>，通稱<b>巴西</b>（Brasil），是南美洲國家，位於南美東部，東臨大西洋，人口2.15億，居世界第7。其國土大部分介于赤道和南回归线之间，面積851萬平方公里，占全南美洲約一半，是拉美最大、世界第五大，僅次於俄、加、中、美。除了智利及厄瓜多爾以外，巴西和南美所有其餘國家均接壤，其陆上鄰國有乌拉圭、阿根廷、巴拉圭、玻利维亚、秘鲁、哥伦比亚、委内瑞拉、圭亚那、苏里南、法属圭亚那。\n</p>",
+     "normalizedtitle": "巴西"
+    }
+   ],
+   "year": 1500
+  },
+  {
+   "text": "對立教宗若望二十三世在召集，天主教會大分裂結束。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1418年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1418年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6201",
+     "titles": {
+      "canonical": "1418年",
+      "normalized": "1418年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1418年</span></span>"
+     },
+     "pageid": 14938,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92854699",
+     "tid": "bca09000-f899-11f1-ada2-4a1f5ba9534a",
+     "timestamp": "2026-05-30T12:00:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1418%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1418%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1418%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1418%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1418%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1418%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1418%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1418%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1418年"
+    },
+    {
+     "type": "standard",
+     "title": "對立教宗若望二十三世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">對立教宗若望二十三世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q294599",
+     "titles": {
+      "canonical": "對立教宗若望二十三世",
+      "normalized": "對立教宗若望二十三世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">對立教宗若望二十三世</span></span>"
+     },
+     "pageid": 4517638,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Johannes_XXIII_Gegenpapst.jpg/330px-Johannes_XXIII_Gegenpapst.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 378
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Johannes_XXIII_Gegenpapst.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 498,
+      "height": 571
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91980383",
+     "tid": "bcbacec0-f899-11f1-ad9b-0f2ad75524cf",
+     "timestamp": "2026-03-21T11:25:47Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%8D%E7%AB%8B%E6%95%99%E5%AE%97%E8%8B%A5%E6%9C%9B%E4%BA%8C%E5%8D%81%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%8D%E7%AB%8B%E6%95%99%E5%AE%97%E8%8B%A5%E6%9C%9B%E4%BA%8C%E5%8D%81%E4%B8%89%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%8D%E7%AB%8B%E6%95%99%E5%AE%97%E8%8B%A5%E6%9C%9B%E4%BA%8C%E5%8D%81%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%8D%E7%AB%8B%E6%95%99%E5%AE%97%E8%8B%A5%E6%9C%9B%E4%BA%8C%E5%8D%81%E4%B8%89%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%8D%E7%AB%8B%E6%95%99%E5%AE%97%E8%8B%A5%E6%9C%9B%E4%BA%8C%E5%8D%81%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%8D%E7%AB%8B%E6%95%99%E5%AE%97%E8%8B%A5%E6%9C%9B%E4%BA%8C%E5%8D%81%E4%B8%89%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%8D%E7%AB%8B%E6%95%99%E5%AE%97%E8%8B%A5%E6%9C%9B%E4%BA%8C%E5%8D%81%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%8D%E7%AB%8B%E6%95%99%E5%AE%97%E8%8B%A5%E6%9C%9B%E4%BA%8C%E5%8D%81%E4%B8%89%E4%B8%96"
+      }
+     },
+     "extract": "對立教宗若望二十三世，原名巴尔达萨雷·科萨，意大利人，原本是那不勒斯海盜。\n",
+     "extract_html": "<p>對立教宗<b>若望二十三世</b>，原名<b>巴尔达萨雷·科萨</b>，意大利人，原本是那不勒斯海盜。\n</p>",
+     "normalizedtitle": "對立教宗若望二十三世"
+    },
+    {
+     "type": "standard",
+     "title": "康斯坦茨",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">康斯坦茨</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3834",
+     "titles": {
+      "canonical": "康斯坦茨",
+      "normalized": "康斯坦茨",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">康斯坦茨</span></span>"
+     },
+     "pageid": 307740,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/00_8921_Konstanz_-_Bodensee.jpg/330px-00_8921_Konstanz_-_Bodensee.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/00_8921_Konstanz_-_Bodensee.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3000,
+      "height": 2000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95420857",
+     "tid": "0f609690-f4cc-11f1-bd49-b2896f560cc1",
+     "timestamp": "2026-11-05T17:43:18Z",
+     "description": "德国巴登-符腾堡州城市，康斯坦茨县县治",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%96%AF%E5%9D%A6%E8%8C%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%96%AF%E5%9D%A6%E8%8C%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%96%AF%E5%9D%A6%E8%8C%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BA%B7%E6%96%AF%E5%9D%A6%E8%8C%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%96%AF%E5%9D%A6%E8%8C%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BA%B7%E6%96%AF%E5%9D%A6%E8%8C%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%96%AF%E5%9D%A6%E8%8C%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BA%B7%E6%96%AF%E5%9D%A6%E8%8C%A8"
+      }
+     },
+     "extract": "康斯坦茨 是德国巴登-符腾堡州弗赖堡行政区康斯坦茨县的城市，也是康斯坦茨县的县治，南与瑞士接壤，面积54.11平方千米，2025年12月31日人口为86,691人，是博登湖畔最大的城市。\n",
+     "extract_html": "<p><b>康斯坦茨</b> 是德国巴登-符腾堡州弗赖堡行政区康斯坦茨县的城市，也是康斯坦茨县的县治，南与瑞士接壤，面积54.11平方千米，2025年12月31日人口为86,691人，是博登湖畔最大的城市。\n</p>",
+     "normalizedtitle": "康斯坦茨"
+    },
+    {
+     "type": "standard",
+     "title": "康士坦斯大公會議",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">康士坦斯大公會議</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q154001",
+     "titles": {
+      "canonical": "康士坦斯大公會議",
+      "normalized": "康士坦斯大公會議",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">康士坦斯大公會議</span></span>"
+     },
+     "pageid": 7666800,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95419269",
+     "tid": "d3f22cd0-f936-11f1-9b8b-55eff7fe53c1",
+     "timestamp": "2026-11-05T14:46:04Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E5%A3%AB%E5%9D%A6%E6%96%AF%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E5%A3%AB%E5%9D%A6%E6%96%AF%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E5%A3%AB%E5%9D%A6%E6%96%AF%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BA%B7%E5%A3%AB%E5%9D%A6%E6%96%AF%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E5%A3%AB%E5%9D%A6%E6%96%AF%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BA%B7%E5%A3%AB%E5%9D%A6%E6%96%AF%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E5%A3%AB%E5%9D%A6%E6%96%AF%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BA%B7%E5%A3%AB%E5%9D%A6%E6%96%AF%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0"
+      }
+     },
+     "extract": "康士坦斯大公会议是15世纪天主教会授权并举办的大公会议，于1414年至1418年在今德国的康士坦斯主教区举行。大会接受了教宗额我略十二世的请辞，废黜了两位对立教宗并选举了教宗马丁五世，结束了天主教会大分裂。\n",
+     "extract_html": "<p><b>康士坦斯大公会议</b>是15世纪天主教会授权并举办的大公会议，于1414年至1418年在今德国的康士坦斯主教区举行。大会接受了教宗额我略十二世的请辞，废黜了两位对立教宗并选举了教宗马丁五世，结束了天主教会大分裂。\n</p>",
+     "normalizedtitle": "康士坦斯大公會議"
+    },
+    {
+     "type": "standard",
+     "title": "天主教會大分裂",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天主教會大分裂</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q26189",
+     "titles": {
+      "canonical": "天主教會大分裂",
+      "normalized": "天主教會大分裂",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天主教會大分裂</span></span>"
+     },
+     "pageid": 242538,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Western_schism_1378-1417.svg/langzh-330px-Western_schism_1378-1417.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 254
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Western_schism_1378-1417.svg/langzh-1280px-Western_schism_1378-1417.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 770
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94627862",
+     "tid": "efb957e0-f841-11f1-82f7-3c1347b0db5a",
+     "timestamp": "2026-09-28T15:23:33Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E6%9C%83%E5%A4%A7%E5%88%86%E8%A3%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E6%9C%83%E5%A4%A7%E5%88%86%E8%A3%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E6%9C%83%E5%A4%A7%E5%88%86%E8%A3%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E4%B8%BB%E6%95%99%E6%9C%83%E5%A4%A7%E5%88%86%E8%A3%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E6%9C%83%E5%A4%A7%E5%88%86%E8%A3%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A9%E4%B8%BB%E6%95%99%E6%9C%83%E5%A4%A7%E5%88%86%E8%A3%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E6%9C%83%E5%A4%A7%E5%88%86%E8%A3%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E4%B8%BB%E6%95%99%E6%9C%83%E5%A4%A7%E5%88%86%E8%A3%82"
+      }
+     },
+     "extract": "天主教會大分裂（1378年－1417年），即亞維儂分裂，是天主教会中数位教宗同时宣稱自己合法而导致的一次分裂。\n",
+     "extract_html": "<p><b>天主教會大分裂</b>（1378年－1417年），即<b>亞維儂分裂</b>，是天主教会中数位教宗同时宣稱自己合法而导致的一次分裂。\n</p>",
+     "normalizedtitle": "天主教會大分裂"
+    }
+   ],
+   "year": 1418
+  },
+  {
+   "text": "為了防禦英國軍隊進攻，法國國王查理五世下令在巴黎興建防禦工事。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1370年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1370年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6217",
+     "titles": {
+      "canonical": "1370年",
+      "normalized": "1370年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1370年</span></span>"
+     },
+     "pageid": 14892,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92832734",
+     "tid": "e07e3ce0-f559-11f1-a605-6b46bba232b0",
+     "timestamp": "2026-05-28T22:53:46Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1370%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1370%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1370%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1370%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1370%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1370%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1370%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1370%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1370年"
+    },
+    {
+     "type": "standard",
+     "title": "巴黎",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q90",
+     "titles": {
+      "canonical": "巴黎",
+      "normalized": "巴黎",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎</span></span>"
+     },
+     "pageid": 2740,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/3840px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4592,
+      "height": 2870
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96119476",
+     "tid": "eff88690-fa6c-11f1-9b4a-a7c84c935e81",
+     "timestamp": "2026-12-16T08:39:43Z",
+     "description": "法國首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.856613,
+      "lon": 2.352222
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E9%BB%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E"
+      }
+     },
+     "extract": "巴黎 是法國的首都及最大都市，同時是法蘭西島大區首府，為法國的政治、经济與文化中心，隸屬法蘭西島大區之下的巴黎省（編號第75省），市與省的轄域重疊相同。目前的巴黎市轄區範圍大致為舊巴黎城牆內（環城大道內側），依照發展歷史共分成20個區，自從1860年代開始就沒有重大變化。截至2019年為止，巴黎市内人口超過216萬，巴黎都會區的人口則逾1,300萬，是歐洲最大的都會區之一。\n",
+     "extract_html": "<p><b>巴黎</b> 是法國的首都及最大都市，同時是法蘭西島大區首府，為法國的政治、经济與文化中心，隸屬法蘭西島大區之下的<b>巴黎省</b>（編號第75省），市與省的轄域重疊相同。目前的巴黎市轄區範圍大致為舊巴黎城牆內（環城大道內側），依照發展歷史共分成20個區，自從1860年代開始就沒有重大變化。截至2019年為止，巴黎市内人口超過216萬，巴黎都會區的人口則逾1,300萬，是歐洲最大的都會區之一。\n</p>",
+     "normalizedtitle": "巴黎"
+    },
+    {
+     "type": "standard",
+     "title": "巴士底狱",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴士底狱</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1865480",
+     "titles": {
+      "canonical": "巴士底狱",
+      "normalized": "巴士底狱",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴士底狱</span></span>"
+     },
+     "pageid": 7672,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Bastille_Exterior_1790_or_1791.jpg/330px-Bastille_Exterior_1790_or_1791.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 240
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Bastille_Exterior_1790_or_1791.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1588,
+      "height": 1155
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93512065",
+     "tid": "d6811b40-f919-11f1-a271-f43de87bdc45",
+     "timestamp": "2026-07-17T06:10:56Z",
+     "description": "法國巴黎的前堡壘",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.85333,
+      "lon": 2.36917
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%A3%AB%E5%BA%95%E7%8B%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%A3%AB%E5%BA%95%E7%8B%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%A3%AB%E5%BA%95%E7%8B%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E5%A3%AB%E5%BA%95%E7%8B%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%A3%AB%E5%BA%95%E7%8B%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E5%A3%AB%E5%BA%95%E7%8B%B1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%A3%AB%E5%BA%95%E7%8B%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E5%A3%AB%E5%BA%95%E7%8B%B1"
+      }
+     },
+     "extract": "巴士底狱，原名圣安托万狱，是一座曾經位於法國巴黎市中心的堅固監獄，高30米，圍牆很厚，共有8個塔樓，上面放有大炮，監獄內設一軍火庫。“巴士底”（Bastille）在法语中即“监狱、堡垒”之意；巴士底獄因其歷史意義，後來也直稱為“巴士底”。此獄於法國大革命期間遭到拆除，現址為巴士底廣場。\n",
+     "extract_html": "<p><b>巴士底狱</b>，原名<b>圣安托万狱</b>，是一座曾經位於法國巴黎市中心的堅固監獄，高30米，圍牆很厚，共有8個塔樓，上面放有大炮，監獄內設一軍火庫。“巴士底”（Bastille）在法语中即“监狱、堡垒”之意；巴士底獄因其歷史意義，後來也直稱為“巴士底”。此獄於法國大革命期間遭到拆除，現址為巴士底廣場。\n</p>",
+     "normalizedtitle": "巴士底狱"
+    }
+   ],
+   "year": 1370
+  },
+  {
+   "text": "東晉書法家王羲之與謝安、孫綽等名士舉辦集會，其後為此撰寫《蘭亭集序》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "353年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">353年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q32275",
+     "titles": {
+      "canonical": "353年",
+      "normalized": "353年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">353年</span></span>"
+     },
+     "pageid": 13242,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92672590",
+     "tid": "47f2f490-f7d7-11f1-8995-1a08a8d07fc4",
+     "timestamp": "2026-05-16T01:48:39Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/353%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/353%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/353%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:353%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/353%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/353%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/353%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:353%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "353年"
+    },
+    {
+     "type": "standard",
+     "title": "东晋",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">东晋</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q306928",
+     "titles": {
+      "canonical": "东晋",
+      "normalized": "东晋",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">东晋</span></span>"
+     },
+     "pageid": 16637,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/China_Eastern_Jin.PNG/330px-China_Eastern_Jin.PNG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 276
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f6/China_Eastern_Jin.PNG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 727,
+      "height": 608
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95906321",
+     "tid": "2e6ea8d0-f975-11f1-ae6a-327f1c2b849a",
+     "timestamp": "2026-11-29T16:20:14Z",
+     "description": "中国朝代",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%99%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%99%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%99%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%9C%E6%99%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%99%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%9C%E6%99%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%99%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%9C%E6%99%8B"
+      }
+     },
+     "extract": "东晋（317年4月6日－420年7月10日），中國朝代，乃西晉司馬氏政權的延續。因北方游牧民族发动战争，晉懷帝與晉愍帝先後被俘殺，琅琊王司馬睿在群臣擁戴下在建康（今南京）即位，即晉元帝，史稱東晉。東晉與先前三国时期的东吴以及其後的宋、齊、梁、陳，合稱為六朝。此外，東晉又仿蜀汉称東漢為中汉，称西晋为中朝；又东晋统治地区大部分在江东，古称江左，因此以江左代指东晋。因江東被晉人視為東方，因而司馬睿之後的晉朝被劉宋稱作東晉。同时北方有多个游牧民族建立政权並连年征战，史称五胡十六国时期。\n",
+     "extract_html": "<p><b>东晋</b>（317年4月6日－420年7月10日），中國朝代，乃西晉司馬氏政權的延續。因北方游牧民族发动战争，晉懷帝與晉愍帝先後被俘殺，琅琊王司馬睿在群臣擁戴下在建康（今南京）即位，即晉元帝，史稱東晉。東晉與先前三国时期的东吴以及其後的宋、齊、梁、陳，合稱為<b>六朝</b>。此外，東晉又仿蜀汉称東漢為中汉，称西晋为<b>中朝</b>；又东晋统治地区大部分在江东，古称江左，因此以<b>江左</b>代指东晋。因江東被晉人視為東方，因而司馬睿之後的晉朝被劉宋稱作東晉。同时北方有多个游牧民族建立政权並连年征战，史称五胡十六国时期。\n</p>",
+     "normalizedtitle": "东晋"
+    },
+    {
+     "type": "standard",
+     "title": "王羲之",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">王羲之</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q378564",
+     "titles": {
+      "canonical": "王羲之",
+      "normalized": "王羲之",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">王羲之</span></span>"
+     },
+     "pageid": 32458,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Portraits_of_Famous_Men_-_Wang_Xizhi_%28cropped%29.jpg/330px-Portraits_of_Famous_Men_-_Wang_Xizhi_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 412
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Portraits_of_Famous_Men_-_Wang_Xizhi_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2591,
+      "height": 3234
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95929165",
+     "tid": "d6991010-f919-11f1-83c2-7af4c7137386",
+     "timestamp": "2026-11-30T17:01:35Z",
+     "description": "東晉書法家、道士",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%BE%B2%E4%B9%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%BE%B2%E4%B9%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%BE%B2%E4%B9%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%8E%8B%E7%BE%B2%E4%B9%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%BE%B2%E4%B9%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%8E%8B%E7%BE%B2%E4%B9%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E7%BE%B2%E4%B9%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%8E%8B%E7%BE%B2%E4%B9%8B"
+      }
+     },
+     "extract": "王羲之（303年—361年），字逸少，琅邪郡临沂县（今山东省临沂市）人，官拜右軍將軍，人稱王右軍。為淮南太守王旷之子，丞相王導之姪，是東晉時期的书法家，人稱书圣，與書法家鍾繇合稱為「鍾王」。其書法師承衛夫人（衛夫人則師承鍾繇）\n",
+     "extract_html": "<p><b>王羲之</b>（303年—361年），字<b>逸少</b>，琅邪郡临沂县（今山东省临沂市）人，官拜右軍將軍，人稱<b>王右軍</b>。為淮南太守王旷之子，丞相王導之姪，是東晉時期的书法家，人稱<b>书圣</b>，與書法家鍾繇合稱為「鍾王」。其書法師承衛夫人（衛夫人則師承鍾繇）\n</p>",
+     "normalizedtitle": "王羲之"
+    },
+    {
+     "type": "standard",
+     "title": "谢安",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">谢安</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q836209",
+     "titles": {
+      "canonical": "谢安",
+      "normalized": "谢安",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">谢安</span></span>"
+     },
+     "pageid": 75910,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%E6%99%8B%E5%A4%AA%E4%BF%9D%E5%BB%BA%E6%98%8C%E5%85%AC%E8%B0%A2%E5%AE%89.jpg/330px-%E6%99%8B%E5%A4%AA%E4%BF%9D%E5%BB%BA%E6%98%8C%E5%85%AC%E8%B0%A2%E5%AE%89.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 456
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E6%99%8B%E5%A4%AA%E4%BF%9D%E5%BB%BA%E6%98%8C%E5%85%AC%E8%B0%A2%E5%AE%89.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 500,
+      "height": 691
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91973080",
+     "tid": "70ad81e0-f6c7-11f1-b7bd-2969b4401a13",
+     "timestamp": "2026-03-21T03:16:20Z",
+     "description": "東晉政治家、軍事家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E5%AE%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E5%AE%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E5%AE%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B0%A2%E5%AE%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E5%AE%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B0%A2%E5%AE%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B0%A2%E5%AE%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B0%A2%E5%AE%89"
+      }
+     },
+     "extract": "谢安（320年—385年10月12日），字安石，陈郡阳夏（今河南省太康县）人，东晋政治家、军事家。曾隱居會稽郡東山（今浙江省上虞區），历任吴兴太守、侍中兼吏部尚书兼中护军、尚书仆射兼领吏部加后将军、扬州刺史兼中书监兼录尚书事、都督五州、幽州之燕国诸军事兼假节、太保兼都督十五州军事兼卫将军等职，死后追赠太傅，追封庐陵郡公。世称謝東山、謝安石、謝相、謝公。\n",
+     "extract_html": "<p><b>谢安</b>（320年—385年10月12日），字<b>安石</b>，陈郡阳夏（今河南省太康县）人，东晋政治家、军事家。曾隱居會稽郡東山（今浙江省上虞區），历任吴兴太守、侍中兼吏部尚书兼中护军、尚书仆射兼领吏部加后将军、扬州刺史兼中书监兼录尚书事、都督五州、幽州之燕国诸军事兼假节、太保兼都督十五州军事兼卫将军等职，死后追赠太傅，追封庐陵郡公。世称<b>謝東山</b>、<b>謝安石</b>、<b>謝相</b>、<b>謝公</b>。\n</p>",
+     "normalizedtitle": "谢安"
+    },
+    {
+     "type": "standard",
+     "title": "蘭亭集序",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蘭亭集序</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1420392",
+     "titles": {
+      "canonical": "蘭亭集序",
+      "normalized": "蘭亭集序",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蘭亭集序</span></span>"
+     },
+     "pageid": 104350,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Lanting_rubbing1.jpg/330px-Lanting_rubbing1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 703
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Lanting_rubbing1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 428,
+      "height": 912
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95886967",
+     "tid": "a8c67700-f85a-11f1-b7a8-ee5ff438b97b",
+     "timestamp": "2026-11-28T19:43:41Z",
+     "description": "王羲之文章、書法作品",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%98%AD%E4%BA%AD%E9%9B%86%E5%BA%8F"
+      }
+     },
+     "extract": "《兰亭集序》，又稱作《兰亭序》、《兰亭敘》、《兰亭帖》、《禊序》、《禊帖》、《临河序》、《兰亭宴集序》，為東晉書法家王羲之所作，有“天下第一行书”之称，是晋代书法成就的代表。《兰亭集序》共計324字，凡是重複的字都各不相同，其中21个“之”字，各具风韵，皆无雷同。王羲之酒醒之後，過幾天又把原文重寫了好多本，但終究沒有在蘭亭集會時所寫的好。\n",
+     "extract_html": "<p>《<b>兰亭集序</b>》，又稱作《<b>兰亭序</b>》、《<b>兰亭敘</b>》、《<b>兰亭帖</b>》、《<b>禊序</b>》、《<b>禊帖</b>》、《<b>临河序</b>》、《<b>兰亭宴集序</b>》，為東晉書法家王羲之所作，有“天下第一行书”之称，是晋代书法成就的代表。《兰亭集序》共計324字，凡是重複的字都各不相同，其中21个“之”字，各具风韵，皆无雷同。王羲之酒醒之後，過幾天又把原文重寫了好多本，但終究沒有在蘭亭集會時所寫的好。\n</p>",
+     "normalizedtitle": "蘭亭集序"
+    }
+   ],
+   "year": 353
+  }
+ ]
+}

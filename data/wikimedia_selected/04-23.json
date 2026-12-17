@@ -1,0 +1,972 @@
+{
+ "selected": [
+  {
+   "text": "美國工程師賈德·卡林姆在影音分享網站YouTube上傳第一支《我在動物園》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2005年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2005年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2019",
+     "titles": {
+      "canonical": "2005年",
+      "normalized": "2005年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2005年</span></span>"
+     },
+     "pageid": 47562,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94471869",
+     "tid": "ab499330-f97d-11f1-8168-0b085890a91a",
+     "timestamp": "2026-09-21T02:32:16Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2005%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2005%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2005%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2005%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2005%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2005%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2005%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2005%E5%B9%B4"
+      }
+     },
+     "extract": "2005年是一個平年，第一天是星期六。\n",
+     "extract_html": "<p><b>2005年</b>是一個平年，第一天是星期六。\n</p>",
+     "normalizedtitle": "2005年"
+    },
+    {
+     "type": "standard",
+     "title": "賈德·卡林姆",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">賈德·卡林姆</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q76694",
+     "titles": {
+      "canonical": "賈德·卡林姆",
+      "normalized": "賈德·卡林姆",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">賈德·卡林姆</span></span>"
+     },
+     "pageid": 4888082,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Jawed_Karim_2008.jpg/330px-Jawed_Karim_2008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 433
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/24/Jawed_Karim_2008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 692,
+      "height": 908
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93652816",
+     "tid": "9b356890-f94e-11f1-9e60-75ce5dc8b663",
+     "timestamp": "2026-07-26T08:37:54Z",
+     "description": "軟件工程師，Youtube联合创始人",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B3%88%E5%BE%B7%C2%B7%E5%8D%A1%E6%9E%97%E5%A7%86",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B3%88%E5%BE%B7%C2%B7%E5%8D%A1%E6%9E%97%E5%A7%86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B3%88%E5%BE%B7%C2%B7%E5%8D%A1%E6%9E%97%E5%A7%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B3%88%E5%BE%B7%C2%B7%E5%8D%A1%E6%9E%97%E5%A7%86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B3%88%E5%BE%B7%C2%B7%E5%8D%A1%E6%9E%97%E5%A7%86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B3%88%E5%BE%B7%C2%B7%E5%8D%A1%E6%9E%97%E5%A7%86",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B3%88%E5%BE%B7%C2%B7%E5%8D%A1%E6%9E%97%E5%A7%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B3%88%E5%BE%B7%C2%B7%E5%8D%A1%E6%9E%97%E5%A7%86"
+      }
+     },
+     "extract": "贾德·卡林姆 是有孟加拉、德國血統的美國軟體工程師。他是影片分享网站YouTube的创始人之一，也是第一个向这个网站上传影片的人。卡林姆还是PayPal最早的工程师之一，设计实现了PayPal的诸多核心部分，包括实时反诈骗系统。\n",
+     "extract_html": "<p><b>贾德·卡林姆</b> 是有孟加拉、德國血統的美國軟體工程師。他是影片分享网站YouTube的创始人之一，也是第一个向这个网站上传影片的人。卡林姆还是PayPal最早的工程师之一，设计实现了PayPal的诸多核心部分，包括实时反诈骗系统。\n</p>",
+     "normalizedtitle": "賈德·卡林姆"
+    },
+    {
+     "type": "standard",
+     "title": "YouTube",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">YouTube</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q866",
+     "titles": {
+      "canonical": "YouTube",
+      "normalized": "YouTube",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">YouTube</span></span>"
+     },
+     "pageid": 293080,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Youtube_main_page_screenshot.png/330px-Youtube_main_page_screenshot.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 186
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Youtube_main_page_screenshot.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1920,
+      "height": 1080
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95989668",
+     "tid": "510689c0-fa1b-11f1-b708-1e2450e2f63c",
+     "timestamp": "2026-12-05T09:44:57Z",
+     "description": "Google旗下的影片分享平台",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/YouTube",
+       "revisions": "https://zh.wikipedia.org/wiki/YouTube?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/YouTube?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:YouTube"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/YouTube",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/YouTube",
+       "edit": "https://zh.wikipedia.org/wiki/YouTube?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:YouTube"
+      }
+     },
+     "extract": "YouTube是源自美国的影片分享網站，也是目前世界最大的線上影片平台，由前PayPal员工查德·赫利、陈士骏和贾韦德·卡里姆于2005年2月14日创立，总部位于美国加州的圣布鲁诺。其名稱由「你」（you）與「映像管」（tube）組合而成。最初其被制作为可上传影片的婚恋交友平台，后改为影片分享网站并得到大众欢迎。2006年11月，Google公司（现Alphabet公司旗下子公司）以16.5亿美元收购YouTube；由於日後Google在數位內容產業的巨大影響力，使其成为全球最大的用户生成内容平台之一。\n",
+     "extract_html": "<p><b>YouTube</b>是源自美国的影片分享網站，也是目前世界最大的線上影片平台，由前PayPal员工查德·赫利、陈士骏和贾韦德·卡里姆于2005年2月14日创立，总部位于美国加州的圣布鲁诺。其名稱由「你」（you）與「映像管」（tube）組合而成。最初其被制作为可上传影片的婚恋交友平台，后改为影片分享网站并得到大众欢迎。2006年11月，Google公司（现Alphabet公司旗下子公司）以16.5亿美元收购YouTube；由於日後Google在數位內容產業的巨大影響力，使其成为全球最大的用户生成内容平台之一。\n</p>",
+     "normalizedtitle": "YouTube"
+    },
+    {
+     "type": "standard",
+     "title": "我在動物園",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">我在動物園</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6803111",
+     "titles": {
+      "canonical": "我在動物園",
+      "normalized": "我在動物園",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">我在動物園</span></span>"
+     },
+     "pageid": 3716015,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Me_at_the_zoo_%28screenshot%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 240
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Me_at_the_zoo_%28screenshot%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 320,
+      "height": 240
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95797854",
+     "tid": "9b4f3220-f94e-11f1-ae04-b26697cc6e24",
+     "timestamp": "2026-11-24T12:26:13Z",
+     "description": "YouTube設立後上傳的首部影片",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 32.73676667,
+      "lon": -117.15086389
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%9C%A8%E5%8B%95%E7%89%A9%E5%9C%92",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%9C%A8%E5%8B%95%E7%89%A9%E5%9C%92?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%9C%A8%E5%8B%95%E7%89%A9%E5%9C%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%88%91%E5%9C%A8%E5%8B%95%E7%89%A9%E5%9C%92"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%9C%A8%E5%8B%95%E7%89%A9%E5%9C%92",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%88%91%E5%9C%A8%E5%8B%95%E7%89%A9%E5%9C%92",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%9C%A8%E5%8B%95%E7%89%A9%E5%9C%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%88%91%E5%9C%A8%E5%8B%95%E7%89%A9%E5%9C%92"
+      }
+     },
+     "extract": "《我在動物園》 是影片分享網站YouTube的第一部影片，於2005年4月23日（太平洋夏令時間）上傳。影片由YouTube共同創辦人賈德·卡林姆以「jawed」帳號上傳，長度為19秒，主角為賈德本人，拍攝者是他高中時的朋友雅科夫・拉皮茨基。影片中，賈德站在美國加州聖地牙哥動物園的大象展示區前，簡短地評論大象象鼻的長度。\n",
+     "extract_html": "<p>《<b>我在動物園</b>》 是影片分享網站YouTube的第一部影片，於2005年4月23日（太平洋夏令時間）上傳。影片由YouTube共同創辦人賈德·卡林姆以「jawed」帳號上傳，長度為19秒，主角為賈德本人，拍攝者是他高中時的朋友雅科夫・拉皮茨基。影片中，賈德站在美國加州聖地牙哥動物園的大象展示區前，簡短地評論大象象鼻的長度。\n</p>",
+     "normalizedtitle": "我在動物園"
+    }
+   ],
+   "year": 2005
+  },
+  {
+   "text": "在渡江戰役期間，中國共產黨領導的中國人民解放軍佔領中華民國首都南京市。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1949年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1949年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5188",
+     "titles": {
+      "canonical": "1949年",
+      "normalized": "1949年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1949年</span></span>"
+     },
+     "pageid": 1260,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96086488",
+     "tid": "7761f7a0-f82a-11f1-9374-46b4440825c0",
+     "timestamp": "2026-12-13T12:24:27Z",
+     "description": "20世纪40年代的第10年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1949%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1949%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1949%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1949%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1949%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1949%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1949%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1949%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1949年"
+    },
+    {
+     "type": "standard",
+     "title": "渡江战役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">渡江战役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q15896860",
+     "titles": {
+      "canonical": "渡江战役",
+      "normalized": "渡江战役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">渡江战役</span></span>"
+     },
+     "pageid": 694159,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/People%27s_Liberation_Army_occupied_the_presidential_palace_1949.jpg/330px-People%27s_Liberation_Army_occupied_the_presidential_palace_1949.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 244
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/People%27s_Liberation_Army_occupied_the_presidential_palace_1949.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 980,
+      "height": 726
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94208433",
+     "tid": "c11587c0-f764-11f1-88aa-c2f972ddcc03",
+     "timestamp": "2026-09-05T18:10:57Z",
+     "description": "於第二次國共內戰中發生於1949年的一場戰役",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9"
+      }
+     },
+     "extract": "渡江战役，又称京沪杭战役，是第二次国共内战末期，中国共产党领导的中国人民解放军于1949年4月21日至6月2日在长江中下游强渡长江，与中国国民党领导中華民國國軍汤恩伯、白崇禧两集团进行的战略性战役。\n",
+     "extract_html": "<p><b>渡江战役</b>，又称<b>京沪杭战役</b>，是第二次国共内战末期，中国共产党领导的中国人民解放军于1949年4月21日至6月2日在长江中下游强渡长江，与中国国民党领导中華民國國軍汤恩伯、白崇禧两集团进行的战略性战役。\n</p>",
+     "normalizedtitle": "渡江战役"
+    },
+    {
+     "type": "standard",
+     "title": "中国共产党",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国共产党</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17427",
+     "titles": {
+      "canonical": "中国共产党",
+      "normalized": "中国共产党",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国共产党</span></span>"
+     },
+     "pageid": 359,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Danghui.svg/langzh-330px-Danghui.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Danghui.svg/langzh-330px-Danghui.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 320,
+      "height": 320
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96104513",
+     "tid": "44b937d0-f84f-11f1-a2c3-de0b321e4cfe",
+     "timestamp": "2026-12-15T01:16:38Z",
+     "description": "中国政党，1949年创立中华人民共和国并成为该国执政党",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+      }
+     },
+     "extract": "中國共產黨，簡稱中共，是中华人民共和国的缔造政党与唯一的執政黨。该党成立于1921年，经过国共内战取得胜利，于1949年10月宣告中华人民共和国中央人民政府成立。截至2025年，其党员人数超过1.01亿，有基层组织543.1万个。其中，基层党委31.4万个，总支部33.3万个，支部478.3万个，在全球政党中党员规模位居前列；基于其执政规模与严密的组织体系，它是世界上最大的马克思主义执政党，亦被称为“世界第一大党”。\n",
+     "extract_html": "<p><b>中國共產黨</b>，簡稱<b>中共</b>，是中华人民共和国的缔造政党与唯一的執政黨。该党成立于1921年，经过国共内战取得胜利，于1949年10月宣告中华人民共和国中央人民政府成立。截至2025年，其党员人数超过1.01亿，有基层组织543.1万个。其中，基层党委31.4万个，总支部33.3万个，支部478.3万个，在全球政党中党员规模位居前列；基于其执政规模与严密的组织体系，它是世界上最大的马克思主义执政党，亦被称为“世界第一大党”。\n</p>",
+     "normalizedtitle": "中国共产党"
+    },
+    {
+     "type": "standard",
+     "title": "中国人民解放军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国人民解放军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q200106",
+     "titles": {
+      "canonical": "中国人民解放军",
+      "normalized": "中国人民解放军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国人民解放军</span></span>"
+     },
+     "pageid": 10476,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/China_Emblem_PLA_shaded.svg/langzh-330px-China_Emblem_PLA_shaded.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 314
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/China_Emblem_PLA_shaded.svg/langzh-120px-China_Emblem_PLA_shaded.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 85,
+      "height": 81
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95776456",
+     "tid": "166a7700-f579-11f1-8dd0-17429e36e090",
+     "timestamp": "2026-11-23T10:34:59Z",
+     "description": "中华人民共和国武装力量主要组成部分",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B"
+      }
+     },
+     "extract": "中国人民解放军，通称人民解放军及解放军，是指中华人民共和国主要的武装力量。中国人民解放军由陆军、海军、空军、火箭军四大军种以及军事航天部队、网络空间部队、信息支援部队、联勤保障部队等四个独立兵种组成。中国人民解放军自成立起坚持“党指挥枪”原则，由中央军事委员会领导，中央军委主席统率全军。\n",
+     "extract_html": "<p><b>中国人民解放军</b>，通称<b>人民解放军</b>及<b>解放军</b>，是指中华人民共和国主要的武装力量。中国人民解放军由陆军、海军、空军、火箭军四大军种以及军事航天部队、网络空间部队、信息支援部队、联勤保障部队等四个独立兵种组成。中国人民解放军自成立起坚持“党指挥枪”原则，由中央军事委员会领导，中央军委主席统率全军。\n</p>",
+     "normalizedtitle": "中国人民解放军"
+    },
+    {
+     "type": "standard",
+     "title": "中華民國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華民國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q865",
+     "titles": {
+      "canonical": "中華民國",
+      "normalized": "中華民國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華民國</span></span>"
+     },
+     "pageid": 271,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/langzh-330px-Flag_of_the_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/langzh-960px-Flag_of_the_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96126774",
+     "tid": "aa64e570-f9b2-11f1-ae15-a5ed67cb23c6",
+     "timestamp": "2026-12-17T00:41:39Z",
+     "description": "東亞國家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 23.5,
+      "lon": 121
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B"
+      }
+     },
+     "extract": "中華民國是位於東亞的民主共和國。1912年建國時，以前清之中國既有領土為疆域，曾在国际上广泛代表中國；經歷1949年政府遷臺，現今多通稱「臺灣」；現有效管轄範圍包括臺灣本島、澎湖群島及其附屬島嶼，福建沿岸金門群島、馬祖列島等島嶼，以及部分南海諸島島礁，土地面積共36,197平方公里，其中臺灣及其附屬島嶼占99%以上，多合稱為「臺灣地區」、「臺澎金馬」或「自由地區」。全國人口約2千3百萬人，是人口密度最高的国家之一，其中大部分人口居住於臺灣西部平地，形成數個都會區。首都為臺北市，人口最多的城市則為新北市。\n",
+     "extract_html": "<p><b>中華民國</b>是位於東亞的民主共和國。1912年建國時，以前清之中國既有領土為疆域，曾在国际上广泛代表中國；經歷1949年政府遷臺，現今多通稱「臺灣」；現有效管轄範圍包括臺灣本島、澎湖群島及其附屬島嶼，福建沿岸金門群島、馬祖列島等島嶼，以及部分南海諸島島礁，土地面積共36,197平方公里，其中臺灣及其附屬島嶼占99%以上，多合稱為「臺灣地區」、「臺澎金馬」或「自由地區」。全國人口約2千3百萬人，是人口密度最高的国家之一，其中大部分人口居住於臺灣西部平地，形成數個都會區。首都為臺北市，人口最多的城市則為新北市。\n</p>",
+     "normalizedtitle": "中華民國"
+    },
+    {
+     "type": "standard",
+     "title": "南京市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南京市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q16666",
+     "titles": {
+      "canonical": "南京市",
+      "normalized": "南京市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南京市</span></span>"
+     },
+     "pageid": 2980,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%E5%8D%97%E4%BA%AC%E6%80%BB%E7%BB%9F%E5%BA%9C%E8%A5%BF%E8%8A%B1%E5%8E%852024.3.jpg/330px-%E5%8D%97%E4%BA%AC%E6%80%BB%E7%BB%9F%E5%BA%9C%E8%A5%BF%E8%8A%B1%E5%8E%852024.3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%E5%8D%97%E4%BA%AC%E6%80%BB%E7%BB%9F%E5%BA%9C%E8%A5%BF%E8%8A%B1%E5%8E%852024.3.jpg/3840px-%E5%8D%97%E4%BA%AC%E6%80%BB%E7%BB%9F%E5%BA%9C%E8%A5%BF%E8%8A%B1%E5%8E%852024.3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 7768,
+      "height": 5179
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96108414",
+     "tid": "abade390-f9db-11f1-9c05-ef127bfab598",
+     "timestamp": "2026-12-15T08:09:05Z",
+     "description": "中国江苏省省会，副省级城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 32.04388889,
+      "lon": 118.77861111
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E4%BA%AC%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%97%E4%BA%AC%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E4%BA%AC%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E4%BA%AC%E5%B8%82"
+      }
+     },
+     "extract": "南京市，简称「宁」，别称秣陵、金陵、建业、建康、江寧，是中華人民共和國江蘇省省会、副省級市，华东地区重要的中心城市，长三角核心城市，綜合性交通和通信枢纽城市，以及科教中心城市之一，中国人民解放军东部战区司令部驻地。全市下轄11個區，总面积6582.31平方公里，地處江蘇省西南部，是長江下游和长三角城市群重要產業城市，长江三角洲经济圈中心重要的经济城市，江蘇省的政治、经济、金融、科教、文化、信息中心、交通枢纽，先进制造业基地，南京都市圈重要核心城市。市人民政府駐玄武区北京东路41号。\n",
+     "extract_html": "<p><b>南京市</b>，简称「<b>宁</b>」，别称<b>秣陵</b>、<b>金陵</b>、<b>建业</b>、<b>建康</b>、<b>江寧</b>，是中華人民共和國江蘇省省会、副省級市，华东地区重要的中心城市，长三角核心城市，綜合性交通和通信枢纽城市，以及科教中心城市之一，中国人民解放军东部战区司令部驻地。全市下轄11個區，总面积6582.31平方公里，地處江蘇省西南部，是長江下游和长三角城市群重要產業城市，长江三角洲经济圈中心重要的经济城市，江蘇省的政治、经济、金融、科教、文化、信息中心、交通枢纽，先进制造业基地，南京都市圈重要核心城市。市人民政府駐玄武区北京东路41号。\n</p>",
+     "normalizedtitle": "南京市"
+    }
+   ],
+   "year": 1949
+  },
+  {
+   "text": "愛爾蘭物理學家威廉·發表論文《光線系統理論》，建立光學的數學理論。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1827年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1827年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7008",
+     "titles": {
+      "canonical": "1827年",
+      "normalized": "1827年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1827年</span></span>"
+     },
+     "pageid": 15353,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860209",
+     "tid": "870a3eb0-f5b4-11f1-8240-f617f674f8a9",
+     "timestamp": "2026-05-31T00:42:35Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1827%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1827%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1827%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1827%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1827%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1827%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1827%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1827%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1827年"
+    },
+    {
+     "type": "standard",
+     "title": "威廉·哈密頓",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">威廉·哈密頓</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11887",
+     "titles": {
+      "canonical": "威廉·哈密頓",
+      "normalized": "威廉·哈密頓",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">威廉·哈密頓</span></span>"
+     },
+     "pageid": 7383,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/William_Rowan_Hamilton_portrait_oval_combined.png/330px-William_Rowan_Hamilton_portrait_oval_combined.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 453
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f6/William_Rowan_Hamilton_portrait_oval_combined.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 373,
+      "height": 512
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91998370",
+     "tid": "c1b35f60-f91a-11f1-9b0b-f314e994de8c",
+     "timestamp": "2026-03-22T14:24:33Z",
+     "description": "爱尔兰数学家、天文学家（1805—1865）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E5%93%88%E5%AF%86%E9%A0%93",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E5%93%88%E5%AF%86%E9%A0%93?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E5%93%88%E5%AF%86%E9%A0%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A8%81%E5%BB%89%C2%B7%E5%93%88%E5%AF%86%E9%A0%93"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E5%93%88%E5%AF%86%E9%A0%93",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A8%81%E5%BB%89%C2%B7%E5%93%88%E5%AF%86%E9%A0%93",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E5%93%88%E5%AF%86%E9%A0%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A8%81%E5%BB%89%C2%B7%E5%93%88%E5%AF%86%E9%A0%93"
+      }
+     },
+     "extract": "威廉·罗恩·哈密顿爵士，愛爾蘭數學家、物理學家及天文學家。哈密顿最大的成就或许在於重新表述了牛顿力学，创立被称为哈密顿力学的力学表述。他的成果后在量子力学的发展中起到核心作用。哈密顿还对光学和代数的发展提供了重要的贡献，因为发现四元数而闻名。\n",
+     "extract_html": "<p><b>威廉·罗恩·哈密顿</b>爵士，愛爾蘭數學家、物理學家及天文學家。哈密顿最大的成就或许在於重新表述了牛顿力学，创立被称为哈密顿力学的力学表述。他的成果后在量子力学的发展中起到核心作用。哈密顿还对光学和代数的发展提供了重要的贡献，因为发现四元数而闻名。\n</p>",
+     "normalizedtitle": "威廉·哈密頓"
+    },
+    {
+     "type": "standard",
+     "title": "光学",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">光学</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q14620",
+     "titles": {
+      "canonical": "光学",
+      "normalized": "光学",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">光学</span></span>"
+     },
+     "pageid": 153465,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Dispersive_Prism_Illustration.jpg/330px-Dispersive_Prism_Illustration.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 258
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Dispersive_Prism_Illustration.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 856,
+      "height": 669
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95000782",
+     "tid": "1bd740f0-f7e1-11f1-859d-1a083428d4c3",
+     "timestamp": "2026-10-13T11:04:12Z",
+     "description": "物理学分支领域",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%89%E5%AD%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%89%E5%AD%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%89%E5%AD%A6"
+      }
+     },
+     "extract": "光學，是物理學的分支領域，主要是研究光的現象、性質與應用，包括光與物質之間的相互作用、光學儀器的製作。光學通常研究紅外線、紫外線及可見光的物理行為。因為光是電磁波，其它形式的電磁輻射例如X射線、微波及無線電波等等也具有類似光的特性。英文術語「optics」源自古希臘字「ὀπτική」，意為名詞「看見」、「視見」。\n",
+     "extract_html": "<p><b>光學</b>，是物理學的分支領域，主要是研究光的現象、性質與應用，包括光與物質之間的相互作用、光學儀器的製作。光學通常研究紅外線、紫外線及可見光的物理行為。因為光是電磁波，其它形式的電磁輻射例如X射線、微波及無線電波等等也具有類似光的特性。英文術語「optics」源自古希臘字「ὀπτική」，意為名詞「看見」、「視見」。\n</p>",
+     "normalizedtitle": "光学"
+    }
+   ],
+   "year": 1827
+  },
+  {
+   "text": "在英國宣布後，查理二世在加冕成為新任國王。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1661年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1661年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7005",
+     "titles": {
+      "canonical": "1661年",
+      "normalized": "1661年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1661年</span></span>"
+     },
+     "pageid": 15185,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92971378",
+     "tid": "ad7a65e0-f8cd-11f1-8aa9-074a43006d24",
+     "timestamp": "2026-06-06T15:40:37Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1661%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1661%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1661%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1661%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1661%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1661%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1661%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1661%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1661年"
+    },
+    {
+     "type": "standard",
+     "title": "英国议会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英国议会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11010",
+     "titles": {
+      "canonical": "英国议会",
+      "normalized": "英国议会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英国议会</span></span>"
+     },
+     "pageid": 103107,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/House_of_Commons_UK_18_January_2026.svg/langzh-330px-House_of_Commons_UK_18_January_2026.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 166
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/House_of_Commons_UK_18_January_2026.svg/langzh-500px-House_of_Commons_UK_18_January_2026.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 360,
+      "height": 181
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95809485",
+     "tid": "8235f330-f518-11f1-bf3e-e39fb9038a05",
+     "timestamp": "2026-11-25T01:26:07Z",
+     "description": "大不列顛及北愛爾蘭聯合王國的最高立法機構",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E8%AE%AE%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E8%AE%AE%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E8%AE%AE%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9B%BD%E8%AE%AE%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E8%AE%AE%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E5%9B%BD%E8%AE%AE%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E8%AE%AE%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9B%BD%E8%AE%AE%E4%BC%9A"
+      }
+     },
+     "extract": "大不列颠及北爱尔兰聯合王国国会，中文简称为英国国会或联合王国议会，是英国和英國海外領地的最高立法机关，独自享有議會主權。英国国会的首领为英国君主；它还包括上议院和下议院。上议院议员分为两种：上议院靈职议员 和上议院俗職议员。上议院议员，大部分是以指派方式产生；下议院则恰恰相反，是由选举产生。上议院和下议院位于大伦敦威斯敏斯特市威斯敏斯特宫（即国会大厦）的上議院廳和下議院廳。\n",
+     "extract_html": "<p><b>大不列颠及北爱尔兰聯合王国国会</b>，中文简称为<b>英国国会</b>或<b>联合王国议会</b>，是英国和英國海外領地的最高立法机关，独自享有議會主權。英国国会的首领为英国君主；它还包括上议院和下议院。上议院议员分为两种：上议院靈职议员 和上议院俗職议员。上议院议员，大部分是以指派方式产生；下议院则恰恰相反，是由选举产生。上议院和下议院位于大伦敦威斯敏斯特市威斯敏斯特宫（即国会大厦）的上議院廳和下議院廳。\n</p>",
+     "normalizedtitle": "英国议会"
+    },
+    {
+     "type": "standard",
+     "title": "西敏寺",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西敏寺</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5933",
+     "titles": {
+      "canonical": "西敏寺",
+      "normalized": "西敏寺",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西敏寺</span></span>"
+     },
+     "pageid": 12284,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Westminster-Abbey.JPG/330px-Westminster-Abbey.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/47/Westminster-Abbey.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3000,
+      "height": 4000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93914322",
+     "tid": "ed8264d0-fa1c-11f1-baa1-3d79def02d8f",
+     "timestamp": "2026-08-16T10:14:43Z",
+     "description": "英國倫敦的一座教堂",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%95%8F%E5%AF%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%95%8F%E5%AF%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%95%8F%E5%AF%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E6%95%8F%E5%AF%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%95%8F%E5%AF%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E6%95%8F%E5%AF%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%95%8F%E5%AF%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E6%95%8F%E5%AF%BA"
+      }
+     },
+     "extract": "威斯敏斯特聖彼得協同教堂，通称威斯敏斯特修道院，是一座位于伦敦市中心西敏市的大型哥特式建筑风格的教堂，一直是英国君主（从英格兰、不列颠到英聯邦时期）安葬或加冕登基的地点。曾在1546–1556年短暂成为主教座堂，现为王家胜迹。1987年被列为世界文化遗产。\n",
+     "extract_html": "<p><b>威斯敏斯特聖彼得協同教堂</b>，通称<b>威斯敏斯特修道院</b>，是一座位于伦敦市中心西敏市的大型哥特式建筑风格的教堂，一直是英国君主（从英格兰、不列颠到英聯邦时期）安葬或加冕登基的地点。曾在1546–1556年短暂成为主教座堂，现为王家胜迹。1987年被列为世界文化遗产。\n</p>",
+     "normalizedtitle": "西敏寺"
+    }
+   ],
+   "year": 1661
+  },
+  {
+   "text": "英格蘭國王愛德華三世創建嘉德勳章（圖）制度，為英國榮譽體系級別最高的騎士勳章。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1348年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1348年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6085",
+     "titles": {
+      "canonical": "1348年",
+      "normalized": "1348年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1348年</span></span>"
+     },
+     "pageid": 14871,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92832664",
+     "tid": "b2762380-f61c-11f1-b6c1-27e8baeb7b45",
+     "timestamp": "2026-05-28T22:42:55Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1348%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1348%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1348%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1348%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1348%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1348%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1348%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1348%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1348年"
+    },
+    {
+     "type": "standard",
+     "title": "嘉德勋章",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">嘉德勋章</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q215248",
+     "titles": {
+      "canonical": "嘉德勋章",
+      "normalized": "嘉德勋章",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">嘉德勋章</span></span>"
+     },
+     "pageid": 269943,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Arms_of_the_Most_Noble_Order_of_the_Garter.svg/langzh-330px-Arms_of_the_Most_Noble_Order_of_the_Garter.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 416
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Arms_of_the_Most_Noble_Order_of_the_Garter.svg/langzh-960px-Arms_of_the_Most_Noble_Order_of_the_Garter.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 614,
+      "height": 774
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90503628",
+     "tid": "9bcf4bb0-f95b-11f1-8bdd-74cf464c3509",
+     "timestamp": "2025-12-05T09:50:54Z",
+     "description": "骑士团",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%98%89%E5%BE%B7%E5%8B%8B%E7%AB%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%98%89%E5%BE%B7%E5%8B%8B%E7%AB%A0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%98%89%E5%BE%B7%E5%8B%8B%E7%AB%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%98%89%E5%BE%B7%E5%8B%8B%E7%AB%A0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%98%89%E5%BE%B7%E5%8B%8B%E7%AB%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%98%89%E5%BE%B7%E5%8B%8B%E7%AB%A0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%98%89%E5%BE%B7%E5%8B%8B%E7%AB%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%98%89%E5%BE%B7%E5%8B%8B%E7%AB%A0"
+      }
+     },
+     "extract": "最高贵的嘉德勋章 是由英格兰国王爱德华三世于1348年创建的骑士团。它是英国荣誉体系中级别最高的骑士勋章，仅次于维多利亚十字勋章和乔治十字勋章。嘉德勋章的形象和徽章是为了纪念英格兰的守护圣人——圣乔治的而设计。\n",
+     "extract_html": "<p><b>最高贵的嘉德勋章</b> 是由英格兰国王爱德华三世于1348年创建的骑士团。它是英国荣誉体系中级别最高的骑士勋章，仅次于维多利亚十字勋章和乔治十字勋章。嘉德勋章的形象和徽章是为了纪念英格兰的守护圣人——圣乔治的而设计。\n</p>",
+     "normalizedtitle": "嘉德勋章"
+    },
+    {
+     "type": "standard",
+     "title": "英國授勳及嘉獎制度",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英國授勳及嘉獎制度</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q768855",
+     "titles": {
+      "canonical": "英國授勳及嘉獎制度",
+      "normalized": "英國授勳及嘉獎制度",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英國授勳及嘉獎制度</span></span>"
+     },
+     "pageid": 19585,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95116562",
+     "tid": "ad12edc0-f85a-11f1-9b75-b10a96f48530",
+     "timestamp": "2026-10-17T11:36:11Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E6%8E%88%E5%8B%B3%E5%8F%8A%E5%98%89%E7%8D%8E%E5%88%B6%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E6%8E%88%E5%8B%B3%E5%8F%8A%E5%98%89%E7%8D%8E%E5%88%B6%E5%BA%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E6%8E%88%E5%8B%B3%E5%8F%8A%E5%98%89%E7%8D%8E%E5%88%B6%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9C%8B%E6%8E%88%E5%8B%B3%E5%8F%8A%E5%98%89%E7%8D%8E%E5%88%B6%E5%BA%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E6%8E%88%E5%8B%B3%E5%8F%8A%E5%98%89%E7%8D%8E%E5%88%B6%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E5%9C%8B%E6%8E%88%E5%8B%B3%E5%8F%8A%E5%98%89%E7%8D%8E%E5%88%B6%E5%BA%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E6%8E%88%E5%8B%B3%E5%8F%8A%E5%98%89%E7%8D%8E%E5%88%B6%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9C%8B%E6%8E%88%E5%8B%B3%E5%8F%8A%E5%98%89%E7%8D%8E%E5%88%B6%E5%BA%A6"
+      }
+     },
+     "extract": "大不列顛及北愛爾蘭聯合王國榮譽制度是獎勵個體在聯合王國本土及海外領土上因其個人英勇行為、傑出服務或特殊成就的手段。該系統包括榮譽、勳章和獎章三個部分。\n榮譽用於表彰其傑出服務或特殊成就；\n勳章用於表彰其受公認的功績或行為；\n獎章用於表彰其受公認的特定行為或特殊軍事行為，以及長期或有價值的服務，并及良好品行。",
+     "extract_html": "<p><b>大不列顛及北愛爾蘭聯合王國榮譽制度</b>是獎勵個體在聯合王國本土及海外領土上因其個人英勇行為、傑出服務或特殊成就的手段。該系統包括榮譽、勳章和獎章三個部分。\n</p><ul><li><b>榮譽</b>用於表彰其傑出服務或特殊成就；</li>\n<li><b><span class=\"ilh-all\"><span class=\"ilh-page\">勳章</span></span></b>用於表彰其受公認的功績或行為；</li>\n<li><b>獎章</b>用於表彰其受公認的特定行為或特殊軍事行為，以及長期或有價值的服務，并及良好品行。</li></ul>",
+     "normalizedtitle": "英國授勳及嘉獎制度"
+    },
+    {
+     "type": "standard",
+     "title": "骑士团",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">骑士团</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2003221",
+     "titles": {
+      "canonical": "骑士团",
+      "normalized": "骑士团",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">骑士团</span></span>"
+     },
+     "pageid": 261145,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90618156",
+     "tid": "e002c930-f6f7-11f1-a6fb-da57184d6df3",
+     "timestamp": "2025-12-09T21:11:57Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%AA%91%E5%A3%AB%E5%9B%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%AA%91%E5%A3%AB%E5%9B%A2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%AA%91%E5%A3%AB%E5%9B%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%AA%91%E5%A3%AB%E5%9B%A2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%AA%91%E5%A3%AB%E5%9B%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%AA%91%E5%A3%AB%E5%9B%A2",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%AA%91%E5%A3%AB%E5%9B%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%AA%91%E5%A3%AB%E5%9B%A2"
+      }
+     },
+     "extract": "骑士团 是欧洲中世纪以来，由騎士建立的準軍事組織，其組織方式倣效十字軍時期的軍事修會。骑士团的种类繁多，大體分類為兩種：一為帶有強烈宗教性質、為信仰或教廷而戰的騎士團，以及由國王或公爵建立的貴族骑士团。\n",
+     "extract_html": "<p><b>骑士团</b> 是欧洲中世纪以来，由騎士建立的準軍事組織，其組織方式倣效十字軍時期的軍事修會。骑士团的种类繁多，大體分類為兩種：一為帶有強烈宗教性質、為信仰或教廷而戰的騎士團，以及由國王或公爵建立的貴族骑士团。\n</p>",
+     "normalizedtitle": "骑士团"
+    }
+   ],
+   "year": 1348
+  }
+ ]
+}

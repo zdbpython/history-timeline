@@ -1,0 +1,972 @@
+{
+ "selected": [
+  {
+   "text": "國家人類基因組研究所宣布完成人類基因組計劃，成功對人類基因組進行定序。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2003年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2003年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1986",
+     "titles": {
+      "canonical": "2003年",
+      "normalized": "2003年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2003年</span></span>"
+     },
+     "pageid": 4178,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728420",
+     "tid": "c3336e30-f7f2-11f1-a47c-da3712d15120",
+     "timestamp": "2026-11-20T22:53:54Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2003%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2003%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2003%E5%B9%B4"
+      }
+     },
+     "extract": "2003年是一個平年，第一天是星期三。\n",
+     "extract_html": "<p><b>2003年</b>是一個平年，第一天是星期三。\n</p>",
+     "normalizedtitle": "2003年"
+    },
+    {
+     "type": "standard",
+     "title": "人類基因組",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">人類基因組</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q720988",
+     "titles": {
+      "canonical": "人類基因組",
+      "normalized": "人類基因組",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">人類基因組</span></span>"
+     },
+     "pageid": 485963,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Human_karyotype_with_bands_and_sub-bands.png/330px-Human_karyotype_with_bands_and_sub-bands.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 546
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Human_karyotype_with_bands_and_sub-bands.png/3840px-Human_karyotype_with_bands_and_sub-bands.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 9684,
+      "height": 16008
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89577656",
+     "tid": "8602ece0-f94e-11f1-86fe-d4d5e7853255",
+     "timestamp": "2025-10-18T15:12:39Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E5%9F%BA%E5%9B%A0%E7%B5%84",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E5%9F%BA%E5%9B%A0%E7%B5%84?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E5%9F%BA%E5%9B%A0%E7%B5%84?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%BA%E9%A1%9E%E5%9F%BA%E5%9B%A0%E7%B5%84"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E5%9F%BA%E5%9B%A0%E7%B5%84",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%BA%E9%A1%9E%E5%9F%BA%E5%9B%A0%E7%B5%84",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E5%9F%BA%E5%9B%A0%E7%B5%84?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%BA%E9%A1%9E%E5%9F%BA%E5%9B%A0%E7%B5%84"
+      }
+     },
+     "extract": "人類基因組 又称人類基因體，是一套完整的人类核酸序列，其被编码成“细胞核中23对染色体内的DNA”及“个别线粒体内的一条小DNA分子”；通常被分成核基因组和线粒体基因组两类探讨。人类基因组含有約30億個DNA鹼基對，鹼基對是以氫鍵相結合的兩個含氮鹼基，以胸腺嘧啶（T）、腺嘌呤（A）、胞嘧啶（C）和鳥嘌呤（G）四種鹼基排列成鹼基序列，其中A与T之间由两个氢键连接，G与C之间由三个氢键连接，碱基对的排列在DNA中也只能是A对T，G对C。其中一部分的鹼基對組成了大約20000到25000個蛋白質編碼基因。\n",
+     "extract_html": "<p><b>人類基因組</b> 又称<b>人類基因體</b>，是一套完整的人类核酸序列，其被编码成“细胞核中23对染色体内的DNA”及“个别线粒体内的一条小DNA分子”；通常被分成<b>核基因组</b>和<b>线粒体基因组</b>两类探讨。人类基因组含有約30億個DNA鹼基對，鹼基對是以氫鍵相結合的兩個含氮鹼基，以胸腺嘧啶（T）、腺嘌呤（A）、胞嘧啶（C）和鳥嘌呤（G）四種鹼基排列成鹼基序列，其中A与T之间由两个氢键连接，G与C之间由三个氢键连接，碱基对的排列在DNA中也只能是A对T，G对C。其中一部分的鹼基對組成了大約20000到25000個蛋白質編碼基因。\n</p>",
+     "normalizedtitle": "人類基因組"
+    }
+   ],
+   "year": 2003
+  },
+  {
+   "text": "西班牙王國廢黜國王阿方索十三世，宣布建立西班牙第二共和國臨時政府。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1931年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1931年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18782",
+     "titles": {
+      "canonical": "1931年",
+      "normalized": "1931年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1931年</span></span>"
+     },
+     "pageid": 20862,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860562",
+     "tid": "6b676890-f82a-11f1-a6ff-50943ddc2b57",
+     "timestamp": "2026-05-31T01:29:23Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1931%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1931%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1931%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1931%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1931%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1931%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1931%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1931%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1931年"
+    },
+    {
+     "type": "standard",
+     "title": "西班牙國會",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西班牙國會</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q219692",
+     "titles": {
+      "canonical": "西班牙國會",
+      "normalized": "西班牙國會",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西班牙國會</span></span>"
+     },
+     "pageid": 2971458,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/SpainSenateDiagram2026.svg/langzh-330px-SpainSenateDiagram2026.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 170
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/SpainSenateDiagram2026.svg/langzh-500px-SpainSenateDiagram2026.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 360,
+      "height": 185
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95945759",
+     "tid": "32382e30-f918-11f1-89ed-807be5276d5a",
+     "timestamp": "2026-12-02T01:16:22Z",
+     "description": "西班牙王國的最高立法機關",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9C%8B%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9C%8B%E6%9C%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9C%8B%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9C%8B%E6%9C%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9C%8B%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9C%8B%E6%9C%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9C%8B%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E7%8F%AD%E7%89%99%E5%9C%8B%E6%9C%83"
+      }
+     },
+     "extract": "國會 是西班牙最高立法機構，為參議院與眾議院組成的兩院制國會。國會有權制定法律與修改憲法。且眾議院可選罷首相。\n",
+     "extract_html": "<p><b>國會</b> 是西班牙最高立法機構，為參議院與眾議院組成的兩院制國會。國會有權制定法律與修改憲法。且眾議院可選罷首相。\n</p>",
+     "normalizedtitle": "西班牙國會"
+    },
+    {
+     "type": "standard",
+     "title": "阿方索十三世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿方索十三世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18363",
+     "titles": {
+      "canonical": "阿方索十三世",
+      "normalized": "阿方索十三世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿方索十三世</span></span>"
+     },
+     "pageid": 159199,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Rey_Alfonso_XIII_de_Espa%C3%B1a%2C_by_Kaulak.jpg/330px-Rey_Alfonso_XIII_de_Espa%C3%B1a%2C_by_Kaulak.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 452
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Rey_Alfonso_XIII_de_Espa%C3%B1a%2C_by_Kaulak.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2189,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94645203",
+     "tid": "3258fca0-f918-11f1-b00e-8d3e2ba574d2",
+     "timestamp": "2026-09-29T13:50:27Z",
+     "description": "西班牙君主（1886-1931）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%E5%8D%81%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%E5%8D%81%E4%B8%89%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%E5%8D%81%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%96%B9%E7%B4%A2%E5%8D%81%E4%B8%89%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%E5%8D%81%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%96%B9%E7%B4%A2%E5%8D%81%E4%B8%89%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%E5%8D%81%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%96%B9%E7%B4%A2%E5%8D%81%E4%B8%89%E4%B8%96"
+      }
+     },
+     "extract": "阿方索十三世，全名阿方索·萊昂·費爾南多·马里亞·海梅·伊西德羅·帕斯夸爾·安東尼奧·德·波旁—哈布斯堡-洛林，波旁王朝的西班牙国王（1886年-1931年），阿方索十二世的遺腹子。1902年成年前，由他的母亲瑪麗亞·克里斯蒂娜摄政。\n",
+     "extract_html": "<p><b>阿方索十三世</b>，全名<b>阿方索·萊昂·費爾南多·马里亞·海梅·伊西德羅·帕斯夸爾·安東尼奧·德·波旁—哈布斯堡-洛林</b>，波旁王朝的西班牙国王（1886年-1931年），阿方索十二世的遺腹子。1902年成年前，由他的母亲瑪麗亞·克里斯蒂娜摄政。\n</p>",
+     "normalizedtitle": "阿方索十三世"
+    },
+    {
+     "type": "standard",
+     "title": "西班牙第二共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西班牙第二共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q178038",
+     "titles": {
+      "canonical": "西班牙第二共和国",
+      "normalized": "西班牙第二共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西班牙第二共和国</span></span>"
+     },
+     "pageid": 84163,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bandera_de_la_Rep%C3%BAblica_Espa%C3%B1ola_%281931-1939%29.svg/langzh-330px-Bandera_de_la_Rep%C3%BAblica_Espa%C3%B1ola_%281931-1939%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Bandera_de_la_Rep%C3%BAblica_Espa%C3%B1ola_%281931-1939%29.svg/langzh-1280px-Bandera_de_la_Rep%C3%BAblica_Espa%C3%B1ola_%281931-1939%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94938431",
+     "tid": "08c27990-f9ac-11f1-9bfb-e16280322d41",
+     "timestamp": "2026-10-11T08:43:03Z",
+     "description": "历史国家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E7%8F%AD%E7%89%99%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E7%8F%AD%E7%89%99%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "西班牙第二共和国，正式名称为西班牙共和国，是1931年4月14日在西班牙建立的共和国政权。1939年4月1日，西班牙第二共和国在内战中被弗朗西斯科·佛朗哥將軍领导的國民軍击败，進入西班牙國佛朗哥独裁统治時期。第二共和国统治西班牙共8年。\n",
+     "extract_html": "<p><b>西班牙第二共和国</b>，正式名称为<b>西班牙共和国</b>，是1931年4月14日在西班牙建立的共和国政权。1939年4月1日，西班牙第二共和国在内战中被弗朗西斯科·佛朗哥將軍领导的國民軍击败，進入西班牙國佛朗哥独裁统治時期。第二共和国统治西班牙共8年。\n</p>",
+     "normalizedtitle": "西班牙第二共和国"
+    }
+   ],
+   "year": 1931
+  },
+  {
+   "text": "英國白星航運皇家郵輪在紐芬蘭島附近與冰山發生擦撞，並在隔日沉沒。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1912年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1912年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2077",
+     "titles": {
+      "canonical": "1912年",
+      "normalized": "1912年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1912年</span></span>"
+     },
+     "pageid": 9664,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860483",
+     "tid": "37346e40-fa1b-11f1-95a0-8729f13222f5",
+     "timestamp": "2026-05-31T01:21:31Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1912%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1912%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1912%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1912%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1912%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1912%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1912%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1912%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1912年"
+    },
+    {
+     "type": "standard",
+     "title": "白星航運",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">白星航運</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q320466",
+     "titles": {
+      "canonical": "白星航運",
+      "normalized": "白星航運",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">白星航運</span></span>"
+     },
+     "pageid": 2752378,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Whitestarline.svg/langzh-330px-Whitestarline.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 277
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Whitestarline.svg/langzh-500px-Whitestarline.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 461,
+      "height": 387
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95588609",
+     "tid": "63317400-f919-11f1-a13e-469b814ce5e0",
+     "timestamp": "2026-11-14T09:34:11Z",
+     "description": "泰坦尼克号的运营公司",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%98%9F%E8%88%AA%E9%81%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%98%9F%E8%88%AA%E9%81%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%98%9F%E8%88%AA%E9%81%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%99%BD%E6%98%9F%E8%88%AA%E9%81%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%98%9F%E8%88%AA%E9%81%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%99%BD%E6%98%9F%E8%88%AA%E9%81%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%98%9F%E8%88%AA%E9%81%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%99%BD%E6%98%9F%E8%88%AA%E9%81%8B"
+      }
+     },
+     "extract": "白星航運，是一家在英國註冊的海運公司，它的主要營業項目是跨大西洋的远洋班轮。不過自20世紀初的經濟大蕭條，白星航運營運一落千丈。而在兩次併購案之後，白星航運已成為英國冠達航運 的一部分。白星航運旗下最著名的船艦，就是1912年4月沉沒的鐵達尼號。\n",
+     "extract_html": "<p><b>白星航運</b>，是一家在英國註冊的海運公司，它的主要營業項目是跨大西洋的远洋班轮。不過自20世紀初的經濟大蕭條，白星航運營運一落千丈。而在兩次併購案之後，白星航運已成為英國冠達航運 的一部分。白星航運旗下最著名的船艦，就是1912年4月沉沒的鐵達尼號。\n</p>",
+     "normalizedtitle": "白星航運"
+    },
+    {
+     "type": "standard",
+     "title": "泰坦尼克号",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泰坦尼克号</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q25173",
+     "titles": {
+      "canonical": "泰坦尼克号",
+      "normalized": "泰坦尼克号",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泰坦尼克号</span></span>"
+     },
+     "pageid": 20451,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/RMS_Titanic_3.jpg/330px-RMS_Titanic_3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 243
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/RMS_Titanic_3.jpg/3840px-RMS_Titanic_3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5000,
+      "height": 3677
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95872778",
+     "tid": "15f1afe0-f4fd-11f1-9488-373d6eebc7c9",
+     "timestamp": "2026-11-28T04:46:34Z",
+     "description": "於1912年4月15日在首航時撞上冰山而沉沒的英國郵輪",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%B0%E5%9D%A6%E5%B0%BC%E5%85%8B%E5%8F%B7"
+      }
+     },
+     "extract": "泰坦尼克号 是一艘冠以“皇家邮政船”前缀的远洋班轮，也是白星航運公司旗下的3艘奥林匹克级远洋班轮之一，服役期間是全球最大的在役海上船舶，由貝爾法斯特哈蘭德與沃爾夫造船廠建造，总吨位GRT 比姊妹船奥林匹克号高出2%。\n",
+     "extract_html": "<p><b>泰坦尼克号</b> 是一艘冠以“皇家邮政船”前缀的远洋班轮，也是白星航運公司旗下的3艘奥林匹克级远洋班轮之一，服役期間是全球最大的在役海上船舶，由貝爾法斯特哈蘭德與沃爾夫造船廠建造，总吨位GRT 比姊妹船奥林匹克号高出2%。\n</p>",
+     "normalizedtitle": "泰坦尼克号"
+    },
+    {
+     "type": "standard",
+     "title": "纽芬兰岛",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">纽芬兰岛</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q48335",
+     "titles": {
+      "canonical": "纽芬兰岛",
+      "normalized": "纽芬兰岛",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">纽芬兰岛</span></span>"
+     },
+     "pageid": 348359,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Newfoundland_map.png/330px-Newfoundland_map.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 386
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/78/Newfoundland_map.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 869,
+      "height": 1016
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94732153",
+     "tid": "ae689a10-f5e6-11f1-ba2f-e386a6e20a9a",
+     "timestamp": "2026-10-03T13:13:34Z",
+     "description": "北大西洋的一座岛屿",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 49.15296944,
+      "lon": -56.11816389
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E8%8A%AC%E5%85%B0%E5%B2%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E8%8A%AC%E5%85%B0%E5%B2%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E8%8A%AC%E5%85%B0%E5%B2%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%BD%E8%8A%AC%E5%85%B0%E5%B2%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E8%8A%AC%E5%85%B0%E5%B2%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%BD%E8%8A%AC%E5%85%B0%E5%B2%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E8%8A%AC%E5%85%B0%E5%B2%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%BD%E8%8A%AC%E5%85%B0%E5%B2%9B"
+      }
+     },
+     "extract": "纽芬兰岛，是一位於北大西洋的大型島嶼，属加拿大紐芬蘭與拉布拉多省管辖。该岛面积111,390平方公里，人口479,538人（2016年统计）。纽芬兰岛西北隔贝尔岛海峡与拉布拉多半岛相隔。主要城市圣约翰斯除了是島上人口最多的城市外，也是紐芬蘭與拉布拉多省的首府。該島曾是英國在海外的第一個殖民地。\n",
+     "extract_html": "<p><b>纽芬兰岛</b>，是一位於北大西洋的大型島嶼，属加拿大紐芬蘭與拉布拉多省管辖。该岛面积111,390平方公里，人口479,538人（2016年统计）。纽芬兰岛西北隔贝尔岛海峡与拉布拉多半岛相隔。主要城市圣约翰斯除了是島上人口最多的城市外，也是紐芬蘭與拉布拉多省的首府。該島曾是英國在海外的第一個殖民地。\n</p>",
+     "normalizedtitle": "纽芬兰岛"
+    },
+    {
+     "type": "standard",
+     "title": "鐵達尼號沉沒事故",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">鐵達尼號沉沒事故</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2577588",
+     "titles": {
+      "canonical": "鐵達尼號沉沒事故",
+      "normalized": "鐵達尼號沉沒事故",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">鐵達尼號沉沒事故</span></span>"
+     },
+     "pageid": 6186551,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Titanic_the_sinking.jpg/330px-Titanic_the_sinking.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 217
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Titanic_the_sinking.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 395
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96135195",
+     "tid": "90447f40-fa28-11f1-94ab-b40df4812c7d",
+     "timestamp": "2026-12-17T14:45:46Z",
+     "description": "泰坦尼克号沉没事件",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 41.4342,
+      "lon": -49.5649
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%90%B5%E9%81%94%E5%B0%BC%E8%99%9F%E6%B2%89%E6%B2%92%E4%BA%8B%E6%95%85",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%90%B5%E9%81%94%E5%B0%BC%E8%99%9F%E6%B2%89%E6%B2%92%E4%BA%8B%E6%95%85?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%90%B5%E9%81%94%E5%B0%BC%E8%99%9F%E6%B2%89%E6%B2%92%E4%BA%8B%E6%95%85?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%90%B5%E9%81%94%E5%B0%BC%E8%99%9F%E6%B2%89%E6%B2%92%E4%BA%8B%E6%95%85"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%90%B5%E9%81%94%E5%B0%BC%E8%99%9F%E6%B2%89%E6%B2%92%E4%BA%8B%E6%95%85",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%90%B5%E9%81%94%E5%B0%BC%E8%99%9F%E6%B2%89%E6%B2%92%E4%BA%8B%E6%95%85",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%90%B5%E9%81%94%E5%B0%BC%E8%99%9F%E6%B2%89%E6%B2%92%E4%BA%8B%E6%95%85?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%90%B5%E9%81%94%E5%B0%BC%E8%99%9F%E6%B2%89%E6%B2%92%E4%BA%8B%E6%95%85"
+      }
+     },
+     "extract": "鐵達尼號沉沒事故 是1912年4月14日深夜至15日凌晨在北大西洋發生的著名船難，事發時是鐵達尼號從英國南安普敦港至美國紐約港首航的第5天，該船當時是全世界最大的远洋班轮。1912年4月14日星期天23時40分與一座冰山擦撞前，已經收到6次海冰警告，但當瞭望員看到冰山時，該船的行駛速度正接近最高速。由於無法快速轉向，該船右舷側面遭受了一次撞擊，右舷上的鉚釘折斷導致部分船體出現縫隙，使16個水密隔艙中的5個進水。鐵達尼號的設計僅能夠承受4個水密隔艙進水，因此沉没。\n",
+     "extract_html": "<p><b>鐵達尼號沉沒事故</b> 是1912年4月14日深夜至15日凌晨在北大西洋發生的著名船難，事發時是鐵達尼號從英國南安普敦港至美國紐約港首航的第5天，該船當時是全世界最大的远洋班轮。1912年4月14日星期天23時40分與一座冰山擦撞前，已經收到6次海冰警告，但當瞭望員看到冰山時，該船的行駛速度正接近最高速。由於無法快速轉向，該船右舷側面遭受了一次撞擊，右舷上的鉚釘折斷導致部分船體出現縫隙，使16個水密隔艙中的5個進水。鐵達尼號的設計僅能夠承受4個水密隔艙進水，因此沉没。\n</p>",
+     "normalizedtitle": "鐵達尼號沉沒事故"
+    }
+   ],
+   "year": 1912
+  },
+  {
+   "text": "美利堅支持者在福特劇院開槍刺殺美國總統亞伯拉罕·林肯（圖）。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1865年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1865年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7708",
+     "titles": {
+      "canonical": "1865年",
+      "normalized": "1865年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1865年</span></span>"
+     },
+     "pageid": 15393,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860365",
+     "tid": "57754cc0-f614-11f1-8d7f-c56b8406a6b1",
+     "timestamp": "2026-05-31T01:08:04Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1865%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1865%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1865%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1865%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1865%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1865%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1865%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1865%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1865年"
+    },
+    {
+     "type": "standard",
+     "title": "美利堅聯盟國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美利堅聯盟國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q81931",
+     "titles": {
+      "canonical": "美利堅聯盟國",
+      "normalized": "美利堅聯盟國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美利堅聯盟國</span></span>"
+     },
+     "pageid": 15544,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg/langzh-330px-Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 183
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg/langzh-1280px-Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1080,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95232768",
+     "tid": "f3434b30-f73f-11f1-b7a6-c6cae55c4c5e",
+     "timestamp": "2026-10-24T08:22:13Z",
+     "description": "南北戰爭期間美國南方組成的獨立國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B"
+      }
+     },
+     "extract": "美利坚联盟国，另稱美利坚邦联、南方邦聯或迪克西（通俗說法），簡稱聯盟國、邦聯，是自1861年至1865年由11个美国南方蓄奴州宣布从聯邦分裂而出的政权，由日後美國南部的一部分地域组成。自美利堅聯盟國單方面獨立之後短暫存在的期間内，一直與北方亚伯拉罕·林肯领導的聯邦政府進行內戰，大多處於防禦態勢，只有羅伯特·李將軍麾下的北維吉尼亞軍團曾短暫的入侵北方的聯邦陣營領土，也由于交战原因並無確切的北部邊界，其南部邊界與墨西哥北界一致，東西邊界則是墨西哥灣和大西洋。1865年联盟国在內戰中失利而滅亡，南方各州陸續重返聯邦，美國重新統一。\n",
+     "extract_html": "<p><b>美利坚联盟国</b>，另稱<b>美利坚邦联</b>、<b>南方邦聯</b>或<b>迪克西</b>（通俗說法），簡稱<b>聯盟國</b>、<b>邦聯</b>，是自1861年至1865年由11个美国南方蓄奴州宣布从聯邦分裂而出的政权，由日後美國南部的一部分地域组成。自美利堅聯盟國單方面獨立之後短暫存在的期間内，一直與北方亚伯拉罕·林肯领導的聯邦政府進行內戰，大多處於防禦態勢，只有羅伯特·李將軍麾下的北維吉尼亞軍團曾短暫的入侵北方的聯邦陣營領土，也由于交战原因並無確切的北部邊界，其南部邊界與墨西哥北界一致，東西邊界則是墨西哥灣和大西洋。1865年联盟国在內戰中失利而滅亡，南方各州陸續重返聯邦，美國重新統一。\n</p>",
+     "normalizedtitle": "美利堅聯盟國"
+    },
+    {
+     "type": "standard",
+     "title": "约翰·威尔克斯·布斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">约翰·威尔克斯·布斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q180914",
+     "titles": {
+      "canonical": "约翰·威尔克斯·布斯",
+      "normalized": "约翰·威尔克斯·布斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">约翰·威尔克斯·布斯</span></span>"
+     },
+     "pageid": 298155,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/John_Wilkes_Booth-portrait.jpg/330px-John_Wilkes_Booth-portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 454
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3b/John_Wilkes_Booth-portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3122,
+      "height": 4294
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95510841",
+     "tid": "8c199d30-f85a-11f1-9f31-517d051d9a2e",
+     "timestamp": "2026-11-10T13:56:16Z",
+     "description": "美國刺客",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%A8%81%E5%B0%94%E5%85%8B%E6%96%AF%C2%B7%E5%B8%83%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%A8%81%E5%B0%94%E5%85%8B%E6%96%AF%C2%B7%E5%B8%83%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%A8%81%E5%B0%94%E5%85%8B%E6%96%AF%C2%B7%E5%B8%83%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A6%E7%BF%B0%C2%B7%E5%A8%81%E5%B0%94%E5%85%8B%E6%96%AF%C2%B7%E5%B8%83%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%A8%81%E5%B0%94%E5%85%8B%E6%96%AF%C2%B7%E5%B8%83%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%A6%E7%BF%B0%C2%B7%E5%A8%81%E5%B0%94%E5%85%8B%E6%96%AF%C2%B7%E5%B8%83%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%A8%81%E5%B0%94%E5%85%8B%E6%96%AF%C2%B7%E5%B8%83%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A6%E7%BF%B0%C2%B7%E5%A8%81%E5%B0%94%E5%85%8B%E6%96%AF%C2%B7%E5%B8%83%E6%96%AF"
+      }
+     },
+     "extract": "约翰·威尔克斯·布斯 是美国戏剧演员，由於同情南方邦聯，袒護奴隸制，不满南北战争的结局，他于1865年4月14日刺杀了林肯总统。布斯逃脫時曾說：「這就是暴君的下場！」。十餘日後，布斯躲藏在一間贮存菸草的仓库時，被包围仓库的士兵波士頓·科貝特開槍擊斃。\n",
+     "extract_html": "<p><b>约翰·威尔克斯·布斯</b> 是美国戏剧演员，由於同情南方邦聯，袒護奴隸制，不满南北战争的结局，他于1865年4月14日刺杀了林肯总统。布斯逃脫時曾說：「這就是暴君的下場！」。十餘日後，布斯躲藏在一間贮存菸草的仓库時，被包围仓库的士兵波士頓·科貝特開槍擊斃。\n</p>",
+     "normalizedtitle": "约翰·威尔克斯·布斯"
+    },
+    {
+     "type": "standard",
+     "title": "林肯遇刺案",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">林肯遇刺案</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1025404",
+     "titles": {
+      "canonical": "林肯遇刺案",
+      "normalized": "林肯遇刺案",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">林肯遇刺案</span></span>"
+     },
+     "pageid": 3125421,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/The_Assassination_of_President_Lincoln_-_Currier_and_Ives_2.png/330px-The_Assassination_of_President_Lincoln_-_Currier_and_Ives_2.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 232
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ea/The_Assassination_of_President_Lincoln_-_Currier_and_Ives_2.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1536,
+      "height": 1078
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94695754",
+     "tid": "29716b30-f91e-11f1-840b-e04453e22c90",
+     "timestamp": "2026-10-01T21:18:13Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9E%97%E8%82%AF%E9%81%87%E5%88%BA%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9E%97%E8%82%AF%E9%81%87%E5%88%BA%E6%A1%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9E%97%E8%82%AF%E9%81%87%E5%88%BA%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9E%97%E8%82%AF%E9%81%87%E5%88%BA%E6%A1%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9E%97%E8%82%AF%E9%81%87%E5%88%BA%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9E%97%E8%82%AF%E9%81%87%E5%88%BA%E6%A1%88",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9E%97%E8%82%AF%E9%81%87%E5%88%BA%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9E%97%E8%82%AF%E9%81%87%E5%88%BA%E6%A1%88"
+      }
+     },
+     "extract": "林肯遇刺案，是指发生在1865年4月14日晚上，时任美国总统的亚伯拉罕·林肯在位于美国华盛顿哥伦比亚特区的福特剧院与其妻子玛丽观看《我们的美国表弟》这一剧目时被约翰·威尔克斯·布斯枪击。最终，林肯于第二天早晨去世。\n",
+     "extract_html": "<p><b>林肯遇刺案</b>，是指发生在1865年4月14日晚上，时任美国总统的亚伯拉罕·林肯在位于美国华盛顿哥伦比亚特区的福特剧院与其妻子玛丽观看《我们的美国表弟》这一剧目时被约翰·威尔克斯·布斯枪击。最终，林肯于第二天早晨去世。\n</p>",
+     "normalizedtitle": "林肯遇刺案"
+    },
+    {
+     "type": "standard",
+     "title": "亚伯拉罕·林肯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚伯拉罕·林肯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q91",
+     "titles": {
+      "canonical": "亚伯拉罕·林肯",
+      "normalized": "亚伯拉罕·林肯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚伯拉罕·林肯</span></span>"
+     },
+     "pageid": 17200,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/330px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 425
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2200,
+      "height": 2835
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93657724",
+     "tid": "da67ac50-f7fd-11f1-8806-a4694b118680",
+     "timestamp": "2026-07-26T15:30:21Z",
+     "description": "第16任美國總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF"
+      }
+     },
+     "extract": "亚伯拉罕·林肯，美国政治人物、军事家、律师，是第16任美国总统（1861—1865年）。作为总统，林肯领导了美国经历南北战争。經由此戰，林肯维护了联邦的完整，废除奴隶制解放所有奴隸，增强联邦政府的权力，并推动经济的现代化。\n",
+     "extract_html": "<p><b>亚伯拉罕·林肯</b>，美国政治人物、军事家、律师，是第16任美国总统（1861—1865年）。作为总统，林肯领导了美国经历南北战争。經由此戰，林肯维护了联邦的完整，废除奴隶制解放所有奴隸，增强联邦政府的权力，并推动经济的现代化。\n</p>",
+     "normalizedtitle": "亚伯拉罕·林肯"
+    }
+   ],
+   "year": 1865
+  },
+  {
+   "text": "支持羅馬將領的軍隊在貝德里亞庫姆戰役中擊敗皇帝奧托的軍隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "69年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">69年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q30203",
+     "titles": {
+      "canonical": "69年",
+      "normalized": "69年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">69年</span></span>"
+     },
+     "pageid": 12884,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92648302",
+     "tid": "26d2ec30-f916-11f1-97f5-aaac2f735cd7",
+     "timestamp": "2026-05-13T21:51:19Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/69%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/69%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/69%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:69%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/69%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/69%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/69%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:69%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "69年"
+    },
+    {
+     "type": "standard",
+     "title": "維特里烏斯",
+     "displaytitle": "維特里烏斯",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1417",
+     "titles": {
+      "canonical": "維特里烏斯",
+      "normalized": "維特里烏斯",
+      "display": "維特里烏斯"
+     },
+     "pageid": 496722,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Pseudo-Vitellius_Louvre_MR684.jpg/330px-Pseudo-Vitellius_Louvre_MR684.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 413
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Pseudo-Vitellius_Louvre_MR684.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2400,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94121399",
+     "tid": "e1b1b580-f917-11f1-aff4-0776083b5fec",
+     "timestamp": "2026-08-31T12:41:26Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E7%89%B9%E9%87%8C%E7%83%8F%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E7%89%B9%E9%87%8C%E7%83%8F%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E7%89%B9%E9%87%8C%E7%83%8F%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B6%AD%E7%89%B9%E9%87%8C%E7%83%8F%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E7%89%B9%E9%87%8C%E7%83%8F%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%B6%AD%E7%89%B9%E9%87%8C%E7%83%8F%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E7%89%B9%E9%87%8C%E7%83%8F%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B6%AD%E7%89%B9%E9%87%8C%E7%83%8F%E6%96%AF"
+      }
+     },
+     "extract": "奧魯斯·維特里烏斯·日耳曼尼庫斯，或譯維鐵里烏斯，羅馬帝國的皇帝之一。在69年的「四帝之年」中，他的部隊擊敗了皇帝奧托，奧托自殺，維提里烏斯進入羅馬城，成了該年的第三位皇帝。但在69年年底，支持維斯帕先的部隊進入羅馬，維提里烏斯兵敗被殺。\n",
+     "extract_html": "<p><b>奧魯斯·維特里烏斯·日耳曼尼庫斯</b>，或譯<b>維鐵里烏斯</b>，羅馬帝國的皇帝之一。在69年的「四帝之年」中，他的部隊擊敗了皇帝奧托，奧托自殺，維提里烏斯進入羅馬城，成了該年的第三位皇帝。但在69年年底，支持維斯帕先的部隊進入羅馬，維提里烏斯兵敗被殺。\n</p>",
+     "normalizedtitle": "維特里烏斯"
+    },
+    {
+     "type": "standard",
+     "title": "貝德里亞庫姆戰役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">貝德里亞庫姆戰役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q63146684",
+     "titles": {
+      "canonical": "貝德里亞庫姆戰役",
+      "normalized": "貝德里亞庫姆戰役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">貝德里亞庫姆戰役</span></span>"
+     },
+     "pageid": 514404,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "86068148",
+     "tid": "ba9426e0-f728-11f1-9b32-905d93389b76",
+     "timestamp": "2025-02-12T09:22:36Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B2%9D%E5%BE%B7%E9%87%8C%E4%BA%9E%E5%BA%AB%E5%A7%86%E6%88%B0%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B2%9D%E5%BE%B7%E9%87%8C%E4%BA%9E%E5%BA%AB%E5%A7%86%E6%88%B0%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B2%9D%E5%BE%B7%E9%87%8C%E4%BA%9E%E5%BA%AB%E5%A7%86%E6%88%B0%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B2%9D%E5%BE%B7%E9%87%8C%E4%BA%9E%E5%BA%AB%E5%A7%86%E6%88%B0%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B2%9D%E5%BE%B7%E9%87%8C%E4%BA%9E%E5%BA%AB%E5%A7%86%E6%88%B0%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B2%9D%E5%BE%B7%E9%87%8C%E4%BA%9E%E5%BA%AB%E5%A7%86%E6%88%B0%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B2%9D%E5%BE%B7%E9%87%8C%E4%BA%9E%E5%BA%AB%E5%A7%86%E6%88%B0%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B2%9D%E5%BE%B7%E9%87%8C%E4%BA%9E%E5%BA%AB%E5%A7%86%E6%88%B0%E5%BD%B9"
+      }
+     },
+     "extract": "貝德里亞庫姆戰役是發生在公元69年的羅馬帝國內戰。該地位在今日義大利的北方，是從日耳曼、高盧或者伊里利庫姆，進入義大利半島的必經道路之一。69年四月，擁護維提里烏斯派的軍隊，從萊茵河軍區南下，與支持皇帝奧托的軍隊在此會戰，被稱為第一次貝德里亞庫姆戰役，維提里烏斯派勝利。同年10月，擁護維斯帕先的東方軍團從伊里利庫姆南下，在此地與維提里烏斯派的軍團展開攻防戰，稱為第二次貝德里亞庫姆戰役，維斯帕先派勝利。\n",
+     "extract_html": "<p><b>貝德里亞庫姆戰役</b>是發生在公元69年的羅馬帝國內戰。該地位在今日義大利的北方，是從<span class=\"mw-disambig\">日耳曼</span>、高盧或者伊里利庫姆，進入義大利半島的必經道路之一。69年四月，擁護維提里烏斯派的軍隊，從萊茵河軍區南下，與支持皇帝奧托的軍隊在此會戰，被稱為<b>第一次貝德里亞庫姆戰役</b>，維提里烏斯派勝利。同年10月，擁護維斯帕先的東方軍團從伊里利庫姆南下，在此地與維提里烏斯派的軍團展開攻防戰，稱為<b>第二次貝德里亞庫姆戰役</b>，維斯帕先派勝利。\n</p>",
+     "normalizedtitle": "貝德里亞庫姆戰役"
+    },
+    {
+     "type": "standard",
+     "title": "奧托",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奧托</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1416",
+     "titles": {
+      "canonical": "奧托",
+      "normalized": "奧托",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奧托</span></span>"
+     },
+     "pageid": 495738,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Otone_-_foto_di_euthman.jpg/330px-Otone_-_foto_di_euthman.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 433
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/81/Otone_-_foto_di_euthman.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1065,
+      "height": 1398
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94121385",
+     "tid": "ea293850-f917-11f1-80d0-c8fdefc584a2",
+     "timestamp": "2026-08-31T12:40:45Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%89%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%89%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%89%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A7%E6%89%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%89%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A7%E6%89%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%89%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A7%E6%89%98"
+      }
+     },
+     "extract": "馬可·撒爾維烏斯·奧托，羅馬帝國的皇帝之一。皇帝尼祿被迫自殺後，在四帝之年（69年）中的第二位皇帝。奧托殺害了伽爾巴之後，成為羅馬皇帝，不過隨即因內戰戰敗而自殺。\n",
+     "extract_html": "<p><b>馬可·撒爾維烏斯·奧托</b>，羅馬帝國的皇帝之一。皇帝尼祿被迫自殺後，在四帝之年（69年）中的第二位皇帝。奧托殺害了伽爾巴之後，成為羅馬皇帝，不過隨即因內戰戰敗而自殺。\n</p>",
+     "normalizedtitle": "奧托"
+    }
+   ],
+   "year": 69
+  }
+ ]
+}
