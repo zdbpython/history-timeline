@@ -9,7 +9,8 @@ data/raw/
 ├─ baike/                 # 百度百科 CMS 12 个月 JSON
 ├─ muffinlabs/            # 366 天 JSON（英文事件）
 ├─ history-today-cn/      # merged.json + wiki-zh-Hans.json
-└─ wikimedia/             # 4 个验收日的 Wikimedia API 抽查响应
+├─ wikimedia/             # 4 个验收日的 Wikimedia API 抽查响应
+└─ wikimedia-selected/    # Cloudflare Worker 抓取的 selected feed（91 天）
 ```
 
 ## 重建

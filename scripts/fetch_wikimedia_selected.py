@@ -5,6 +5,7 @@
 环境变量：
   WIKIMEDIA_PROXY_BASE  默认 https://wikimedia.268268268.xyz
   WIKIMEDIA_USE_BATCH   1=按月批量；0=逐日抓取（GitHub Actions 用）
+  WIKIMEDIA_MONTH       只抓某个月（1-12），供 Actions 矩阵并行
 """
 from __future__ import annotations
 
@@ -21,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw" / "wikimedia-selected"
 BASE = os.environ.get("WIKIMEDIA_PROXY_BASE", "https://wikimedia.268268268.xyz").rstrip("/")
 USE_BATCH = os.environ.get("WIKIMEDIA_USE_BATCH", "1") != "0"
+MONTH_ENV = os.environ.get("WIKIMEDIA_MONTH", "").strip()
 UA = "history-timeline-builder/1.0 (personal research)"
 
 
@@ -38,14 +40,23 @@ def fetch(url: str, timeout: int = 30) -> bytes:
                 return resp.read()
         except Exception as exc:
             last = exc
-            time.sleep(1.5 * (attempt + 1))
+            if isinstance(exc, urllib.error.HTTPError) and exc.code == 429:
+                retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                try:
+                    wait = max(5, int(retry_after or 5))
+                except Exception:
+                    wait = 5
+                time.sleep(wait)
+            else:
+                time.sleep(1.5 * (attempt + 1))
     raise RuntimeError(f"failed {url}: {last}")
 
 
 def main() -> int:
     RAW.mkdir(parents=True, exist_ok=True)
     ok = skipped = failed = 0
-    for m in range(1, 13):
+    months = [int(MONTH_ENV)] if MONTH_ENV else list(range(1, 13))
+    for m in months:
         days = calendar.monthrange(2024, m)[1]
         if USE_BATCH:
             batch_url = f"{BASE}/batch-selected/{m}"
@@ -91,7 +102,7 @@ def main() -> int:
             except Exception as exc:
                 failed += 1
                 print(f"[wikimedia-selected] {m:02d}-{d:02d} FAILED: {exc}", file=sys.stderr)
-            time.sleep(0.35)
+            time.sleep(1.0)
     print(f"[wikimedia-selected] done ok={ok} skipped={skipped} failed={failed}")
     return 0 if failed == 0 else 1
 

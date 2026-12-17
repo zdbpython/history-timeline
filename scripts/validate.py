@@ -163,6 +163,8 @@ def main() -> int:
         add("中国近现代专题条目 >= 500", cov.get("curated_entries", 0) >= 500, f"curated={cov.get('curated_entries')}")
         add("官方大事记配置 >= 900", cov.get("official_entries", 0) >= 900, f"official={cov.get('official_entries')}")
         add("官方大事记净新增 >= 500", cov.get("official_new_main_rows", 0) >= 500, f"new={cov.get('official_new_main_rows')}")
+        add("Wikimedia selected 配置 >= 400", cov.get("wikimedia_selected_entries", 0) >= 400, f"selected={cov.get('wikimedia_selected_entries')}")
+        add("Wikimedia selected 净新增 >= 50", cov.get("wikimedia_selected_new_main_rows", 0) >= 50, f"new={cov.get('wikimedia_selected_new_main_rows')}")
         add("中国近现代每年至少 1 条事件", not cov.get("missing_years"), f"missing={cov.get('missing_years')}")
         add("中国近现代 366 个 MM-DD 全覆盖", cov.get("month_day_coverage") == "366/366", cov.get("month_day_coverage"))
     else:

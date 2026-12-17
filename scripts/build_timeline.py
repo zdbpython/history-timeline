@@ -40,11 +40,13 @@ SOURCE_LABELS = {
     "curated": "Curated",
     "china_modern": "ChinaModern",
     "official": "OfficialChronology",
+    "wikimedia_selected": "WikimediaSelected",
 }
 SOURCE_PRIORITY = {
     "curated": 100,
     "china_modern": 45,
     "official": 60,
+    "wikimedia_selected": 55,
     "history_cn": 30,
     "baike": 20,
     "muffin": 10,
@@ -56,6 +58,7 @@ SOURCE_FAMILY = {
     "curated": "curated",
     "china_modern": "china_modern",
     "official": "official",
+    "wikimedia_selected": "wikimedia",
 }
 TYPE_MAP = {
     "events": "event",
@@ -138,6 +141,9 @@ class Stats:
     official_added: int = 0
     official_matched: int = 0
     official_skipped: int = 0
+    wikimedia_selected_added: int = 0
+    wikimedia_selected_matched: int = 0
+    wikimedia_selected_skipped: int = 0
     flags: Counter = field(default_factory=Counter)
     dates: Counter = field(default_factory=Counter)
 
@@ -519,6 +525,18 @@ def official_config() -> list[dict[str, Any]]:
     return items if isinstance(items, list) else []
 
 
+def wikimedia_selected_config() -> list[dict[str, Any]]:
+    path = CONFIG / "wikimedia_selected_events.json"
+    if not path.exists():
+        return []
+    try:
+        items = load_json(path)
+    except Exception as exc:
+        print(f"[build] wikimedia_selected_events.json invalid: {exc}", file=sys.stderr)
+        return []
+    return items if isinstance(items, list) else []
+
+
 def official_similar(a: str, b: str) -> bool:
     """官方大事记文本较长，用覆盖率而非严格 Jaccard，避免同日同事件被拆成两条。"""
     na, nb = normalize_for_match(a), normalize_for_match(b)
@@ -672,6 +690,66 @@ def apply_official_chronology(records: list[dict[str, Any]], stats: Stats) -> li
     return records
 
 
+def apply_wikimedia_selected(records: list[dict[str, Any]], stats: Stats) -> list[dict[str, Any]]:
+    """Wikimedia selected feed：同日同事件合并，不重复插入。"""
+    items = wikimedia_selected_config()
+    if not items:
+        return records
+    by_day: dict[tuple[int, int, int], list[dict[str, Any]]] = defaultdict(list)
+    for rec in records:
+        by_day[(rec["year"], rec["month"], rec["day"])].append(rec)
+    for item in items:
+        date_s = str(item.get("date", "")).strip()
+        m = re.fullmatch(r"(-?\d{1,6})-(\d{1,2})-(\d{1,2})", date_s)
+        if not m:
+            stats.wikimedia_selected_skipped += 1
+            continue
+        y, mo, da = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if not valid_month_day(mo, da):
+            stats.wikimedia_selected_skipped += 1
+            continue
+        text = clean_text(item.get("event", ""))
+        if len(text) < 8:
+            stats.wikimedia_selected_skipped += 1
+            continue
+        aliases_raw = item.get("aliases", [])
+        if isinstance(aliases_raw, str):
+            aliases_raw = [aliases_raw]
+        aliases = [normalize_for_match(str(a)) for a in aliases_raw if len(normalize_for_match(str(a))) >= 3]
+        candidates = [
+            cand
+            for cand in by_day.get((y, mo, da), [])
+            if cand["type"] == "event"
+            and (
+                any(a in cand["_norm"] for a in aliases)
+                or official_similar(cand["event"], text)
+            )
+        ]
+        if candidates:
+            for cand in candidates:
+                cand["sources"] = list(dict.fromkeys(cand["sources"] + ["WikimediaSelected"]))
+                cand["families"] = set(cand["families"]) | {"wikimedia"}
+            stats.wikimedia_selected_matched += 1
+            continue
+        rec = make_record(
+            source_key="wikimedia_selected",
+            year=y,
+            month=mo,
+            day=da,
+            typ="event",
+            text=text,
+            url=str(item.get("url") or zh_day_url(mo, da)),
+            flags=[],
+        )
+        rec["_wikimedia_selected"] = True
+        rec["_wikimedia_priority"] = 55
+        rec["note"] = str(item.get("note") or "Wikimedia selected feed")
+        records.append(rec)
+        by_day[(y, mo, da)].append(rec)
+        stats.wikimedia_selected_added += 1
+    return records
+
+
 def tag_region_era(records: list[dict[str, Any]]) -> None:
     for rec in records:
         text = rec["event"]
@@ -759,6 +837,9 @@ def compute_score(rec: dict[str, Any], cfg: dict[str, Any]) -> tuple[int, str]:
     elif rec.get("_official_priority"):
         total = int(rec["_official_priority"]) + family + links + recommend
         detail = f"official={rec['_official_priority']};family=+{family};links=+{links};recommend=+{recommend};total={total}"
+    elif rec.get("_wikimedia_priority"):
+        total = int(rec["_wikimedia_priority"]) + family + links + recommend
+        detail = f"wikimedia_selected={rec['_wikimedia_priority']};family=+{family};links=+{links};recommend=+{recommend};total={total}"
     else:
         total = base + keyword_points + family + links + recommend
         detail = f"base={base};kw=+{keyword_points}({','.join(hits) or 'none'});family=+{family};links=+{links};recommend=+{recommend};total={total}"
@@ -889,6 +970,7 @@ def finalize(records: list[dict[str, Any]], cfg: dict[str, Any], stats: Stats) -
         rec["seed"] = bool(rec.get("seed"))
         rec["china_modern"] = bool(rec.get("_china_modern"))
         rec["official_chronology"] = bool(rec.get("_official"))
+        rec["wikimedia_selected"] = bool(rec.get("_wikimedia_selected"))
         rec["note"] = rec.get("note", "")
         # 清理内部字段
         for key in (
@@ -902,6 +984,8 @@ def finalize(records: list[dict[str, Any]], cfg: dict[str, Any], stats: Stats) -
             "_china_priority",
             "_official_priority",
             "_official",
+            "_wikimedia_priority",
+            "_wikimedia_selected",
             "_china_modern",
             "families",
             "date_key",
@@ -934,6 +1018,7 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "era",
         "china_modern",
         "official_chronology",
+        "wikimedia_selected",
         "note",
     ]
     csv_path = OUT / "timeline.csv"
@@ -982,6 +1067,9 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "official_added": stats.official_added,
         "official_matched": stats.official_matched,
         "official_skipped": stats.official_skipped,
+        "wikimedia_selected_added": stats.wikimedia_selected_added,
+        "wikimedia_selected_matched": stats.wikimedia_selected_matched,
+        "wikimedia_selected_skipped": stats.wikimedia_selected_skipped,
         "year_min": min(years) if years else None,
         "year_max": max(years) if years else None,
         "bc_records": sum(1 for r in records if r["year"] < 0),
@@ -1036,6 +1124,9 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "official_entries": len(official_config()),
         "official_new_main_rows": stats.official_added,
         "official_merged_rows": stats.official_matched,
+        "wikimedia_selected_entries": len(wikimedia_selected_config()),
+        "wikimedia_selected_new_main_rows": stats.wikimedia_selected_added,
+        "wikimedia_selected_merged_rows": stats.wikimedia_selected_matched,
         "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。",
     }
     (OUT / "china_modern_coverage.json").write_text(json.dumps(coverage, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -1075,6 +1166,11 @@ def main() -> int:
     print(
         f"[build] official added={stats.official_added} "
         f"matched={stats.official_matched} skipped={stats.official_skipped}"
+    )
+    records = apply_wikimedia_selected(records, stats)
+    print(
+        f"[build] wikimedia_selected added={stats.wikimedia_selected_added} "
+        f"matched={stats.wikimedia_selected_matched} skipped={stats.wikimedia_selected_skipped}"
     )
     cfg = load_scoring()
     records = finalize(records, cfg, stats)

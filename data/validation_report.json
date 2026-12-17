@@ -1,14 +1,14 @@
 {
-  "total_records": 87878,
-  "bc_records": 265,
+  "total_records": 87963,
+  "bc_records": 266,
   "leap_day_records": 114,
   "by_day_files": 366,
   "china_modern": {
-    "generated_at": "2026-12-17T15:51:18",
+    "generated_at": "2026-12-17T17:54:50",
     "range": "1840-01-01..2026-12-17",
     "range_days": 68287,
-    "event_rows": 5142,
-    "unique_ymd": 4472,
+    "event_rows": 5145,
+    "unique_ymd": 4473,
     "coverage_pct": 6.55,
     "curated_entries": 512,
     "new_main_rows": 208,
@@ -27,7 +27,7 @@
         "unique_ymd": 26
       },
       "1860": {
-        "events": 53,
+        "events": 54,
         "unique_ymd": 45
       },
       "1870": {
@@ -71,8 +71,8 @@
         "unique_ymd": 240
       },
       "1970": {
-        "events": 395,
-        "unique_ymd": 340
+        "events": 396,
+        "unique_ymd": 341
       },
       "1980": {
         "events": 571,
@@ -83,7 +83,7 @@
         "unique_ymd": 514
       },
       "2000": {
-        "events": 651,
+        "events": 652,
         "unique_ymd": 572
       },
       "2010": {
@@ -98,6 +98,7 @@
     "china_modern_sources": {
       "Wikipedia-ZH": 3692,
       "ChinaModern": 572,
+      "WikimediaSelected": 45,
       "BaiduBaike": 506,
       "Curated": 13,
       "MuffinLabs": 6,
@@ -106,11 +107,14 @@
     "official_entries": 940,
     "official_new_main_rows": 791,
     "official_merged_rows": 149,
+    "wikimedia_selected_entries": 454,
+    "wikimedia_selected_new_main_rows": 85,
+    "wikimedia_selected_merged_rows": 369,
     "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。"
   },
   "flags": {
     "year_from_text": 11,
-    "bc": 265,
+    "bc": 266,
     "leap_day": 114,
     "lunar_text": 6,
     "cross_year_text": 4
@@ -119,7 +123,7 @@
     {
       "name": "时间线非空",
       "ok": true,
-      "detail": "rows=87878"
+      "detail": "rows=87963"
     },
     {
       "name": "时间线按年月日升序、同日按分数降序",
@@ -129,7 +133,7 @@
     {
       "name": "CSV 与 JSON 行数一致",
       "ok": true,
-      "detail": "csv=87878 json=87878"
+      "detail": "csv=87963 json=87963"
     },
     {
       "name": "日期字段合法且 date_full 一致",
@@ -139,7 +143,7 @@
     {
       "name": "包含公元前记录",
       "ok": true,
-      "detail": "count=265 min_year=-4713"
+      "detail": "count=266 min_year=-4713"
     },
     {
       "name": "公元前日期格式正确",
@@ -164,7 +168,7 @@
     {
       "name": "by_day 计数汇总等于时间线",
       "ok": true,
-      "detail": "sum=87878 json=87878"
+      "detail": "sum=87963 json=87963"
     },
     {
       "name": "验收 1969-07-20 排名第一",
@@ -209,7 +213,7 @@
     {
       "name": "中国近现代专题导出存在",
       "ok": true,
-      "detail": "events=5142"
+      "detail": "events=5145"
     },
     {
       "name": "中国近现代专题条目 >= 500",
@@ -227,6 +231,16 @@
       "detail": "new=791"
     },
     {
+      "name": "Wikimedia selected 配置 >= 400",
+      "ok": true,
+      "detail": "selected=454"
+    },
+    {
+      "name": "Wikimedia selected 净新增 >= 50",
+      "ok": true,
+      "detail": "new=85"
+    },
+    {
       "name": "中国近现代每年至少 1 条事件",
       "ok": true,
       "detail": "missing=[]"
@@ -237,7 +251,7 @@
       "detail": "366/366"
     }
   ],
-  "passed": 24,
+  "passed": 26,
   "failed": 0,
   "acceptance": {
     "1969-07-20": "美国阿波罗11号登月舱在月球静海着陆，尼尔·阿姆斯特朗随后成为首位踏上月球的人类。",

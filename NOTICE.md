@@ -38,7 +38,9 @@
 
 `config/curated_seeds.json` 中的 39 条种子由本项目人工整理，事实性描述尽量使用中性表述；涉及第三方百科的链接仅作为出处指引，不改变上游版权归属。
 
-`config/china_modern_events.json` 与 `data/china_modern_curated.*` 中的 506 条中国近现代专题条目，事实描述与链接主要来自维基日期页/词条和百度百科词条，同样不改变上游版权归属；专题层不声称独立于这些来源。
+`config/china_modern_events.json` 与 `data/china_modern_curated.*` 中的 512 条中国近现代专题条目，事实描述与链接主要来自维基日期页/词条和百度百科词条，同样不改变上游版权归属；专题层不声称独立于这些来源。
+
+`config/wikimedia_selected_events.json` 与 `data/wikimedia_selected.csv` 来自 Wikimedia OnThisDay selected feed（中文），遵循 Wikipedia/Wikimedia 的 **CC BY-SA** 条款；本项目只做日期索引与去重整理。
 
 ## 6. 免责声明
 

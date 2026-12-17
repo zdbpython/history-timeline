@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T15:51:18",
+  "generated_at": "2026-12-17T17:54:50",
   "range": "1840-01-01..2026-12-17",
   "range_days": 68287,
-  "event_rows": 5142,
-  "unique_ymd": 4472,
+  "event_rows": 5145,
+  "unique_ymd": 4473,
   "coverage_pct": 6.55,
   "curated_entries": 512,
   "new_main_rows": 208,
@@ -22,7 +22,7 @@
       "unique_ymd": 26
     },
     "1860": {
-      "events": 53,
+      "events": 54,
       "unique_ymd": 45
     },
     "1870": {
@@ -66,8 +66,8 @@
       "unique_ymd": 240
     },
     "1970": {
-      "events": 395,
-      "unique_ymd": 340
+      "events": 396,
+      "unique_ymd": 341
     },
     "1980": {
       "events": 571,
@@ -78,7 +78,7 @@
       "unique_ymd": 514
     },
     "2000": {
-      "events": 651,
+      "events": 652,
       "unique_ymd": 572
     },
     "2010": {
@@ -93,6 +93,7 @@
   "china_modern_sources": {
     "Wikipedia-ZH": 3692,
     "ChinaModern": 572,
+    "WikimediaSelected": 45,
     "BaiduBaike": 506,
     "Curated": 13,
     "MuffinLabs": 6,
@@ -101,5 +102,8 @@
   "official_entries": 940,
   "official_new_main_rows": 791,
   "official_merged_rows": 149,
+  "wikimedia_selected_entries": 454,
+  "wikimedia_selected_new_main_rows": 85,
+  "wikimedia_selected_merged_rows": 369,
   "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。"
 }
