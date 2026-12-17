@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T17:54:50",
-  "range": "1840-01-01..2026-12-17",
-  "range_days": 68287,
-  "event_rows": 5145,
+  "generated_at": "2026-12-18T07:31:42",
+  "range": "1840-01-01..2026-12-18",
+  "range_days": 68288,
+  "event_rows": 5146,
   "unique_ymd": 4473,
   "coverage_pct": 6.55,
   "curated_entries": 512,
@@ -70,7 +70,7 @@
       "unique_ymd": 341
     },
     "1980": {
-      "events": 571,
+      "events": 572,
       "unique_ymd": 494
     },
     "1990": {
@@ -93,7 +93,7 @@
   "china_modern_sources": {
     "Wikipedia-ZH": 3692,
     "ChinaModern": 572,
-    "WikimediaSelected": 45,
+    "WikimediaSelected": 52,
     "BaiduBaike": 506,
     "Curated": 13,
     "MuffinLabs": 6,
@@ -102,8 +102,8 @@
   "official_entries": 940,
   "official_new_main_rows": 791,
   "official_merged_rows": 149,
-  "wikimedia_selected_entries": 454,
-  "wikimedia_selected_new_main_rows": 85,
-  "wikimedia_selected_merged_rows": 369,
+  "wikimedia_selected_entries": 604,
+  "wikimedia_selected_new_main_rows": 128,
+  "wikimedia_selected_merged_rows": 476,
   "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。"
 }

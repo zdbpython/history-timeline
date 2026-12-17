@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T17:54:50",
-  "as_of": "2026-12-17",
-  "total_records": 87963,
+  "generated_at": "2026-12-18T07:31:42",
+  "as_of": "2026-12-18",
+  "total_records": 88006,
   "parsed": {
     "history_cn": 62399,
     "baike": 4732,
@@ -22,15 +22,15 @@
   "official_added": 791,
   "official_matched": 149,
   "official_skipped": 0,
-  "wikimedia_selected_added": 85,
-  "wikimedia_selected_matched": 369,
+  "wikimedia_selected_added": 128,
+  "wikimedia_selected_matched": 476,
   "wikimedia_selected_skipped": 0,
   "year_min": -4713,
   "year_max": 2026,
   "bc_records": 266,
   "leap_day_records": 114,
   "types": {
-    "event": 37585,
+    "event": 37628,
     "birth": 35440,
     "death": 14938
   },
@@ -38,7 +38,7 @@
     "Wikipedia-ZH": 62396,
     "MuffinLabs": 20000,
     "BaiduBaike": 4732,
-    "WikimediaSelected": 489,
+    "WikimediaSelected": 651,
     "Curated": 39,
     "ChinaModern": 572,
     "OfficialChronology": 970
