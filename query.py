@@ -9,6 +9,7 @@
   python query.py -- -0045-01-01      # 公元前 45 年 1 月 1 日
   python query.py 07-20 --json        # 机器可读输出
   python query.py 07-20 --type event --limit 10
+  python query.py 07-20 --region CN --era 现代
 """
 from __future__ import annotations
 
@@ -82,6 +83,8 @@ def format_event(idx: int, rec: dict[str, Any], *, show_flags: bool = True) -> s
     lines.append(f"    {rec['event']}")
     sources = str(rec.get("sources", "")).replace("|", " ｜ ")
     lines.append(f"    来源：{sources}")
+    if rec.get("region"):
+        lines.append(f"    标签：{rec['region']} ｜ {rec.get('era', '')} ｜ china_modern={rec.get('china_modern', False)}")
     if rec.get("url"):
         lines.append(f"    链接：{rec['url']}")
     if show_flags and rec.get("flags"):
@@ -108,6 +111,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument("--year", type=int)
     parser.add_argument("--type", choices=["event", "birth", "death"])
+    parser.add_argument("--region", default="")
+    parser.add_argument("--era", choices=["近代", "现代"])
     parser.add_argument("--search", default="")
     parser.add_argument("--limit", "--top", dest="limit", type=int, default=20)
     parser.add_argument("--all", action="store_true")
@@ -129,6 +134,10 @@ def main() -> int:
         events = [r for r in events if r["year"] == args.year]
     if args.type:
         events = [r for r in events if r["type"] == args.type]
+    if args.region:
+        events = [r for r in events if r.get("region") == args.region]
+    if args.era:
+        events = [r for r in events if r.get("era") == args.era]
     if args.search:
         needle = args.search.casefold()
         events = [r for r in events if needle in r["event"].casefold()]

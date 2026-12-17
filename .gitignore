@@ -15,3 +15,6 @@ Thumbs.db
 # 临时文件
 *.tmp
 *.log
+
+# 专题整理的中间稿（最终清单是 config/china_modern_events.json）
+config/_agent_*.json

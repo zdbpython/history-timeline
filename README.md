@@ -7,7 +7,7 @@
 >
 > GitHub 版本只提交最终数据与可复现脚本，**不提交 `data/raw/` 的 156.1 MB 中间响应**；克隆后运行抓取脚本可重建。
 >
-> 86,879 条带完整「年-月-日」的历史记录 ｜ 366 天全覆盖 ｜ 公元前 265 条 ｜ 2 月 29 日 113 条 ｜ 验收 18/18 通过
+> 87,087 条带完整「年-月-日」的历史记录 ｜ 366 天全覆盖 ｜ 公元前 265 条 ｜ 2 月 29 日 114 条 ｜ 验收 22/22 通过
 >
 > 主键不是「月-日」，而是可排序、可精确查询的 `date_full`；公元后用 `YYYY-MM-DD`，公元前用负数年份 `-YYYY-MM-DD`。
 
@@ -15,9 +15,12 @@
 
 | 文件/目录 | 说明 |
 |---|---|
-| `data/timeline.csv` | 全量时间线，UTF-8 BOM，22.2 MB，按年份/月/日升序 |
-| `data/timeline.json` | 同一份数据的 JSON 数组，39.9 MB |
-| `data/by_day/MM-DD.json` | 366 个「月-日」索引，供“历史上的今天”直接读取，41.2 MB |
+| `data/timeline.csv` | 全量时间线，UTF-8 BOM，23.1 MB，按年份/月/日升序 |
+| `data/timeline.json` | 同一份数据的 JSON 数组，44.8 MB |
+| `data/by_day/MM-DD.json` | 366 个「月-日」索引，供“历史上的今天”直接读取，46.4 MB |
+| `data/china_modern.csv` | 中国近现代专题（自动标记 `region=CN` 的事件），4,338 条 |
+| `data/china_modern_curated.csv/.json` | 512 条人工专题条目，含 `aliases`、来源链接、备注 |
+| `data/china_modern_coverage.json` | 中国近现代覆盖报告：187/187 年、366/366 个 MM-DD、5.59% 具体日期 |
 | `query.py` | 查询具体日期 / 月-日，支持公元前、2 月 29 日、`--json` |
 | `scripts/fetch_sources.py` | 可复跑抓取脚本，原始响应落盘 `data/raw/`，断点续跑、限速、重试 |
 | `scripts/build_timeline.py` | 清洗、去重、打分、生成三个交付数据文件 |
@@ -32,10 +35,11 @@
 
 - **完整时间线**：公元前 4713 年—2026-12-17（`as_of` 取构建当天；当年未来的日期自动排除）。
 - **精确日期**：每条记录都有 `year`、`month`、`day`，并生成 `date_full`；没有年份的节日、无年份的“月-日”条目一律不进入主库。
-- **类型**：`event`（事件，36,501 条）、`birth`（出生，35,440 条）、`death`（逝世，14,938 条）。
+- **类型**：`event`（事件，36,709 条）、`birth`（出生，35,440 条）、`death`（逝世，14,938 条）。
 - **排序**：`timeline.csv` / `timeline.json` 按 `(year, month, day, -score)` 升序；同一个具体日期内按重要性降序。
 - **“历史上的今天”**：`data/by_day/07-20.json` 等 366 个文件，每个文件内按分数降序。
 - **验收结果**：4 条指定事件在各自具体日期均排第一。
+- **中国近现代专题**：512 条人工条目，208 条是主库原先没有的净新增事件，304 条与已有事件合并（不重复计数）；覆盖 187/187 个年份、366/366 个 MM-DD，具体日期覆盖率 5.59%。
 
 ## 3. 数据源实测（8 个候选，先测后用）
 
@@ -54,9 +58,18 @@
 
 > 选源优先级：带完整年份的结构化数据/API > 可爬网页 > 需注册 API。只有“月-日”没有“年”的源，不论页面多漂亮，都不进入主库。
 >
-> Wikipedia 系（中文数据集、Muffinlabs、Wikimedia API）同属一个知识家族：`sources` 会保留全部来源，但跨源加分只按 `wikipedia` / `baidu` / `curated` 三个独立家族计算，避免把同一套维基内容重复算成多源佐证。
+> Wikipedia 系（中文数据集、Muffinlabs、Wikimedia API）同属一个知识家族：`sources` 会保留全部来源，但跨源加分只按 `wikipedia` / `baidu` / `curated` / `china_modern` 四个独立家族计算，避免把同一套维基内容重复算成多源佐证。
 
-### 3.1 社区实践参考（本仓库采纳的约定）
+### 3.1 中国近现代专题层（本轮补充）
+
+- **512 条**人工专题条目，优先中学历史/大众通识级事件，全部精确到公历 `YYYY-MM-DD`。
+- **208 条净新增**进主库；**304 条**与主库已有事件是同一件事，只增加 `ChinaModern` 来源，不重复插入。
+- 覆盖：**187/187 个年份**（1840–2026）、**366/366 个 MM-DD**、3,816 个具体日期（5.59%）。
+- 这个口径**不承诺** 1840—今天每个具体日期都有广为人知事件；硬凑 68,287 天会引入大量日常新闻，违背“广为人知”的要求。
+- 来源：维基日期页/词条、百度百科词条为主；人民日报旧档（1946–2021）需要数据库登录，公开前端只稳定覆盖近年，因此本轮没有把不可访问的日报 URL 当作已核验出处。人民日报头条、新华社报道作为选题方向参考，而非逐条已核验 URL。
+- 清单：[china_modern_curated.csv](data/china_modern_curated.csv) ｜ [china_modern_coverage.json](data/china_modern_coverage.json)
+
+### 3.2 社区实践参考（本仓库采纳的约定）
 
 发布前参考了几个同类项目的常见做法：
 
@@ -82,7 +95,7 @@
   - 公元后：`1969-07-20`、`0045-03-15`（年份补足 4 位）
   - 公元前：`-0045-03-15` 表示公元前 45 年 3 月 15 日；`year=-45`
   - 历史纪年没有公元 0 年；`-1` 表示公元前 1 年。
-- 2 月 29 日单独保留并索引；本次 113 条。非闰年的 2/29 会加 `flags=nonleap_feb29`（本次无）。
+- 2 月 29 日单独保留并索引；本次 114 条。非闰年的 2/29 会加 `flags=nonleap_feb29`（本次无）。
 - 农历、跨年表述：不擅自改日期。来源日期页本身给的是公历索引，正文出现「农历」「除夕」「12月31日夜」时写 `flags=lunar_text` / `cross_year_text`，保留原索引，便于人工复核；本次分别标记 6 条、4 条。没有可靠转换表时，硬改日期比标记更危险。
 
 ### 4.2 HTML 与文本
@@ -97,6 +110,7 @@
 2. **近似去重**：同一日期/年份/类型内，中文按字符二元组 Jaccard ≥ 0.40 或包含关系合并；英文按词元 Jaccard ≥ 0.65。标题与「标题 + 描述」的包含关系直接合并；本次 199 条。
 3. **重点事件种子合并**：39 条种子按别名（中英文）匹配同日同年事件，合并来源后以种子文案为准；本次 37 条命中、2 条新增（源库当天没有对应条目）。
 4. **跨语言**：没有高置信度别名时不强行合并。比如 1969-07-20 的足球战争在中英文各有一条，保留两条并各自有来源；不做“看起来像就合并”的高风险操作。重点事件（阿波罗、开国大典、莱特兄弟、日本投降等）已通过别名合并为一条，并带 4 个来源。
+5. **中国近现代专题**：512 条人工条目按“同日 + 类型 + 别名/文本”匹配；208 条在主库没有对应事件，作为净新增；304 条与已有事件是同一条，只把 `ChinaModern` 加入来源，**不重复插入**。
 
 ## 5. 统一 Schema
 
@@ -117,6 +131,9 @@
 | `score_detail` | string | 可解释打分拆解 |
 | `flags` | string | `bc` / `leap_day` / `year_approx` / `year_from_text` / `lunar_text` / `cross_year_text` / `nonleap_feb29` |
 | `seed` | bool | 是否重点种子事件 |
+| `region` | string | 自动标记：`CN` 或空；中国近现代为 `CN` |
+| `era` | string | `近代`（1840–1949）/ `现代`（1949–2026）/ 空 |
+| `china_modern` | bool | 是否命中/新增中国近现代专题 |
 | `note` | string | 人工备注（如验收说明） |
 
 > CSV 为 Excel 兼容使用 `utf-8-sig`；Python 读取请用 `encoding="utf-8-sig"`。
@@ -144,13 +161,22 @@ score = 种子 priority（95–140）
       + 推荐标记加分
 ```
 
+中国近现代专题新增条目：
+
+```text
+score = 专题基础分 55
+      + 跨来源家族加分
+      + 链接加分
+      + 推荐标记加分
+```
+
 - 事件基础分 5；出生/逝世基础分 0。这样“名人出生/逝世”不会仅凭身份压过重大事件。
 - 关键词组包括：首次/里程碑、登月/深空、投降/终战、建国/成立、独立/解放、革命/政变、战争/战役、条约/协定、发明/发现、灾难/事故、航天/太空、奥运/大会、王朝/帝国、国家元首。
 - 每一行都有 `score_detail`，例如：
   `seed=140;family=+12;links=+3;recommend=+0;total=155`
 - 同一具体日期内按 `score` 降序；全量时间线按日期升序、同日按分数降序。
 
-## 7. 验收结果（18/18 PASS）
+## 7. 验收结果（22/22 PASS）
 
 运行：
 
@@ -161,16 +187,16 @@ python scripts/validate.py
 本次结果：
 
 ```text
-PASS 时间线非空 :: rows=86879
+PASS 时间线非空 :: rows=87087
 PASS 时间线按年月日升序、同日按分数降序 :: numeric year sort (BC first)
-PASS CSV 与 JSON 行数一致 :: csv=86879 json=86879
+PASS CSV 与 JSON 行数一致 :: csv=87087 json=87087
 PASS 日期字段合法且 date_full 一致 :: bad=[] count=0
 PASS 包含公元前记录 :: count=265 min_year=-4713
 PASS 公元前日期格式正确 :: -0045-01-01
-PASS 包含 2 月 29 日记录与索引 :: records=113 index=True
+PASS 包含 2 月 29 日记录与索引 :: records=114 index=True
 PASS by_day 覆盖 366 天 :: files=366
 PASS by_day 索引内容/排序一致 :: bad=[] count=0
-PASS by_day 计数汇总等于时间线 :: sum=86879 json=86879
+PASS by_day 计数汇总等于时间线 :: sum=87087 json=87087
 PASS 验收 1969-07-20 排名第一 :: top=155 美国阿波罗11号登月舱...
 PASS 验收 1949-10-01 排名第一 :: top=156 中华人民共和国开国大典...
 PASS 验收 1903-12-17 排名第一 :: top=157 美国莱特兄弟...
@@ -179,6 +205,10 @@ PASS 同一月-日按分数降序 :: bad=[]
 PASS query.py 1969-07-20 命中 :: count=4 top=美国阿波罗11号...
 PASS 任意日期 2026-01-01 可在索引中过滤 :: count=6
 PASS 无完全重复事件 :: duplicate_groups=0
+PASS 中国近现代专题导出存在 :: events=4338
+PASS 中国近现代专题条目 >= 500 :: curated=512
+PASS 中国近现代每年至少 1 条事件 :: missing=[]
+PASS 中国近现代 366 个 MM-DD 全覆盖 :: 366/366
 ```
 
 具体日期查询示例：
@@ -245,24 +275,28 @@ python query.py 07-20                       # 每年 7 月 20 日
 python query.py 07-20 --year 1969           # 月-日 + 年份
 python query.py -0045-01-01                 # 公元前 45 年 1 月 1 日
 python query.py 07-20 --type event          # 只看事件
+python query.py 07-20 --region CN --era 现代 # 中国现代
 python query.py 07-20 --limit 10            # 只看前 10
 python query.py 07-20 --all                 # 全部
 python query.py 07-20 --json                # 机器可读
 ```
 
-- `query.py` 先读 `data/by_day/MM-DD.json`，再按 `year` 过滤；不加载 40 MB 的 `timeline.json`，日常查询约 0.1–0.2 秒。
+- `query.py` 先读 `data/by_day/MM-DD.json`，再按 `year` 过滤；不加载 44.8 MB 的 `timeline.json`，日常查询约 0.1–0.2 秒。
 - 负数日期直接作为第一个参数即可；若 shell 把 `-0045-...` 当选项，可写成 `python query.py -- -0045-01-01`。
+- 中国近现代可用 `--region CN`、`--era 近代`、`--era 现代` 过滤；512 条专题清单见 `data/china_modern_curated.csv`。
 
 ## 10. 已知限制（不要假装没有）
 
-1. **不是每一条都是“大事件”**：来源包含大量出生/逝世和中小事件，共 86,879 条。按 `score` 取前 N 或 `--type event` 使用；不要直接把 8 万条全部当“年度十大”。
-2. **维基系来源不是独立三方**：`Wikipedia-ZH`、`MuffinLabs`、Wikimedia API 同源；跨源加分只算一个 `wikipedia` 家族。百度是独立中文源，`Curated` 是人工种子。
+1. **不是每一条都是“大事件”**：来源包含大量出生/逝世和中小事件，共 87,087 条。按 `score` 取前 N 或 `--type event` 使用；不要直接把 8 万条全部当“年度十大”。
+2. **维基系来源不是独立三方**：`Wikipedia-ZH`、`MuffinLabs`、Wikimedia API 同源；跨源加分只算一个 `wikipedia` 家族。百度是独立中文源，`Curated` 是重点种子，`ChinaModern` 是人工专题层。
 3. **跨语言重复保留**：没有高置信度别名时不强行合并中英文条目；重点事件已人工合并。若要做纯中文库，可用 `--type event` 并自行按 `event` 语言过滤；后续可加 `lang` 字段。
 4. **公元前日期**：来源日期页给的是公历索引；早期历史纪年、儒略历/格里高利历转换、不同文明的历法起点存在争议。`-4713-01-01` 这类条目是历法纪元/传说日期，不等于现代考古学确认的事件日。
 5. **农历/跨年**：只标记、不改日；日期页索引优先。需要严格农历换算时，应接入专门历法库并逐条复核。
 6. **百度百科是 2014 年前后快照为主**：近年条目偏少；`source_status` 中已记录其样本与限制。百度内容版权归百度，本仓库仅做个人研究/索引，不声明版权、不商用。
 7. **Wikimedia/Wikidata 在本机直连不可达**：本次通过临时代理补测；Wikidata 返回 203 B 错误体，未采用。复跑需要稳定网络/代理。
 8. **排名不是“历史重要性”的客观真值**：分数是关键词 + 里程碑 + 跨源 + 链接的可解释启发式，适合“历史上的今天”排序，不等同学术评价。权重可改 `config/scoring.json`。
+9. **中国近现代覆盖率仍不是 100%**：512 条专题条目中 208 条是净新增，304 条与已有事件合并；具体日期覆盖 5.59%。如果强行补满 68,287 天，需要大量非“广为人知”的日常新闻，未采用。
+10. **人民日报/新华社来源限制**：人民日报旧档（1946–2021）需数据库登录，公开页面只稳定覆盖近年；本轮 512 条专题的 URL 以维基日期页/百度词条为主，未把不可访问的日报 URL 说成已核验。后续可接入授权数据库补 URL。
 
 ## 11. 来源与许可
 
@@ -270,6 +304,7 @@ python query.py 07-20 --json                # 机器可读
 - Muffinlabs 数据来自 Wikipedia，遵循 Wikipedia 的 **CC BY-SA** 条款；API 本身免费但无 SLA。
 - 百度百科内容版权归百度；本仓库仅保存抓取快照用于个人检索/研究，不再分发为商业产品。
 - Wikimedia API 与 Wikidata 的内容遵循各自 Wikimedia 条款。
+- 512 条 `ChinaModern` 专题条目的事实描述与链接主要来自维基日期页/词条和百度百科，遵循对应上游许可；不改变百度内容的版权归属。
 - 本项目代码采用 **MIT License**（见 [`LICENSE`](LICENSE)）；`data/` 下的数据文件按上游许可使用（Wikipedia 衍生内容为 **CC BY-SA 4.0**，百度内容版权归百度），详见 [`NOTICE.md`](NOTICE.md)。
 
 ## 12. 目录结构
@@ -283,11 +318,15 @@ history-timeline/
 ├─ .github/workflows/validate.yml
 ├─ config/
 │  ├─ curated_seeds.json       # 39 条重点种子
+│  ├─ china_modern_events.json # 512 条中国近现代专题
 │  └─ scoring.json             # 可调打分规则
 ├─ data/
 │  ├─ timeline.csv
 │  ├─ timeline.json
 │  ├─ by_day/                  # 366 个 MM-DD.json
+│  ├─ china_modern.csv
+│  ├─ china_modern_curated.csv/.json
+│  ├─ china_modern_coverage.json
 │  ├─ RAW_README.md             # 原始缓存说明（raw/ 不提交）
 │  ├─ build_report.json
 │  ├─ validation_report.json

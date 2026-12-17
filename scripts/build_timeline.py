@@ -38,9 +38,11 @@ SOURCE_LABELS = {
     "baike": "BaiduBaike",
     "muffin": "MuffinLabs",
     "curated": "Curated",
+    "china_modern": "ChinaModern",
 }
 SOURCE_PRIORITY = {
     "curated": 100,
+    "china_modern": 45,
     "history_cn": 30,
     "baike": 20,
     "muffin": 10,
@@ -50,6 +52,7 @@ SOURCE_FAMILY = {
     "muffin": "wikipedia",
     "baike": "baidu",
     "curated": "curated",
+    "china_modern": "china_modern",
 }
 TYPE_MAP = {
     "events": "event",
@@ -61,6 +64,19 @@ TYPE_MAP = {
 }
 TYPE_RANK = {"event": 0, "birth": 1, "death": 2}
 TYPE_ORDER = {"event", "birth", "death"}
+
+# 中国近现代专题识别（用于 region/era 标签和专题导出；宁可漏标，不硬把世界事件标成中国）
+CHINA_TERMS = [
+    "中国", "中华", "北京", "上海", "天津", "重庆", "广州", "南京", "武汉", "香港", "澳门", "台湾",
+    "清", "民国", "共产党", "国民党", "毛泽东", "周恩来", "邓小平", "孙中山", "蒋介石",
+    "李鸿章", "左宗棠", "曾国藩", "慈禧", "光绪", "康有为", "梁启超", "严复", "张之洞",
+    "袁世凯", "段祺瑞", "冯国璋", "李大钊", "陈独秀", "鲁迅", "胡适", "宋庆龄", "宋美龄",
+    "张学良", "杨虎城", "朱德", "刘少奇", "陈毅", "彭德怀", "林彪", "华国锋", "胡耀邦",
+    "江泽民", "胡锦涛", "习近平", "改革开放", "抗战", "抗日", "解放军", "志愿军",
+    "人民大会堂", "天安门", "全国人大", "政协", "国务院", "人民日报", "新华社",
+    "中国女排", "奥运", "神舟", "嫦娥", "汶川", "唐山", "一国两制", "香港回归", "澳门回归",
+    "鸦片战争", "太平天国", "洋务运动", "甲午", "戊戌", "义和团", "辛亥", "五四",
+]
 
 DEFAULT_SCORING = {
     "keyword_groups": [
@@ -101,6 +117,9 @@ class Stats:
     merged_near: int = 0
     seed_matched: int = 0
     seed_inserted: int = 0
+    china_modern_added: int = 0
+    china_modern_matched: int = 0
+    china_modern_skipped: int = 0
     flags: Counter = field(default_factory=Counter)
     dates: Counter = field(default_factory=Counter)
 
@@ -458,6 +477,107 @@ def parse_muffinlabs(stats: Stats) -> list[dict[str, Any]]:
     return records
 
 
+def china_modern_config() -> list[dict[str, Any]]:
+    path = CONFIG / "china_modern_events.json"
+    if not path.exists():
+        return []
+    try:
+        items = load_json(path)
+    except Exception as exc:
+        print(f"[build] china_modern_events.json invalid: {exc}", file=sys.stderr)
+        return []
+    return items if isinstance(items, list) else []
+
+
+def is_china_event(text: str) -> bool:
+    return any(term in text for term in CHINA_TERMS)
+
+
+def apply_china_modern(records: list[dict[str, Any]], stats: Stats) -> list[dict[str, Any]]:
+    """把中国近现代专题条目与现有记录合并；新条目按日期/类型/别名去重。"""
+    items = china_modern_config()
+    if not items:
+        return records
+    by_day: dict[tuple[int, int, int], list[dict[str, Any]]] = defaultdict(list)
+    for rec in records:
+        by_day[(rec["year"], rec["month"], rec["day"])].append(rec)
+    seen: set[tuple[str, str, str]] = set()
+    for item in items:
+        date_s = str(item.get("date", "")).strip()
+        m = re.fullmatch(r"(-?\d{1,6})-(\d{1,2})-(\d{1,2})", date_s)
+        if not m:
+            stats.china_modern_skipped += 1
+            continue
+        y, mo, da = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if y < 1840 or y > 2026 or not valid_month_day(mo, da):
+            stats.china_modern_skipped += 1
+            continue
+        text = clean_text(item.get("event", ""))
+        if len(text) < 8:
+            stats.china_modern_skipped += 1
+            continue
+        typ = TYPE_MAP.get(str(item.get("type", "event")))
+        if typ != "event":
+            stats.china_modern_skipped += 1
+            continue
+        norm = normalize_for_match(text)
+        if (date_s, typ, norm) in seen:
+            stats.china_modern_skipped += 1
+            continue
+        seen.add((date_s, typ, norm))
+        aliases_raw = item.get("aliases", [])
+        if isinstance(aliases_raw, str):
+            aliases_raw = [aliases_raw]
+        aliases = [normalize_for_match(str(a)) for a in aliases_raw if str(a).strip()]
+        aliases.append(norm)
+        aliases = [a for a in aliases if len(a) >= 3]
+        candidates = []
+        for cand in by_day.get((y, mo, da), []):
+            if cand["type"] != typ:
+                continue
+            if any(a in cand["_norm"] for a in aliases):
+                candidates.append(cand)
+        if candidates:
+            for cand in candidates:
+                cand["sources"] = list(dict.fromkeys(cand["sources"] + ["ChinaModern"]))
+                cand["families"] = set(cand["families"]) | {"china_modern"}
+                cand["_china_modern"] = True
+            stats.china_modern_matched += 1
+            continue
+        url = str(item.get("url") or zh_day_url(mo, da))
+        rec = make_record(
+            source_key="china_modern",
+            year=y,
+            month=mo,
+            day=da,
+            typ="event",
+            text=text,
+            url=url,
+            flags=[],
+        )
+        if not rec["event"]:
+            stats.china_modern_skipped += 1
+            continue
+        rec["_china_modern"] = True
+        rec["_china_priority"] = 55
+        rec["note"] = str(item.get("note") or item.get("source") or "")
+        records.append(rec)
+        by_day[(y, mo, da)].append(rec)
+        stats.china_modern_added += 1
+    return records
+
+
+def tag_region_era(records: list[dict[str, Any]]) -> None:
+    for rec in records:
+        text = rec["event"]
+        if 1840 <= rec["year"] <= 2026 and (rec.get("_china_modern") or is_china_event(text)):
+            rec["region"] = "CN"
+            rec["era"] = "近代" if rec["year"] < 1949 else "现代"
+        else:
+            rec["region"] = ""
+            rec["era"] = ""
+
+
 def dedupe_records(records: list[dict[str, Any]], stats: Stats) -> list[dict[str, Any]]:
     # 1) 精确去重：日期 + 年 + 类型 + 规范化文本
     exact: dict[tuple[int, int, int, str, str], dict[str, Any]] = {}
@@ -528,6 +648,9 @@ def compute_score(rec: dict[str, Any], cfg: dict[str, Any]) -> tuple[int, str]:
     if rec.get("seed"):
         total = int(rec.get("_seed_priority", 100)) + family + links + recommend
         detail = f"seed={rec.get('_seed_priority', 100)};family=+{family};links=+{links};recommend=+{recommend};total={total}"
+    elif rec.get("_china_priority"):
+        total = int(rec["_china_priority"]) + family + links + recommend
+        detail = f"china_modern={rec['_china_priority']};family=+{family};links=+{links};recommend=+{recommend};total={total}"
     else:
         total = base + keyword_points + family + links + recommend
         detail = f"base={base};kw=+{keyword_points}({','.join(hits) or 'none'});family=+{family};links=+{links};recommend=+{recommend};total={total}"
@@ -641,6 +764,7 @@ def apply_seeds(records: list[dict[str, Any]], stats: Stats) -> list[dict[str, A
 
 def finalize(records: list[dict[str, Any]], cfg: dict[str, Any], stats: Stats) -> list[dict[str, Any]]:
     as_of = date.today()
+    tag_region_era(records)
     cleaned: list[dict[str, Any]] = []
     for rec in records:
         if rec["year"] == as_of.year and (rec["month"], rec["day"]) > (as_of.month, as_of.day):
@@ -655,9 +779,22 @@ def finalize(records: list[dict[str, Any]], cfg: dict[str, Any], stats: Stats) -
         rec["sources"] = "|".join(dict.fromkeys(rec["sources"]))
         rec["flags"] = "|".join(dict.fromkeys(rec["flags"]))
         rec["seed"] = bool(rec.get("seed"))
+        rec["china_modern"] = bool(rec.get("_china_modern"))
         rec["note"] = rec.get("note", "")
         # 清理内部字段
-        for key in ("_source_key", "_priority", "_link_count", "_recommend", "_norm", "_tokens", "_seed_priority", "families", "date_key"):
+        for key in (
+            "_source_key",
+            "_priority",
+            "_link_count",
+            "_recommend",
+            "_norm",
+            "_tokens",
+            "_seed_priority",
+            "_china_priority",
+            "_china_modern",
+            "families",
+            "date_key",
+        ):
             rec.pop(key, None)
         rec["source"] = str(rec["source"])
         cleaned.append(rec)
@@ -668,7 +805,25 @@ def finalize(records: list[dict[str, Any]], cfg: dict[str, Any], stats: Stats) -
 def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     # CSV
-    fields = ["date_full", "year", "month", "day", "event", "type", "score", "sources", "source", "url", "score_detail", "flags", "seed", "note"]
+    fields = [
+        "date_full",
+        "year",
+        "month",
+        "day",
+        "event",
+        "type",
+        "score",
+        "sources",
+        "source",
+        "url",
+        "score_detail",
+        "flags",
+        "seed",
+        "region",
+        "era",
+        "china_modern",
+        "note",
+    ]
     csv_path = OUT / "timeline.csv"
     with csv_path.open("w", encoding="utf-8-sig", newline="") as fh:
         writer = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
@@ -709,6 +864,9 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "merged_near": stats.merged_near,
         "seed_matched": stats.seed_matched,
         "seed_inserted": stats.seed_inserted,
+        "china_modern_added": stats.china_modern_added,
+        "china_modern_matched": stats.china_modern_matched,
+        "china_modern_skipped": stats.china_modern_skipped,
         "year_min": min(years) if years else None,
         "year_max": max(years) if years else None,
         "bc_records": sum(1 for r in records if r["year"] < 0),
@@ -718,6 +876,65 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "dates_with_events": len(grouped),
     }
     (OUT / "build_report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 中国近现代专题导出 + 覆盖报告
+    cn = [r for r in records if r.get("region") == "CN" and r["type"] == "event" and 1840 <= r["year"] <= 2026]
+    cn.sort(key=lambda r: (r["year"], r["month"], r["day"], -r["score"], r["event"]))
+    with (OUT / "china_modern.csv").open("w", encoding="utf-8-sig", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
+        writer.writeheader()
+        for rec in cn:
+            writer.writerow(rec)
+    as_of = date.today()
+    start = date(1840, 1, 1)
+    range_days = (as_of - start).days + 1
+    unique_ymd = {r["date_full"] for r in cn}
+    years = Counter(r["year"] for r in cn)
+    month_days = {(r["month"], r["day"]) for r in cn}
+    missing_years = [y for y in range(1840, as_of.year + 1) if years[y] == 0]
+    missing_month_days = [
+        f"{m:02d}-{d:02d}"
+        for m in range(1, 13)
+        for d in range(1, calendar.monthrange(2024, m)[1] + 1)
+        if (m, d) not in month_days
+    ]
+    by_decade = {}
+    for dec in range(1840, 2030, 10):
+        rows = [r for r in cn if dec <= r["year"] < dec + 10]
+        by_decade[str(dec)] = {"events": len(rows), "unique_ymd": len({r["date_full"] for r in rows})}
+    coverage = {
+        "generated_at": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
+        "range": f"1840-01-01..{as_of.isoformat()}",
+        "range_days": range_days,
+        "event_rows": len(cn),
+        "unique_ymd": len(unique_ymd),
+        "coverage_pct": round(len(unique_ymd) / range_days * 100, 2),
+        "curated_entries": len(china_modern_config()),
+        "new_main_rows": stats.china_modern_added,
+        "merged_existing_rows": stats.china_modern_matched,
+        "year_coverage": f"{as_of.year - 1840 + 1 - len(missing_years)}/{as_of.year - 1840 + 1}",
+        "missing_years": missing_years,
+        "month_day_coverage": f"{366 - len(missing_month_days)}/366",
+        "missing_month_days": missing_month_days,
+        "by_decade": by_decade,
+        "china_modern_sources": dict(Counter(s for r in cn for s in r["sources"].split("|") if s)),
+        "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。",
+    }
+    (OUT / "china_modern_coverage.json").write_text(json.dumps(coverage, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 506 条人工专题条目的独立清单（与主表合并后的记录不重复计数）
+    curated = china_modern_config()
+    if curated:
+        curated_sorted = sorted(curated, key=lambda x: (x["year"], x["month"], x["day"], x["event"]))
+        (OUT / "china_modern_curated.json").write_text(json.dumps(curated_sorted, ensure_ascii=False, indent=2), encoding="utf-8")
+        with (OUT / "china_modern_curated.csv").open("w", encoding="utf-8-sig", newline="") as fh:
+            fields2 = ["date", "year", "month", "day", "event", "aliases", "source", "url", "note"]
+            writer = csv.DictWriter(fh, fieldnames=fields2, extrasaction="ignore")
+            writer.writeheader()
+            for item in curated_sorted:
+                row = dict(item)
+                row["aliases"] = "|".join(item.get("aliases", []))
+                writer.writerow(row)
 
 
 def main() -> int:
@@ -731,6 +948,11 @@ def main() -> int:
     print(f"[build] after dedupe={len(records)} exact={stats.merged_exact} near={stats.merged_near}")
     records = apply_seeds(records, stats)
     print(f"[build] seeds matched={stats.seed_matched} inserted={stats.seed_inserted}")
+    records = apply_china_modern(records, stats)
+    print(
+        f"[build] china_modern added={stats.china_modern_added} "
+        f"matched={stats.china_modern_matched} skipped={stats.china_modern_skipped}"
+    )
     cfg = load_scoring()
     records = finalize(records, cfg, stats)
     write_outputs(records, stats)

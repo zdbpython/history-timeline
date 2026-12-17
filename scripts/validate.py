@@ -155,11 +155,23 @@ def main() -> int:
     add("无完全重复事件", not dups, f"duplicate_groups={len(dups)}")
 
     flags = Counter(f for r in records for f in str(r.get("flags", "")).split("|") if f)
+
+    cn_cov_path = DATA / "china_modern_coverage.json"
+    if cn_cov_path.exists():
+        cov = json.loads(cn_cov_path.read_text(encoding="utf-8"))
+        add("中国近现代专题导出存在", (DATA / "china_modern.csv").exists(), f"events={cov.get('event_rows')}")
+        add("中国近现代专题条目 >= 500", cov.get("curated_entries", 0) >= 500, f"curated={cov.get('curated_entries')}")
+        add("中国近现代每年至少 1 条事件", not cov.get("missing_years"), f"missing={cov.get('missing_years')}")
+        add("中国近现代 366 个 MM-DD 全覆盖", cov.get("month_day_coverage") == "366/366", cov.get("month_day_coverage"))
+    else:
+        add("中国近现代专题覆盖报告存在", False, "missing data/china_modern_coverage.json")
+
     summary = {
         "total_records": len(records),
         "bc_records": len(bc),
         "leap_day_records": len(leap),
         "by_day_files": len(files),
+        "china_modern": json.loads(cn_cov_path.read_text(encoding="utf-8")) if cn_cov_path.exists() else None,
         "flags": dict(flags),
         "checks": checks,
         "passed": sum(1 for c in checks if c["ok"]),

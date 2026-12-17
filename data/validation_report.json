@@ -1,12 +1,113 @@
 {
-  "total_records": 86879,
+  "total_records": 87087,
   "bc_records": 265,
-  "leap_day_records": 113,
+  "leap_day_records": 114,
   "by_day_files": 366,
+  "china_modern": {
+    "generated_at": "2026-12-17T14:43:06",
+    "range": "1840-01-01..2026-12-17",
+    "range_days": 68287,
+    "event_rows": 4338,
+    "unique_ymd": 3816,
+    "coverage_pct": 5.59,
+    "curated_entries": 512,
+    "new_main_rows": 208,
+    "merged_existing_rows": 304,
+    "year_coverage": "187/187",
+    "missing_years": [],
+    "month_day_coverage": "366/366",
+    "missing_month_days": [],
+    "by_decade": {
+      "1840": {
+        "events": 40,
+        "unique_ymd": 35
+      },
+      "1850": {
+        "events": 34,
+        "unique_ymd": 26
+      },
+      "1860": {
+        "events": 53,
+        "unique_ymd": 45
+      },
+      "1870": {
+        "events": 29,
+        "unique_ymd": 26
+      },
+      "1880": {
+        "events": 30,
+        "unique_ymd": 28
+      },
+      "1890": {
+        "events": 92,
+        "unique_ymd": 80
+      },
+      "1900": {
+        "events": 133,
+        "unique_ymd": 116
+      },
+      "1910": {
+        "events": 203,
+        "unique_ymd": 171
+      },
+      "1920": {
+        "events": 248,
+        "unique_ymd": 206
+      },
+      "1930": {
+        "events": 252,
+        "unique_ymd": 220
+      },
+      "1940": {
+        "events": 359,
+        "unique_ymd": 303
+      },
+      "1950": {
+        "events": 301,
+        "unique_ymd": 268
+      },
+      "1960": {
+        "events": 205,
+        "unique_ymd": 192
+      },
+      "1970": {
+        "events": 336,
+        "unique_ymd": 298
+      },
+      "1980": {
+        "events": 462,
+        "unique_ymd": 410
+      },
+      "1990": {
+        "events": 476,
+        "unique_ymd": 424
+      },
+      "2000": {
+        "events": 510,
+        "unique_ymd": 451
+      },
+      "2010": {
+        "events": 380,
+        "unique_ymd": 342
+      },
+      "2020": {
+        "events": 195,
+        "unique_ymd": 175
+      }
+    },
+    "china_modern_sources": {
+      "Wikipedia-ZH": 3680,
+      "ChinaModern": 572,
+      "BaiduBaike": 504,
+      "Curated": 13,
+      "MuffinLabs": 6
+    },
+    "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。"
+  },
   "flags": {
     "year_from_text": 11,
     "bc": 265,
-    "leap_day": 113,
+    "leap_day": 114,
     "lunar_text": 6,
     "cross_year_text": 4
   },
@@ -14,7 +115,7 @@
     {
       "name": "时间线非空",
       "ok": true,
-      "detail": "rows=86879"
+      "detail": "rows=87087"
     },
     {
       "name": "时间线按年月日升序、同日按分数降序",
@@ -24,7 +125,7 @@
     {
       "name": "CSV 与 JSON 行数一致",
       "ok": true,
-      "detail": "csv=86879 json=86879"
+      "detail": "csv=87087 json=87087"
     },
     {
       "name": "日期字段合法且 date_full 一致",
@@ -44,7 +145,7 @@
     {
       "name": "包含 2 月 29 日记录与索引",
       "ok": true,
-      "detail": "records=113 index=True"
+      "detail": "records=114 index=True"
     },
     {
       "name": "by_day 覆盖 366 天",
@@ -59,7 +160,7 @@
     {
       "name": "by_day 计数汇总等于时间线",
       "ok": true,
-      "detail": "sum=86879 json=86879"
+      "detail": "sum=87087 json=87087"
     },
     {
       "name": "验收 1969-07-20 排名第一",
@@ -100,9 +201,29 @@
       "name": "无完全重复事件",
       "ok": true,
       "detail": "duplicate_groups=0"
+    },
+    {
+      "name": "中国近现代专题导出存在",
+      "ok": true,
+      "detail": "events=4338"
+    },
+    {
+      "name": "中国近现代专题条目 >= 500",
+      "ok": true,
+      "detail": "curated=512"
+    },
+    {
+      "name": "中国近现代每年至少 1 条事件",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "name": "中国近现代 366 个 MM-DD 全覆盖",
+      "ok": true,
+      "detail": "366/366"
     }
   ],
-  "passed": 18,
+  "passed": 22,
   "failed": 0,
   "acceptance": {
     "1969-07-20": "美国阿波罗11号登月舱在月球静海着陆，尼尔·阿姆斯特朗随后成为首位踏上月球的人类。",
