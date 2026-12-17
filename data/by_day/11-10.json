@@ -2,8 +2,48 @@
  "date_key": "11-10",
  "month": 11,
  "day": 10,
- "count": 284,
+ "count": 286,
  "events": [
+  {
+   "year": 1978,
+   "month": 11,
+   "day": 10,
+   "date_full": "1978-11-10",
+   "event": "－12月15日中共中央工作会议召开。会议讨论从1979年起把全党工作着重点转移到社会主义现代化建设上来等问题。陈云提出解决历史遗留问题的意见，得到与会者响应。11月25日，中共中央政治局宣布为“天安门事件”等错案平反。12月13日，邓小平发表《解放思想，实事求是，团结一致向前看》讲话，实际上成为随后召开的中共十一届三中全会的主题报告，是开辟新时期新道路的宣言书。",
+   "type": "event",
+   "url": "https://www.theorychina.org.cn/c/2019-09-27/1266705.shtml",
+   "source": "OfficialChronology",
+   "sources": "OfficialChronology",
+   "score": 60,
+   "score_detail": "official=60;family=+0;links=+0;recommend=+0;total=60",
+   "flags": "",
+   "note": "《中华人民共和国大事记（1949年10月—2019年9月）》",
+   "seed": false,
+   "region": "CN",
+   "era": "现代",
+   "china_modern": true,
+   "official_chronology": true
+  },
+  {
+   "year": 2001,
+   "month": 11,
+   "day": 10,
+   "date_full": "2001-11-10",
+   "event": "在卡塔尔首都多哈举行的世界贸易组织第四届部长级会议以全体协商一致的方式，审议并通过中国加入世界贸易组织的决定。12月11日，中国正式成为世界贸易组织成员，中国对外开放进入新的阶段。",
+   "type": "event",
+   "url": "https://www.theorychina.org.cn/c/2019-09-27/1266705.shtml",
+   "source": "OfficialChronology",
+   "sources": "OfficialChronology",
+   "score": 60,
+   "score_detail": "official=60;family=+0;links=+0;recommend=+0;total=60",
+   "flags": "",
+   "note": "《中华人民共和国大事记（1949年10月—2019年9月）》",
+   "seed": false,
+   "region": "CN",
+   "era": "现代",
+   "china_modern": true,
+   "official_chronology": true
+  },
   {
    "year": 937,
    "month": 11,
@@ -21,7 +61,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1775,
@@ -40,7 +81,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1970,
@@ -59,7 +101,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1293,
@@ -78,7 +121,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1974,
@@ -97,7 +141,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1202,
@@ -116,7 +161,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1674,
@@ -135,7 +181,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1942,
@@ -154,7 +201,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1944,
@@ -173,7 +221,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1969,
@@ -192,7 +241,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1983,
@@ -211,7 +261,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1990,
@@ -230,7 +281,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2020,
@@ -249,7 +301,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1775,
@@ -268,7 +321,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1821,
@@ -287,7 +341,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1793,
@@ -306,7 +361,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1967,
@@ -325,7 +381,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1847,
@@ -344,7 +401,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1940,
@@ -363,7 +421,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1954,
@@ -382,7 +441,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 937,
@@ -401,7 +461,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1038,
@@ -420,7 +481,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1444,
@@ -439,7 +501,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1599,
@@ -458,7 +521,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1659,
@@ -477,7 +541,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1702,
@@ -496,7 +561,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1793,
@@ -515,7 +581,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1865,
@@ -534,7 +601,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1945,
@@ -553,7 +621,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1946,
@@ -572,7 +641,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1965,
@@ -591,7 +661,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": true
+   "china_modern": true,
+   "official_chronology": false
   },
   {
    "year": 1975,
@@ -610,7 +681,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1444,
@@ -629,7 +701,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1871,
@@ -648,7 +721,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2006,
@@ -667,7 +741,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2008,
@@ -686,7 +761,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2021,
@@ -705,7 +781,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 474,
@@ -724,7 +801,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2019,
@@ -743,7 +821,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2020,
@@ -762,7 +841,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1202,
@@ -781,7 +861,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1674,
@@ -800,7 +881,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1871,
@@ -819,7 +901,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1938,
@@ -838,7 +921,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1944,
@@ -857,7 +941,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1945,
@@ -876,7 +961,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1971,
@@ -895,7 +981,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1971,
@@ -914,7 +1001,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1972,
@@ -933,7 +1021,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1975,
@@ -952,7 +1041,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1979,
@@ -971,7 +1061,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1985,
@@ -990,7 +1081,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2001,
@@ -1009,7 +1101,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2008,
@@ -1028,7 +1121,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2020,
@@ -1047,7 +1141,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 474,
@@ -1066,7 +1161,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1160,
@@ -1085,7 +1181,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1766,
@@ -1104,7 +1201,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1918,
@@ -1123,7 +1221,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1944,
@@ -1142,7 +1241,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1958,
@@ -1161,7 +1261,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1963,
@@ -1180,7 +1281,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1969,
@@ -1199,7 +1301,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1989,
@@ -1218,7 +1321,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1995,
@@ -1237,7 +1341,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2006,
@@ -1256,7 +1361,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2007,
@@ -1275,7 +1381,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2009,
@@ -1294,7 +1401,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2019,
@@ -1313,7 +1421,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1898,
@@ -1332,7 +1441,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1910,
@@ -1351,7 +1461,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1939,
@@ -1370,7 +1481,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1939,
@@ -1389,7 +1501,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1951,
@@ -1408,7 +1521,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1975,
@@ -1427,7 +1541,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1983,
@@ -1446,7 +1561,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1989,
@@ -1465,7 +1581,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1997,
@@ -1484,7 +1601,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1999,
@@ -1503,7 +1621,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2002,
@@ -1522,7 +1641,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2019,
@@ -1541,7 +1661,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1293,
@@ -1560,7 +1681,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1520,
@@ -1579,7 +1701,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1520,
@@ -1598,7 +1721,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1898,
@@ -1617,7 +1741,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1924,
@@ -1636,7 +1761,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1928,
@@ -1655,7 +1781,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1936,
@@ -1674,7 +1801,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1942,
@@ -1693,7 +1821,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1942,
@@ -1712,7 +1841,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1945,
@@ -1731,7 +1861,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1958,
@@ -1750,7 +1881,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1970,
@@ -1769,7 +1901,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1975,
@@ -1788,7 +1921,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1982,
@@ -1807,7 +1941,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1989,
@@ -1826,7 +1961,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1995,
@@ -1845,7 +1981,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1998,
@@ -1864,7 +2001,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2009,
@@ -1883,7 +2021,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2014,
@@ -1902,7 +2041,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1444,
@@ -1921,7 +2061,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1483,
@@ -1940,7 +2081,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1812,
@@ -1959,7 +2101,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1845,
@@ -1978,7 +2121,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1919,
@@ -1997,7 +2141,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1964,
@@ -2016,7 +2161,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 474,
@@ -2035,7 +2181,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1290,
@@ -2054,7 +2201,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1453,
@@ -2073,7 +2221,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1888,
@@ -2092,7 +2241,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1938,
@@ -2111,7 +2261,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1944,
@@ -2130,7 +2281,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1971,
@@ -2149,7 +2301,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1982,
@@ -2168,7 +2321,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 461,
@@ -2187,7 +2341,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 627,
@@ -2206,7 +2361,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 765,
@@ -2225,7 +2381,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 948,
@@ -2244,7 +2401,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1241,
@@ -2263,7 +2421,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1433,
@@ -2282,7 +2441,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1444,
@@ -2301,7 +2461,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1483,
@@ -2320,7 +2481,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1547,
@@ -2339,7 +2501,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1549,
@@ -2358,7 +2521,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1556,
@@ -2377,7 +2541,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1668,
@@ -2396,7 +2561,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1668,
@@ -2415,7 +2581,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1673,
@@ -2434,7 +2601,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1697,
@@ -2453,7 +2621,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1730,
@@ -2472,7 +2641,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1759,
@@ -2491,7 +2661,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1764,
@@ -2510,7 +2681,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1784,
@@ -2529,7 +2701,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1790,
@@ -2548,7 +2721,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1804,
@@ -2567,7 +2741,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1806,
@@ -2586,7 +2761,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1808,
@@ -2605,7 +2781,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1808,
@@ -2624,7 +2801,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1812,
@@ -2643,7 +2821,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1828,
@@ -2662,7 +2841,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1829,
@@ -2681,7 +2861,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1834,
@@ -2700,7 +2881,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1845,
@@ -2719,7 +2901,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1849,
@@ -2738,7 +2921,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1852,
@@ -2757,7 +2941,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1865,
@@ -2776,7 +2961,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1868,
@@ -2795,7 +2981,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1869,
@@ -2814,7 +3001,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1879,
@@ -2833,7 +3021,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1879,
@@ -2852,7 +3041,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1887,
@@ -2871,7 +3061,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1888,
@@ -2890,7 +3081,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1888,
@@ -2909,7 +3101,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1891,
@@ -2928,7 +3121,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1895,
@@ -2947,7 +3141,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1896,
@@ -2966,7 +3161,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1900,
@@ -2985,7 +3181,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1904,
@@ -3004,7 +3201,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1910,
@@ -3023,7 +3221,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1918,
@@ -3042,7 +3241,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1918,
@@ -3061,7 +3261,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1919,
@@ -3080,7 +3281,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1919,
@@ -3099,7 +3301,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1923,
@@ -3118,7 +3321,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1924,
@@ -3137,7 +3341,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1925,
@@ -3156,7 +3361,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1928,
@@ -3175,7 +3381,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1932,
@@ -3194,7 +3401,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1932,
@@ -3213,7 +3421,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1933,
@@ -3232,7 +3441,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1934,
@@ -3251,7 +3461,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1935,
@@ -3270,7 +3481,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1939,
@@ -3289,7 +3501,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1941,
@@ -3308,7 +3521,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1942,
@@ -3327,7 +3541,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1944,
@@ -3346,7 +3561,8 @@
    "seed": false,
    "region": "CN",
    "era": "近代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1944,
@@ -3365,7 +3581,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1948,
@@ -3384,7 +3601,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1950,
@@ -3403,7 +3621,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1951,
@@ -3422,7 +3641,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1954,
@@ -3441,7 +3661,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1955,
@@ -3460,7 +3681,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1955,
@@ -3479,7 +3701,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1958,
@@ -3498,7 +3721,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1959,
@@ -3517,7 +3741,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1960,
@@ -3536,7 +3761,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1960,
@@ -3555,7 +3781,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1960,
@@ -3574,7 +3801,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1962,
@@ -3593,7 +3821,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1963,
@@ -3612,7 +3841,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1964,
@@ -3631,7 +3861,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1964,
@@ -3650,7 +3881,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1964,
@@ -3669,7 +3901,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1965,
@@ -3688,7 +3921,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1967,
@@ -3707,7 +3941,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1967,
@@ -3726,7 +3961,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1969,
@@ -3745,7 +3981,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1969,
@@ -3764,7 +4001,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1969,
@@ -3783,7 +4021,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1970,
@@ -3802,7 +4041,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1972,
@@ -3821,7 +4061,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1972,
@@ -3840,7 +4081,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1973,
@@ -3859,7 +4101,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1973,
@@ -3878,7 +4121,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1975,
@@ -3897,7 +4141,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1976,
@@ -3916,7 +4161,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1977,
@@ -3935,7 +4181,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1977,
@@ -3954,7 +4201,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1977,
@@ -3973,7 +4221,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1978,
@@ -3992,7 +4241,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1978,
@@ -4011,7 +4261,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1978,
@@ -4030,7 +4281,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1979,
@@ -4049,7 +4301,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1980,
@@ -4068,7 +4321,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1980,
@@ -4087,7 +4341,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1980,
@@ -4106,7 +4361,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1980,
@@ -4125,7 +4381,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1982,
@@ -4144,7 +4401,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1982,
@@ -4163,7 +4421,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1982,
@@ -4182,7 +4441,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1983,
@@ -4201,7 +4461,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1983,
@@ -4220,7 +4481,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1983,
@@ -4239,7 +4501,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1983,
@@ -4258,7 +4521,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1984,
@@ -4277,7 +4541,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1984,
@@ -4296,7 +4561,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1985,
@@ -4315,7 +4581,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1985,
@@ -4334,7 +4601,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1985,
@@ -4353,7 +4621,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1985,
@@ -4372,7 +4641,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1986,
@@ -4391,7 +4661,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1986,
@@ -4410,7 +4681,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1987,
@@ -4429,7 +4701,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1987,
@@ -4448,7 +4721,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1988,
@@ -4467,7 +4741,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1989,
@@ -4486,7 +4761,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1989,
@@ -4505,7 +4781,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1989,
@@ -4524,7 +4801,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1989,
@@ -4543,7 +4821,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1989,
@@ -4562,7 +4841,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1990,
@@ -4581,7 +4861,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1990,
@@ -4600,7 +4881,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1993,
@@ -4619,7 +4901,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1993,
@@ -4638,7 +4921,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1993,
@@ -4657,7 +4941,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1993,
@@ -4676,7 +4961,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1994,
@@ -4695,7 +4981,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1994,
@@ -4714,7 +5001,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1994,
@@ -4733,7 +5021,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1995,
@@ -4752,7 +5041,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1995,
@@ -4771,7 +5061,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1995,
@@ -4790,7 +5081,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1996,
@@ -4809,7 +5101,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1996,
@@ -4828,7 +5121,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1997,
@@ -4847,7 +5141,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1997,
@@ -4866,7 +5161,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1997,
@@ -4885,7 +5181,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1999,
@@ -4904,7 +5201,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 1999,
@@ -4923,7 +5221,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2000,
@@ -4942,7 +5241,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2001,
@@ -4961,7 +5261,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2004,
@@ -4980,7 +5281,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2006,
@@ -4999,7 +5301,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2008,
@@ -5018,7 +5321,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2008,
@@ -5037,7 +5341,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2008,
@@ -5056,7 +5361,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2008,
@@ -5075,7 +5381,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2009,
@@ -5094,7 +5401,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2010,
@@ -5113,7 +5421,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2011,
@@ -5132,7 +5441,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2012,
@@ -5151,7 +5461,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2012,
@@ -5170,7 +5481,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2014,
@@ -5189,7 +5501,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2014,
@@ -5208,7 +5521,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2014,
@@ -5227,7 +5541,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2015,
@@ -5246,7 +5561,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2015,
@@ -5265,7 +5581,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2015,
@@ -5284,7 +5601,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2022,
@@ -5303,7 +5621,8 @@
    "seed": false,
    "region": "CN",
    "era": "现代",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2022,
@@ -5322,7 +5641,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2023,
@@ -5341,7 +5661,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2023,
@@ -5360,7 +5681,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2024,
@@ -5379,7 +5701,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   },
   {
    "year": 2025,
@@ -5398,7 +5721,8 @@
    "seed": false,
    "region": "",
    "era": "",
-   "china_modern": false
+   "china_modern": false,
+   "official_chronology": false
   }
  ]
 }

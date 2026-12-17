@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T14:43:06",
+  "generated_at": "2026-12-17T15:51:18",
   "range": "1840-01-01..2026-12-17",
   "range_days": 68287,
-  "event_rows": 4338,
-  "unique_ymd": 3816,
-  "coverage_pct": 5.59,
+  "event_rows": 5142,
+  "unique_ymd": 4472,
+  "coverage_pct": 6.55,
   "curated_entries": 512,
   "new_main_rows": 208,
   "merged_existing_rows": 304,
@@ -54,36 +54,36 @@
       "unique_ymd": 220
     },
     "1940": {
-      "events": 359,
-      "unique_ymd": 303
+      "events": 370,
+      "unique_ymd": 310
     },
     "1950": {
-      "events": 301,
-      "unique_ymd": 268
+      "events": 398,
+      "unique_ymd": 341
     },
     "1960": {
-      "events": 205,
-      "unique_ymd": 192
+      "events": 265,
+      "unique_ymd": 240
     },
     "1970": {
-      "events": 336,
-      "unique_ymd": 298
+      "events": 395,
+      "unique_ymd": 340
     },
     "1980": {
-      "events": 462,
-      "unique_ymd": 410
+      "events": 571,
+      "unique_ymd": 494
     },
     "1990": {
-      "events": 476,
-      "unique_ymd": 424
+      "events": 584,
+      "unique_ymd": 514
     },
     "2000": {
-      "events": 510,
-      "unique_ymd": 451
+      "events": 651,
+      "unique_ymd": 572
     },
     "2010": {
-      "events": 380,
-      "unique_ymd": 342
+      "events": 599,
+      "unique_ymd": 533
     },
     "2020": {
       "events": 195,
@@ -91,11 +91,15 @@
     }
   },
   "china_modern_sources": {
-    "Wikipedia-ZH": 3680,
+    "Wikipedia-ZH": 3692,
     "ChinaModern": 572,
-    "BaiduBaike": 504,
+    "BaiduBaike": 506,
     "Curated": 13,
-    "MuffinLabs": 6
+    "MuffinLabs": 6,
+    "OfficialChronology": 970
   },
+  "official_entries": 940,
+  "official_new_main_rows": 791,
+  "official_merged_rows": 149,
   "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。"
 }

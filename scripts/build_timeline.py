@@ -39,10 +39,12 @@ SOURCE_LABELS = {
     "muffin": "MuffinLabs",
     "curated": "Curated",
     "china_modern": "ChinaModern",
+    "official": "OfficialChronology",
 }
 SOURCE_PRIORITY = {
     "curated": 100,
     "china_modern": 45,
+    "official": 60,
     "history_cn": 30,
     "baike": 20,
     "muffin": 10,
@@ -53,6 +55,7 @@ SOURCE_FAMILY = {
     "baike": "baidu",
     "curated": "curated",
     "china_modern": "china_modern",
+    "official": "official",
 }
 TYPE_MAP = {
     "events": "event",
@@ -76,6 +79,18 @@ CHINA_TERMS = [
     "人民大会堂", "天安门", "全国人大", "政协", "国务院", "人民日报", "新华社",
     "中国女排", "奥运", "神舟", "嫦娥", "汶川", "唐山", "一国两制", "香港回归", "澳门回归",
     "鸦片战争", "太平天国", "洋务运动", "甲午", "戊戌", "义和团", "辛亥", "五四",
+]
+
+# 官方大事记与已有条目做同日合并时使用的“高辨识度关键词”；
+# 只用于同一天的同类型事件，降低“同一事件不同措辞”造成的重复。
+OFFICIAL_KEYWORDS = [
+    "开国大典", "中央人民政府", "抗美援朝", "土地改革", "三大改造", "一五计划",
+    "原子弹", "氢弹", "两弹一星", "东方红一号", "南京长江大桥", "大庆油田",
+    "恢复联合国", "中美建交", "中日邦交", "十一届三中全会", "改革开放",
+    "经济特区", "香港回归", "澳门回归", "加入世界贸易组织", "神舟", "嫦娥",
+    "天问", "北斗", "三峡", "青藏铁路", "西气东输", "南水北调", "奥运会",
+    "残奥会", "亚运会", "冬奥会", "高铁", "航母", "蛟龙", "脱贫攻坚",
+    "一带一路", "亚投行", "汶川", "唐山", "非典", "新冠", "武汉",
 ]
 
 DEFAULT_SCORING = {
@@ -120,6 +135,9 @@ class Stats:
     china_modern_added: int = 0
     china_modern_matched: int = 0
     china_modern_skipped: int = 0
+    official_added: int = 0
+    official_matched: int = 0
+    official_skipped: int = 0
     flags: Counter = field(default_factory=Counter)
     dates: Counter = field(default_factory=Counter)
 
@@ -489,6 +507,33 @@ def china_modern_config() -> list[dict[str, Any]]:
     return items if isinstance(items, list) else []
 
 
+def official_config() -> list[dict[str, Any]]:
+    path = CONFIG / "official_chronology_events.json"
+    if not path.exists():
+        return []
+    try:
+        items = load_json(path)
+    except Exception as exc:
+        print(f"[build] official_chronology_events.json invalid: {exc}", file=sys.stderr)
+        return []
+    return items if isinstance(items, list) else []
+
+
+def official_similar(a: str, b: str) -> bool:
+    """官方大事记文本较长，用覆盖率而非严格 Jaccard，避免同日同事件被拆成两条。"""
+    na, nb = normalize_for_match(a), normalize_for_match(b)
+    if len(na) < 8 or len(nb) < 8:
+        return False
+    if na in nb or nb in na:
+        return True
+    ta, tb = tokens_for(a), tokens_for(b)
+    if not ta or not tb:
+        return False
+    if any(k in a and k in b for k in OFFICIAL_KEYWORDS):
+        return True
+    return len(ta & tb) / min(len(ta), len(tb)) >= 0.42
+
+
 def is_china_event(text: str) -> bool:
     return any(term in text for term in CHINA_TERMS)
 
@@ -564,6 +609,66 @@ def apply_china_modern(records: list[dict[str, Any]], stats: Stats) -> list[dict
         records.append(rec)
         by_day[(y, mo, da)].append(rec)
         stats.china_modern_added += 1
+    return records
+
+
+def apply_official_chronology(records: list[dict[str, Any]], stats: Stats) -> list[dict[str, Any]]:
+    """2019/2009 版《中华人民共和国大事记》：同事件合并来源，不重复插入。"""
+    items = official_config()
+    if not items:
+        return records
+    by_day: dict[tuple[int, int, int], list[dict[str, Any]]] = defaultdict(list)
+    for rec in records:
+        by_day[(rec["year"], rec["month"], rec["day"])].append(rec)
+    seen: set[tuple[str, str]] = set()
+    for item in items:
+        date_s = str(item.get("date", "")).strip()
+        m = re.fullmatch(r"(-?\d{1,6})-(\d{1,2})-(\d{1,2})", date_s)
+        if not m:
+            stats.official_skipped += 1
+            continue
+        y, mo, da = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if y < 1949 or y > 2019 or not valid_month_day(mo, da):
+            stats.official_skipped += 1
+            continue
+        text = clean_text(item.get("event", ""))
+        if len(text) < 8:
+            stats.official_skipped += 1
+            continue
+        key = (date_s, normalize_for_match(text))
+        if key in seen:
+            stats.official_skipped += 1
+            continue
+        seen.add(key)
+        candidates = [
+            cand
+            for cand in by_day.get((y, mo, da), [])
+            if cand["type"] == "event" and official_similar(cand["event"], text)
+        ]
+        if candidates:
+            for cand in candidates:
+                cand["sources"] = list(dict.fromkeys(cand["sources"] + ["OfficialChronology"]))
+                cand["families"] = set(cand["families"]) | {"official"}
+                cand["_china_modern"] = True
+            stats.official_matched += 1
+            continue
+        rec = make_record(
+            source_key="official",
+            year=y,
+            month=mo,
+            day=da,
+            typ="event",
+            text=text,
+            url=str(item.get("url") or "https://www.theorychina.org.cn/c/2019-09-27/1266705.shtml"),
+            flags=[],
+        )
+        rec["_china_modern"] = True
+        rec["_official"] = True
+        rec["_official_priority"] = 60
+        rec["note"] = str(item.get("note") or "中华人民共和国大事记")
+        records.append(rec)
+        by_day[(y, mo, da)].append(rec)
+        stats.official_added += 1
     return records
 
 
@@ -651,6 +756,9 @@ def compute_score(rec: dict[str, Any], cfg: dict[str, Any]) -> tuple[int, str]:
     elif rec.get("_china_priority"):
         total = int(rec["_china_priority"]) + family + links + recommend
         detail = f"china_modern={rec['_china_priority']};family=+{family};links=+{links};recommend=+{recommend};total={total}"
+    elif rec.get("_official_priority"):
+        total = int(rec["_official_priority"]) + family + links + recommend
+        detail = f"official={rec['_official_priority']};family=+{family};links=+{links};recommend=+{recommend};total={total}"
     else:
         total = base + keyword_points + family + links + recommend
         detail = f"base={base};kw=+{keyword_points}({','.join(hits) or 'none'});family=+{family};links=+{links};recommend=+{recommend};total={total}"
@@ -780,6 +888,7 @@ def finalize(records: list[dict[str, Any]], cfg: dict[str, Any], stats: Stats) -
         rec["flags"] = "|".join(dict.fromkeys(rec["flags"]))
         rec["seed"] = bool(rec.get("seed"))
         rec["china_modern"] = bool(rec.get("_china_modern"))
+        rec["official_chronology"] = bool(rec.get("_official"))
         rec["note"] = rec.get("note", "")
         # 清理内部字段
         for key in (
@@ -791,6 +900,8 @@ def finalize(records: list[dict[str, Any]], cfg: dict[str, Any], stats: Stats) -
             "_tokens",
             "_seed_priority",
             "_china_priority",
+            "_official_priority",
+            "_official",
             "_china_modern",
             "families",
             "date_key",
@@ -822,6 +933,7 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "region",
         "era",
         "china_modern",
+        "official_chronology",
         "note",
     ]
     csv_path = OUT / "timeline.csv"
@@ -867,6 +979,9 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "china_modern_added": stats.china_modern_added,
         "china_modern_matched": stats.china_modern_matched,
         "china_modern_skipped": stats.china_modern_skipped,
+        "official_added": stats.official_added,
+        "official_matched": stats.official_matched,
+        "official_skipped": stats.official_skipped,
         "year_min": min(years) if years else None,
         "year_max": max(years) if years else None,
         "bc_records": sum(1 for r in records if r["year"] < 0),
@@ -918,6 +1033,9 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "missing_month_days": missing_month_days,
         "by_decade": by_decade,
         "china_modern_sources": dict(Counter(s for r in cn for s in r["sources"].split("|") if s)),
+        "official_entries": len(official_config()),
+        "official_new_main_rows": stats.official_added,
+        "official_merged_rows": stats.official_matched,
         "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。",
     }
     (OUT / "china_modern_coverage.json").write_text(json.dumps(coverage, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -952,6 +1070,11 @@ def main() -> int:
     print(
         f"[build] china_modern added={stats.china_modern_added} "
         f"matched={stats.china_modern_matched} skipped={stats.china_modern_skipped}"
+    )
+    records = apply_official_chronology(records, stats)
+    print(
+        f"[build] official added={stats.official_added} "
+        f"matched={stats.official_matched} skipped={stats.official_skipped}"
     )
     cfg = load_scoring()
     records = finalize(records, cfg, stats)

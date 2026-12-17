@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T14:43:06",
+  "generated_at": "2026-12-17T15:51:18",
   "as_of": "2026-12-17",
-  "total_records": 87087,
+  "total_records": 87878,
   "parsed": {
     "history_cn": 62399,
     "baike": 4732,
@@ -19,12 +19,15 @@
   "china_modern_added": 208,
   "china_modern_matched": 304,
   "china_modern_skipped": 0,
+  "official_added": 791,
+  "official_matched": 149,
+  "official_skipped": 0,
   "year_min": -4713,
   "year_max": 2026,
   "bc_records": 265,
   "leap_day_records": 114,
   "types": {
-    "event": 36709,
+    "event": 37500,
     "birth": 35440,
     "death": 14938
   },
@@ -33,7 +36,8 @@
     "MuffinLabs": 20000,
     "BaiduBaike": 4732,
     "Curated": 39,
-    "ChinaModern": 572
+    "ChinaModern": 572,
+    "OfficialChronology": 970
   },
   "dates_with_events": 366
 }
