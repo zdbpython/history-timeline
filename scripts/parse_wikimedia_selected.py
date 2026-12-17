@@ -16,6 +16,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw" / "wikimedia-selected"
+TRACKED = ROOT / "data" / "wikimedia_selected"
 OUT_JSON = ROOT / "config" / "wikimedia_selected_events.json"
 OUT_CSV = ROOT / "data" / "wikimedia_selected.csv"
 
@@ -32,7 +33,11 @@ def clean(s: str) -> str:
 
 def main() -> int:
     items: list[dict[str, Any]] = []
-    for path in sorted(RAW.glob("*.json")):
+    paths = []
+    for folder in (RAW, TRACKED):
+        if folder.exists():
+            paths.extend(sorted(folder.glob("*.json")))
+    for path in paths:
         m, d = int(path.stem[:2]), int(path.stem[3:])
         try:
             payload = json.loads(path.read_text(encoding="utf-8"))

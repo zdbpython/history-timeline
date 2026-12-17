@@ -1,0 +1,834 @@
+{
+ "selected": [
+  {
+   "text": "英國首相溫斯頓·在美國發表「鐵幕」演說，標誌著冷戰的開始。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1946年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18610",
+     "titles": {
+      "canonical": "1946年",
+      "normalized": "1946年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>"
+     },
+     "pageid": 24956,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860629",
+     "tid": "9572f550-f82a-11f1-82b4-ea84234b8af8",
+     "timestamp": "2026-05-31T01:35:28Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1946%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      }
+     },
+     "extract": "1946年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1946年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1946年"
+    },
+    {
+     "type": "standard",
+     "title": "温斯顿·丘吉尔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">温斯顿·丘吉尔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8016",
+     "titles": {
+      "canonical": "温斯顿·丘吉尔",
+      "normalized": "温斯顿·丘吉尔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">温斯顿·丘吉尔</span></span>"
+     },
+     "pageid": 14224,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sir_Winston_Churchill_-_19086236948.jpg/330px-Sir_Winston_Churchill_-_19086236948.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 420
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sir_Winston_Churchill_-_19086236948.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3052,
+      "height": 3884
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95511193",
+     "tid": "2a4541d0-f540-11f1-89ca-8fc2c3ac4265",
+     "timestamp": "2026-11-10T14:07:33Z",
+     "description": "英国政治家、军事家、作家、前首相",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E6%96%AF%E9%A1%BF%C2%B7%E4%B8%98%E5%90%89%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E6%96%AF%E9%A1%BF%C2%B7%E4%B8%98%E5%90%89%E5%B0%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E6%96%AF%E9%A1%BF%C2%B7%E4%B8%98%E5%90%89%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%A9%E6%96%AF%E9%A1%BF%C2%B7%E4%B8%98%E5%90%89%E5%B0%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E6%96%AF%E9%A1%BF%C2%B7%E4%B8%98%E5%90%89%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B8%A9%E6%96%AF%E9%A1%BF%C2%B7%E4%B8%98%E5%90%89%E5%B0%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E6%96%AF%E9%A1%BF%C2%B7%E4%B8%98%E5%90%89%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%A9%E6%96%AF%E9%A1%BF%C2%B7%E4%B8%98%E5%90%89%E5%B0%94"
+      }
+     },
+     "extract": "溫斯頓·雷歐納德·斯賓塞·邱吉爾爵士，KG，OM，CH，TD，DL，FRS，PC (Can)，RA，英国保守党籍政治家、军事家、演說家、作家与畫家，曾于20世纪40及50年代两度担任英國首相。\n",
+     "extract_html": "<p><b>溫斯頓·雷歐納德·斯賓塞·邱吉爾</b>爵士<small>，KG，OM，CH，<span class=\"ilh-all\"><span class=\"ilh-page\">TD</span></span>，<span class=\"ilh-all\"><span class=\"ilh-page\">DL</span></span>，FRS，PC (Can)，RA</small>，英国保守党籍政治家、军事家、演說家、作家与畫家，曾于20世纪40及50年代两度担任英國首相。\n</p>",
+     "normalizedtitle": "温斯顿·丘吉尔"
+    },
+    {
+     "type": "standard",
+     "title": "铁幕",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">铁幕</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q124425",
+     "titles": {
+      "canonical": "铁幕",
+      "normalized": "铁幕",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">铁幕</span></span>"
+     },
+     "pageid": 11731,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Iron_Curtain_map.svg/langzh-330px-Iron_Curtain_map.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 353
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Iron_Curtain_map.svg/langzh-960px-Iron_Curtain_map.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 645,
+      "height": 690
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94253250",
+     "tid": "9d106be0-f9d7-11f1-9995-415fab837919",
+     "timestamp": "2026-09-09T01:13:42Z",
+     "description": "冷战时期将欧洲分为两个受不同政治影响区域的界线",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%93%81%E5%B9%95",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%93%81%E5%B9%95?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%93%81%E5%B9%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%93%81%E5%B9%95"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%93%81%E5%B9%95",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%93%81%E5%B9%95",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%93%81%E5%B9%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%93%81%E5%B9%95"
+      }
+     },
+     "extract": "铁幕 特指冷战时期将欧洲分为两个受不同政治影响区域的界线。第二次世界大战以后，东欧地区成為苏联的勢力範圍，1950年代逐渐形成以苏联及其卫星国所组成的东方集团（后以华沙条约组织的形式存在），铁幕以东的国家主要包括蘇聯、捷克斯洛伐克、波蘭、東德、匈牙利、羅馬尼亞、保加利亞、阿爾巴尼亞（苏阿决裂后退出东方集团）及南斯拉夫 和部份奧地利領土，该区域的国家普遍为社会主义共和国并以共产主义为主要意识形态。铁幕以西的西欧及南欧则是以资本主义为意识形态的西方集团（西方世界）国家，该区域内的国家主要包括英國、法國、西德、義大利、冰島、挪威、西班牙、葡萄牙、丹麥、比利時、荷蘭、愛爾蘭（中立國）、瑞典（中立國）、芬蘭（中立国）、瑞士（中立國）、奧地利（中立國）、希臘（南歐）和土耳其（南歐及小亞細亞）及其他位於西歐的微型國家（梵蒂冈）等國，其中部分國家在美国的领导下为对抗苏联而組成北大西洋公約組織。\n",
+     "extract_html": "<p><b>铁幕</b> 特指冷战时期将欧洲分为两个受不同政治影响区域的界线。第二次世界大战以后，东欧地区成為苏联的勢力範圍，1950年代逐渐形成以苏联及其卫星国所组成的东方集团（后以华沙条约组织的形式存在），铁幕以东的国家主要包括蘇聯、捷克斯洛伐克、波蘭、東德、匈牙利、羅馬尼亞、保加利亞、阿爾巴尼亞（苏阿决裂后退出东方集团）及南斯拉夫 和部份奧地利領土，该区域的国家普遍为社会主义共和国并以共产主义为主要意识形态。铁幕以西的西欧及南欧则是以资本主义为意识形态的西方集团（西方世界）国家，该区域内的国家主要包括英國、法國、西德、義大利、冰島、挪威、西班牙、葡萄牙、丹麥、比利時、荷蘭、愛爾蘭（中立國）、瑞典（中立國）、芬蘭（中立国）、瑞士（中立國）、奧地利（中立國）、希臘（南歐）和土耳其（南歐及小亞細亞）及其他位於西歐的微型國家（梵蒂冈）等國，其中部分國家在美国的领导下为对抗苏联而組成北大西洋公約組織。\n</p>",
+     "normalizedtitle": "铁幕"
+    },
+    {
+     "type": "standard",
+     "title": "冷战",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">冷战</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8683",
+     "titles": {
+      "canonical": "冷战",
+      "normalized": "冷战",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">冷战</span></span>"
+     },
+     "pageid": 9500,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/NATO_vs._Warsaw_Pact_%281949-1990%29.svg/langzh-330px-NATO_vs._Warsaw_Pact_%281949-1990%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/NATO_vs._Warsaw_Pact_%281949-1990%29.svg/langzh-960px-NATO_vs._Warsaw_Pact_%281949-1990%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 553,
+      "height": 553
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95896408",
+     "tid": "caca2480-f65e-11f1-8759-fcdce077ff08",
+     "timestamp": "2026-11-29T06:47:55Z",
+     "description": "1947年至1991年之間全球性的意識形態對抗",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%86%B7%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%86%B7%E6%88%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%86%B7%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%86%B7%E6%88%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%86%B7%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%86%B7%E6%88%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%86%B7%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%86%B7%E6%88%98"
+      }
+     },
+     "extract": "冷戰 是指第二次世界大战后以美國為首的资本主义阵营及其盟國（西方陣營）與以蘇聯為首的社会主义阵营及其盟國（東歐集團）間长达近半世纪的政治經濟和区域军事對抗。\n",
+     "extract_html": "<p><b>冷戰</b> 是指第二次世界大战后以美國為首的资本主义阵营及其盟國（西方陣營）與以蘇聯為首的社会主义阵营及其盟國（東歐集團）間长达近半世纪的政治經濟和区域军事對抗。\n</p>",
+     "normalizedtitle": "冷战"
+    }
+   ],
+   "year": 1946
+  },
+  {
+   "text": "英国研制的喷火战斗机原型机在南安普敦首次试飞，为第二次世界大战欧洲战区主要机种。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1936年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1936年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18649",
+     "titles": {
+      "canonical": "1936年",
+      "normalized": "1936年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1936年</span></span>"
+     },
+     "pageid": 6887,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95338977",
+     "tid": "384b75a0-f9f1-11f1-8dc3-a8807ab84e08",
+     "timestamp": "2026-10-30T10:45:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1936%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1936%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1936%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1936年"
+    },
+    {
+     "type": "standard",
+     "title": "南安普敦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南安普敦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q79848",
+     "titles": {
+      "canonical": "南安普敦",
+      "normalized": "南安普敦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南安普敦</span></span>"
+     },
+     "pageid": 493399,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Southampton2.jpg/330px-Southampton2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 393
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Southampton2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 721,
+      "height": 859
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95923754",
+     "tid": "86eb6b30-f919-11f1-8954-307c5ed1da78",
+     "timestamp": "2026-11-30T11:33:38Z",
+     "description": "英国英格兰港口城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 50.89694444,
+      "lon": -1.40416667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%89%E6%99%AE%E6%95%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%89%E6%99%AE%E6%95%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%89%E6%99%AE%E6%95%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E5%AE%89%E6%99%AE%E6%95%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%89%E6%99%AE%E6%95%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%97%E5%AE%89%E6%99%AE%E6%95%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%89%E6%99%AE%E6%95%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E5%AE%89%E6%99%AE%E6%95%A6"
+      }
+     },
+     "extract": "修咸頓，粤语译修咸顿，英國英格蘭東南區域漢普郡的港口城市，南、西南臨索倫特海峽，擁有城市地位，英格蘭的單一管理區，人口228,600，面積51.47平方公里。\n",
+     "extract_html": "<p><b>修咸頓</b>，粤语译<b>修咸顿</b>，英國英格蘭東南區域漢普郡的港口城市，南、西南臨索倫特海峽，擁有城市地位，英格蘭的單一管理區，人口228,600，面積51.47平方公里。\n</p>",
+     "normalizedtitle": "南安普敦"
+    }
+   ],
+   "year": 1936
+  },
+  {
+   "text": "塞繆爾·柯爾特发明左轮手枪。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1836年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1836年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7601",
+     "titles": {
+      "canonical": "1836年",
+      "normalized": "1836年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1836年</span></span>"
+     },
+     "pageid": 15363,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860235",
+     "tid": "135ac030-f5e0-11f1-95ce-3e7592fd45b8",
+     "timestamp": "2026-05-31T00:46:45Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1836%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1836%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1836%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1836年"
+    },
+    {
+     "type": "standard",
+     "title": "左轮手枪",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">左轮手枪</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q170382",
+     "titles": {
+      "canonical": "左轮手枪",
+      "normalized": "左轮手枪",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">左轮手枪</span></span>"
+     },
+     "pageid": 19142,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Nagant-holstered.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 302,
+      "height": 398
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Nagant-holstered.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 302,
+      "height": 398
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95349585",
+     "tid": "0d967dd0-f912-11f1-b7bd-89479dc09e2e",
+     "timestamp": "2026-10-31T09:53:03Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%A6%E8%BD%AE%E6%89%8B%E6%9E%AA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%A6%E8%BD%AE%E6%89%8B%E6%9E%AA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%A6%E8%BD%AE%E6%89%8B%E6%9E%AA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%A6%E8%BD%AE%E6%89%8B%E6%9E%AA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%A6%E8%BD%AE%E6%89%8B%E6%9E%AA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%A6%E8%BD%AE%E6%89%8B%E6%9E%AA",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%A6%E8%BD%AE%E6%89%8B%E6%9E%AA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%A6%E8%BD%AE%E6%89%8B%E6%9E%AA"
+      }
+     },
+     "extract": "转轮手枪 是一种属手枪类的小型单管枪械，拥有转轮式的弹巢，一般有6个膛室，另外也有少至4个、多达12个膛室的设计。\n",
+     "extract_html": "<p><b>转轮手枪</b> 是一种属手枪类的小型单管枪械，拥有转轮式的弹巢，一般有6个膛室，另外也有少至4个、多达12个膛室的设计。\n</p>",
+     "normalizedtitle": "左轮手枪"
+    }
+   ],
+   "year": 1836
+  },
+  {
+   "text": "天主教會將波蘭天文學家尼古拉·哥白尼的著作《天體運行論》（圖）列為禁書。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1616年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1616年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6788",
+     "titles": {
+      "canonical": "1616年",
+      "normalized": "1616年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1616年</span></span>"
+     },
+     "pageid": 15141,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856315",
+     "tid": "7c112320-f96f-11f1-90bf-8e9a196e7cca",
+     "timestamp": "2026-05-30T14:23:14Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1616%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1616%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1616%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1616%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1616%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1616%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1616%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1616%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1616年"
+    },
+    {
+     "type": "standard",
+     "title": "天主教",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天主教</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1841",
+     "titles": {
+      "canonical": "天主教",
+      "normalized": "天主教",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天主教</span></span>"
+     },
+     "pageid": 654050,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg/330px-Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg/3840px-Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4470,
+      "height": 2975
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95942836",
+     "tid": "f8c851e0-f753-11f1-a860-1b90be91066b",
+     "timestamp": "2026-12-01T17:19:45Z",
+     "description": "最大的基督教教派",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E4%B8%BB%E6%95%99"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A9%E4%B8%BB%E6%95%99",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E4%B8%BB%E6%95%99"
+      }
+     },
+     "extract": "天主教會的正式名稱為公教會，宗派称为公教，通称天主教，是基督教信仰人數最多的宗派或教會，與東正教、新教並列為基督教三大分支。该教会以羅馬主教——教宗為領袖，故又称羅馬天主教（會） 、羅馬公教（會）。\n",
+     "extract_html": "<p><b>天主教會</b>的正式名稱為<b>公教會</b>，宗派称为<b>公教</b>，通称<b>天主教</b>，是基督教<span class=\"ilh-all\"><span class=\"ilh-page\">信仰人數</span></span>最多的宗派或教會，與東正教、新教並列為基督教三大分支。该教会以羅馬主教——教宗為領袖，故又称<b>羅馬天主教（會）</b> 、<b>羅馬公教（會）</b>。\n</p>",
+     "normalizedtitle": "天主教"
+    },
+    {
+     "type": "standard",
+     "title": "尼古拉·哥白尼",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼古拉·哥白尼</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q619",
+     "titles": {
+      "canonical": "尼古拉·哥白尼",
+      "normalized": "尼古拉·哥白尼",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼古拉·哥白尼</span></span>"
+     },
+     "pageid": 1604,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Nikolaus_Kopernikus_MOT.jpg/330px-Nikolaus_Kopernikus_MOT.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 412
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Nikolaus_Kopernikus_MOT.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1832,
+      "height": 2289
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96065015",
+     "tid": "9cfe9190-f9d7-11f1-9622-b0b1d1c0a89e",
+     "timestamp": "2026-12-11T15:17:49Z",
+     "description": "15至16世纪波兰数学家和天文学家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E5%93%A5%E7%99%BD%E5%B0%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E5%93%A5%E7%99%BD%E5%B0%BC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E5%93%A5%E7%99%BD%E5%B0%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E5%93%A5%E7%99%BD%E5%B0%BC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E5%93%A5%E7%99%BD%E5%B0%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E5%93%A5%E7%99%BD%E5%B0%BC",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E5%93%A5%E7%99%BD%E5%B0%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E5%93%A5%E7%99%BD%E5%B0%BC"
+      }
+     },
+     "extract": "尼古拉·哥白尼 是文艺复兴时期的波兰博学家，提倡日心说模型，认为太陽為宇宙的中心。1543年哥白尼临终前发表了《天體運行論》，它开启了哥白尼革命，并对推动科学革命有相當大的贡献。\n",
+     "extract_html": "<p><b>尼古拉·哥白尼</b> 是文艺复兴时期的波兰博学家，提倡日心说模型，认为太陽為宇宙的中心。1543年哥白尼临终前发表了《天體運行論》，它开启了哥白尼革命，并对推动科学革命有相當大的贡献。\n</p>",
+     "normalizedtitle": "尼古拉·哥白尼"
+    },
+    {
+     "type": "standard",
+     "title": "日心说",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日心说</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q103983",
+     "titles": {
+      "canonical": "日心说",
+      "normalized": "日心说",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日心说</span></span>"
+     },
+     "pageid": 1606,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Heliocentric.jpg/330px-Heliocentric.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 278
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/Heliocentric.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 570,
+      "height": 480
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95859728",
+     "tid": "c461b1d0-f57d-11f1-ab6f-98fe535ed1c7",
+     "timestamp": "2026-11-27T11:04:51Z",
+     "description": "主張地球會繞太陽運轉的天文學說",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%BF%83%E8%AF%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%BF%83%E8%AF%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%BF%83%E8%AF%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E5%BF%83%E8%AF%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%BF%83%E8%AF%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%97%A5%E5%BF%83%E8%AF%B4",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%BF%83%E8%AF%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E5%BF%83%E8%AF%B4"
+      }
+     },
+     "extract": "日心说，也称为地动说，是一種地位已被取代的天文學理论和模型。在该模型中，太陽居於宇宙的中心，地球及行星則围绕其运动。在歷史上，它与將地球置於中心位置的主流学说天動說相對立，并在16世纪的哥白尼革命以后逐渐取代了地心說的地位。在現代天文學理論中，日心说已被基於宇宙学原理的模型所取代，這些模型認爲宇宙並不存在一个絕對的中心或首選參照系。\n",
+     "extract_html": "<p><b>日心说</b>，也称为<b>地动说</b>，是一種地位已被取代的天文學理论和模型。在该模型中，太陽居於宇宙的中心，地球及行星則围绕其运动。在歷史上，它与將地球置於中心位置的主流学说天動說相對立，并在16世纪的哥白尼革命以后逐渐取代了地心說的地位。在現代天文學理論中，日心说已被基於宇宙学原理的模型所取代，這些模型認爲宇宙並不存在一个絕對的中心或首選參照系。\n</p>",
+     "normalizedtitle": "日心说"
+    },
+    {
+     "type": "standard",
+     "title": "禁書目錄",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">禁書目錄</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q22765",
+     "titles": {
+      "canonical": "禁書目錄",
+      "normalized": "禁書目錄",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">禁書目錄</span></span>"
+     },
+     "pageid": 561262,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Index_Librorum_Prohibitorum_2.jpg/330px-Index_Librorum_Prohibitorum_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 467
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Index_Librorum_Prohibitorum_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 530,
+      "height": 750
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90106397",
+     "tid": "86556cc0-f919-11f1-a991-baec27f80c86",
+     "timestamp": "2025-11-19T18:30:07Z",
+     "description": "列表",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A6%81%E6%9B%B8%E7%9B%AE%E9%8C%84",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A6%81%E6%9B%B8%E7%9B%AE%E9%8C%84?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A6%81%E6%9B%B8%E7%9B%AE%E9%8C%84?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A6%81%E6%9B%B8%E7%9B%AE%E9%8C%84"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A6%81%E6%9B%B8%E7%9B%AE%E9%8C%84",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A6%81%E6%9B%B8%E7%9B%AE%E9%8C%84",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A6%81%E6%9B%B8%E7%9B%AE%E9%8C%84?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A6%81%E6%9B%B8%E7%9B%AE%E9%8C%84"
+      }
+     },
+     "extract": "《禁書目錄》 是一份禁书目錄，收录了曾被禁书目录委员会 判定為異端或內容有害於天主教徒的信仰和道德的書籍。凡在《禁書目錄》之列的書籍或著作，都嚴禁印刷、阅读、進口和出售。《禁書目錄》於1559年首度發表，共32修訂版，1966年6月14日被教宗保祿六世廢止。\n",
+     "extract_html": "<p>《<b>禁書目錄</b>》 是一份禁书目錄，收录了曾被禁书目录委员会 判定為異端或內容有害於天主教徒的信仰和道德的書籍。凡在《禁書目錄》之列的書籍或著作，都嚴禁印刷、阅读、進口和出售。《禁書目錄》於1559年首度發表，共32修訂版，1966年6月14日被教宗保祿六世廢止。\n</p>",
+     "normalizedtitle": "禁書目錄"
+    }
+   ],
+   "year": 1616
+  },
+  {
+   "text": "英格蘭國王亨利七世為·托頒發，支持其尋找新大陸。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1496年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1496年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6699",
+     "titles": {
+      "canonical": "1496年",
+      "normalized": "1496年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1496年</span></span>"
+     },
+     "pageid": 15021,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855388",
+     "tid": "37b12340-f7f5-11f1-a269-51111495f4d3",
+     "timestamp": "2026-05-30T13:03:51Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1496%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1496%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1496%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1496%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1496%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1496%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1496%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1496%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1496年"
+    },
+    {
+     "type": "standard",
+     "title": "亨利七世_(英格兰)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亨利七世 (英格兰)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q675493",
+     "titles": {
+      "canonical": "亨利七世_(英格兰)",
+      "normalized": "亨利七世 (英格兰)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亨利七世 (英格兰)</span></span>"
+     },
+     "pageid": 64594,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Enrique_VII_de_Inglaterra%2C_por_un_artista_an%C3%B3nimo.jpg/330px-Enrique_VII_de_Inglaterra%2C_por_un_artista_an%C3%B3nimo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 455
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Enrique_VII_de_Inglaterra%2C_por_un_artista_an%C3%B3nimo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 935,
+      "height": 1288
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94647853",
+     "tid": "9d3db8c0-f63a-11f1-8372-74edbe017398",
+     "timestamp": "2026-09-29T15:51:37Z",
+     "description": "都铎王朝第一任国王",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E4%B8%83%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E4%B8%83%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E4%B8%83%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%A8%E5%88%A9%E4%B8%83%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E4%B8%83%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%A8%E5%88%A9%E4%B8%83%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E4%B8%83%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%A8%E5%88%A9%E4%B8%83%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)"
+      }
+     },
+     "extract": "亨利七世，英格蘭國王，都鐸王朝第一任國王，1485年8月22日到1509年4月21日在位。\n",
+     "extract_html": "<p><b>亨利七世</b>，英格蘭國王，都鐸王朝第一任國王，1485年8月22日到1509年4月21日在位。\n</p>",
+     "normalizedtitle": "亨利七世 (英格兰)"
+    },
+    {
+     "type": "standard",
+     "title": "乔瓦尼·卡博托",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乔瓦尼·卡博托</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q85642",
+     "titles": {
+      "canonical": "乔瓦尼·卡博托",
+      "normalized": "乔瓦尼·卡博托",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乔瓦尼·卡博托</span></span>"
+     },
+     "pageid": 1225938,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/JohnCabotPainting.jpg/330px-JohnCabotPainting.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 444
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2d/JohnCabotPainting.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1490,
+      "height": 2006
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95509104",
+     "tid": "86a73640-f919-11f1-a4df-2deac73d343c",
+     "timestamp": "2026-11-10T13:03:41Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%94%E7%93%A6%E5%B0%BC%C2%B7%E5%8D%A1%E5%8D%9A%E6%89%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B9%94%E7%93%A6%E5%B0%BC%C2%B7%E5%8D%A1%E5%8D%9A%E6%89%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%94%E7%93%A6%E5%B0%BC%C2%B7%E5%8D%A1%E5%8D%9A%E6%89%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%94%E7%93%A6%E5%B0%BC%C2%B7%E5%8D%A1%E5%8D%9A%E6%89%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%94%E7%93%A6%E5%B0%BC%C2%B7%E5%8D%A1%E5%8D%9A%E6%89%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B9%94%E7%93%A6%E5%B0%BC%C2%B7%E5%8D%A1%E5%8D%9A%E6%89%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%94%E7%93%A6%E5%B0%BC%C2%B7%E5%8D%A1%E5%8D%9A%E6%89%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%94%E7%93%A6%E5%B0%BC%C2%B7%E5%8D%A1%E5%8D%9A%E6%89%98"
+      }
+     },
+     "extract": "乔瓦尼·卡博托，又稱约翰·卡伯特 （1450年－约1499年），意大利航海家、探险家。航海家塞巴斯蒂安·卡博托之父。他于1497年受英格兰国王亨利七世的委托出海，发现了北美洲。因而被认为是继约1003年诺斯曼人莱夫·埃里克松登陆纽芬兰岛后，首个到达该地的欧洲人。在庆祝卡博托探险队登陆500周年时，关于其登陆地点，加拿大和英国政府都認同被廣泛接受的纽芬兰岛博纳维斯塔海角，但还存在其他的观点。\n",
+     "extract_html": "<p><b>乔瓦尼·卡博托</b>，又稱<b>约翰·卡伯特</b> （1450年－约1499年），意大利航海家、探险家。航海家塞巴斯蒂安·卡博托之父。他于1497年受英格兰国王亨利七世的委托出海，发现了北美洲。因而被认为是继约1003年诺斯曼人莱夫·埃里克松登陆纽芬兰岛后，首个到达该地的欧洲人。在庆祝卡博托探险队登陆500周年时，关于其登陆地点，加拿大和英国政府都認同被廣泛接受的纽芬兰岛博纳维斯塔海角，但还存在其他的观点。\n</p>",
+     "normalizedtitle": "乔瓦尼·卡博托"
+    },
+    {
+     "type": "standard",
+     "title": "專利特許證",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">專利特許證</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1511010",
+     "titles": {
+      "canonical": "專利特許證",
+      "normalized": "專利特許證",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">專利特許證</span></span>"
+     },
+     "pageid": 193139,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Letters_Patent_Australia.jpg/330px-Letters_Patent_Australia.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 560
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Letters_Patent_Australia.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 350,
+      "height": 594
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94599858",
+     "tid": "ea26ee60-f917-11f1-b158-65ffebc5bf90",
+     "timestamp": "2026-09-27T05:04:54Z",
+     "description": "由國家或者國家元首簽發的法律文書",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%88%E5%88%A9%E7%89%B9%E8%A8%B1%E8%AD%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%88%E5%88%A9%E7%89%B9%E8%A8%B1%E8%AD%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%88%E5%88%A9%E7%89%B9%E8%A8%B1%E8%AD%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%88%E5%88%A9%E7%89%B9%E8%A8%B1%E8%AD%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%88%E5%88%A9%E7%89%B9%E8%A8%B1%E8%AD%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%88%E5%88%A9%E7%89%B9%E8%A8%B1%E8%AD%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%88%E5%88%A9%E7%89%B9%E8%A8%B1%E8%AD%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%88%E5%88%A9%E7%89%B9%E8%A8%B1%E8%AD%89"
+      }
+     },
+     "extract": "專利特許證或稱專利證書是由國家或者國家元首簽發的法律文書，以一頁公開信模式授權、設立及確立某官方組織、授予某人某种特殊权利、以至授予某人职位、地位或头衔。现代的发明专利发源于專利特許證制度，所谓“专利”指发明人以此获得特别权利。在论述英联邦王国以君主名义发出的特許證时，特别是与发明专利无关的特許證，也称为“君主制诰”、“皇室制誥”或者一般仅针对英国本身的殖民地使用的“英皇制誥”。\n",
+     "extract_html": "<p><b>專利特許證</b>或稱<b>專利證書</b>是由國家或者國家元首簽發的法律文書，以一頁公開信模式授權、設立及確立某官方組織、授予某人某种特殊权利、以至授予某人职位、地位或头衔。现代的发明专利发源于專利特許證制度，所谓“专利”指发明人以此获得特别权利。在论述英联邦王国以君主名义发出的特許證时，特别是与发明专利无关的特許證，也称为“<b>君主制诰</b>”、“<b>皇室制誥</b>”或者一般仅针对英国本身的殖民地使用的“<b>英皇制誥</b>”。\n</p>",
+     "normalizedtitle": "專利特許證"
+    }
+   ],
+   "year": 1496
+  }
+ ]
+}

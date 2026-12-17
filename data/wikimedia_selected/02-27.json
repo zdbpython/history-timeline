@@ -1,0 +1,1150 @@
+{
+ "selected": [
+  {
+   "text": "中華民國總統陳水扁宣佈正式終止《國家統一綱領》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2006年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2006年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2021",
+     "titles": {
+      "canonical": "2006年",
+      "normalized": "2006年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2006年</span></span>"
+     },
+     "pageid": 73278,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728414",
+     "tid": "0192dc00-f82b-11f1-80ad-56bf96f0dd5a",
+     "timestamp": "2026-11-20T22:53:51Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2006%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2006%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2006%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2006%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2006%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2006%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2006%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2006%E5%B9%B4"
+      }
+     },
+     "extract": "2006年是一個平年，第一天是星期日。\n",
+     "extract_html": "<p><b>2006年</b>是一個平年，第一天是星期日。\n</p>",
+     "normalizedtitle": "2006年"
+    },
+    {
+     "type": "standard",
+     "title": "中華民國總統",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華民國總統</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q887003",
+     "titles": {
+      "canonical": "中華民國總統",
+      "normalized": "中華民國總統",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華民國總統</span></span>"
+     },
+     "pageid": 201806,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Commander-in-Chief_Flag_of_the_Republic_of_China.svg/langzh-330px-Commander-in-Chief_Flag_of_the_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Commander-in-Chief_Flag_of_the_Republic_of_China.svg/langzh-1280px-Commander-in-Chief_Flag_of_the_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1020,
+      "height": 680
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95743197",
+     "tid": "7d29d900-f915-11f1-9687-193c21f36acb",
+     "timestamp": "2026-11-21T16:25:43Z",
+     "description": "中華民國國家元首暨三軍統帥",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1"
+      }
+     },
+     "extract": "中華民國總統是中華民國的國家元首，設立於1948年，繼承國民政府主席的職能。依據《中華民國憲法》規定，總統對外代表國家，可行使締結條約及宣戰、媾和之權；對內得依法公布法律、發布命令，宣布戒严，行使大赦、特赦、減刑及復權之權，任免行政院院長等文、武官員，以及授與榮典。總統同時也是三軍統帥，統率中華民國國軍。《中華民國憲法增修條文》則另外規定總統得經行政院會議之決議發布緊急命令，以及當立法院通過對行政院院長之不信任案時，在諮詢立法院院長後宣告解散立法院。此外，因應行使職權需要，總統並有總統府為幕僚機關、國家安全會議為諮詢機關。\n",
+     "extract_html": "<p><b>中華民國總統</b>是中華民國的國家元首，設立於1948年，繼承國民政府主席的職能。依據《中華民國憲法》規定，總統對外代表國家，可行使締結條約及宣戰、媾和之權；對內得依法公布法律、發布命令，宣布戒严，行使大赦、特赦、減刑及復權之權，任免行政院院長等文、武官員，以及授與榮典。總統同時也是三軍統帥，統率中華民國國軍。《中華民國憲法增修條文》則另外規定總統得經行政院會議之決議發布緊急命令，以及當立法院通過對行政院院長之不信任案時，在諮詢立法院院長後宣告解散立法院。此外，因應行使職權需要，總統並有總統府為幕僚機關、國家安全會議為諮詢機關。\n</p>",
+     "normalizedtitle": "中華民國總統"
+    },
+    {
+     "type": "standard",
+     "title": "陳水扁",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">陳水扁</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q22368",
+     "titles": {
+      "canonical": "陳水扁",
+      "normalized": "陳水扁",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">陳水扁</span></span>"
+     },
+     "pageid": 11466,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%E9%99%B3%E6%B0%B4%E6%89%81%E7%B8%BD%E7%B5%B1_1.jpg/330px-%E9%99%B3%E6%B0%B4%E6%89%81%E7%B8%BD%E7%B5%B1_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 438
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ec/%E9%99%B3%E6%B0%B4%E6%89%81%E7%B8%BD%E7%B5%B1_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 691,
+      "height": 918
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96106909",
+     "tid": "d78b7140-f917-11f1-b9f8-8306641bc587",
+     "timestamp": "2026-12-15T05:07:03Z",
+     "description": "主持人和前中華民國總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%99%B3%E6%B0%B4%E6%89%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%99%B3%E6%B0%B4%E6%89%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%99%B3%E6%B0%B4%E6%89%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%99%B3%E6%B0%B4%E6%89%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%99%B3%E6%B0%B4%E6%89%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%99%B3%E6%B0%B4%E6%89%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%99%B3%E6%B0%B4%E6%89%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%99%B3%E6%B0%B4%E6%89%81"
+      }
+     },
+     "extract": "陳水扁（1950年10月12日—），暱稱阿扁，中華民國電視主持人及前律師、民主進步黨籍政治人物。曾任中華民國總統（第10－11屆）、民主進步黨主席、臺北市市長、立法委員、臺北市議會議員等職。\n",
+     "extract_html": "<p><b>陳水扁</b>（1950年10月12日—），暱稱<b>阿扁</b>，中華民國電視主持人及前律師、民主進步黨籍政治人物。曾任中華民國總統（第10－11屆）、民主進步黨主席、臺北市市長、立法委員、臺北市議會議員等職。\n</p>",
+     "normalizedtitle": "陳水扁"
+    },
+    {
+     "type": "standard",
+     "title": "國家統一綱領",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國家統一綱領</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q910962",
+     "titles": {
+      "canonical": "國家統一綱領",
+      "normalized": "國家統一綱領",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國家統一綱領</span></span>"
+     },
+     "pageid": 105965,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93171941",
+     "tid": "13e49c90-f844-11f1-9525-281da86dca6e",
+     "timestamp": "2026-06-23T04:05:03Z",
+     "description": "中华民国行政命令",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AE%B6%E7%B5%B1%E4%B8%80%E7%B6%B1%E9%A0%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AE%B6%E7%B5%B1%E4%B8%80%E7%B6%B1%E9%A0%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AE%B6%E7%B5%B1%E4%B8%80%E7%B6%B1%E9%A0%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E5%AE%B6%E7%B5%B1%E4%B8%80%E7%B6%B1%E9%A0%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AE%B6%E7%B5%B1%E4%B8%80%E7%B6%B1%E9%A0%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%8B%E5%AE%B6%E7%B5%B1%E4%B8%80%E7%B6%B1%E9%A0%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AE%B6%E7%B5%B1%E4%B8%80%E7%B6%B1%E9%A0%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E5%AE%B6%E7%B5%B1%E4%B8%80%E7%B6%B1%E9%A0%98"
+      }
+     },
+     "extract": "《國家統一綱領》，簡稱《國統綱領》，是中華民國政府在李登輝時期的两岸政策最高指導原則。《國統綱領》於1991年2月23日國家統一委員會第三次會議通過，同年3月14日行政院第2223次會議通過，提出「一個中國，兩個政治實體」，將中華人民共和國與中華民國視為兩個存在的政治實體，但是避談主權歸屬問題，希望將來追求終極統一。這啟發了後續的務實外交、兩國論、九二共識與一中各表。2006年2月27日，時任總統陳水扁在國家安全會議裁示国统会「终止运作」，《國統綱領》「終止適用」。。\n",
+     "extract_html": "<p>《<b>國家統一綱領</b>》，簡稱《<b>國統綱領》</b>，是中華民國政府在李登輝時期的两岸政策最高指導原則。《國統綱領》於1991年2月23日國家統一委員會第三次會議通過，同年3月14日行政院第2223次會議通過，提出「一個中國，兩個政治實體」，將中華人民共和國與中華民國視為兩個存在的政治實體，但是避談主權歸屬問題，希望將來追求終極統一。這啟發了後續的務實外交、兩國論、九二共識與一中各表。2006年2月27日，時任總統陳水扁在國家安全會議裁示国统会「终止运作」，《國統綱領》「終止適用」。。\n</p>",
+     "normalizedtitle": "國家統一綱領"
+    }
+   ],
+   "year": 2006
+  },
+  {
+   "text": "亚洲25国和澳大利亚在中国海南省琼海市博鳌镇召开会议，宣告博鳌亚洲论坛成立。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2001年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2001年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1988",
+     "titles": {
+      "canonical": "2001年",
+      "normalized": "2001年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2001年</span></span>"
+     },
+     "pageid": 4353,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94776253",
+     "tid": "2ab960c0-f7fb-11f1-a431-fac9e35ab59d",
+     "timestamp": "2026-10-05T16:22:41Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2001%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2001%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2001%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2001%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2001%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2001%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2001%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2001%E5%B9%B4"
+      }
+     },
+     "extract": "2001年是一個平年，第一天是星期一。\n",
+     "extract_html": "<p><b>2001年</b>是一個平年，第一天是星期一。\n</p>",
+     "normalizedtitle": "2001年"
+    },
+    {
+     "type": "standard",
+     "title": "亚洲",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚洲</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q48",
+     "titles": {
+      "canonical": "亚洲",
+      "normalized": "亚洲",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚洲</span></span>"
+     },
+     "pageid": 471,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Asia_%28orthographic_projection%29.svg/langzh-330px-Asia_%28orthographic_projection%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Asia_%28orthographic_projection%29.svg/langzh-960px-Asia_%28orthographic_projection%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 541,
+      "height": 541
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94227473",
+     "tid": "4c195720-f913-11f1-9233-032d82ca4850",
+     "timestamp": "2026-09-07T05:52:59Z",
+     "description": "地球上面積最大、人口最多的大洲",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E6%B4%B2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E6%B4%B2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E6%B4%B2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E6%B4%B2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E6%B4%B2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%9A%E6%B4%B2",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E6%B4%B2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E6%B4%B2"
+      }
+     },
+     "extract": "亞细亚洲，简称亚洲，是欧亚非大陆或欧亚大陆东部的一个区域，总面積约4457.9万平方公里，约占地球總面積的8.6%（總陸地面積的29.4%）；亚洲人口約45億人，佔世界總人口約61%（2019年）；亚洲在地理相关书籍中一般描述為七大洲中面積最大，人口最多的一個洲。亚洲是人类文明摇篮之一，也是世界三大宗教基督教、伊斯兰教和佛教/印度教/猶太教的发源地，四大文明古國中的三個（巴比伦、古印度、华夏文明）位于亚洲。\n",
+     "extract_html": "<p><b>亞细亚洲</b>，简称<b>亚洲</b>，是欧亚非大陆或欧亚大陆东部的一个区域，总面積约4457.9万平方公里，约占地球總面積的8.6%（總陸地面積的29.4%）；亚洲人口約45億人，佔世界總人口約61%（2019年）；亚洲在地理相关书籍中一般描述為七大洲中面積最大，人口最多的一個洲。亚洲是人类文明摇篮之一，也是世界三大宗教基督教、伊斯兰教和佛教/印度教/猶太教的发源地，四大文明古國中的三個（巴比伦、古印度、华夏文明）位于亚洲。\n</p>",
+     "normalizedtitle": "亚洲"
+    },
+    {
+     "type": "standard",
+     "title": "澳大利亚",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">澳大利亚</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q408",
+     "titles": {
+      "canonical": "澳大利亚",
+      "normalized": "澳大利亚",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">澳大利亚</span></span>"
+     },
+     "pageid": 1930,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Flag_of_Australia.svg/langzh-330px-Flag_of_Australia.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Flag_of_Australia.svg/langzh-1280px-Flag_of_Australia.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1280,
+      "height": 640
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96110431",
+     "tid": "9a061980-f910-11f1-9680-c3f052629875",
+     "timestamp": "2026-12-15T11:39:00Z",
+     "description": "大洋洲國家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -28.76765833,
+      "lon": 133.76953056
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A"
+      }
+     },
+     "extract": "澳大利亚联邦，通称澳大利亚、澳洲，是一个位于南半球中北部、東半球东部的議會制君主立憲制、聯邦制國家。全国整体属于大洋洲（並非自成一洲），是该洲面积最大、南半球面积第二大和全球面积第六大的国家。澳大利亚国土囊括了整块澳大利亞大陸、塔斯马尼亚岛及聖誕島等数个海外岛屿，国土总面积约7,692,300平方公里，和美國本土的面积相近。截至2025年12月，澳大利亞人口約為2,780萬人。。该国没有陆上邻国，所有近邻国家均与其隔海相望。其中东南部有新西兰；东北部有巴布亚新几内亚及瓦努阿图、斐济等太平洋岛国；北部及西北部是印度尼西亚、东帝汶等东南亚国家。澳大利亚的首都为堪培拉，最大城市为悉尼（大都市）和墨爾本（市區），其他主要城市有布里斯班、阿德莱德、珀斯、达尔文等，本土划分为六个州及两个领地。经济社会发展上，属于发达国家和資本主義国家。\n",
+     "extract_html": "<p><b>澳大利亚联邦</b>，通称<b>澳大利亚</b>、<b>澳洲</b>，是一个位于南半球中北部、東半球东部的議會制君主立憲制、聯邦制國家。全国整体属于大洋洲（並非自成一洲），是该洲面积最大、南半球面积第二大和全球面积第六大的国家。澳大利亚国土囊括了整块澳大利亞大陸、塔斯马尼亚岛及聖誕島等数个海外岛屿，国土总面积约7,692,300平方公里，和美國本土的面积相近。截至2025年12月，澳大利亞人口約為2,780萬人。。该国没有陆上邻国，所有近邻国家均与其隔海相望。其中东南部有新西兰；东北部有巴布亚新几内亚及瓦努阿图、斐济等太平洋岛国；北部及西北部是印度尼西亚、东帝汶等东南亚国家。澳大利亚的首都为堪培拉，最大城市为悉尼（大都市）和墨爾本（市區），其他主要城市有布里斯班、阿德莱德、珀斯、达尔文等，本土划分为六个州及两个领地。经济社会发展上，属于发达国家和資本主義国家。\n</p>",
+     "normalizedtitle": "澳大利亚"
+    },
+    {
+     "type": "standard",
+     "title": "中华人民共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中华人民共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q148",
+     "titles": {
+      "canonical": "中华人民共和国",
+      "normalized": "中华人民共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中华人民共和国</span></span>"
+     },
+     "pageid": 118,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langzh-330px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langzh-960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95948025",
+     "tid": "992337b0-f9cd-11f1-97bc-3546558478e3",
+     "timestamp": "2026-12-02T05:29:40Z",
+     "description": "东亚国家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 35,
+      "lon": 103
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "中华人民共和国是位於东亚的国家，国土面积约960万平方千米，位居世界各國第三位。其国土地处亞洲大陸東部，濒临太平洋，並與14個國家以陸地邊界接壤。全国行政区域划分为23個省、5個自治區、4個直轄市、以及2個特别行政区，共計34個省級行政區。首都为北京市，城區常住人口最多城市为上海市。政治上依憲法实行人民代表大會制度，以社会主义为基础实行人民民主专政。中国共产党在国家体制及武装力量中处于绝对领导地位，国家实行中国共产党领导的多党合作和政治协商制度。\n",
+     "extract_html": "<p><b>中华人民共和国</b>是位於东亚的国家，国土面积约960万平方千米，位居世界各國第三位。其国土地处亞洲大陸東部，濒临太平洋，並與14個國家以陸地邊界接壤。全国行政区域划分为23個省、5個自治區、4個直轄市、以及2個特别行政区，共計34個省級行政區。首都为北京市，城區常住人口最多城市为上海市。政治上依憲法实行人民代表大會制度，以社会主义为基础实行人民民主专政。中国共产党在国家体制及武装力量中处于绝对领导地位，国家实行中国共产党领导的多党合作和政治协商制度。\n</p>",
+     "normalizedtitle": "中华人民共和国"
+    },
+    {
+     "type": "standard",
+     "title": "海南省",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">海南省</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q42200",
+     "titles": {
+      "canonical": "海南省",
+      "normalized": "海南省",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">海南省</span></span>"
+     },
+     "pageid": 421,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%E4%B8%89%E4%BA%9A%E5%A4%A7%E5%B0%8F%E6%B4%9E%E5%A4%A9%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_-_panoramio_%2812%29.jpg/330px-%E4%B8%89%E4%BA%9A%E5%A4%A7%E5%B0%8F%E6%B4%9E%E5%A4%A9%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_-_panoramio_%2812%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%E4%B8%89%E4%BA%9A%E5%A4%A7%E5%B0%8F%E6%B4%9E%E5%A4%A9%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_-_panoramio_%2812%29.jpg/3840px-%E4%B8%89%E4%BA%9A%E5%A4%A7%E5%B0%8F%E6%B4%9E%E5%A4%A9%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_-_panoramio_%2812%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5472,
+      "height": 3648
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96078628",
+     "tid": "790f39f0-f910-11f1-bbf4-d163ca9dca50",
+     "timestamp": "2026-12-12T21:45:42Z",
+     "description": "中華人民共和國的一个省份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E7%9C%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B5%B7%E5%8D%97%E7%9C%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B5%B7%E5%8D%97%E7%9C%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E5%8D%97%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B5%B7%E5%8D%97%E7%9C%81"
+      }
+     },
+     "extract": "海南省，简称琼，是中华人民共和国唯一全境位于热带的省份，省会位于海口市。海南省是一个以海洋为主体的岛屿省份，亦是中华人民共和国总面积和海洋面积最大的省份。全省户籍总人口约1048.31万人，不过每年冬季会有大量候鸟型流动人口（進出约9720.78万人次）居住。海南省以海洋景觀而廣為人知，也是中国大陆的热门旅游目的地。\n",
+     "extract_html": "<p><b>海南省</b>，简称<b>琼</b>，是中华人民共和国唯一全境位于热带的省份，省会位于海口市。海南省是一个以海洋为主体的岛屿省份，亦是中华人民共和国总面积和海洋面积最大的省份。全省户籍总人口约1048.31万人，不过每年冬季会有大量候鸟型流动人口（進出约9720.78万人次）居住。海南省以海洋景觀而廣為人知，也是中国大陆的热门旅游目的地。\n</p>",
+     "normalizedtitle": "海南省"
+    },
+    {
+     "type": "standard",
+     "title": "琼海市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">琼海市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1005059",
+     "titles": {
+      "canonical": "琼海市",
+      "normalized": "琼海市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">琼海市</span></span>"
+     },
+     "pageid": 152492,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/HN_QH_Qionghai_County_police_station.jpg/330px-HN_QH_Qionghai_County_police_station.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/HN_QH_Qionghai_County_police_station.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1280,
+      "height": 960
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92165515",
+     "tid": "67e81e40-f919-11f1-b256-dab2b735783c",
+     "timestamp": "2026-04-04T22:17:19Z",
+     "description": "海南省的一个县级市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 18.31666667,
+      "lon": 110.66666667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%90%BC%E6%B5%B7%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%90%BC%E6%B5%B7%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%90%BC%E6%B5%B7%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%90%BC%E6%B5%B7%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%90%BC%E6%B5%B7%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%90%BC%E6%B5%B7%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%90%BC%E6%B5%B7%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%90%BC%E6%B5%B7%E5%B8%82"
+      }
+     },
+     "extract": "琼海市是中国海南省的一個省直轄县级市，位于海南省东部，万泉河中下游，市人民政府駐嘉积镇兴海北路1号。博鳌亚洲论坛永久会址位于该市的博鳌镇。\n",
+     "extract_html": "<p><b>琼海市</b>是中国海南省的一個省直轄县级市，位于海南省东部，万泉河中下游，市人民政府駐嘉积镇兴海北路1号。博鳌亚洲论坛永久会址位于该市的博鳌镇。\n</p>",
+     "normalizedtitle": "琼海市"
+    },
+    {
+     "type": "standard",
+     "title": "博鳌镇",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">博鳌镇</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q391942",
+     "titles": {
+      "canonical": "博鳌镇",
+      "normalized": "博鳌镇",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">博鳌镇</span></span>"
+     },
+     "pageid": 23786,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/HN_QH_Yacht_Wharf_2_Boao_Jade_Belt_beach.jpg/330px-HN_QH_Yacht_Wharf_2_Boao_Jade_Belt_beach.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/HN_QH_Yacht_Wharf_2_Boao_Jade_Belt_beach.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1280
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91366693",
+     "tid": "6765a7d0-f919-11f1-83c2-9f7fbdd297ed",
+     "timestamp": "2026-02-02T11:20:03Z",
+     "description": "琼海市的一个镇",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 19.16012,
+      "lon": 110.58241
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%B3%8C%E9%95%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%B3%8C%E9%95%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%B3%8C%E9%95%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%9A%E9%B3%8C%E9%95%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%B3%8C%E9%95%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%9A%E9%B3%8C%E9%95%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%B3%8C%E9%95%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%9A%E9%B3%8C%E9%95%87"
+      }
+     },
+     "extract": "博鳌镇，是海南省琼海市的一个镇。面积约31平方公里。位于琼海市东部海滨，万泉河入海口。东临南海、南与万宁市交界，西与琼海市朝阳乡、上甬乡相邻，北与潭门镇接壤。距离琼海市嘉积镇17公里、海口市105公里、三亚市180公里。为半渔半农集镇。是国际会议组织——博鳌亚洲论坛永久性会址所在地。2019年被评为中国文化百强镇。2023年（第二届）中国文化百强镇。\n",
+     "extract_html": "<p><b>博鳌镇</b>，是海南省琼海市的一个镇。面积约31平方公里。位于琼海市东部海滨，万泉河入海口。东临南海、南与万宁市交界，西与琼海市朝阳乡、上甬乡相邻，北与潭门镇接壤。距离琼海市嘉积镇17公里、海口市105公里、三亚市180公里。为半渔半农集镇。是国际会议组织——博鳌亚洲论坛永久性会址所在地。2019年被评为中国文化百强镇。2023年（第二届）中国文化百强镇。\n</p>",
+     "normalizedtitle": "博鳌镇"
+    },
+    {
+     "type": "standard",
+     "title": "博鳌亚洲论坛",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">博鳌亚洲论坛</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q887521",
+     "titles": {
+      "canonical": "博鳌亚洲论坛",
+      "normalized": "博鳌亚洲论坛",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">博鳌亚洲论坛</span></span>"
+     },
+     "pageid": 170684,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/9/9a/Boao_Forum_for_Asia_logo.svg/langzh-330px-Boao_Forum_for_Asia_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 128
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/9/9a/Boao_Forum_for_Asia_logo.svg/langzh-330px-Boao_Forum_for_Asia_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 315,
+      "height": 122
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95304427",
+     "tid": "67b50050-f919-11f1-a50b-3a0d4f91b86b",
+     "timestamp": "2026-10-27T12:00:45Z",
+     "description": "国际论坛",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%B3%8C%E4%BA%9A%E6%B4%B2%E8%AE%BA%E5%9D%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%B3%8C%E4%BA%9A%E6%B4%B2%E8%AE%BA%E5%9D%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%B3%8C%E4%BA%9A%E6%B4%B2%E8%AE%BA%E5%9D%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%9A%E9%B3%8C%E4%BA%9A%E6%B4%B2%E8%AE%BA%E5%9D%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%B3%8C%E4%BA%9A%E6%B4%B2%E8%AE%BA%E5%9D%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%9A%E9%B3%8C%E4%BA%9A%E6%B4%B2%E8%AE%BA%E5%9D%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E9%B3%8C%E4%BA%9A%E6%B4%B2%E8%AE%BA%E5%9D%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%9A%E9%B3%8C%E4%BA%9A%E6%B4%B2%E8%AE%BA%E5%9D%9B"
+      }
+     },
+     "extract": "博鳌亚洲论坛 或称亚洲论坛、亚洲博鳌论坛，由25个亚洲国家和澳大利亚共同发起（自2006年起增加至28个国），于2001年2月27日在位于中華人民共和國海南省琼海市的万泉河入海口的博鳌镇召开大会後宣布成立，成立之时通过了《宣言》及《章程指导原则》等纲领性文件。论坛为非官方、非营利性、定期、定址的国际组织，为政府、企业及专家学者等提供一个共商经济、社会、环境及其他相关问题的高层对话平台。海南博鳌为论坛总部的永久所在地。\n",
+     "extract_html": "<p><b>博鳌亚洲论坛</b> 或称<b>亚洲论坛</b>、<b>亚洲博鳌论坛</b>，由25个亚洲国家和澳大利亚共同发起（自2006年起增加至28个国），于2001年2月27日在位于中華人民共和國海南省琼海市的万泉河入海口的博鳌镇召开大会後宣布成立，成立之时通过了《宣言》及《章程指导原则》等纲领性文件。论坛为非官方、非营利性、定期、定址的国际组织，为政府、企业及专家学者等提供一个共商经济、社会、环境及其他相关问题的高层对话平台。海南博鳌为<span class=\"mw-disambig\">论坛</span>总部的永久所在地。\n</p>",
+     "normalizedtitle": "博鳌亚洲论坛"
+    }
+   ],
+   "year": 2001
+  },
+  {
+   "text": "由遊戲公司Game Freak開發的《寶可夢 紅／綠》在日本發售，為該系列首部作品。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1996年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1996年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2070",
+     "titles": {
+      "canonical": "1996年",
+      "normalized": "1996年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1996年</span></span>"
+     },
+     "pageid": 5142,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94634970",
+     "tid": "b45c0b00-f910-11f1-9f82-ac184587fd18",
+     "timestamp": "2026-09-29T02:57:35Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1996%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1996%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1996%E5%B9%B4"
+      }
+     },
+     "extract": "1996年是一個閏年，第一天是星期一。\n",
+     "extract_html": "<p><b>1996年</b>是一個閏年，第一天是星期一。\n</p>",
+     "normalizedtitle": "1996年"
+    },
+    {
+     "type": "standard",
+     "title": "GAME_FREAK",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">GAME FREAK</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q782028",
+     "titles": {
+      "canonical": "GAME_FREAK",
+      "normalized": "GAME FREAK",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">GAME FREAK</span></span>"
+     },
+     "pageid": 618280,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/KANDA_SQUARE-1.jpg/330px-KANDA_SQUARE-1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 587
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/KANDA_SQUARE-1.jpg/1920px-KANDA_SQUARE-1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 2160,
+      "height": 3840
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94933742",
+     "tid": "624867e0-f5c9-11f1-bdd2-04c0de538e3d",
+     "timestamp": "2026-10-11T05:08:03Z",
+     "description": "日本電子遊戲開發商",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/GAME_FREAK",
+       "revisions": "https://zh.wikipedia.org/wiki/GAME_FREAK?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/GAME_FREAK?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:GAME_FREAK"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/GAME_FREAK",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/GAME_FREAK",
+       "edit": "https://zh.wikipedia.org/wiki/GAME_FREAK?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:GAME_FREAK"
+      }
+     },
+     "extract": "GAME FREAK 是一間日本遊戲開發、發行商。代表作品是《宝可梦》遊戲系列。\n",
+     "extract_html": "<p><b>GAME FREAK</b> 是一間日本遊戲開發、發行商。代表作品是《宝可梦》遊戲系列。\n</p>",
+     "normalizedtitle": "GAME FREAK"
+    },
+    {
+     "type": "standard",
+     "title": "寶可夢_紅／綠",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">寶可夢 紅／綠</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q637137",
+     "titles": {
+      "canonical": "寶可夢_紅／綠",
+      "normalized": "寶可夢 紅／綠",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">寶可夢 紅／綠</span></span>"
+     },
+     "pageid": 1762566,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/0/07/Pok%C3%A9monbox_art_-_Red_Version.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 280,
+      "height": 355
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/0/07/Pok%C3%A9monbox_art_-_Red_Version.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 280,
+      "height": 355
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95241646",
+     "tid": "a1051a40-f859-11f1-bb4d-8dffe4a23fb9",
+     "timestamp": "2026-10-24T16:51:31Z",
+     "description": "電子遊戲",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E7%B4%85%EF%BC%8F%E7%B6%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E7%B4%85%EF%BC%8F%E7%B6%A0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E7%B4%85%EF%BC%8F%E7%B6%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E7%B4%85%EF%BC%8F%E7%B6%A0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E7%B4%85%EF%BC%8F%E7%B6%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E7%B4%85%EF%BC%8F%E7%B6%A0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E7%B4%85%EF%BC%8F%E7%B6%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E7%B4%85%EF%BC%8F%E7%B6%A0"
+      }
+     },
+     "extract": "《寶可夢 紅／綠》 是由GAME FREAK開發、任天堂發行的Game Boy角色扮演遊戲，是《寶可夢》系列的開山之作。遊戲在1996年2月27日於日本發售，同年10月15日發售其特別版《寶可夢 藍》。在接下來的三年內於北美、歐洲、澳洲發行了海外版《寶可夢 紅／藍》。1998年時推出特別版《寶可夢 皮卡丘》。2004年時並推出重製版《寶可夢 火紅／葉綠》。\n",
+     "extract_html": "<p>《<b>寶可夢 紅／綠</b>》 是由GAME FREAK開發、任天堂發行的Game Boy角色扮演遊戲，是《寶可夢》系列的開山之作。遊戲在1996年2月27日於日本發售，同年10月15日發售其特別版《寶可夢 藍》。在接下來的三年內於北美、歐洲、澳洲發行了海外版《寶可夢 紅／藍》。1998年時推出特別版《寶可夢 皮卡丘》。2004年時並推出重製版《寶可夢 火紅／葉綠》。\n</p>",
+     "normalizedtitle": "寶可夢 紅／綠"
+    }
+   ],
+   "year": 1996
+  },
+  {
+   "text": "中华人民共和国国务院成立国家自然科学基金委员会。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1986年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1986年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2430",
+     "titles": {
+      "canonical": "1986年",
+      "normalized": "1986年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1986年</span></span>"
+     },
+     "pageid": 6027,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94268051",
+     "tid": "397aff10-f7fb-11f1-9998-a4e96a9ed5a9",
+     "timestamp": "2026-09-09T20:18:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1986%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1986%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1986%E5%B9%B4"
+      }
+     },
+     "extract": "1986年是一個平年，第一天是星期三。\n",
+     "extract_html": "<p><b>1986年</b>是一個平年，第一天是星期三。\n</p>",
+     "normalizedtitle": "1986年"
+    },
+    {
+     "type": "standard",
+     "title": "中华人民共和国国务院",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中华人民共和国国务院</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q59261",
+     "titles": {
+      "canonical": "中华人民共和国国务院",
+      "normalized": "中华人民共和国国务院",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中华人民共和国国务院</span></span>"
+     },
+     "pageid": 9799,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/CN-pek-zhongnanhai-xinhua-tor.jpg/330px-CN-pek-zhongnanhai-xinhua-tor.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/88/CN-pek-zhongnanhai-xinhua-tor.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1402,
+      "height": 931
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94902911",
+     "tid": "b92f4880-f911-11f1-aefe-77e10d483d9b",
+     "timestamp": "2026-10-10T06:27:15Z",
+     "description": "中华人民共和国最高国家行政机构",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%9B%BD%E5%8A%A1%E9%99%A2"
+      }
+     },
+     "extract": "中华人民共和国国务院，简称国务院，即中华人民共和国中央人民政府，是中华人民共和国的最高行政机关，也是中华人民共和国最高权力机关全国人民代表大会的执行机关。\n",
+     "extract_html": "<p><b>中华人民共和国国务院</b>，简称<b>国务院</b>，即<b>中华人民共和国中央人民政府</b>，是中华人民共和国的最高行政机关，也是中华人民共和国最高权力机关全国人民代表大会的执行机关。\n</p>",
+     "normalizedtitle": "中华人民共和国国务院"
+    },
+    {
+     "type": "standard",
+     "title": "国家自然科学基金委员会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">国家自然科学基金委员会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q4501917",
+     "titles": {
+      "canonical": "国家自然科学基金委员会",
+      "normalized": "国家自然科学基金委员会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">国家自然科学基金委员会</span></span>"
+     },
+     "pageid": 615764,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/0/0a/National_Natural_Science_Foundation_of_China_logo.png/330px-National_Natural_Science_Foundation_of_China_logo.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 261
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/0/0a/National_Natural_Science_Foundation_of_China_logo.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 355,
+      "height": 281
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95935852",
+     "tid": "67203a60-f919-11f1-a385-f2cee4e88c32",
+     "timestamp": "2026-12-01T05:53:40Z",
+     "description": "中华人民共和国自然科学基金管理机构",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E5%A7%94%E5%91%98%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E5%A7%94%E5%91%98%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E5%A7%94%E5%91%98%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E5%A7%94%E5%91%98%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E5%A7%94%E5%91%98%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E5%A7%94%E5%91%98%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E5%A7%94%E5%91%98%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%BD%E5%AE%B6%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6%E5%9F%BA%E9%87%91%E5%A7%94%E5%91%98%E4%BC%9A"
+      }
+     },
+     "extract": "国家自然科学基金委员会，简称自然科学基金委，是中华人民共和国国务院主管国家自然科学基金运用的国务院部委管理的事业单位，现由中华人民共和国科学技术部管理。\n",
+     "extract_html": "<p><b>国家自然科学基金委员会</b>，简称<b>自然科学基金委</b>，是中华人民共和国国务院主管国家自然科学基金运用的国务院部委管理的事业单位，现由中华人民共和国科学技术部管理。\n</p>",
+     "normalizedtitle": "国家自然科学基金委员会"
+    }
+   ],
+   "year": 1986
+  },
+  {
+   "text": "在阿尔及利亚支持下，波利萨里奥阵线宣布在西撒哈拉建立撒拉威阿拉伯民主共和国（圖）。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1976年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1976年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2480",
+     "titles": {
+      "canonical": "1976年",
+      "normalized": "1976年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1976年</span></span>"
+     },
+     "pageid": 2279,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tangshan_earthquake.jpg/330px-Tangshan_earthquake.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 218
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tangshan_earthquake.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 756,
+      "height": 499
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94457530",
+     "tid": "cc661490-f7fb-11f1-9b2d-0db610ff20da",
+     "timestamp": "2026-09-20T08:09:00Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1976%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1976%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1976%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1976年"
+    },
+    {
+     "type": "standard",
+     "title": "阿尔及利亚",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿尔及利亚</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q262",
+     "titles": {
+      "canonical": "阿尔及利亚",
+      "normalized": "阿尔及利亚",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿尔及利亚</span></span>"
+     },
+     "pageid": 3118,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/langzh-330px-Flag_of_Algeria.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/langzh-960px-Flag_of_Algeria.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94972581",
+     "tid": "7cd1c030-f910-11f1-b85d-c4cfcc59ecec",
+     "timestamp": "2026-10-12T12:03:53Z",
+     "description": "北非國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%B0%94%E5%8F%8A%E5%88%A9%E4%BA%9A"
+      }
+     },
+     "extract": "阿爾及利亞民主人民共和國，通稱阿爾及利亞（الجزائر），是北非马格里布地区的一个半总统制共和国，首都及最大城市为阿尔及尔。阿尔及利亚国土北临地中海，东邻利比亚、突尼斯，东南和南部分别与尼日尔、馬利和毛里塔尼亚接壤，西部和摩洛哥相连。阿爾及利亞的陸地面積居非洲國家之首，亦是地中海國家和阿拉伯國家之冠，位列世界第10位。其官方语言为现代标准阿拉伯语和柏柏尔语，国内通用阿尔及利亚阿拉伯语，而法语则因殖民历史原因成为国家行政、贸易和教育领域的专用语言，自2022年起，阿爾及利亞決定以英語作為優先教學語言，逐步取代法語地位。\n",
+     "extract_html": "<p><b>阿爾及利亞民主人民共和國</b>，通稱<b>阿爾及利亞</b>（الجزائر），是北非马格里布地区的一个半总统制共和国，首都及最大城市为阿尔及尔。阿尔及利亚国土北临地中海，东邻利比亚、突尼斯，东南和南部分别与尼日尔、馬利和毛里塔尼亚接壤，西部和摩洛哥相连。阿爾及利亞的陸地面積居非洲國家之首，亦是地中海國家和阿拉伯國家之冠，位列世界第10位。其官方语言为现代标准阿拉伯语和柏柏尔语，国内通用阿尔及利亚阿拉伯语，而法语则因殖民历史原因成为国家行政、贸易和教育领域的专用语言，自2022年起，阿爾及利亞決定以英語作為優先教學語言，逐步取代法語地位。\n</p>",
+     "normalizedtitle": "阿尔及利亚"
+    },
+    {
+     "type": "standard",
+     "title": "波利萨里奥阵线",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波利萨里奥阵线</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q240425",
+     "titles": {
+      "canonical": "波利萨里奥阵线",
+      "normalized": "波利萨里奥阵线",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波利萨里奥阵线</span></span>"
+     },
+     "pageid": 1024731,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/e/e8/Seal_of_Polisario_Front.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/e/e8/Seal_of_Polisario_Front.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94629433",
+     "tid": "66f050c0-f919-11f1-a58d-9a2a28075405",
+     "timestamp": "2026-09-28T17:21:13Z",
+     "description": "非洲组织",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%88%A9%E8%90%A8%E9%87%8C%E5%A5%A5%E9%98%B5%E7%BA%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%88%A9%E8%90%A8%E9%87%8C%E5%A5%A5%E9%98%B5%E7%BA%BF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%88%A9%E8%90%A8%E9%87%8C%E5%A5%A5%E9%98%B5%E7%BA%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E5%88%A9%E8%90%A8%E9%87%8C%E5%A5%A5%E9%98%B5%E7%BA%BF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%88%A9%E8%90%A8%E9%87%8C%E5%A5%A5%E9%98%B5%E7%BA%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%A2%E5%88%A9%E8%90%A8%E9%87%8C%E5%A5%A5%E9%98%B5%E7%BA%BF",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%88%A9%E8%90%A8%E9%87%8C%E5%A5%A5%E9%98%B5%E7%BA%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E5%88%A9%E8%90%A8%E9%87%8C%E5%A5%A5%E9%98%B5%E7%BA%BF"
+      }
+     },
+     "extract": "萨基亚阿姆拉和里奥德奥罗人民解放阵线，简称波利萨里奥阵线，又称西撒哈拉人民解放阵线，简称西撒人阵，是一个致力于争取西撒哈拉完全独立的政治军事组织。该组织是阿拉伯撒哈拉民主共和国的执政党和唯一合法政党。该组织是进步联盟的成员和社会党国际的观察员。\n",
+     "extract_html": "<p><b>萨基亚阿姆拉和里奥德奥罗人民解放阵线</b>，简称<b>波利萨里奥阵线</b>，又称<b>西撒哈拉人民解放阵线</b>，简称<b>西撒人阵</b>，是一个致力于争取西撒哈拉完全独立的政治军事组织。该组织是阿拉伯撒哈拉民主共和国的执政党和唯一合法政党。该组织是进步联盟的成员和社会党国际的观察员。\n</p>",
+     "normalizedtitle": "波利萨里奥阵线"
+    },
+    {
+     "type": "standard",
+     "title": "西撒哈拉",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西撒哈拉</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6250",
+     "titles": {
+      "canonical": "西撒哈拉",
+      "normalized": "西撒哈拉",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西撒哈拉</span></span>"
+     },
+     "pageid": 67630,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Location_Western_Sahara_AU_Africa.svg/langzh-330px-Location_Western_Sahara_AU_Africa.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 306
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Location_Western_Sahara_AU_Africa.svg/langzh-1920px-Location_Western_Sahara_AU_Africa.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1400,
+      "height": 1300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91809049",
+     "tid": "66a6c4a0-f919-11f1-966a-a081e25c6abd",
+     "timestamp": "2026-03-08T11:37:55Z",
+     "description": "非洲的一个地理区域",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%92%92%E5%93%88%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%92%92%E5%93%88%E6%8B%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%92%92%E5%93%88%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E6%92%92%E5%93%88%E6%8B%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%92%92%E5%93%88%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E6%92%92%E5%93%88%E6%8B%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%92%92%E5%93%88%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E6%92%92%E5%93%88%E6%8B%89"
+      }
+     },
+     "extract": "西撒哈拉 位於非洲西北部、撒哈拉沙漠西部，濱臨大西洋，與茅利塔尼亞、阿爾及利亞相鄰，是一個有爭議地區，主要居民為撒拉威人、柏柏爾人、阿拉伯人。\n",
+     "extract_html": "<p><b>西撒哈拉</b> 位於非洲西北部、撒哈拉沙漠西部，濱臨大西洋，與茅利塔尼亞、阿爾及利亞相鄰，是一個有爭議地區，主要居民為撒拉威人、柏柏爾人、阿拉伯人。\n</p>",
+     "normalizedtitle": "西撒哈拉"
+    },
+    {
+     "type": "standard",
+     "title": "撒拉威阿拉伯民主共和國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">撒拉威阿拉伯民主共和國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q40362",
+     "titles": {
+      "canonical": "撒拉威阿拉伯民主共和國",
+      "normalized": "撒拉威阿拉伯民主共和國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">撒拉威阿拉伯民主共和國</span></span>"
+     },
+     "pageid": 564393,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg/langzh-330px-Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg/langzh-960px-Flag_of_the_Sahrawi_Arab_Democratic_Republic.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 600,
+      "height": 300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95691994",
+     "tid": "9560c250-f5b8-11f1-928b-2a1b2fa37765",
+     "timestamp": "2026-11-19T04:35:01Z",
+     "description": "国家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%92%92%E6%8B%89%E5%A8%81%E9%98%BF%E6%8B%89%E4%BC%AF%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%92%92%E6%8B%89%E5%A8%81%E9%98%BF%E6%8B%89%E4%BC%AF%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%92%92%E6%8B%89%E5%A8%81%E9%98%BF%E6%8B%89%E4%BC%AF%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%92%92%E6%8B%89%E5%A8%81%E9%98%BF%E6%8B%89%E4%BC%AF%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%92%92%E6%8B%89%E5%A8%81%E9%98%BF%E6%8B%89%E4%BC%AF%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%92%92%E6%8B%89%E5%A8%81%E9%98%BF%E6%8B%89%E4%BC%AF%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%92%92%E6%8B%89%E5%A8%81%E9%98%BF%E6%8B%89%E4%BC%AF%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%92%92%E6%8B%89%E5%A8%81%E9%98%BF%E6%8B%89%E4%BC%AF%E6%B0%91%E4%B8%BB%E5%85%B1%E5%92%8C%E5%9C%8B"
+      }
+     },
+     "extract": "撒拉威阿拉伯民主共和國 又译阿拉伯撒哈拉威民主共和国，通稱西撒哈拉或西撒国，是一個有限承认的阿拉伯國家，位於北非西撒哈拉地區。撒拉威阿拉伯民主共和國聲稱擁有整個西撒哈拉地區的主權，但目前只能控制有關領土的四分之一，其餘領土被摩洛哥王國所控制和劃分為摩洛哥南部的「蓋勒敏-農河大區、阿尤恩-薩基亞-阿姆拉大區、達赫拉-黃金谷地大區」。\n",
+     "extract_html": "<p><b>撒拉威阿拉伯民主共和國</b> 又译<b>阿拉伯撒哈拉威民主共和国</b>，通稱<b>西撒哈拉</b>或<b>西撒国</b>，是一個有限承认的阿拉伯國家，位於北非西撒哈拉地區。撒拉威阿拉伯民主共和國聲稱擁有整個西撒哈拉地區的主權，但目前只能控制有關領土的四分之一，其餘領土被摩洛哥王國所控制和劃分為摩洛哥南部的「蓋勒敏-農河大區、阿尤恩-薩基亞-阿姆拉大區、達赫拉-黃金谷地大區」。\n</p>",
+     "normalizedtitle": "撒拉威阿拉伯民主共和國"
+    }
+   ],
+   "year": 1976
+  }
+ ]
+}

@@ -1,0 +1,964 @@
+{
+ "selected": [
+  {
+   "text": "在聯合國安全理事會決議實施禁飛後，數個國家開始對利比亞內戰展開武裝干涉。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2011年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1994",
+     "titles": {
+      "canonical": "2011年",
+      "normalized": "2011年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年</span></span>"
+     },
+     "pageid": 186380,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94575341",
+     "tid": "61648850-f97e-11f1-8125-82452e2fd02e",
+     "timestamp": "2026-09-26T04:20:57Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2011%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4"
+      }
+     },
+     "extract": "2011年是一個平年，第一天是星期六。\n",
+     "extract_html": "<p><b>2011年</b>是一個平年，第一天是星期六。\n</p>",
+     "normalizedtitle": "2011年"
+    },
+    {
+     "type": "standard",
+     "title": "联合国安全理事会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国安全理事会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q37470",
+     "titles": {
+      "canonical": "联合国安全理事会",
+      "normalized": "联合国安全理事会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国安全理事会</span></span>"
+     },
+     "pageid": 7997,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/langzh-330px-Emblem_of_the_United_Nations.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 281
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/langzh-960px-Emblem_of_the_United_Nations.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 436
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95933589",
+     "tid": "d1c089e0-f4cf-11f1-baa8-bfed8b6d90b1",
+     "timestamp": "2026-12-01T01:49:13Z",
+     "description": "聯合國的六大主要機構之一，負責維護國際和平與安全",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E4%BC%9A"
+      }
+     },
+     "extract": "联合国安全理事会（简称联合国安理会、安全理事会、安理会），是联合国的6大主要机构之一。根据《联合国宪章》的宗旨、原则，安理会负有维持国际和平、安全的责任，在聯合國憲章裏是唯一有权采取强制行动的聯合國機構，其權力包括進行維和行動、實施國際制裁、授權採取軍事行動等。其中5大常任理事國各自拥有對非程序事項之決議的一票否決權。安理會會議廳位於紐約聯合國總部。\n",
+     "extract_html": "<p><b>联合国安全理事会</b>（简称<b>联合国安理会</b>、<b>安全理事会</b>、<b>安理会</b>），是联合国的6大主要机构之一。根据《联合国宪章》的宗旨、原则，安理会负有维持国际和平、安全的责任，在聯合國憲章裏是唯一有权采取强制行动的聯合國機構，其權力包括進行維和行動、實施國際制裁、授權採取軍事行動等。其中5大常任理事國各自拥有對非程序事項之決議的一票否決權。安理會會議廳位於紐約聯合國總部。\n</p>",
+     "normalizedtitle": "联合国安全理事会"
+    },
+    {
+     "type": "standard",
+     "title": "聯合國安全理事會第1973號決議",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國安全理事會第1973號決議</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q235045",
+     "titles": {
+      "canonical": "聯合國安全理事會第1973號決議",
+      "normalized": "聯合國安全理事會第1973號決議",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國安全理事會第1973號決議</span></span>"
+     },
+     "pageid": 1542879,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Libya-War-Map.png/330px-Libya-War-Map.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 169
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Libya-War-Map.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2000,
+      "height": 1027
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94859463",
+     "tid": "4a343390-f83b-11f1-a1c9-d641545c563a",
+     "timestamp": "2026-10-08T18:09:22Z",
+     "description": "联合国安全理事会决议",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E6%9C%83%E7%AC%AC1973%E8%99%9F%E6%B1%BA%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E6%9C%83%E7%AC%AC1973%E8%99%9F%E6%B1%BA%E8%AD%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E6%9C%83%E7%AC%AC1973%E8%99%9F%E6%B1%BA%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E6%9C%83%E7%AC%AC1973%E8%99%9F%E6%B1%BA%E8%AD%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E6%9C%83%E7%AC%AC1973%E8%99%9F%E6%B1%BA%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E6%9C%83%E7%AC%AC1973%E8%99%9F%E6%B1%BA%E8%AD%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E6%9C%83%E7%AC%AC1973%E8%99%9F%E6%B1%BA%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E5%85%A8%E7%90%86%E4%BA%8B%E6%9C%83%E7%AC%AC1973%E8%99%9F%E6%B1%BA%E8%AD%B0"
+      }
+     },
+     "extract": "聯合國安全理事會第1973號決議是聯合國安全理事會於2011年3月17日通過有關利比亞局勢的決議，由法國、黎巴嫩、英國及美国提案。这也是安理会历史上第二次对利比亚实施禁飞。一共有10個理事國對決議投贊成票，5個理事國投棄權票。決議要求「立即停火」，並授權國際社會在利比亞設立禁飛區，以除了外國佔領外的任何方法保護平民。\n",
+     "extract_html": "<p><b>聯合國安全理事會第1973號決議</b>是聯合國安全理事會於2011年3月17日通過有關利比亞局勢的決議，由法國、黎巴嫩、英國及美国提案。这也是安理会历史上第二次对利比亚实施禁飞。一共有10個理事國對決議投贊成票，5個理事國投棄權票。決議要求「立即停火」，並授權國際社會在利比亞設立禁飛區，以除了外國佔領外的任何方法保護平民。\n</p>",
+     "normalizedtitle": "聯合國安全理事會第1973號決議"
+    },
+    {
+     "type": "standard",
+     "title": "第一次利比亞內戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第一次利比亞內戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q81545",
+     "titles": {
+      "canonical": "第一次利比亞內戰",
+      "normalized": "第一次利比亞內戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第一次利比亞內戰</span></span>"
+     },
+     "pageid": 1525569,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Libyan_Civil_War_in_October_2011_%2809%29.jpg/330px-Libyan_Civil_War_in_October_2011_%2809%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 218
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Libyan_Civil_War_in_October_2011_%2809%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 396
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95094111",
+     "tid": "f99a7030-f91a-11f1-b422-b4cd33f1b2bc",
+     "timestamp": "2026-10-16T15:41:37Z",
+     "description": "武裝衝突",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%A9%E6%AF%94%E4%BA%9E%E5%85%A7%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%A9%E6%AF%94%E4%BA%9E%E5%85%A7%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%A9%E6%AF%94%E4%BA%9E%E5%85%A7%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%A9%E6%AF%94%E4%BA%9E%E5%85%A7%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%A9%E6%AF%94%E4%BA%9E%E5%85%A7%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%A9%E6%AF%94%E4%BA%9E%E5%85%A7%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%A9%E6%AF%94%E4%BA%9E%E5%85%A7%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%88%A9%E6%AF%94%E4%BA%9E%E5%85%A7%E6%88%B0"
+      }
+     },
+     "extract": "第一次利比亞內戰，又称利比亚战争，在利比亞國內常稱為「2月17日革命」，是利比亚在2011年發生的武裝政變，交戰雙方為穆阿邁爾·卡達菲領導的政府和反抗卡達菲的勢力。受鄰國的「阿拉伯之春」浪潮影響，2011年2月15日开始，利比亚国内开始出现和平的反政府示威，但活动遭到政府军的武力镇压。因而引发武裝反抗，演變成為內戰。\n",
+     "extract_html": "<p><b>第一次利比亞內戰</b>，又称<b>利比亚战争</b>，在利比亞國內常稱為「<b>2月17日革命</b>」，是利比亚在2011年發生的武裝政變，交戰雙方為穆阿邁爾·卡達菲領導的政府和反抗卡達菲的勢力。受鄰國的「阿拉伯之春」浪潮影響，2011年2月15日开始，利比亚国内开始出现和平的反政府示威，但活动遭到政府军的武力镇压。因而引发武裝反抗，演變成為內戰。\n</p>",
+     "normalizedtitle": "第一次利比亞內戰"
+    }
+   ],
+   "year": 2011
+  },
+  {
+   "text": "孟加拉民族主义党主席卡莉达·齐亚（圖）出任孟加拉首位女總理。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1991年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1991年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2062",
+     "titles": {
+      "canonical": "1991年",
+      "normalized": "1991年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1991年</span></span>"
+     },
+     "pageid": 5147,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95897298",
+     "tid": "ad615ab0-f5cf-11f1-8635-2ec463f1f70c",
+     "timestamp": "2026-11-29T07:42:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1991%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1991%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1991%E5%B9%B4"
+      }
+     },
+     "extract": "1991年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1991年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1991年"
+    },
+    {
+     "type": "standard",
+     "title": "孟加拉國民黨",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">孟加拉國民黨</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q496810",
+     "titles": {
+      "canonical": "孟加拉國民黨",
+      "normalized": "孟加拉國民黨",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">孟加拉國民黨</span></span>"
+     },
+     "pageid": 3461354,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bangladesh_Nationalist_Party_election_symbol_Black_%26_White.svg/langzh-330px-Bangladesh_Nationalist_Party_election_symbol_Black_%26_White.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 429
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Bangladesh_Nationalist_Party_election_symbol_Black_%26_White.svg/langzh-500px-Bangladesh_Nationalist_Party_election_symbol_Black_%26_White.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 400,
+      "height": 520
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94026058",
+     "tid": "45f64c50-f7fa-11f1-a200-293c82d2b7d5",
+     "timestamp": "2026-08-24T10:53:53Z",
+     "description": "孟加拉国政党",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9C%8B%E6%B0%91%E9%BB%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9C%8B%E6%B0%91%E9%BB%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9C%8B%E6%B0%91%E9%BB%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9C%8B%E6%B0%91%E9%BB%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9C%8B%E6%B0%91%E9%BB%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9C%8B%E6%B0%91%E9%BB%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9C%8B%E6%B0%91%E9%BB%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9C%8B%E6%B0%91%E9%BB%A8"
+      }
+     },
+     "extract": "孟加拉國民黨，又譯孟加拉民族主義黨，是孟加拉國的中間偏右至右翼 民族主義政黨。該黨與孟加拉國人民聯盟（現已被取締）曾並列為孟加拉國兩大主要政黨。\n",
+     "extract_html": "<p><b>孟加拉國民黨</b>，又譯<b>孟加拉民族主義黨</b>，是孟加拉國的中間偏右至右翼 民族主義政黨。該黨與孟加拉國人民聯盟（現已被取締）曾並列為孟加拉國兩大主要政黨。\n</p>",
+     "normalizedtitle": "孟加拉國民黨"
+    },
+    {
+     "type": "standard",
+     "title": "卡莉達·齊亞",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡莉達·齊亞</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q234814",
+     "titles": {
+      "canonical": "卡莉達·齊亞",
+      "normalized": "卡莉達·齊亞",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡莉達·齊亞</span></span>"
+     },
+     "pageid": 108818,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Khaleda_Zia_former_Prime_Minister_of_Bangladesh_cropped.jpg/330px-Khaleda_Zia_former_Prime_Minister_of_Bangladesh_cropped.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Khaleda_Zia_former_Prime_Minister_of_Bangladesh_cropped.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 941,
+      "height": 1255
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95503515",
+     "tid": "de92ae00-f821-11f1-9fbb-c12e8a107769",
+     "timestamp": "2026-11-10T10:22:44Z",
+     "description": "前任孟加拉總理",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E8%8E%89%E9%81%94%C2%B7%E9%BD%8A%E4%BA%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E8%8E%89%E9%81%94%C2%B7%E9%BD%8A%E4%BA%9E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E8%8E%89%E9%81%94%C2%B7%E9%BD%8A%E4%BA%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E8%8E%89%E9%81%94%C2%B7%E9%BD%8A%E4%BA%9E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E8%8E%89%E9%81%94%C2%B7%E9%BD%8A%E4%BA%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%A1%E8%8E%89%E9%81%94%C2%B7%E9%BD%8A%E4%BA%9E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E8%8E%89%E9%81%94%C2%B7%E9%BD%8A%E4%BA%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E8%8E%89%E9%81%94%C2%B7%E9%BD%8A%E4%BA%9E"
+      }
+     },
+     "extract": "卡莉达·齐亚夫人，孟加拉国前總理，孟加拉国反对党民族主義黨領袖。1991年至1996年間首次出任总理，2001年至2006年再次出任總理。她是孟加拉国第一位女总理、穆斯林国家的第二位女政府首脑（第一位是巴基斯坦的贝娜齐尔·布托），是已故前總統齊亞·拉赫曼的妻子。\n",
+     "extract_html": "<p><b>卡莉达·齐亚</b>夫人，孟加拉国前總理，孟加拉国反对党民族主義黨領袖。1991年至1996年間首次出任总理，2001年至2006年再次出任總理。她是孟加拉国第一位女总理、穆斯林国家的第二位女政府首脑（第一位是巴基斯坦的贝娜齐尔·布托），是已故前總統齊亞·拉赫曼的妻子。\n</p>",
+     "normalizedtitle": "卡莉達·齊亞"
+    },
+    {
+     "type": "standard",
+     "title": "孟加拉国",
+     "displaytitle": "孟加拉國",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q902",
+     "titles": {
+      "canonical": "孟加拉国",
+      "normalized": "孟加拉国",
+      "display": "孟加拉國"
+     },
+     "pageid": 26243,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/langzh-330px-Flag_of_Bangladesh.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/langzh-960px-Flag_of_Bangladesh.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 307
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95539397",
+     "tid": "c68b86b0-f89e-11f1-ae50-aa77c60a7811",
+     "timestamp": "2026-11-12T00:43:00Z",
+     "description": "南亞國家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 23.8,
+      "lon": 90.3
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AD%9F%E5%8A%A0%E6%8B%89%E5%9B%BD"
+      }
+     },
+     "extract": "孟加拉人民共和国，通稱孟加拉国，南亚国家，为孟加拉地區（Bônggôdeś）的东部部分，位於孟加拉湾之北；东南山區一小部份与缅甸为邻，其他部份都与印度接壤。国土绝大部分为贾木纳河冲积平原，位于孟加拉灣的海域面积大致等同于陆地面积。孟加拉国98%的人口使用孟加拉语，国教为伊斯兰教；人口1.7億，在世界穆斯林国家中排名第三、僅次於印度尼西亚和巴基斯坦，人口密度1,138人/平方公里（世界排名第七）。第一大城市是首都达卡，而第二大城市為吉大港市，吉大港市同时也擁有该国最大的港口。\n",
+     "extract_html": "<p><b>孟加拉人民共和国</b>，通稱<b>孟加拉国</b>，南亚国家，为孟加拉地區（Bônggôdeś）的东部部分，位於孟加拉湾之北；东南山區一小部份与缅甸为邻，其他部份都与印度接壤。国土绝大部分为贾木纳河冲积平原，位于孟加拉灣的海域面积大致等同于陆地面积。孟加拉国98%的人口使用孟加拉语，国教为伊斯兰教；人口1.7億，在世界穆斯林国家中排名第三、僅次於印度尼西亚和巴基斯坦，人口密度1,138人/平方公里（世界排名第七）。第一大城市是首都达卡，而第二大城市為吉大港市，吉大港市同时也擁有该国最大的港口。\n</p>",
+     "normalizedtitle": "孟加拉国"
+    }
+   ],
+   "year": 1991
+  },
+  {
+   "text": "中国民主同盟成立。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1941年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1941年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5231",
+     "titles": {
+      "canonical": "1941年",
+      "normalized": "1941年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1941年</span></span>"
+     },
+     "pageid": 33346,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95964150",
+     "tid": "72676e10-f910-11f1-9ba5-2c84cbe7f6e9",
+     "timestamp": "2026-12-03T12:36:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1941%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1941%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1941%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1941年"
+    },
+    {
+     "type": "standard",
+     "title": "中国民主同盟",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国民主同盟</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1348513",
+     "titles": {
+      "canonical": "中国民主同盟",
+      "normalized": "中国民主同盟",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国民主同盟</span></span>"
+     },
+     "pageid": 44228,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/f/fb/China_Democratic_League_logo.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 250,
+      "height": 250
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/f/fb/China_Democratic_League_logo.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 250,
+      "height": 250
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96003652",
+     "tid": "31bb80f0-f914-11f1-93e7-a6780b2b3719",
+     "timestamp": "2026-12-06T13:51:39Z",
+     "description": "中華人民共和國的民主黨派之一",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%90%8C%E7%9B%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%90%8C%E7%9B%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%90%8C%E7%9B%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%90%8C%E7%9B%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%90%8C%E7%9B%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%90%8C%E7%9B%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%90%8C%E7%9B%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E5%90%8C%E7%9B%9F"
+      }
+     },
+     "extract": "中国民主同盟，简称民盟，原称中国民主政团同盟，是中华人民共和国排名第二的民主党派，该党是现时中国全国人大常委会第二大党，盟员总人数在民主党派中排第一，在全国政党中排第二。\n",
+     "extract_html": "<p><b>中国民主同盟</b>，简称<b>民盟</b>，原称<b>中国民主政团同盟</b>，是中华人民共和国排名第二的民主党派，该党是现时中国全国人大常委会第二大党，盟员总人数在民主党派中排第一，在全国政党中排第二。\n</p>",
+     "normalizedtitle": "中国民主同盟"
+    }
+   ],
+   "year": 1941
+  },
+  {
+   "text": "法國攝政凱薩琳·德·頒布《昂布瓦斯和約》，結束第一次法國宗教戰爭。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1563年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1563年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6629",
+     "titles": {
+      "canonical": "1563年",
+      "normalized": "1563年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1563年</span></span>"
+     },
+     "pageid": 15087,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855944",
+     "tid": "99519a00-f604-11f1-8dad-bcec13f599da",
+     "timestamp": "2026-05-30T13:49:06Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1563%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1563%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1563%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1563%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1563%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1563%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1563%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1563%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1563年"
+    },
+    {
+     "type": "standard",
+     "title": "凯瑟琳·德·美第奇",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">凯瑟琳·德·美第奇</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q131552",
+     "titles": {
+      "canonical": "凯瑟琳·德·美第奇",
+      "normalized": "凯瑟琳·德·美第奇",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">凯瑟琳·德·美第奇</span></span>"
+     },
+     "pageid": 115860,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Catherine_de_M%C3%A9dicis_-_entourage_de_Fran%C3%A7ois_Clouet.jpg/330px-Catherine_de_M%C3%A9dicis_-_entourage_de_Fran%C3%A7ois_Clouet.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 473
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Catherine_de_M%C3%A9dicis_-_entourage_de_Fran%C3%A7ois_Clouet.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 943,
+      "height": 1351
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91997327",
+     "tid": "8b8705c0-f51b-11f1-9550-c08a893d5dd9",
+     "timestamp": "2026-03-22T13:34:25Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E5%BE%B7%C2%B7%E7%BE%8E%E7%AC%AC%E5%A5%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E5%BE%B7%C2%B7%E7%BE%8E%E7%AC%AC%E5%A5%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E5%BE%B7%C2%B7%E7%BE%8E%E7%AC%AC%E5%A5%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E5%BE%B7%C2%B7%E7%BE%8E%E7%AC%AC%E5%A5%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E5%BE%B7%C2%B7%E7%BE%8E%E7%AC%AC%E5%A5%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E5%BE%B7%C2%B7%E7%BE%8E%E7%AC%AC%E5%A5%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E5%BE%B7%C2%B7%E7%BE%8E%E7%AC%AC%E5%A5%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E5%BE%B7%C2%B7%E7%BE%8E%E7%AC%AC%E5%A5%87"
+      }
+     },
+     "extract": "凯瑟琳·德·美第奇，法國王后。她是瓦卢瓦王朝国王亨利二世的妻子和随后3个国王的母亲。\n",
+     "extract_html": "<p><b>凯瑟琳·德·美第奇</b>，法國王后。她是瓦卢瓦王朝国王亨利二世的妻子和随后3个国王的母亲。\n</p>",
+     "normalizedtitle": "凯瑟琳·德·美第奇"
+    },
+    {
+     "type": "standard",
+     "title": "昂布瓦斯敕令",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">昂布瓦斯敕令</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1284627",
+     "titles": {
+      "canonical": "昂布瓦斯敕令",
+      "normalized": "昂布瓦斯敕令",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">昂布瓦斯敕令</span></span>"
+     },
+     "pageid": 8659676,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91950394",
+     "tid": "34b06960-f7d4-11f1-be22-e424ffa83255",
+     "timestamp": "2026-03-19T11:49:51Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%82%E5%B8%83%E7%93%A6%E6%96%AF%E6%95%95%E4%BB%A4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%98%82%E5%B8%83%E7%93%A6%E6%96%AF%E6%95%95%E4%BB%A4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%82%E5%B8%83%E7%93%A6%E6%96%AF%E6%95%95%E4%BB%A4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%82%E5%B8%83%E7%93%A6%E6%96%AF%E6%95%95%E4%BB%A4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%82%E5%B8%83%E7%93%A6%E6%96%AF%E6%95%95%E4%BB%A4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%98%82%E5%B8%83%E7%93%A6%E6%96%AF%E6%95%95%E4%BB%A4",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%82%E5%B8%83%E7%93%A6%E6%96%AF%E6%95%95%E4%BB%A4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%82%E5%B8%83%E7%93%A6%E6%96%AF%E6%95%95%E4%BB%A4"
+      }
+     },
+     "extract": "《昂布瓦斯和約》 又稱為《綏靖法令》，是指在1563年3月19日，由當時法國攝政凱薩琳·德·麥地奇在昂布瓦斯城堡簽署的詔令文書，旨在結束天主教會軍隊領袖安內·德·蒙莫朗西和新教領袖路易一世·德·波旁-孔代之間的第一次法國宗教戰爭。當時凱薩琳·德·麥地奇擔任未成年的國王查理九世攝政，並在加斯帕爾·德科利尼領主支持下簽署這項法律法案。\n",
+     "extract_html": "<p>《<b>昂布瓦斯和約</b>》 又稱為《<b>綏靖法令</b>》，是指在1563年3月19日，由當時法國攝政凱薩琳·德·麥地奇在昂布瓦斯城堡簽署的詔令文書，旨在結束天主教會軍隊領袖安內·德·蒙莫朗西和新教領袖路易一世·德·波旁-孔代之間的第一次法國宗教戰爭。當時凱薩琳·德·麥地奇擔任未成年的國王查理九世攝政，並在加斯帕爾·德科利尼領主支持下簽署這項法律法案。\n</p>",
+     "normalizedtitle": "昂布瓦斯敕令"
+    }
+   ],
+   "year": 1563
+  },
+  {
+   "text": "南宋宰相陸秀夫帶著末代皇帝趙昺在敗給元朝軍隊後投海自盡，宋朝滅亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1279年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1279年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5534",
+     "titles": {
+      "canonical": "1279年",
+      "normalized": "1279年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1279年</span></span>"
+     },
+     "pageid": 14799,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92476790",
+     "tid": "1e4edcb0-f90a-11f1-940e-d14fb030e615",
+     "timestamp": "2026-05-01T00:23:16Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1279%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1279%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1279%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1279%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1279%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1279%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1279%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1279%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1279年"
+    },
+    {
+     "type": "standard",
+     "title": "南宋",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南宋</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1147043",
+     "titles": {
+      "canonical": "南宋",
+      "normalized": "南宋",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南宋</span></span>"
+     },
+     "pageid": 16650,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/%E5%8D%97%E5%AE%8B%E7%96%86%E5%9F%9F%E5%9B%BE%EF%BC%88%E7%AE%80%EF%BC%89.png/330px-%E5%8D%97%E5%AE%8B%E7%96%86%E5%9F%9F%E5%9B%BE%EF%BC%88%E7%AE%80%EF%BC%89.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 227
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/%E5%8D%97%E5%AE%8B%E7%96%86%E5%9F%9F%E5%9B%BE%EF%BC%88%E7%AE%80%EF%BC%89.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1417,
+      "height": 973
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96084739",
+     "tid": "7ca6dfa0-f910-11f1-80e3-e2836ac352a4",
+     "timestamp": "2026-12-13T09:43:22Z",
+     "description": "中國宋朝的一個時期，是宋朝的後半段，首都在臨安（現在的杭州）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E5%AE%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%97%E5%AE%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E5%AE%8B"
+      }
+     },
+     "extract": "南宋（1127年6月12日－1279年3月19日）是宋朝的其中一个時期，與北宋合稱「兩宋」。北宋以开封被金人攻入及佔領而结束，1127年6月12日，宋徽宗第九子康王赵构逃至南京应天府（今河南商丘）即位，是为宋高宗，改元「建炎」，及後南渡重建宋室政權。因宋朝的五行德運為「火」，改元「建炎」意味著重建王朝的火德。\n",
+     "extract_html": "<p><b>南宋</b>（1127年6月12日－1279年3月19日）是宋朝的其中一个時期，與北宋合稱「兩宋」。北宋以开封被金人攻入及佔領而结束，1127年6月12日，宋徽宗第九子康王赵构逃至南京应天府（今河南商丘）即位，是为宋高宗，改元「建炎」，及後南渡重建宋室政權。因宋朝的五行德運為「火」，改元「建炎」意味著重建王朝的火德。\n</p>",
+     "normalizedtitle": "南宋"
+    },
+    {
+     "type": "standard",
+     "title": "陸秀夫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">陸秀夫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2738615",
+     "titles": {
+      "canonical": "陸秀夫",
+      "normalized": "陸秀夫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">陸秀夫</span></span>"
+     },
+     "pageid": 90145,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%E9%99%B8%E7%A7%80%E5%A4%AB.jpg/330px-%E9%99%B8%E7%A7%80%E5%A4%AB.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 496
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/67/%E9%99%B8%E7%A7%80%E5%A4%AB.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2084,
+      "height": 3134
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94856006",
+     "tid": "ec05ef00-f850-11f1-b2bc-7d399a478225",
+     "timestamp": "2026-10-08T15:21:39Z",
+     "description": "南宋末年政治家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%99%B8%E7%A7%80%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%99%B8%E7%A7%80%E5%A4%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%99%B8%E7%A7%80%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%99%B8%E7%A7%80%E5%A4%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%99%B8%E7%A7%80%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%99%B8%E7%A7%80%E5%A4%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%99%B8%E7%A7%80%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%99%B8%E7%A7%80%E5%A4%AB"
+      }
+     },
+     "extract": "陆秀夫（1238年11月15日—1279年3月19日），字君实，楚州盐城长建里（今江苏省盐城市建湖县）人，南宋末年政治家，與文天祥和張世傑並稱為「宋末三傑」，於宋軍在崖山之戰失敗時背著少帝跳海殉國，南宋滅亡。\n",
+     "extract_html": "<p><b>陆秀夫</b>（1238年11月15日—1279年3月19日），字<b>君实</b>，楚州盐城长建里（今江苏省盐城市建湖县）人，南宋末年政治家，與文天祥和張世傑並稱為「<b>宋末三傑</b>」，於宋軍在崖山之戰失敗時背著少帝跳海殉國，南宋滅亡。\n</p>",
+     "normalizedtitle": "陸秀夫"
+    },
+    {
+     "type": "standard",
+     "title": "赵昺",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">赵昺</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7503",
+     "titles": {
+      "canonical": "赵昺",
+      "normalized": "赵昺",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">赵昺</span></span>"
+     },
+     "pageid": 83006,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95715323",
+     "tid": "62e61850-f907-11f1-8397-8cc8ee5ae939",
+     "timestamp": "2026-11-20T08:05:06Z",
+     "description": "中国宋朝（南宋）末代皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E6%98%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E6%98%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E6%98%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B5%B5%E6%98%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E6%98%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B5%B5%E6%98%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E6%98%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B5%B5%E6%98%BA"
+      }
+     },
+     "extract": "宋少帝趙昺（bǐng）（1272年2月12日—1279年3月19日），南宋皇帝，宋朝末代皇帝，在位313天（1278年5月10日－1279年3月19日在位），得年7岁。無正式廟號與諡號，後世稱祥興帝、宋少帝、（宋）帝昺。宋朝第十五位皇帝宋度宗的七子，母俞修容，舅俞如珪。前任皇帝宋端宗的異母弟。先後封為永國公、信王、廣王等。\n",
+     "extract_html": "<p><b>宋少帝趙昺（bǐng）</b>（1272年2月12日—1279年3月19日），南宋皇帝，宋朝末代皇帝，在位313天（1278年5月10日－1279年3月19日在位），得年7岁。無正式廟號與諡號，後世稱<b>祥興帝</b>、<b>宋少帝</b>、<b>（宋）帝昺</b>。宋朝第十五位皇帝宋度宗的七子，母俞修容，舅俞如珪。前任皇帝宋端宗的異母弟。先後封為<b>永國公</b>、<b>信王</b>、<b>廣王</b>等。\n</p>",
+     "normalizedtitle": "赵昺"
+    },
+    {
+     "type": "standard",
+     "title": "崖门海战",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">崖门海战</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1078359",
+     "titles": {
+      "canonical": "崖门海战",
+      "normalized": "崖门海战",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">崖门海战</span></span>"
+     },
+     "pageid": 92681,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jingmen002.jpg/330px-Jingmen002.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Jingmen002.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2304,
+      "height": 1728
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95342884",
+     "tid": "8bc77a20-f94d-11f1-b4f3-046ecb5a3a15",
+     "timestamp": "2026-10-30T17:52:44Z",
+     "description": "元朝正式灭亡宋朝的一场战役",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B4%96%E9%97%A8%E6%B5%B7%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B4%96%E9%97%A8%E6%B5%B7%E6%88%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B4%96%E9%97%A8%E6%B5%B7%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B4%96%E9%97%A8%E6%B5%B7%E6%88%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B4%96%E9%97%A8%E6%B5%B7%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B4%96%E9%97%A8%E6%B5%B7%E6%88%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B4%96%E9%97%A8%E6%B5%B7%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B4%96%E9%97%A8%E6%B5%B7%E6%88%98"
+      }
+     },
+     "extract": "崖门海战，又称厓山海战、厓门战役、厓门之役等，是南宋末年宋军与元军的一次战役，这场战争直接牽涉到南宋的存亡。宋元双方投入军队且號稱30餘万，结果在1279年告終，元军以少胜多，而宋军全军覆灭。此战之後，南宋正式滅亡，原有領土成為蒙古帝国的一部份。但蒙古人入主中原建立元朝後所編撰的《宋史》記載：“似道诛，爚死，鉴遁，宜中走海岛，宋亡。”將陈宜中於德祐二年（1276年）退走海島視為宋亡的標誌。\n",
+     "extract_html": "<p><b>崖门海战</b>，又称<b>厓山海战</b>、<b>厓门战役</b>、<b>厓门之役</b>等，是南宋末年宋军与元军的一次战役，这场战争直接牽涉到南宋的存亡。宋元双方投入军队且號稱30餘万，结果在1279年告終，元军以少胜多，而宋军全军覆灭。此战之後，南宋正式滅亡，原有領土成為蒙古帝国的一部份。但蒙古人入主中原建立元朝後所編撰的《宋史》記載：“似道诛，爚死，鉴遁，宜中走海岛，宋亡。”將陈宜中於德祐二年（1276年）退走海島視為宋亡的標誌。\n</p>",
+     "normalizedtitle": "崖门海战"
+    },
+    {
+     "type": "standard",
+     "title": "元朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">元朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7313",
+     "titles": {
+      "canonical": "元朝",
+      "normalized": "元朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">元朝</span></span>"
+     },
+     "pageid": 923,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Yuan_dynasty_under_Kublai_Khan.png/330px-Yuan_dynasty_under_Kublai_Khan.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 274
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Yuan_dynasty_under_Kublai_Khan.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2496,
+      "height": 2073
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95407732",
+     "tid": "b0ecfbf0-f910-11f1-aacd-1d3004b05bdb",
+     "timestamp": "2026-11-04T23:05:48Z",
+     "description": "蒙古族建立的中國朝代",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%83%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%83%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%83%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%83%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%83%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%83%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%83%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%83%E6%9C%9D"
+      }
+     },
+     "extract": "元朝，国号大元（详见国号一节），又称蒙元、皇元，是中国历史上由蒙古族所建立的朝代。中統元年（1260年），忽必烈自立為「大蒙古国皇帝」，後於至元八年（1271年）取儒士劉秉忠建議，取《易經》“大哉乾元”之意，定漢文國號為「大元」，改蒙古語国号「大蒙古国」為「大元大蒙古国」，定都於漢地元大都（今北京市），建立元朝。自此，蒙古大汗同時也被尊為中國皇帝。至元十六年（1279年）元軍攻滅南宋殘餘勢力，征服全中國，共11位皇帝，國祚98年。\n",
+     "extract_html": "<p><b>元朝</b>，国号<b>大元</b>（详见国号一节），又称<b>蒙元</b>、<b>皇元</b>，是中国历史上由蒙古族所建立的朝代。中統元年（1260年），忽必烈自立為「大蒙古国皇帝」，後於至元八年（1271年）取儒士劉秉忠建議，取《易經》“大哉乾元”之意，定漢文國號為「大元」，改蒙古語国号「大蒙古国」為「<b>大元大蒙古国</b>」，定都於漢地元大都（今北京市），建立元朝。自此，蒙古大汗同時也被尊為中國皇帝。至元十六年（1279年）元軍攻滅南宋殘餘勢力，征服全中國，共11位皇帝，國祚98年。\n</p>",
+     "normalizedtitle": "元朝"
+    },
+    {
+     "type": "standard",
+     "title": "宋朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">宋朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7462",
+     "titles": {
+      "canonical": "宋朝",
+      "normalized": "宋朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">宋朝</span></span>"
+     },
+     "pageid": 922,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%E5%8C%97%E5%AE%8B%E7%96%86%E5%9F%9F%E5%9B%BE%EF%BC%88%E7%AE%80%EF%BC%89.png/330px-%E5%8C%97%E5%AE%8B%E7%96%86%E5%9F%9F%E5%9B%BE%EF%BC%88%E7%AE%80%EF%BC%89.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 298
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/72/%E5%8C%97%E5%AE%8B%E7%96%86%E5%9F%9F%E5%9B%BE%EF%BC%88%E7%AE%80%EF%BC%89.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1118,
+      "height": 1009
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96084755",
+     "tid": "bc0c3440-f912-11f1-bf1b-f479d5085cfa",
+     "timestamp": "2026-12-13T09:44:17Z",
+     "description": "10世纪中后叶至13世纪中后叶中國朝代，分為「北宋」和「南宋」",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%8B%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AE%8B%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%8B%E6%9C%9D"
+      }
+     },
+     "extract": "宋朝 是中国历史上的一个重要朝代。根据首都及疆域的变迁，可细分為北宋與南宋，合稱兩宋，共經歷18任皇帝的統治，國祚共歷319年。宋朝是中國建立皇帝制度後，國祚延續最長的一個中國朝代（漢朝因被新朝及更始帝時期隔斷而非國祚延續最長）。因国君姓赵，为區别于南北朝时期的南朝宋，故亦称“赵宋”。又因五德終始說，宋朝为火德，因而也被称为“火宋”、“炎宋”。北方政權辽和金两国以宋朝位处其南方，称其为“南朝”，并自诩为“北朝”，西夏又因宋朝位于其东南，特称其为“东朝”。\n",
+     "extract_html": "<p><b>宋朝</b> 是中国历史上的一个重要朝代。根据首都及疆域的变迁，可细分為北宋與南宋，合稱<b>兩宋</b>，共經歷18任皇帝的統治，國祚共歷319年。宋朝是中國建立皇帝制度後，國祚延續最長的一個中國朝代（漢朝因被新朝及更始帝時期隔斷而非國祚延續最長）。因国君姓赵，为區别于南北朝时期的南朝宋，故亦称“<b>赵宋</b>”。又因五德終始說，宋朝为火德，因而也被称为“火宋”、“炎宋”。北方政權辽和金两国以宋朝位处其南方，称其为“南朝”，并自诩为“北朝”，西夏又因宋朝位于其东南，特称其为“东朝”。\n</p>",
+     "normalizedtitle": "宋朝"
+    }
+   ],
+   "year": 1279
+  }
+ ]
+}

@@ -1,0 +1,848 @@
+{
+ "selected": [
+  {
+   "text": "美國國家航空暨太空總署發射的航海家2號（圖）探測器成為首個掠過天王星的太空探測器。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1986年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1986年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2430",
+     "titles": {
+      "canonical": "1986年",
+      "normalized": "1986年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1986年</span></span>"
+     },
+     "pageid": 6027,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94268051",
+     "tid": "397aff10-f7fb-11f1-9998-a4e96a9ed5a9",
+     "timestamp": "2026-09-09T20:18:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1986%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1986%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1986%E5%B9%B4"
+      }
+     },
+     "extract": "1986年是一個平年，第一天是星期三。\n",
+     "extract_html": "<p><b>1986年</b>是一個平年，第一天是星期三。\n</p>",
+     "normalizedtitle": "1986年"
+    },
+    {
+     "type": "standard",
+     "title": "美国国家航空航天局",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国国家航空航天局</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q23548",
+     "titles": {
+      "canonical": "美国国家航空航天局",
+      "normalized": "美国国家航空航天局",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国国家航空航天局</span></span>"
+     },
+     "pageid": 5677,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/langzh-330px-NASA_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 276
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/langzh-120px-NASA_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 110,
+      "height": 92
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93512051",
+     "tid": "24327700-f882-11f1-a25b-306bebe56837",
+     "timestamp": "2026-07-17T06:10:12Z",
+     "description": "美國負責航空事業的政府機構",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 38.88305556,
+      "lon": -77.01638889
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80"
+      }
+     },
+     "extract": "美国国家航空航天局 是美国联邦政府的独立机构，负责制定執行美国的民用太空计划及進行航空科學和太空科學研究。\n",
+     "extract_html": "<p><b>美国国家航空航天局</b> 是美国联邦政府的独立机构，负责制定執行美国的民用太空计划及進行航空科學和太空科學研究。\n</p>",
+     "normalizedtitle": "美国国家航空航天局"
+    },
+    {
+     "type": "standard",
+     "title": "旅行者2号",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">旅行者2号</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q48475",
+     "titles": {
+      "canonical": "旅行者2号",
+      "normalized": "旅行者2号",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">旅行者2号</span></span>"
+     },
+     "pageid": 111302,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Voyager.jpg/330px-Voyager.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 258
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Voyager.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 626
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997786",
+     "tid": "a387b290-f8be-11f1-a5ce-ed01dcf35316",
+     "timestamp": "2026-12-06T04:38:36Z",
+     "description": "1977年发射的探测器",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%85%E8%A1%8C%E8%80%852%E5%8F%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%97%85%E8%A1%8C%E8%80%852%E5%8F%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%85%E8%A1%8C%E8%80%852%E5%8F%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%85%E8%A1%8C%E8%80%852%E5%8F%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%85%E8%A1%8C%E8%80%852%E5%8F%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%97%85%E8%A1%8C%E8%80%852%E5%8F%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%85%E8%A1%8C%E8%80%852%E5%8F%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%85%E8%A1%8C%E8%80%852%E5%8F%B7"
+      }
+     },
+     "extract": "旅行者2号（英語：Voyager 2）是一艘於1977年8月20日發射的美國太空總署無人星際太空船，截至2020年依然正常運作，是有史以來運作時間最久的太空探測器。截至2023年8月16日止，航海家2號正處於離太陽133.49 AU（2.00×1010 km）的位置。它與其姊妹船旅行者1號基本上設計相同。不同的是旅行者2號循一個較慢的飛行軌跡，使它能夠保持在黃道（即太陽系眾行星的軌道水平面）之中，藉此在1981年的時候透過土星的引力加速飛往天王星和海王星。正因如此，它並沒有像它的姊妹旅行者1號一樣能夠如此靠近土衛六。但它因此而成為了第一艘造訪天王星和海王星的太空船，完成了藉這個176年一遇的行星幾何排陣而造訪四顆氣體巨行星的機會。\n",
+     "extract_html": "<p><b>旅行者2号</b>（英語：Voyager 2）是一艘於1977年8月20日發射的美國太空總署無人星際太空船，截至2020年依然正常運作，是有史以來運作時間最久的太空探測器。截至2023年8月16日止，航海家2號正處於離太陽133.49 AU（2.00<span>×</span>10<sup>10</sup> km）的位置。它與其姊妹船旅行者1號基本上設計相同。不同的是旅行者2號循一個較慢的飛行軌跡，使它能夠保持在黃道（即太陽系眾行星的軌道水平面）之中，藉此在1981年的時候透過土星的引力加速飛往天王星和海王星。正因如此，它並沒有像它的姊妹旅行者1號一樣能夠如此靠近土衛六。但它因此而成為了第一艘造訪天王星和海王星的太空船，完成了藉這個176年一遇的行星幾何排陣而造訪四顆氣體巨行星的機會。\n</p>",
+     "normalizedtitle": "旅行者2号"
+    },
+    {
+     "type": "standard",
+     "title": "天王星探測",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天王星探測</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2609494",
+     "titles": {
+      "canonical": "天王星探測",
+      "normalized": "天王星探測",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天王星探測</span></span>"
+     },
+     "pageid": 2888087,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Uranus.jpg/330px-Uranus.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Uranus.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 750,
+      "height": 750
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92154789",
+     "tid": "16cdf450-f859-11f1-bf89-4983f5865cf0",
+     "timestamp": "2026-04-04T00:37:59Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F%E6%8E%A2%E6%B8%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F%E6%8E%A2%E6%B8%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F%E6%8E%A2%E6%B8%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E7%8E%8B%E6%98%9F%E6%8E%A2%E6%B8%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F%E6%8E%A2%E6%B8%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A9%E7%8E%8B%E6%98%9F%E6%8E%A2%E6%B8%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F%E6%8E%A2%E6%B8%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E7%8E%8B%E6%98%9F%E6%8E%A2%E6%B8%AC"
+      }
+     },
+     "extract": "至今人類對天王星的探測只有透過望遠鏡和NASA所發射，於1986年1月24日最接近天王星的航海家二號太空探測器。航海家二號發現了天王星的10顆衛星，並探測了天王星的寒冷大氣層和環，同時發現了2圈新的光環。航海家二號還對天王星的5顆最大的衛星表面拍攝，並發現這些衛星的表面有許多撞擊坑和峽谷。\n",
+     "extract_html": "<p>至今人類對<b>天王星的探測</b>只有透過望遠鏡和NASA所發射，於1986年1月24日最接近天王星的航海家二號太空探測器。航海家二號發現了天王星的10顆衛星，並探測了天王星的寒冷大氣層和環，同時發現了2圈新的光環。航海家二號還對天王星的5顆最大的衛星表面拍攝，並發現這些衛星的表面有許多撞擊坑和峽谷。\n</p>",
+     "normalizedtitle": "天王星探測"
+    },
+    {
+     "type": "standard",
+     "title": "天王星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天王星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q324",
+     "titles": {
+      "canonical": "天王星",
+      "normalized": "天王星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天王星</span></span>"
+     },
+     "pageid": 18498,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Uranus_Voyager2_color_calibrated.png/330px-Uranus_Voyager2_color_calibrated.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/Uranus_Voyager2_color_calibrated.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 830,
+      "height": 830
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96030982",
+     "tid": "0edd0ac0-f916-11f1-8ff7-aae4babdaa85",
+     "timestamp": "2026-12-08T19:31:30Z",
+     "description": "距離太陽第七近的行星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E7%8E%8B%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A9%E7%8E%8B%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E7%8E%8B%E6%98%9F"
+      }
+     },
+     "extract": "天王星 是一顆在太陽系中離太陽第七近的青色行星，其體積在太陽系中排名第三、質量排名第四。\n",
+     "extract_html": "<p><b>天王星</b> 是一顆在太陽系中離太陽第七近的青色行星，其體積在太陽系中排名第三、質量排名第四。\n</p>",
+     "normalizedtitle": "天王星"
+    }
+   ],
+   "year": 1986
+  },
+  {
+   "text": "印度航空101號班機（波音707）在法國和意大利交界處的勃朗峰墜毀，機上117人全部遇難。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1966年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1966年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2649",
+     "titles": {
+      "canonical": "1966年",
+      "normalized": "1966年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1966年</span></span>"
+     },
+     "pageid": 2696,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/1966-07_1966%E5%B9%B4%E6%B2%B3%E5%8C%97%E5%9C%B0%E9%9C%87%E8%B5%88%E7%81%BE.jpg/330px-1966-07_1966%E5%B9%B4%E6%B2%B3%E5%8C%97%E5%9C%B0%E9%9C%87%E8%B5%88%E7%81%BE.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 246
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/1966-07_1966%E5%B9%B4%E6%B2%B3%E5%8C%97%E5%9C%B0%E9%9C%87%E8%B5%88%E7%81%BE.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 752,
+      "height": 561
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96129806",
+     "tid": "aef1ff20-f9e8-11f1-b748-c95b6420c7fc",
+     "timestamp": "2026-12-17T07:08:37Z",
+     "description": "1960年代的第7个年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1966%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1966%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1966%E5%B9%B4"
+      }
+     },
+     "extract": "1966年是一个平年，第一天从星期六开始。\n",
+     "extract_html": "<p><b>1966年</b>是一个平年，第一天从星期六开始。\n</p>",
+     "normalizedtitle": "1966年"
+    },
+    {
+     "type": "standard",
+     "title": "印度航空101號班機空難",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">印度航空101號班機空難</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q4016228",
+     "titles": {
+      "canonical": "印度航空101號班機空難",
+      "normalized": "印度航空101號班機空難",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">印度航空101號班機空難</span></span>"
+     },
+     "pageid": 3909299,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Air-India_Boeing_707-400_Manteufel.jpg/330px-Air-India_Boeing_707-400_Manteufel.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Air-India_Boeing_707-400_Manteufel.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 683
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90327661",
+     "tid": "bc9896d0-f843-11f1-8913-8b7ffb539212",
+     "timestamp": "2025-11-28T02:59:07Z",
+     "coordinates": {
+      "lat": 45.87777778,
+      "lon": 6.86666667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%A9%BA101%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%A9%BA101%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%A9%BA101%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%A9%BA101%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%A9%BA101%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%A9%BA101%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%A9%BA101%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%B0%E5%BA%A6%E8%88%AA%E7%A9%BA101%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3"
+      }
+     },
+     "extract": "印度航空101號班機空難是印度航空一班的來回賈特拉帕蒂·希瓦吉國際機場至倫敦希斯洛機場定期航班，1966年1月24日，一架波音707客機墜毀於白朗峰附近，造成117人死亡，其中包括印度核物理学家霍米·贾汗季·巴巴。\n",
+     "extract_html": "<p><b>印度航空101號班機空難</b>是印度航空一班的來回賈特拉帕蒂·希瓦吉國際機場至倫敦希斯洛機場定期航班，1966年1月24日，一架波音707客機墜毀於白朗峰附近，造成117人死亡，其中包括印度核物理学家霍米·贾汗季·巴巴。\n</p>",
+     "normalizedtitle": "印度航空101號班機空難"
+    },
+    {
+     "type": "standard",
+     "title": "波音707",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波音707</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6394",
+     "titles": {
+      "canonical": "波音707",
+      "normalized": "波音707",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波音707</span></span>"
+     },
+     "pageid": 99155,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Boeing_707-321B_N421PA_Pan_American_World_Airways_%28Pan_Am%29.jpg/330px-Boeing_707-321B_N421PA_Pan_American_World_Airways_%28Pan_Am%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 247
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Boeing_707-321B_N421PA_Pan_American_World_Airways_%28Pan_Am%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1574,
+      "height": 1180
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95236498",
+     "tid": "7b5586d0-f918-11f1-b54f-65528528bcdf",
+     "timestamp": "2026-10-24T11:52:41Z",
+     "description": "波音公司研製的噴射機",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3707",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3707?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3707?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E9%9F%B3707"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3707",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%A2%E9%9F%B3707",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3707?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E9%9F%B3707"
+      }
+     },
+     "extract": "波音707是美國波音公司在1950年代研發的首款四引擎噴射式單走道客機，由波音367-80設計發展，載客量為140至189人，航程為2,500至5,750海里（4,630至10,650公里）。\n",
+     "extract_html": "<p><b>波音707</b>是美國波音公司在1950年代研發的首款四引擎噴射式單走道客機，由波音367-80設計發展，載客量為140至189人，航程為2,500至5,750海里（4,630至10,650公里）。\n</p>",
+     "normalizedtitle": "波音707"
+    },
+    {
+     "type": "standard",
+     "title": "勃朗峰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">勃朗峰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q583",
+     "titles": {
+      "canonical": "勃朗峰",
+      "normalized": "勃朗峰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">勃朗峰</span></span>"
+     },
+     "pageid": 316693,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Monte_bianco.JPG/330px-Monte_bianco.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Monte_bianco.JPG/3840px-Monte_bianco.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4928,
+      "height": 3264
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91943992",
+     "tid": "b8d9f860-f918-11f1-beb4-88cff7ec9ec3",
+     "timestamp": "2026-03-19T01:32:27Z",
+     "description": "阿尔卑斯山脉的最高峰",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8B%83%E6%9C%97%E5%B3%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8B%83%E6%9C%97%E5%B3%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8B%83%E6%9C%97%E5%B3%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8B%83%E6%9C%97%E5%B3%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8B%83%E6%9C%97%E5%B3%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8B%83%E6%9C%97%E5%B3%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8B%83%E6%9C%97%E5%B3%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8B%83%E6%9C%97%E5%B3%B0"
+      }
+     },
+     "extract": "勃朗峰，是阿爾卑斯山的最高峰，位於法國的上薩瓦省和義大利的瓦萊達奧斯塔大區的交界處。勃朗峰是西歐與歐盟境內的最高峰，海拔為4,808.73公尺。勃朗峰於1786年8月8日首次被人類登頂。勃朗峰有時也被稱為「白色少女」 或「白色山峰」。\n",
+     "extract_html": "<p><b>勃朗峰</b>，是阿爾卑斯山的最高峰，位於法國的上薩瓦省和義大利的瓦萊達奧斯塔大區的交界處。勃朗峰是西歐與歐盟境內的最高峰，海拔為4,808.73公尺。勃朗峰於1786年8月8日首次被人類登頂。勃朗峰有時也被稱為「白色少女」 或「白色山峰」。\n</p>",
+     "normalizedtitle": "勃朗峰"
+    }
+   ],
+   "year": 1966
+  },
+  {
+   "text": "約翰·巴蘭斯任新西蘭總理。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1891年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1891年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7837",
+     "titles": {
+      "canonical": "1891年",
+      "normalized": "1891年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1891年</span></span>"
+     },
+     "pageid": 11978,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860433",
+     "tid": "45e816a0-f6a9-11f1-bed1-f69f781e81ed",
+     "timestamp": "2026-05-31T01:14:43Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1891%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1891%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1891%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1891年"
+    }
+   ],
+   "year": 1891
+  },
+  {
+   "text": "教宗額我略七世被亨利四世廢黜。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1076年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1076年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19440",
+     "titles": {
+      "canonical": "1076年",
+      "normalized": "1076年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1076年</span></span>"
+     },
+     "pageid": 14601,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92792641",
+     "tid": "489117a0-f5da-11f1-8537-b50953b9ac6f",
+     "timestamp": "2026-05-25T14:10:23Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1076%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1076%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1076%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1076%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1076%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1076%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1076%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1076%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1076年"
+    },
+    {
+     "type": "standard",
+     "title": "教宗",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">教宗</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19546",
+     "titles": {
+      "canonical": "教宗",
+      "normalized": "教宗",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">教宗</span></span>"
+     },
+     "pageid": 5836,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Emblem_of_the_Holy_See_usual.svg/langzh-330px-Emblem_of_the_Holy_See_usual.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 449
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Emblem_of_the_Holy_See_usual.svg/langzh-960px-Emblem_of_the_Holy_See_usual.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 675,
+      "height": 918
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95704268",
+     "tid": "32199d10-f9f1-11f1-a79b-7f456c0a66e8",
+     "timestamp": "2026-11-19T17:47:24Z",
+     "description": "全世界天主教會的領袖",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%99%E5%AE%97"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%95%99%E5%AE%97",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%99%E5%AE%97"
+      }
+     },
+     "extract": "教宗，又称教皇，是羅馬主教，為普世天主教會的最高領袖、以及梵蒂岡城國國家元首，在天主教會傳統上認為是耶穌十二宗徒之長聖伯多祿权柄的继承人，被天主教会视为“基督在世之代表”。根據現行宗座宪章，教宗由符合資格的樞機透過秘密會議选举產生，通常终身任职。其主教座，即聖座，為普世天主教會的最高领导机构，在國際社會擁有特別的主權地位。現任（第267任）教宗是良十四世，於2025年5月8日當選。\n",
+     "extract_html": "<p><b>教宗</b>，又称<b>教皇</b>，是羅馬主教，為普世天主教會的最高領袖、以及梵蒂岡城國國家元首，在天主教會傳統上認為是耶穌十二宗徒之長聖伯多祿权柄的继承人，被天主教会视为“<span class=\"ilh-all\"><span class=\"ilh-page\">基督在世之代表</span></span>”。根據現行宗座宪章，教宗由符合資格的樞機透過秘密會議选举產生，通常终身任职。其主教座，即聖座，為普世天主教會的最高领导机构，在國際社會擁有特別的主權地位。現任（第267任）教宗是良十四世，於2025年5月8日當選。\n</p>",
+     "normalizedtitle": "教宗"
+    },
+    {
+     "type": "standard",
+     "title": "額我略七世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">額我略七世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q133063",
+     "titles": {
+      "canonical": "額我略七世",
+      "normalized": "額我略七世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">額我略七世</span></span>"
+     },
+     "pageid": 66811,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gregory_VII.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 253,
+      "height": 479
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gregory_VII.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 253,
+      "height": 479
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90114567",
+     "tid": "b92188b0-f918-11f1-bdbe-b556c209d4c5",
+     "timestamp": "2025-11-20T02:34:34Z",
+     "description": "天主教會第157任教宗",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96"
+      }
+     },
+     "extract": "聖額我略七世 原名索瓦纳的希尔德布兰德，於圖夏出生。他于1073年4月22日當选教宗，同年6月30日即位至1085年5月25日為止。他是以一致欢呼的方式當選教宗。\n",
+     "extract_html": "<p>聖<b>額我略七世</b> 原名<b>索瓦纳的希尔德布兰德</b>，於<span class=\"ilh-all\"><span class=\"ilh-page\">圖夏</span></span>出生。他于1073年4月22日當选教宗，同年6月30日即位至1085年5月25日為止。他是以一致欢呼的方式當選教宗。\n</p>",
+     "normalizedtitle": "額我略七世"
+    },
+    {
+     "type": "standard",
+     "title": "亨利四世_(神圣罗马帝国)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亨利四世 (神圣罗马帝国)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q60094",
+     "titles": {
+      "canonical": "亨利四世_(神圣罗马帝国)",
+      "normalized": "亨利四世 (神圣罗马帝国)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亨利四世 (神圣罗马帝国)</span></span>"
+     },
+     "pageid": 65449,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Heinrich_Regen.jpg/330px-Heinrich_Regen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 197
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Heinrich_Regen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1738,
+      "height": 1038
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95851508",
+     "tid": "8abd0a60-f75d-11f1-97bd-d9510fb683c9",
+     "timestamp": "2026-11-27T02:25:54Z",
+     "description": "神聖羅馬帝國皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      }
+     },
+     "extract": "亨利四世，萨利安王朝的第三位罗马人民的国王（1056年—1105年在位）和神聖羅馬皇帝（1084年加冕）。他也是德意志的巴伐利亚公爵。亨利四世在他的統治末期（1103年）曾首次頒佈“天主的和平”，禁止諸侯私戰。他与教宗格里高利七世之间围绕主教叙任权爆发了激烈的叙任权斗争。\n",
+     "extract_html": "<p><b>亨利四世</b>，萨利安王朝的第三位罗马人民的国王（1056年—1105年在位）和神聖羅馬皇帝（1084年加冕）。他也是德意志的巴伐利亚公爵。亨利四世在他的統治末期（1103年）曾首次頒佈“天主的和平”，禁止諸侯私戰。他与教宗格里高利七世之间围绕主教叙任权爆发了激烈的叙任权斗争。\n</p>",
+     "normalizedtitle": "亨利四世 (神圣罗马帝国)"
+    }
+   ],
+   "year": 1076
+  },
+  {
+   "text": "在羅馬皇帝卡利古拉遭到刺殺後，羅馬禁衛軍擁立其親戚克勞狄一世繼任皇帝。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "41年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">41年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q23777",
+     "titles": {
+      "canonical": "41年",
+      "normalized": "41年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">41年</span></span>"
+     },
+     "pageid": 12773,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92633814",
+     "tid": "4574f1f0-f9a8-11f1-ab02-f39d8e409648",
+     "timestamp": "2026-05-12T15:23:22Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/41%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/41%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/41%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:41%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/41%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/41%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/41%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:41%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "41年"
+    },
+    {
+     "type": "standard",
+     "title": "卡利古拉",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡利古拉</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1409",
+     "titles": {
+      "canonical": "卡利古拉",
+      "normalized": "卡利古拉",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡利古拉</span></span>"
+     },
+     "pageid": 70600,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Caligula_Ny_Carlsberg_Glyptotek_IN1453.jpg/330px-Caligula_Ny_Carlsberg_Glyptotek_IN1453.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 413
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Caligula_Ny_Carlsberg_Glyptotek_IN1453.jpg/3840px-Caligula_Ny_Carlsberg_Glyptotek_IN1453.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4400,
+      "height": 5500
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95938440",
+     "tid": "575d56a0-f9f3-11f1-95f0-76108f9e89ed",
+     "timestamp": "2026-12-01T10:10:34Z",
+     "description": "罗马帝国皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%88%A9%E5%8F%A4%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%88%A9%E5%8F%A4%E6%8B%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%88%A9%E5%8F%A4%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E5%88%A9%E5%8F%A4%E6%8B%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%88%A9%E5%8F%A4%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%A1%E5%88%A9%E5%8F%A4%E6%8B%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E5%88%A9%E5%8F%A4%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E5%88%A9%E5%8F%A4%E6%8B%89"
+      }
+     },
+     "extract": "蓋烏斯·尤利烏斯·凱撒·奧古斯都·日耳曼尼庫斯，羅馬皇帝，37年至41年在位，為儒略-克劳狄王朝第三任皇帝。其父為羅馬名將日耳曼尼庫斯，母為大阿格里皮娜。其生於提比略即位前二年，幼時隨父母及手足在日耳曼尼亚。其本名取自尤利烏斯·凱撒，然因常著軍靴，為士兵暱稱「卡利古拉」（意為「小靴」）。\n",
+     "extract_html": "<p><b>蓋烏斯·尤利烏斯·凱撒·奧古斯都·日耳曼尼庫斯</b>，羅馬皇帝，37年至41年在位，為儒略-克劳狄王朝第三任皇帝。其父為羅馬名將日耳曼尼庫斯，母為大阿格里皮娜。其生於提比略即位前二年，幼時隨父母及手足在日耳曼尼亚。其本名取自尤利烏斯·凱撒，然因常著軍靴，為士兵暱稱「卡利古拉」（意為「小靴」）。\n</p>",
+     "normalizedtitle": "卡利古拉"
+    },
+    {
+     "type": "standard",
+     "title": "克勞狄烏斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克勞狄烏斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1411",
+     "titles": {
+      "canonical": "克勞狄烏斯",
+      "normalized": "克勞狄烏斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克勞狄烏斯</span></span>"
+     },
+     "pageid": 122314,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Claudius_crop.jpg/330px-Claudius_crop.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 436
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/71/Claudius_crop.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2340,
+      "height": 3092
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94991144",
+     "tid": "8b7d6f10-f6ab-11f1-95c1-78bc9e89a970",
+     "timestamp": "2026-10-13T04:00:29Z",
+     "description": "罗马帝国皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%8B%9E%E7%8B%84%E7%83%8F%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%8B%9E%E7%8B%84%E7%83%8F%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%8B%9E%E7%8B%84%E7%83%8F%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E5%8B%9E%E7%8B%84%E7%83%8F%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%8B%9E%E7%8B%84%E7%83%8F%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%8B%E5%8B%9E%E7%8B%84%E7%83%8F%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%8B%9E%E7%8B%84%E7%83%8F%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E5%8B%9E%E7%8B%84%E7%83%8F%E6%96%AF"
+      }
+     },
+     "extract": "提比略·克勞狄烏斯·凯撒·奥古斯都·日耳曼尼庫斯，通稱克勞狄烏斯（Claudius），羅馬皇帝，41年至54年在位，為儒略-克劳狄王朝第四任皇帝。其父為德鲁苏斯，母為小安东尼娅。他於其父正以軍團司令駐在罗马高卢卢格杜努姆時出生，是首位生於義大利本土之外之羅馬皇帝。\n",
+     "extract_html": "<p><b>提比略·克勞狄烏斯·凯撒·奥古斯都·日耳曼尼庫斯</b>，通稱<b>克勞狄烏斯</b>（Claudius），羅馬皇帝，41年至54年在位，為儒略-克劳狄王朝第四任皇帝。其父為德鲁苏斯，母為小安东尼娅。他於其父正以軍團司令駐在罗马高卢卢格杜努姆時出生，是首位生於義大利本土之外之羅馬皇帝。\n</p>",
+     "normalizedtitle": "克勞狄烏斯"
+    }
+   ],
+   "year": 41
+  }
+ ]
+}

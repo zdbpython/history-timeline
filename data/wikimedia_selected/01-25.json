@@ -1,0 +1,990 @@
+{
+ "selected": [
+  {
+   "text": "埃及各大城市組織要求總統胡斯尼·穆巴拉克下臺的抗議活動，埃及革命（圖）爆發。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2011年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1994",
+     "titles": {
+      "canonical": "2011年",
+      "normalized": "2011年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年</span></span>"
+     },
+     "pageid": 186380,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94575341",
+     "tid": "61648850-f97e-11f1-8125-82452e2fd02e",
+     "timestamp": "2026-09-26T04:20:57Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2011%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4"
+      }
+     },
+     "extract": "2011年是一個平年，第一天是星期六。\n",
+     "extract_html": "<p><b>2011年</b>是一個平年，第一天是星期六。\n</p>",
+     "normalizedtitle": "2011年"
+    },
+    {
+     "type": "standard",
+     "title": "胡斯尼·穆巴拉克",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">胡斯尼·穆巴拉克</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q34105",
+     "titles": {
+      "canonical": "胡斯尼·穆巴拉克",
+      "normalized": "胡斯尼·穆巴拉克",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">胡斯尼·穆巴拉克</span></span>"
+     },
+     "pageid": 130418,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Hosni_Mubarak_-_Official_Photo.JPG/330px-Hosni_Mubarak_-_Official_Photo.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 431
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/89/Hosni_Mubarak_-_Official_Photo.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 392,
+      "height": 512
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92828573",
+     "tid": "e92228c0-f45a-11f1-bd83-9bbb54641a73",
+     "timestamp": "2026-05-28T13:26:22Z",
+     "description": "前任埃及总统",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%96%AF%E5%B0%BC%C2%B7%E7%A9%86%E5%B7%B4%E6%8B%89%E5%85%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%96%AF%E5%B0%BC%C2%B7%E7%A9%86%E5%B7%B4%E6%8B%89%E5%85%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%96%AF%E5%B0%BC%C2%B7%E7%A9%86%E5%B7%B4%E6%8B%89%E5%85%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%83%A1%E6%96%AF%E5%B0%BC%C2%B7%E7%A9%86%E5%B7%B4%E6%8B%89%E5%85%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%96%AF%E5%B0%BC%C2%B7%E7%A9%86%E5%B7%B4%E6%8B%89%E5%85%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%83%A1%E6%96%AF%E5%B0%BC%C2%B7%E7%A9%86%E5%B7%B4%E6%8B%89%E5%85%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%96%AF%E5%B0%BC%C2%B7%E7%A9%86%E5%B7%B4%E6%8B%89%E5%85%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%83%A1%E6%96%AF%E5%B0%BC%C2%B7%E7%A9%86%E5%B7%B4%E6%8B%89%E5%85%8B"
+      }
+     },
+     "extract": "穆罕默德·胡斯尼·赛义德·穆巴拉克，埃及前總統、副總統、總理，退役空軍上將。他自1981年10月至2011年2月擔任埃及总统，长达29年4個月，是奥斯曼帝国的阿里帕夏以来在位时间最长的埃及统治者。参政前，他一直在埃及空军内担任高级军官。在埃及总统萨达特遇刺后，他于1981年10月14日就任埃及总统。\n",
+     "extract_html": "<p><b>穆罕默德·胡斯尼·赛义德·穆巴拉克</b>，埃及前總統、副總統、總理，退役空軍上將。他自1981年10月至2011年2月擔任埃及总统，长达29年4個月，是奥斯曼帝国的阿里帕夏以来在位时间最长的埃及统治者。参政前，他一直在埃及空军内担任高级军官。在埃及总统萨达特遇刺后，他于1981年10月14日就任埃及总统。\n</p>",
+     "normalizedtitle": "胡斯尼·穆巴拉克"
+    },
+    {
+     "type": "standard",
+     "title": "2011年埃及革命",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年埃及革命</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q29198",
+     "titles": {
+      "canonical": "2011年埃及革命",
+      "normalized": "2011年埃及革命",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年埃及革命</span></span>"
+     },
+     "pageid": 1512912,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Egyptian_protests_at_Giza_Jan_25.jpg/330px-Egyptian_protests_at_Giza_Jan_25.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 186
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Egyptian_protests_at_Giza_Jan_25.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3840,
+      "height": 2160
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94775661",
+     "tid": "82be7540-f917-11f1-b05f-22979c8f073b",
+     "timestamp": "2026-10-05T15:44:17Z",
+     "description": "一系列反政府活动",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4%E5%9F%83%E5%8F%8A%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4%E5%9F%83%E5%8F%8A%E9%9D%A9%E5%91%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4%E5%9F%83%E5%8F%8A%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4%E5%9F%83%E5%8F%8A%E9%9D%A9%E5%91%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4%E5%9F%83%E5%8F%8A%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2011%E5%B9%B4%E5%9F%83%E5%8F%8A%E9%9D%A9%E5%91%BD",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4%E5%9F%83%E5%8F%8A%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4%E5%9F%83%E5%8F%8A%E9%9D%A9%E5%91%BD"
+      }
+     },
+     "extract": "2011年埃及革命又稱埃及“1·25”革命，是指从2011年1月25日开始的由埃及民众爆发所进行的一系列街头示威、游行、集会、罢工等抗议活动向政府表达不满。由于当日正值埃及法定警察假日，所以一个名为4月6日青年运动的组织选定该日作为示威活动开始的日子。抗议示威活动在开罗和亞歷山卓最为激烈，在埃及的其他城市也有明显的抗议示威活动。超过一百万人参与了此次抗议，他们要求埃及总统穆巴拉克下台。此次大规模示威成为了自1977年埃及发生“面包暴动”以来近30年内发生的规模最大的民主化的示威运动。\n",
+     "extract_html": "<p><b>2011年埃及革命</b>又稱<b>埃及“1·25”革命</b>，是指从2011年1月25日开始的由埃及民众爆发所进行的一系列街头示威、<span class=\"mw-disambig\">游行</span>、集会、罢工等抗议活动向政府表达不满。由于当日正值埃及法定警察假日，所以一个名为4月6日青年运动的组织选定该日作为示威活动开始的日子。抗议示威活动在开罗和亞歷山卓最为激烈，在埃及的其他城市也有明显的抗议示威活动。超过一百万人参与了此次抗议，他们要求埃及总统穆巴拉克下台。此次大规模示威成为了自1977年埃及发生“面包暴动”以来近30年内发生的规模最大的民主化的示威运动。\n</p>",
+     "normalizedtitle": "2011年埃及革命"
+    }
+   ],
+   "year": 2011
+  },
+  {
+   "text": "烏干達陸軍總司令發動軍事政變，推翻總統米爾頓·奧博特的統治。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1971年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1971年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2475",
+     "titles": {
+      "canonical": "1971年",
+      "normalized": "1971年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1971年</span></span>"
+     },
+     "pageid": 4907,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95954781",
+     "tid": "a8748ec0-f910-11f1-9bce-f940151617ee",
+     "timestamp": "2026-12-02T19:00:34Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1971%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1971%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1971%E5%B9%B4"
+      }
+     },
+     "extract": "1971年是一个平年，第一天从星期五开始。\n",
+     "extract_html": "<p><b>1971年</b>是一个平年，第一天从星期五开始。\n</p>",
+     "normalizedtitle": "1971年"
+    },
+    {
+     "type": "standard",
+     "title": "烏干達第一共和國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">烏干達第一共和國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5866984",
+     "titles": {
+      "canonical": "烏干達第一共和國",
+      "normalized": "烏干達第一共和國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">烏干達第一共和國</span></span>"
+     },
+     "pageid": 8438381,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/langzh-330px-Flag_of_Uganda.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/langzh-960px-Flag_of_Uganda.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90570071",
+     "tid": "f3fe3530-f94c-11f1-aee0-485097ca317b",
+     "timestamp": "2025-12-07T20:53:06Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B"
+      }
+     },
+     "extract": "烏干達第一共和國，1967年前稱烏干達獨立國，是烏干達廢止君主立憲，結束與英國的關係後建立的政權。\n",
+     "extract_html": "<p><b>烏干達第一共和國</b>，1967年前稱<b>烏干達獨立國</b>，是烏干達廢止君主立憲，結束與英國的關係後建立的政權。\n</p>",
+     "normalizedtitle": "烏干達第一共和國"
+    },
+    {
+     "type": "standard",
+     "title": "伊迪·阿敏",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊迪·阿敏</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q48231",
+     "titles": {
+      "canonical": "伊迪·阿敏",
+      "normalized": "伊迪·阿敏",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊迪·阿敏</span></span>"
+     },
+     "pageid": 64666,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Idi_Amin_at_UN_%28United_Nations%2C_New_York%29_gtfy.00132_%28cropped%29.jpg/330px-Idi_Amin_at_UN_%28United_Nations%2C_New_York%29_gtfy.00132_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 437
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Idi_Amin_at_UN_%28United_Nations%2C_New_York%29_gtfy.00132_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2054,
+      "height": 2717
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95874402",
+     "tid": "a125fef0-f939-11f1-999a-48c605d0b037",
+     "timestamp": "2026-11-28T06:35:45Z",
+     "description": "前任烏干達總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%BF%AA%C2%B7%E9%98%BF%E6%95%8F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%BF%AA%C2%B7%E9%98%BF%E6%95%8F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%BF%AA%C2%B7%E9%98%BF%E6%95%8F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E8%BF%AA%C2%B7%E9%98%BF%E6%95%8F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%BF%AA%C2%B7%E9%98%BF%E6%95%8F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%8A%E8%BF%AA%C2%B7%E9%98%BF%E6%95%8F",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%BF%AA%C2%B7%E9%98%BF%E6%95%8F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E8%BF%AA%C2%B7%E9%98%BF%E6%95%8F"
+      }
+     },
+     "extract": "伊迪·阿明·达达·乌梅，第3任乌干达总统，1971年—1979年在任。他以军事独裁者的身份统治国家，被认为是现代世界历史上最残暴的暴君之一。\n",
+     "extract_html": "<p><b>伊迪·阿明·达达·乌梅</b>，第3任乌干达总统，1971年—1979年在任。他以军事独裁者的身份统治国家，被认为是现代世界历史上最残暴的暴君之一。\n</p>",
+     "normalizedtitle": "伊迪·阿敏"
+    },
+    {
+     "type": "standard",
+     "title": "1971年烏干達政變",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1971年烏干達政變</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3653895",
+     "titles": {
+      "canonical": "1971年烏干達政變",
+      "normalized": "1971年烏干達政變",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1971年烏干達政變</span></span>"
+     },
+     "pageid": 8607125,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "80407108",
+     "tid": "198e25c0-f859-11f1-996e-16389c6ebfbf",
+     "timestamp": "2024-01-07T22:58:52Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4%E7%83%8F%E5%B9%B2%E9%81%94%E6%94%BF%E8%AE%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4%E7%83%8F%E5%B9%B2%E9%81%94%E6%94%BF%E8%AE%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4%E7%83%8F%E5%B9%B2%E9%81%94%E6%94%BF%E8%AE%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1971%E5%B9%B4%E7%83%8F%E5%B9%B2%E9%81%94%E6%94%BF%E8%AE%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4%E7%83%8F%E5%B9%B2%E9%81%94%E6%94%BF%E8%AE%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1971%E5%B9%B4%E7%83%8F%E5%B9%B2%E9%81%94%E6%94%BF%E8%AE%8A",
+       "edit": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4%E7%83%8F%E5%B9%B2%E9%81%94%E6%94%BF%E8%AE%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1971%E5%B9%B4%E7%83%8F%E5%B9%B2%E9%81%94%E6%94%BF%E8%AE%8A"
+      }
+     },
+     "extract": "1971年烏干達政變是指在1971年1月25日，烏干達陸軍總司令伊迪·阿敏率領的軍隊發動軍事政變，並成功推翻烏干達總統米爾頓·奧博特政府。在米爾頓·奧博特任內，烏干達軍隊反對該社會主義政權，認為其國內政策威脅軍人的經濟利益，因而計劃奪取政權。在政變發動之際，米爾頓·奧博特離開烏干達，並參加英聯邦在新加坡舉行的政府首腦會議。不過伊迪·阿敏仍然擔心米爾頓·奧博特可能反擊，並自立為獨裁者。這次軍事政變經常被視為是軍隊集體行動的案例。\n",
+     "extract_html": "<p><b>1971年烏干達政變</b>是指在1971年1月25日，烏干達陸軍總司令伊迪·阿敏率領的軍隊發動軍事政變，並成功推翻烏干達總統米爾頓·奧博特政府。在米爾頓·奧博特任內，烏干達軍隊反對該社會主義政權，認為其國內政策威脅軍人的經濟利益，因而計劃奪取政權。在政變發動之際，米爾頓·奧博特離開烏干達，並參加英聯邦在新加坡舉行的<span class=\"ilh-all\"><span class=\"ilh-page\">政府首腦會議</span></span>。不過伊迪·阿敏仍然擔心米爾頓·奧博特可能反擊，並自立為獨裁者。這次軍事政變經常被視為是軍隊集體行動的案例。\n</p>",
+     "normalizedtitle": "1971年烏干達政變"
+    },
+    {
+     "type": "standard",
+     "title": "烏干達第二共和國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">烏干達第二共和國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5866990",
+     "titles": {
+      "canonical": "烏干達第二共和國",
+      "normalized": "烏干達第二共和國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">烏干達第二共和國</span></span>"
+     },
+     "pageid": 8438320,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/langzh-330px-Flag_of_Uganda.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/langzh-960px-Flag_of_Uganda.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "80628829",
+     "tid": "f43c76b0-f94c-11f1-8004-4524979cc4d0",
+     "timestamp": "2024-01-25T01:45:31Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%83%8F%E5%B9%B2%E9%81%94%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9C%8B"
+      }
+     },
+     "extract": "烏干達第二共和國 是烏干達政變後建立的軍政府，存在於1971年到1979年，由烏干達陸軍元帥伊迪·阿明領導。\n",
+     "extract_html": "<p><b>烏干達第二共和國</b> 是烏干達政變後建立的軍政府，存在於1971年到1979年，由烏干達陸軍元帥伊迪·阿明領導。\n</p>",
+     "normalizedtitle": "烏干達第二共和國"
+    },
+    {
+     "type": "standard",
+     "title": "米尔顿·奥博特",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">米尔顿·奥博特</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q210069",
+     "titles": {
+      "canonical": "米尔顿·奥博特",
+      "normalized": "米尔顿·奥博特",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">米尔顿·奥博特</span></span>"
+     },
+     "pageid": 598397,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Obote_cropped.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 216,
+      "height": 250
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Obote_cropped.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 216,
+      "height": 250
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89995453",
+     "tid": "72b84fc0-f6f8-11f1-bc57-6f441ae50fbe",
+     "timestamp": "2025-11-14T23:39:39Z",
+     "description": "乌干达政治人物",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%B0%94%E9%A1%BF%C2%B7%E5%A5%A5%E5%8D%9A%E7%89%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%B0%94%E9%A1%BF%C2%B7%E5%A5%A5%E5%8D%9A%E7%89%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%B0%94%E9%A1%BF%C2%B7%E5%A5%A5%E5%8D%9A%E7%89%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B1%B3%E5%B0%94%E9%A1%BF%C2%B7%E5%A5%A5%E5%8D%9A%E7%89%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%B0%94%E9%A1%BF%C2%B7%E5%A5%A5%E5%8D%9A%E7%89%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%B1%B3%E5%B0%94%E9%A1%BF%C2%B7%E5%A5%A5%E5%8D%9A%E7%89%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%B0%94%E9%A1%BF%C2%B7%E5%A5%A5%E5%8D%9A%E7%89%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B1%B3%E5%B0%94%E9%A1%BF%C2%B7%E5%A5%A5%E5%8D%9A%E7%89%B9"
+      }
+     },
+     "extract": "阿波罗·米尔顿·奥博特，乌干达政治家，1962至1966年间出任该国总理，1966至1971及1980至1985年期间两度出任总统。1962年，他带领乌干达脱离英国殖民统治，走向独立，因而被视为现代乌干达的国父。1971年，他被伊迪·阿明将军推翻，1980年他重新掌权，但于1985年再次被推翻。奥博特第二次出任总统期间，乌干达发生内战，导致大量平民死亡，他亦被指涉及镇压异己。\n",
+     "extract_html": "<p><b>阿波罗·米尔顿·奥博特</b>，乌干达政治家，1962至1966年间出任该国总理，1966至1971及1980至1985年期间两度出任总统。1962年，他带领乌干达脱离英国殖民统治，走向独立，因而被视为现代乌干达的国父。1971年，他被伊迪·阿明将军推翻，1980年他重新掌权，但于1985年再次被推翻。奥博特第二次出任总统期间，乌干达发生内战，导致大量平民死亡，他亦被指涉及镇压异己。\n</p>",
+     "normalizedtitle": "米尔顿·奥博特"
+    }
+   ],
+   "year": 1971
+  },
+  {
+   "text": "在中国抗日战争期间，日军在河北省潘家峪村屠杀了1237名村民，史称潘家峪惨案。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1941年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1941年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5231",
+     "titles": {
+      "canonical": "1941年",
+      "normalized": "1941年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1941年</span></span>"
+     },
+     "pageid": 33346,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95964150",
+     "tid": "72676e10-f910-11f1-9ba5-2c84cbe7f6e9",
+     "timestamp": "2026-12-03T12:36:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1941%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1941%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1941%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1941年"
+    },
+    {
+     "type": "standard",
+     "title": "中国抗日战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国抗日战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q170314",
+     "titles": {
+      "canonical": "中国抗日战争",
+      "normalized": "中国抗日战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国抗日战争</span></span>"
+     },
+     "pageid": 5283,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96123441",
+     "tid": "bd634470-f9f1-11f1-9b9f-66e16822396a",
+     "timestamp": "2026-12-16T15:23:10Z",
+     "description": "20世紀中期中國抵抗日本侵略的全面戰爭",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E6%8A%97%E6%97%A5%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "中國抗日戰爭（簡稱抗日戰爭或抗戰），又稱中華民国抗日战争、中国人民抗日战争、日本侵华战争等，国际学术界多稱第二次中日战争，是1930年代至1945年中華民國與大日本帝國及其扶植的傀儡政权之間發生的戰爭。它是20世纪亚洲规模最大的战争。在一些国际叙事里，其早期冲突被归入战间期的各类国际危机之中；另有学界观点将这场战争视作第二次世界大战亚洲战场的开端。七七事变后，全民族抗战兴起，中国战场成为第二次世界大戰的东方主战场。珍珠港事件后，中日战事与太平洋战争深度交织，中国亦于此时正式对日宣战。学界对于抗日战争的起止年份存在争议，依据不同判定标准，有八年抗戰、十四年抗戰两种主流称呼。中国抗日戰爭的戰場主要位於中國境內，同時也包括缅甸等境外战场及关联境外地区。\n",
+     "extract_html": "<p><b>中國抗日戰爭</b>（簡稱<b>抗日戰爭</b>或<b>抗戰</b>），又稱<b>中華民国抗日战争</b>、<b>中国人民抗日战争</b>、<b>日本侵华战争</b>等，国际学术界多稱<b>第二次中日战争</b>，是1930年代至1945年中華民國與大日本帝國及其扶植的傀儡政权之間發生的戰爭。它是20世纪亚洲规模最大的战争。在一些国际叙事里，其早期冲突被归入战间期的各类国际危机之中；另有学界观点将这场战争视作第二次世界大战亚洲战场的开端。七七事变后，全民族抗战兴起，中国战场成为第二次世界大戰的东方主战场。珍珠港事件后，中日战事与太平洋战争深度交织，中国亦于此时正式对日宣战。学界对于抗日战争的起止年份存在争议，依据不同判定标准，有<b>八年抗戰</b>、<b>十四年抗戰</b>两种主流称呼。中国抗日戰爭的戰場主要位於中國境內，同時也包括缅甸等境外战场及关联境外地区。\n</p>",
+     "normalizedtitle": "中国抗日战争"
+    },
+    {
+     "type": "standard",
+     "title": "日本军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日本军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6139796",
+     "titles": {
+      "canonical": "日本军",
+      "normalized": "日本军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日本军</span></span>"
+     },
+     "pageid": 115573,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/War_flag_of_the_Imperial_Japanese_Army_%281868%E2%80%931945%29.svg/langzh-330px-War_flag_of_the_Imperial_Japanese_Army_%281868%E2%80%931945%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/War_flag_of_the_Imperial_Japanese_Army_%281868%E2%80%931945%29.svg/langzh-960px-War_flag_of_the_Imperial_Japanese_Army_%281868%E2%80%931945%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95390189",
+     "tid": "546df660-f918-11f1-b24b-18eceb79f6eb",
+     "timestamp": "2026-11-03T11:36:02Z",
+     "description": "日本帝國武裝部隊",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E6%9C%AC%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%97%A5%E6%9C%AC%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E6%9C%AC%E5%86%9B"
+      }
+     },
+     "extract": "日本軍，別稱皇軍、舊日本軍，中文常簡稱為日軍，是大日本帝國的武裝力量，包含日本陸軍與日本海軍。最高统帅为天皇，軍政事務分由陸軍省與海軍省掌理，兩者均為日本內閣機關，但不向內閣總理大臣（首相）負責；軍事指揮則分由陆军参谋本部、海军军令部負責。因20世紀初期各國空軍尚未發展成熟，日本军沒有獨立的空軍軍種，而是由陸軍及海軍擁有各自的空中武力部隊。\n",
+     "extract_html": "<p><b>日本軍</b>，別稱<b>皇軍</b>、<b>舊日本軍</b>，中文常簡稱為<b>日軍</b>，是大日本帝國的武裝力量，包含日本陸軍與日本海軍。最高统帅为天皇，軍政事務分由陸軍省與海軍省掌理，兩者均為日本內閣機關，但不向內閣總理大臣（首相）負責；軍事指揮則分由陆军参谋本部、海军军令部負責。因20世紀初期各國空軍尚未發展成熟，日本军沒有獨立的空軍軍種，而是由陸軍及海軍擁有各自的空中武力部隊。\n</p>",
+     "normalizedtitle": "日本军"
+    },
+    {
+     "type": "standard",
+     "title": "河北省_(中華民國)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">河北省 (中華民國)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9574787",
+     "titles": {
+      "canonical": "河北省_(中華民國)",
+      "normalized": "河北省 (中華民國)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">河北省 (中華民國)</span></span>"
+     },
+     "pageid": 1658236,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Republic_of_China_edcp_location_map_%28disputed_territories%29_Hopeh.svg/langzh-330px-Republic_of_China_edcp_location_map_%28disputed_territories%29_Hopeh.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 257
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Republic_of_China_edcp_location_map_%28disputed_territories%29_Hopeh.svg/langzh-960px-Republic_of_China_edcp_location_map_%28disputed_territories%29_Hopeh.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 399
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95217060",
+     "tid": "c1f66dc0-f918-11f1-9bc9-9845df696f00",
+     "timestamp": "2026-10-23T00:43:13Z",
+     "description": "中華民國大陸時期省份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B2%B3%E5%8C%97%E7%9C%81_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B2%B3%E5%8C%97%E7%9C%81_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B2%B3%E5%8C%97%E7%9C%81_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B2%B3%E5%8C%97%E7%9C%81_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B2%B3%E5%8C%97%E7%9C%81_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B2%B3%E5%8C%97%E7%9C%81_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B2%B3%E5%8C%97%E7%9C%81_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B2%B3%E5%8C%97%E7%9C%81_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)"
+      }
+     },
+     "extract": "河北省，通稱河北，簡稱「冀」，曾是中華民國下轄的一個省。1928年，由直隶省改名，原是為延續清代所設置的22省，亦是華北六省之一。作为中華民國公告疆域行政區劃中的省份之一，保留至2005年。\n",
+     "extract_html": "<p><b>河北省</b>，通稱<b>河北</b>，簡稱「<b>冀</b>」，曾是中華民國下轄的一個省。1928年，由直隶省改名，原是為延續清代所設置的22省，亦是華北六省之一。作为中華民國公告疆域行政區劃中的省份之一，保留至2005年。\n</p>",
+     "normalizedtitle": "河北省 (中華民國)"
+    },
+    {
+     "type": "standard",
+     "title": "潘家峪惨案",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">潘家峪惨案</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1907398",
+     "titles": {
+      "canonical": "潘家峪惨案",
+      "normalized": "潘家峪惨案",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">潘家峪惨案</span></span>"
+     },
+     "pageid": 422078,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96074393",
+     "tid": "19294970-f859-11f1-a62d-06178759335a",
+     "timestamp": "2026-12-12T12:34:39Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BD%98%E5%AE%B6%E5%B3%AA%E6%83%A8%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%BD%98%E5%AE%B6%E5%B3%AA%E6%83%A8%E6%A1%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BD%98%E5%AE%B6%E5%B3%AA%E6%83%A8%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BD%98%E5%AE%B6%E5%B3%AA%E6%83%A8%E6%A1%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BD%98%E5%AE%B6%E5%B3%AA%E6%83%A8%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%BD%98%E5%AE%B6%E5%B3%AA%E6%83%A8%E6%A1%88",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BD%98%E5%AE%B6%E5%B3%AA%E6%83%A8%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BD%98%E5%AE%B6%E5%B3%AA%E6%83%A8%E6%A1%88"
+      }
+     },
+     "extract": "潘家峪惨案是中国抗日战争期间，日军在中华民国河北省丰润县潘家峪村对当地居民进行的一起屠杀事件。1941年1月25日，在日军军官佐佐木二郎指挥下，日军驻唐山部队屠杀了潘家峪村1537人中的1230人。潘家峪惨案被认为是日军实施“三光政策”的一项证据。\n",
+     "extract_html": "<p><b>潘家峪惨案</b>是中国抗日战争期间，日军在中华民国河北省丰润县潘家峪村对当地居民进行的一起屠杀事件。1941年1月25日，在日军军官佐佐木二郎指挥下，日军驻唐山部队屠杀了潘家峪村1537人中的1230人。潘家峪惨案被认为是日军实施“三光政策”的一项证据。\n</p>",
+     "normalizedtitle": "潘家峪惨案"
+    }
+   ],
+   "year": 1941
+  },
+  {
+   "text": "1791年英国国会决议把魁北克分成为上加拿大和下加拿大两部分。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1791年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1791年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7784",
+     "titles": {
+      "canonical": "1791年",
+      "normalized": "1791年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1791年</span></span>"
+     },
+     "pageid": 15312,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860092",
+     "tid": "73f2ae60-f812-11f1-b9a3-cb4d19c30f7b",
+     "timestamp": "2026-05-31T00:23:14Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1791%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1791%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1791%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1791%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1791%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1791%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1791%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1791%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1791年"
+    },
+    {
+     "type": "standard",
+     "title": "魁北克省",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">魁北克省</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q176",
+     "titles": {
+      "canonical": "魁北克省",
+      "normalized": "魁北克省",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">魁北克省</span></span>"
+     },
+     "pageid": 43884,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Flag_of_Quebec.svg/langzh-330px-Flag_of_Quebec.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Flag_of_Quebec.svg/langzh-960px-Flag_of_Quebec.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95425906",
+     "tid": "4c0c68c0-f6f8-11f1-9135-535b3a720e17",
+     "timestamp": "2026-11-06T06:11:22Z",
+     "description": "加拿大的省份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%AD%81%E5%8C%97%E5%85%8B%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%AD%81%E5%8C%97%E5%85%8B%E7%9C%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%AD%81%E5%8C%97%E5%85%8B%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%AD%81%E5%8C%97%E5%85%8B%E7%9C%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%AD%81%E5%8C%97%E5%85%8B%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%AD%81%E5%8C%97%E5%85%8B%E7%9C%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%AD%81%E5%8C%97%E5%85%8B%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%AD%81%E5%8C%97%E5%85%8B%E7%9C%81"
+      }
+     },
+     "extract": "魁北克省 是位于加拿大东北部的一省。据加拿大统计局2025年数据，全省人口为9,110,616人。魁北克官方语言為法语，北美的法语人口主要集中在此。首府魁北克市，最大城市蒙特利尔。\n",
+     "extract_html": "<p><b>魁北克省</b> 是位于加拿大东北部的一省。据加拿大统计局2025年数据，全省人口为9,110,616人。魁北克官方语言為法语，北美的法语人口主要集中在此。首府魁北克市，最大城市蒙特利尔。\n</p>",
+     "normalizedtitle": "魁北克省"
+    },
+    {
+     "type": "standard",
+     "title": "上加拿大",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">上加拿大</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q795427",
+     "titles": {
+      "canonical": "上加拿大",
+      "normalized": "上加拿大",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">上加拿大</span></span>"
+     },
+     "pageid": 637715,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/langzh-330px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/langzh-1280px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94857996",
+     "tid": "c26cd640-f918-11f1-b649-19d7ec138568",
+     "timestamp": "2026-10-08T16:49:36Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%8A%A0%E6%8B%BF%E5%A4%A7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%8A%A0%E6%8B%BF%E5%A4%A7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%8A%A0%E6%8B%BF%E5%A4%A7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%8A%E5%8A%A0%E6%8B%BF%E5%A4%A7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%8A%A0%E6%8B%BF%E5%A4%A7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%8A%E5%8A%A0%E6%8B%BF%E5%A4%A7",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E5%8A%A0%E6%8B%BF%E5%A4%A7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%8A%E5%8A%A0%E6%8B%BF%E5%A4%A7"
+      }
+     },
+     "extract": "上加拿大 是一個在1791年至1841年間以五大湖北岸為管轄區域的英國殖民地，是安大略省的前身。与下加拿大相比「上加拿大」地理位置在聖勞倫斯河上游，故以此命名，情況跟上埃及和下埃及一般。\n",
+     "extract_html": "<p><b>上加拿大</b> 是一個在1791年至1841年間以五大湖北岸為管轄區域的英國殖民地，是安大略省的前身。与下加拿大相比「上加拿大」地理位置在聖勞倫斯河上游，故以此命名，情況跟上埃及和下埃及一般。\n</p>",
+     "normalizedtitle": "上加拿大"
+    },
+    {
+     "type": "standard",
+     "title": "下加拿大",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">下加拿大</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1134180",
+     "titles": {
+      "canonical": "下加拿大",
+      "normalized": "下加拿大",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">下加拿大</span></span>"
+     },
+     "pageid": 608245,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/langzh-330px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/langzh-1280px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94714444",
+     "tid": "c27fc200-f918-11f1-8659-6372a3236577",
+     "timestamp": "2026-10-02T18:53:30Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E5%8A%A0%E6%8B%BF%E5%A4%A7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E5%8A%A0%E6%8B%BF%E5%A4%A7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E5%8A%A0%E6%8B%BF%E5%A4%A7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%8B%E5%8A%A0%E6%8B%BF%E5%A4%A7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E5%8A%A0%E6%8B%BF%E5%A4%A7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%8B%E5%8A%A0%E6%8B%BF%E5%A4%A7",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E5%8A%A0%E6%8B%BF%E5%A4%A7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%8B%E5%8A%A0%E6%8B%BF%E5%A4%A7"
+      }
+     },
+     "extract": "下加拿大 是一個在1791年—1841年以聖勞倫斯灣流域為管轄區域的英國殖民地。它管轄的範圍包含現在加拿大的魁北克省南部、和紐芬蘭與拉布拉多省的拉布拉多地區。\n",
+     "extract_html": "<p><b>下加拿大</b> 是一個在1791年—1841年以聖勞倫斯灣流域為管轄區域的英國殖民地。它管轄的範圍包含現在加拿大的魁北克省南部、和紐芬蘭與拉布拉多省的拉布拉多地區。\n</p>",
+     "normalizedtitle": "下加拿大"
+    }
+   ],
+   "year": 1791
+  },
+  {
+   "text": "在英格蘭國會廢黜愛德華二世後，其子愛德華三世被擁立成為英格蘭國王。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1327年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1327年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5792",
+     "titles": {
+      "canonical": "1327年",
+      "normalized": "1327年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1327年</span></span>"
+     },
+     "pageid": 14850,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92832575",
+     "tid": "8b93d940-f948-11f1-adc0-52cb2d28926d",
+     "timestamp": "2026-05-28T22:30:14Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1327%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1327%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1327%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1327%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1327%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1327%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1327%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1327%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1327年"
+    },
+    {
+     "type": "standard",
+     "title": "英格蘭國會",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭國會</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1130737",
+     "titles": {
+      "canonical": "英格蘭國會",
+      "normalized": "英格蘭國會",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭國會</span></span>"
+     },
+     "pageid": 5219996,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Coat_of_Arms_of_England_%281558-1603%29.svg/langzh-330px-Coat_of_Arms_of_England_%281558-1603%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Coat_of_Arms_of_England_%281558-1603%29.svg/langzh-1920px-Coat_of_Arms_of_England_%281558-1603%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1550,
+      "height": 1550
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91510788",
+     "tid": "9e586630-f91c-11f1-820d-5a23cc9881ae",
+     "timestamp": "2026-02-13T09:21:29Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83"
+      }
+     },
+     "extract": "英格蘭國會 是英格兰王国立法機關。英格蘭國會的歷史可以追溯至1066年，最初是英格蘭國王威廉一世成立的一個理事會。1215年大憲章頒布之後逐漸發展為一個兩院制議會。英格蘭以後之後逐漸限制君主的權利包括繞過議會徵稅，其和君主的鬥爭也直接成為英國內戰和光榮革命的導火索。《1707年聯合法令》生效時，英格蘭國會和苏格兰王国议会合併為大不列顛國會。\n",
+     "extract_html": "<p><b>英格蘭國會</b> 是英格兰王国立法機關。英格蘭國會的歷史可以追溯至1066年，最初是英格蘭國王威廉一世成立的一個理事會。1215年大憲章頒布之後逐漸發展為一個兩院制議會。英格蘭以後之後逐漸限制君主的權利包括繞過議會徵稅，其和君主的鬥爭也直接成為英國內戰和光榮革命的導火索。《1707年聯合法令》生效時，英格蘭國會和苏格兰王国议会合併為大不列顛國會。\n</p>",
+     "normalizedtitle": "英格蘭國會"
+    },
+    {
+     "type": "standard",
+     "title": "英格蘭君主列表",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭君主列表</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q82850",
+     "titles": {
+      "canonical": "英格蘭君主列表",
+      "normalized": "英格蘭君主列表",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭君主列表</span></span>"
+     },
+     "pageid": 679592,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dahl%2C_Michael_-_Queen_Anne_-_NPG_6187.jpg/330px-Dahl%2C_Michael_-_Queen_Anne_-_NPG_6187.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 545
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Dahl%2C_Michael_-_Queen_Anne_-_NPG_6187.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2400,
+      "height": 3966
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96116312",
+     "tid": "da18b660-f918-11f1-90b0-fde6bee5f66c",
+     "timestamp": "2026-12-16T02:25:02Z",
+     "description": "維基媒體列表條目",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8"
+      }
+     },
+     "extract": "英格蘭君主 是英格蘭王國的国家元首。作为统一王国意义上的英格兰君主，其起源常追溯至10世纪的威塞克斯王朝，尤其是国王埃塞尔斯坦。927年，埃塞尔斯坦征服诺森布里亚，使英格兰主要地区由同一君主统治，被视为第一位真正意义上的英格兰国王。英格兰王国作为独立主权国家延续至1707年，该年英格兰与苏格兰通过《聯合法令》合并，组成大不列颠王国，英格兰君主头衔也随之并入大不列颠。\n",
+     "extract_html": "<p><b>英格蘭君主</b> 是英格蘭王國的国家元首。作为统一王国意义上的英格兰君主，其起源常追溯至10世纪的威塞克斯王朝，尤其是国王埃塞尔斯坦。927年，埃塞尔斯坦征服诺森布里亚，使英格兰主要地区由同一君主统治，被视为第一位真正意义上的英格兰国王。英格兰王国作为独立主权国家延续至1707年，该年英格兰与苏格兰通过《聯合法令》合并，组成大不列颠王国，英格兰君主头衔也随之并入大不列颠。\n</p>",
+     "normalizedtitle": "英格蘭君主列表"
+    }
+   ],
+   "year": 1327
+  }
+ ]
+}

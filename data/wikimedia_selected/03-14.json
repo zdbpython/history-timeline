@@ -1,0 +1,926 @@
+{
+ "selected": [
+  {
+   "text": "中國西藏自治區首府拉薩市爆發藏族大規模示威抗議，並波及到藏區各地。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2008年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2004",
+     "titles": {
+      "canonical": "2008年",
+      "normalized": "2008年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年</span></span>"
+     },
+     "pageid": 54055,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fissure.jpg/330px-Fissure.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 496
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Fissure.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 532,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728418",
+     "tid": "b30b67a0-f82a-11f1-b6c2-9073b0543c00",
+     "timestamp": "2026-11-20T22:53:53Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2008%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4"
+      }
+     },
+     "extract": "2008年是一個閏年，第一天是星期二。\n",
+     "extract_html": "<p><b>2008年</b>是一個閏年，第一天是星期二。\n</p>",
+     "normalizedtitle": "2008年"
+    },
+    {
+     "type": "standard",
+     "title": "西藏自治区",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西藏自治区</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17269",
+     "titles": {
+      "canonical": "西藏自治区",
+      "normalized": "西藏自治区",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西藏自治区</span></span>"
+     },
+     "pageid": 687,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Potala_palace23.jpg/330px-Potala_palace23.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 221
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Potala_palace23.jpg/3840px-Potala_palace23.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96036485",
+     "tid": "97ccc750-f45a-11f1-a222-261ebe7e06ab",
+     "timestamp": "2026-12-09T07:34:04Z",
+     "description": "中华人民共和国的一个自治区",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E8%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA"
+      }
+     },
+     "extract": "西藏自治區，简称藏，是中华人民共和国西南地区边疆的一个藏族自治区（省级民族自治地方）。位于青藏高原上，面积120.28万平方公里，辖6个地级市、1个地区，约占中国总面积的八分之一，首府拉萨市，自治区人民政府驻拉萨市城关区金珠東路1号。\n",
+     "extract_html": "<p><b>西藏自治區</b>，简称<b>藏</b>，是中华人民共和国西南地区边疆的一个藏族自治区（省级民族自治地方）。位于青藏高原上，面积120.28万平方公里，辖6个地级市、1个地区，约占中国总面积的八分之一，首府拉萨市，自治区人民政府驻拉萨市城关区金珠東路1号。\n</p>",
+     "normalizedtitle": "西藏自治区"
+    },
+    {
+     "type": "standard",
+     "title": "拉萨市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拉萨市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5869",
+     "titles": {
+      "canonical": "拉萨市",
+      "normalized": "拉萨市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拉萨市</span></span>"
+     },
+     "pageid": 3255,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Potala_palace21.jpg/330px-Potala_palace21.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 214
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Potala_palace21.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3504,
+      "height": 2268
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95662728",
+     "tid": "58f850a0-f5cf-11f1-a412-427bddd6a4dc",
+     "timestamp": "2026-11-17T20:10:57Z",
+     "description": "中国西藏自治区的首府和一个地级市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%89%E8%90%A8%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8B%89%E8%90%A8%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%89%E8%90%A8%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%89%E8%90%A8%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%89%E8%90%A8%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8B%89%E8%90%A8%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%89%E8%90%A8%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%89%E8%90%A8%E5%B8%82"
+      }
+     },
+     "extract": "拉萨，唐代譯作逻些、邏逤、邏娑、惹萨，别称日光城，为中華人民共和國西藏自治区首府。全市下辖3个区、5个县，面积2.964万平方千米，拉萨城区海拔3,663.5米，拉萨河流经此，在南郊注入雅鲁藏布江。市人民政府駐城关区江苏大道69号。\n",
+     "extract_html": "<p><b>拉萨</b>，唐代譯作<b>逻些</b>、<b>邏逤</b>、<b>邏娑</b>、<b>惹萨</b>，别称日光城，为中華人民共和國西藏自治区首府。全市下辖3个区、5个县，面积2.964万平方千米，拉萨城区海拔3,663.5米，拉萨河流经此，在南郊注入雅鲁藏布江。市人民政府駐城关区江苏大道69号。\n</p>",
+     "normalizedtitle": "拉萨市"
+    },
+    {
+     "type": "standard",
+     "title": "藏族",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">藏族</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q187985",
+     "titles": {
+      "canonical": "藏族",
+      "normalized": "藏族",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">藏族</span></span>"
+     },
+     "pageid": 4099,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94817152",
+     "tid": "1429fa90-f963-11f1-b36c-3b7ad140bd3d",
+     "timestamp": "2026-10-07T08:14:25Z",
+     "description": "東亞民族",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%97%8F%E6%97%8F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%97%8F%E6%97%8F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%97%8F%E6%97%8F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%97%8F%E6%97%8F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%97%8F%E6%97%8F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%97%8F%E6%97%8F",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%97%8F%E6%97%8F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%97%8F%E6%97%8F"
+      }
+     },
+     "extract": "藏族，是主要生活在青藏高原上、使用藏语的民族，自称“博巴”。主要分布在中华人民共和国境内的西藏、四川、青海、甘肃、云南五个省级行政区的藏区，境内人口超过650万余人。在尼泊尔、印度（主要集中于喜马偕尔邦的达兰萨拉、锡金邦和拉達克等地）、不丹、巴基斯坦（巴爾蒂人）等青藏高原周边国家亦有分布；另有从中国境内移民出境的藏族及其后代近20万，即海外藏人。7世纪，松赞干布统一青藏高原，建立吐蕃帝國。公元11、12世纪，藏民族開始逐渐形成。藏族使用藏语，通用藏文。主要从事畜牧业、农业。主要信奉藏传佛教，宗教气氛浓厚。傳統服裝為藏服，又以藏袍為主。以糌粑为主食，多吃牛羊肉，喜饮酥油茶、青稞酒。牧区多住帐篷，城镇多住碉房，多行天葬。藏历新年为重要节日。藏族文化悠久、灿烂而独特，文献众多，藏医药、藏历、歌舞、唐卡、金铜佛像等都独具特色。史诗《格萨尔王传》、热贡艺术、藏戏入选人类非物质文化遗产代表名录。\n",
+     "extract_html": "<p><b>藏族</b>，是主要生活在青藏高原上、使用藏语的<span class=\"mw-disambig\">民族</span>，自称“<b>博巴</b>”。主要分布在中华人民共和国境内的西藏、四川、青海、甘肃、云南五个省级行政区的藏区，境内人口超过650万余人。在尼泊尔、印度（主要集中于喜马偕尔邦的达兰萨拉、锡金邦和拉達克等地）、不丹、巴基斯坦（巴爾蒂人）等青藏高原周边国家亦有分布；另有从中国境内移民出境的藏族及其后代近20万，即海外藏人。7世纪，松赞干布统一青藏高原，建立吐蕃帝國。公元11、12世纪，藏民族開始逐渐形成。藏族使用藏语，通用藏文。主要从事畜牧业、农业。主要信奉藏传佛教，宗教气氛浓厚。傳統服裝為藏服，又以藏袍為主。以糌粑为主食，多吃牛羊肉，喜饮酥油茶、青稞酒。牧区多住帐篷，城镇多住碉房，多行天葬。藏历新年为重要节日。藏族文化悠久、灿烂而独特，文献众多，藏医药、藏历、歌舞、唐卡、金铜佛像等都独具特色。史诗《格萨尔王传》、热贡艺术、藏戏入选人类非物质文化遗产代表名录。\n</p>",
+     "normalizedtitle": "藏族"
+    },
+    {
+     "type": "standard",
+     "title": "2008年西藏骚乱",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年西藏骚乱</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q545068",
+     "titles": {
+      "canonical": "2008年西藏骚乱",
+      "normalized": "2008年西藏骚乱",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年西藏骚乱</span></span>"
+     },
+     "pageid": 723212,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Tibetan_Monks_arrested_in_2008_%E9%81%AD%E9%80%AE%E6%8D%95%E7%9A%84%E8%A5%BF%E8%97%8F%E5%83%A7%E4%BE%B6.jpg/330px-Tibetan_Monks_arrested_in_2008_%E9%81%AD%E9%80%AE%E6%8D%95%E7%9A%84%E8%A5%BF%E8%97%8F%E5%83%A7%E4%BE%B6.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 241
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Tibetan_Monks_arrested_in_2008_%E9%81%AD%E9%80%AE%E6%8D%95%E7%9A%84%E8%A5%BF%E8%97%8F%E5%83%A7%E4%BE%B6.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 661,
+      "height": 483
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95937638",
+     "tid": "9295ed20-f9d7-11f1-8463-b1c66b284bb8",
+     "timestamp": "2026-12-01T09:02:31Z",
+     "description": "2008年3月起髮生在西藏及部分週邊藏區的一繫列示威、衝突與暴力騷亂",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E8%A5%BF%E8%97%8F%E9%AA%9A%E4%B9%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E8%A5%BF%E8%97%8F%E9%AA%9A%E4%B9%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E8%A5%BF%E8%97%8F%E9%AA%9A%E4%B9%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4%E8%A5%BF%E8%97%8F%E9%AA%9A%E4%B9%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E8%A5%BF%E8%97%8F%E9%AA%9A%E4%B9%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2008%E5%B9%B4%E8%A5%BF%E8%97%8F%E9%AA%9A%E4%B9%B1",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4%E8%A5%BF%E8%97%8F%E9%AA%9A%E4%B9%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4%E8%A5%BF%E8%97%8F%E9%AA%9A%E4%B9%B1"
+      }
+     },
+     "extract": "2008年西藏骚乱，又稱2008年藏区骚乱，指部分藏族示威者為了纪念1959年3月10日武装起義49周年，在中國的藏区、藏南地区的部分藏族人士集体抗议。但後來演变成藏族抗爭者襲擊漢族、回族平民和商店、汽车等民用设施，并直接造成18名平民死亡的事件。抗议地点以西藏自治区的首府拉萨为主（称“三·一四事件”），事件波及甘肃省甘南藏族自治州、四川省阿坝藏族羌族自治州等藏人居住地区。之后世界各国包括印度、尼泊尔等国也有相关的藏人抗议活动发生。\n",
+     "extract_html": "<p><b>2008年西藏骚乱</b>，又稱<b>2008年藏区骚乱</b>，指部分藏族示威者為了纪念1959年3月10日武装起義49周年，在中國的藏区、藏南地区的部分藏族人士集体抗议。但後來演变成藏族抗爭者襲擊漢族、回族平民和商店、汽车等民用设施，并直接造成18名平民死亡的事件。抗议地点以西藏自治区的首府拉萨为主（称“<b>三·一四事件</b>”），事件波及甘肃省甘南藏族自治州、四川省阿坝藏族羌族自治州等藏人居住地区。之后世界各国包括印度、尼泊尔等国也有相关的藏人抗议活动发生。\n</p>",
+     "normalizedtitle": "2008年西藏骚乱"
+    },
+    {
+     "type": "standard",
+     "title": "藏区",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">藏区</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17252",
+     "titles": {
+      "canonical": "藏区",
+      "normalized": "藏区",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">藏区</span></span>"
+     },
+     "pageid": 1087435,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Tibet-claims.jpg/330px-Tibet-claims.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 233
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Tibet-claims.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 432,
+      "height": 305
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95702442",
+     "tid": "27146530-f6a9-11f1-8901-5dc043439eb1",
+     "timestamp": "2026-11-19T15:37:12Z",
+     "description": "藏族傳統聚居地",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%97%8F%E5%8C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%97%8F%E5%8C%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%97%8F%E5%8C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%97%8F%E5%8C%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%97%8F%E5%8C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%97%8F%E5%8C%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%97%8F%E5%8C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%97%8F%E5%8C%BA"
+      }
+     },
+     "extract": "藏区或藏地位于青藏高原之上、喜馬拉雅山以北，是藏族以及門巴族、珞巴族的聚居地，現今亦有漢族及其他民族居民。西藏是地球地勢最高的地區，平均海拔有4900米，因此有“世界屋脊”之稱。藏區的不少地區終年積雪，因而被漢人習慣的稱為雪域 或雪域藏區。藏區也是亞洲許多河流的發源地，因而西藏的環境與中國、印度等國水文關係匪淺。\n",
+     "extract_html": "<p><b>藏区</b>或<b>藏地</b>位于青藏高原之上、喜馬拉雅山以北，是藏族以及門巴族、珞巴族的聚居地，現今亦有漢族及其他民族居民。西藏是地球地勢最高的地區，平均海拔有4900米，因此有“世界屋脊”之稱。藏區的不少地區終年積雪，因而被漢人習慣的稱為<b>雪域</b> 或<b>雪域藏區</b>。藏區也是亞洲許多河流的發源地，因而西藏的環境與中國、印度等國水文關係匪淺。\n</p>",
+     "normalizedtitle": "藏区"
+    }
+   ],
+   "year": 2008
+  },
+  {
+   "text": "芬蘭程式設計師林納斯·托瓦茲（圖）正式由其開發的Linux的。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1994年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1994年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2067",
+     "titles": {
+      "canonical": "1994年",
+      "normalized": "1994年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1994年</span></span>"
+     },
+     "pageid": 5144,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95668720",
+     "tid": "25917e20-f7fb-11f1-a017-7fd4f0c86c93",
+     "timestamp": "2026-11-18T02:56:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1994%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1994%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1994%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1994%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1994%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1994%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1994%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1994%E5%B9%B4"
+      }
+     },
+     "extract": "1994年是一個平年，第一天是星期六。\n",
+     "extract_html": "<p><b>1994年</b>是一個平年，第一天是星期六。\n</p>",
+     "normalizedtitle": "1994年"
+    },
+    {
+     "type": "standard",
+     "title": "林纳斯·托瓦兹",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">林纳斯·托瓦兹</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q34253",
+     "titles": {
+      "canonical": "林纳斯·托瓦兹",
+      "normalized": "林纳斯·托瓦兹",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">林纳斯·托瓦兹</span></span>"
+     },
+     "pageid": 133,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Lc3_2018_%28263682303%29_%28cropped%29.jpeg/330px-Lc3_2018_%28263682303%29_%28cropped%29.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 451
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Lc3_2018_%28263682303%29_%28cropped%29.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 476,
+      "height": 650
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96024370",
+     "tid": "928aa280-f9d7-11f1-a31b-16561ab0d847",
+     "timestamp": "2026-12-08T07:31:29Z",
+     "description": "芬蘭及美國軟件工程師和黑客",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9E%97%E7%BA%B3%E6%96%AF%C2%B7%E6%89%98%E7%93%A6%E5%85%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9E%97%E7%BA%B3%E6%96%AF%C2%B7%E6%89%98%E7%93%A6%E5%85%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9E%97%E7%BA%B3%E6%96%AF%C2%B7%E6%89%98%E7%93%A6%E5%85%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9E%97%E7%BA%B3%E6%96%AF%C2%B7%E6%89%98%E7%93%A6%E5%85%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9E%97%E7%BA%B3%E6%96%AF%C2%B7%E6%89%98%E7%93%A6%E5%85%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9E%97%E7%BA%B3%E6%96%AF%C2%B7%E6%89%98%E7%93%A6%E5%85%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9E%97%E7%BA%B3%E6%96%AF%C2%B7%E6%89%98%E7%93%A6%E5%85%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9E%97%E7%BA%B3%E6%96%AF%C2%B7%E6%89%98%E7%93%A6%E5%85%B9"
+      }
+     },
+     "extract": "林纳斯·贝内迪克特·托瓦兹 是程式設計師和黑客，出生於赫尔辛基，Linux核心和Git的主要開發者，擔任Linux內核的首要架構師與專案協調者。\n",
+     "extract_html": "<p><b>林纳斯·贝内迪克特·托瓦兹</b> 是程式設計師和黑客，出生於赫尔辛基，Linux核心和Git的主要開發者，擔任Linux內核的首要架構師與專案協調者。\n</p>",
+     "normalizedtitle": "林纳斯·托瓦兹"
+    },
+    {
+     "type": "standard",
+     "title": "Linux",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">Linux</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q388",
+     "titles": {
+      "canonical": "Linux",
+      "normalized": "Linux",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">Linux</span></span>"
+     },
+     "pageid": 142,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/langzh-330px-Tux.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 391
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/langzh-960px-Tux.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 607
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95966048",
+     "tid": "c5234e40-f919-11f1-8a3f-be9e67dee4da",
+     "timestamp": "2026-12-03T15:12:55Z",
+     "description": "使用 Linux 内核的操作系統系列。 例如 GNU/Linux 或 Android。",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/Linux",
+       "revisions": "https://zh.wikipedia.org/wiki/Linux?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/Linux?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:Linux"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/Linux",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/Linux",
+       "edit": "https://zh.wikipedia.org/wiki/Linux?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:Linux"
+      }
+     },
+     "extract": "Linux是一种自由和开放源码的类Unix操作系统。该操作系统的内核由林纳斯·托瓦兹在1991年10月5日首次发布，再加上用户空间的应用程序之后，就成为了Linux操作系统。Linux也是自由软件和开放源代码软件发展中最著名的例子。只要遵循GNU通用公共许可证（GPL），任何个人和机构都可以自由地使用Linux的所有底层源代码，也可以自由地修改和再发布。大多数Linux系统还包括像提供GUI的X Window之类的程序。除了一部分专家之外，大多数人都是直接使用Linux发行版，而不是自己选择每一样组件或自行设置。\n",
+     "extract_html": "<p><b>Linux</b>是一种自由和开放源码的类Unix操作系统。该操作系统的内核由林纳斯·托瓦兹在1991年10月5日首次发布，再加上用户空间的应用程序之后，就成为了Linux操作系统。Linux也是自由软件和开放源代码软件发展中最著名的例子。只要遵循GNU通用公共许可证（GPL），任何个人和机构都可以自由地使用Linux的所有底层源代码，也可以自由地修改和再发布。大多数Linux系统还包括像提供GUI的X Window之类的程序。除了一部分专家之外，大多数人都是直接使用Linux发行版，而不是自己选择每一样组件或自行设置。\n</p>",
+     "normalizedtitle": "Linux"
+    },
+    {
+     "type": "standard",
+     "title": "Linux内核",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">Linux内核</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q14579",
+     "titles": {
+      "canonical": "Linux内核",
+      "normalized": "Linux内核",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">Linux内核</span></span>"
+     },
+     "pageid": 130,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/langzh-330px-Tux.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 391
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Tux.svg/langzh-960px-Tux.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 607
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94767648",
+     "tid": "7ce95320-f94d-11f1-8ef6-f01894ebc31f",
+     "timestamp": "2026-10-05T07:23:01Z",
+     "description": "類Unix操作系統內核",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/Linux%E5%86%85%E6%A0%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Linux%E5%86%85%E6%A0%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/Linux%E5%86%85%E6%A0%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:Linux%E5%86%85%E6%A0%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/Linux%E5%86%85%E6%A0%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/Linux%E5%86%85%E6%A0%B8",
+       "edit": "https://zh.wikipedia.org/wiki/Linux%E5%86%85%E6%A0%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:Linux%E5%86%85%E6%A0%B8"
+      }
+     },
+     "extract": "Linux内核 是一种开源的类Unix操作系统宏内核。整个Linux操作系统家族基于该内核部署在传统计算机平台 和各种嵌入式平台，如路由器、无线接入点、专用小交换机、机顶盒、FTA接收器、智能电视、数字视频录像机、网络附加存储（NAS）等。工作于平板電腦、智能手机及智能手表的Android操作系统同样通过Linux内核提供的服务完成自身功能。尽管于桌面电脑的占用率较低，基于Linux的操作系统统治了几乎从移动设备到主机的其他全部领域。截至2017年11月，世界前500台最强的超级计算机全部使用Linux。\n",
+     "extract_html": "<p><b>Linux内核</b> 是一种开源的类Unix操作系统宏内核。整个Linux操作系统家族基于该内核部署在传统计算机平台 和各种嵌入式平台，如路由器、无线接入点、专用小交换机、机顶盒、<span class=\"ilh-all\"><span class=\"ilh-page\">FTA接收器</span></span>、智能电视、数字视频录像机、网络附加存储（NAS）等。工作于平板電腦、智能手机及智能手表的Android操作系统同样通过Linux内核提供的服务完成自身功能。尽管于桌面电脑的占用率较低，基于Linux的操作系统统治了几乎从移动设备到主机的其他全部领域。截至2017年11月，世界前500台最强的超级计算机全部使用Linux。\n</p>",
+     "normalizedtitle": "Linux内核"
+    }
+   ],
+   "year": 1994
+  },
+  {
+   "text": "美國發明家伊萊·惠特尼獲得現代軋棉機的專利，其後改變美國的棉花產業。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1794年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1794年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7811",
+     "titles": {
+      "canonical": "1794年",
+      "normalized": "1794年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1794年</span></span>"
+     },
+     "pageid": 15315,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860142",
+     "tid": "ba8fec10-f773-11f1-a32d-af17cb048d90",
+     "timestamp": "2026-05-31T00:32:56Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1794%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1794%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1794%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1794年"
+    },
+    {
+     "type": "standard",
+     "title": "軋棉機",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">軋棉機</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1136790",
+     "titles": {
+      "canonical": "軋棉機",
+      "normalized": "軋棉機",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">軋棉機</span></span>"
+     },
+     "pageid": 6222996,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cotton_gin_EWM_2007.jpg/330px-Cotton_gin_EWM_2007.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 217
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/Cotton_gin_EWM_2007.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2820,
+      "height": 1856
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95103201",
+     "tid": "7cab38b0-f94d-11f1-8a54-41d47c6269cc",
+     "timestamp": "2026-10-17T00:32:38Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%BB%8B%E6%A3%89%E6%A9%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%BB%8B%E6%A3%89%E6%A9%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%BB%8B%E6%A3%89%E6%A9%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%BB%8B%E6%A3%89%E6%A9%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%BB%8B%E6%A3%89%E6%A9%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%BB%8B%E6%A3%89%E6%A9%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%BB%8B%E6%A3%89%E6%A9%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%BB%8B%E6%A3%89%E6%A9%9F"
+      }
+     },
+     "extract": "軋棉機，又稱軋花機，是一種快速而且簡單地分開棉花纖維和種子的機器，生產力比人手分離高得多。該纖維可以加工成如亞麻織物的各種棉製品；至於纖維未損壞者則主要用於服裝方面的紡織物。分離出來的種子可以繼續種植更多的棉花或拿去生產棉籽油。\n",
+     "extract_html": "<p><b>軋棉機</b>，又稱<b>軋花機</b>，是一種快速而且簡單地分開棉花纖維和種子的機器，生產力比人手分離高得多。該纖維可以加工成如亞麻織物的各種棉製品；至於纖維未損壞者則主要用於服裝方面的紡織物。分離出來的種子可以繼續種植更多的棉花或拿去生產棉籽油。\n</p>",
+     "normalizedtitle": "軋棉機"
+    },
+    {
+     "type": "standard",
+     "title": "棉花",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">棉花</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11457",
+     "titles": {
+      "canonical": "棉花",
+      "normalized": "棉花",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">棉花</span></span>"
+     },
+     "pageid": 600817,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/CottonPlant.JPG/330px-CottonPlant.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 236
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/68/CottonPlant.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2100,
+      "height": 1500
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96077199",
+     "tid": "07421a60-f918-11f1-b079-e69398f8ce63",
+     "timestamp": "2026-12-12T17:33:35Z",
+     "description": "棉花屬植物的種子纖維",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A3%89%E8%8A%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%A3%89%E8%8A%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A3%89%E8%8A%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A3%89%E8%8A%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A3%89%E8%8A%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%A3%89%E8%8A%B1",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A3%89%E8%8A%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A3%89%E8%8A%B1"
+      }
+     },
+     "extract": "棉花 或棉，是锦葵科棉属植物，或指其种子纤维。棉属植物原产于亚热带，在热带地区栽培可长到6米高，一般为1到2米。幹花朵乳白色，开花后不久转成深红色然后凋谢，留下绿色小型的蒴果，称为棉铃。棉铃内有棉籽，棉籽上的茸毛从棉籽表皮长出，塞满有棉铃内部。棉铃成熟时裂开，露出柔软的纤维。纤维白色至白中带黄，长约2–4厘米，含纤维素约87–90%。\n",
+     "extract_html": "<p><b>棉花</b> 或<b>棉</b>，是锦葵科棉属植物，或指其种子纤维。棉属植物原产于亚热带，在热带地区栽培可长到6米高，一般为1到2米。幹花朵乳白色，开花后不久转成深红色然后凋谢，留下绿色小型的蒴果，称为棉铃。棉铃内有棉籽，棉籽上的茸毛从棉籽表皮长出，塞满有棉铃内部。棉铃成熟时裂开，露出柔软的纤维。纤维白色至白中带黄，长约2–4厘米，含纤维素约87–90%。\n</p>",
+     "normalizedtitle": "棉花"
+    }
+   ],
+   "year": 1794
+  },
+  {
+   "text": "法國國王亨利四世率領胡格諾派軍隊在伊夫里戰役中擊敗天主教聯盟軍隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1590年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1590年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6764",
+     "titles": {
+      "canonical": "1590年",
+      "normalized": "1590年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1590年</span></span>"
+     },
+     "pageid": 15114,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856063",
+     "tid": "5fddab40-f7ff-11f1-894a-df73bf1a60a5",
+     "timestamp": "2026-05-30T13:58:24Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1590%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1590%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1590%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1590%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1590%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1590%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1590%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1590%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1590年"
+    },
+    {
+     "type": "standard",
+     "title": "胡格諾派",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">胡格諾派</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q101935",
+     "titles": {
+      "canonical": "胡格諾派",
+      "normalized": "胡格諾派",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">胡格諾派</span></span>"
+     },
+     "pageid": 115688,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Croix_huguenote.svg/langzh-330px-Croix_huguenote.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 420
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Croix_huguenote.svg/langzh-500px-Croix_huguenote.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 460,
+      "height": 586
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95804845",
+     "tid": "fd065ce0-f918-11f1-b3a1-577c69c25d73",
+     "timestamp": "2026-11-24T19:13:54Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%A0%BC%E8%AB%BE%E6%B4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%A0%BC%E8%AB%BE%E6%B4%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%A0%BC%E8%AB%BE%E6%B4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%83%A1%E6%A0%BC%E8%AB%BE%E6%B4%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%A0%BC%E8%AB%BE%E6%B4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%83%A1%E6%A0%BC%E8%AB%BE%E6%B4%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%83%A1%E6%A0%BC%E8%AB%BE%E6%B4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%83%A1%E6%A0%BC%E8%AB%BE%E6%B4%BE"
+      }
+     },
+     "extract": "胡格诺派，16世纪至17世纪法国基督新教信奉喀爾文思想的一支教派，俗稱法國新教。17世紀以來，胡格诺派是法國最有影響力的新教教派，在政治上反對君主專制。\n",
+     "extract_html": "<p><b>胡格诺派</b>，16世纪至17世纪法国基督新教信奉喀爾文思想的一支教派，俗稱<b>法國新教</b>。17世紀以來，胡格诺派是法國最有影響力的新教教派，在政治上反對君主專制。\n</p>",
+     "normalizedtitle": "胡格諾派"
+    }
+   ],
+   "year": 1590
+  },
+  {
+   "text": "威尼斯共和國逼迫賽普勒斯王國女王卡特琳娜·科納羅退位，並取得該島行政權。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1489年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1489年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6665",
+     "titles": {
+      "canonical": "1489年",
+      "normalized": "1489年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1489年</span></span>"
+     },
+     "pageid": 15014,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855374",
+     "tid": "97f8d980-f801-11f1-90f7-441dc40c4789",
+     "timestamp": "2026-05-30T13:03:11Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1489%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1489%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1489%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1489%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1489%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1489%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1489%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1489%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1489年"
+    },
+    {
+     "type": "standard",
+     "title": "威尼斯共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">威尼斯共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q4948",
+     "titles": {
+      "canonical": "威尼斯共和国",
+      "normalized": "威尼斯共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">威尼斯共和国</span></span>"
+     },
+     "pageid": 280197,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Venezianische_Kolonien.png/330px-Venezianische_Kolonien.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 234
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Venezianische_Kolonien.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1189,
+      "height": 843
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95490130",
+     "tid": "271be130-f757-11f1-bf79-b0e2d73ae968",
+     "timestamp": "2026-11-09T19:40:36Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%B0%BC%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%B0%BC%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%B0%BC%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A8%81%E5%B0%BC%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%B0%BC%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A8%81%E5%B0%BC%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%B0%BC%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A8%81%E5%B0%BC%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "威尼斯共和国，拉丁语中传统上称“La Serenissima”，清代曾经译为“呡年呻”，是位于现今北意大利，以威尼斯的潟湖社群为中心的海上共和国。它于5世纪至1797年存在，圣马可飞狮为其国徽象徵。共和国于中世纪时发展成为一个经济中心，并在文艺复兴时期稳固了这一地位。虽然在文艺复兴时期，以意大利文出版已成为标准，但直至今日威尼斯语依旧被居民使用。\n",
+     "extract_html": "<p><b>威尼斯共和国</b>，拉丁语中传统上称“<b>La Serenissima</b>”，清代曾经译为“呡年呻”，是位于现今北意大利，以威尼斯的潟湖社群为中心的海上共和国。它于5世纪至1797年存在，圣马可飞狮为其国徽象徵。共和国于中世纪时发展成为一个经济中心，并在文艺复兴时期稳固了这一地位。虽然在文艺复兴时期，以意大利文出版已成为标准，但直至今日威尼斯语依旧被居民使用。\n</p>",
+     "normalizedtitle": "威尼斯共和国"
+    },
+    {
+     "type": "standard",
+     "title": "卡特琳娜·科納羅",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡特琳娜·科納羅</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q149192",
+     "titles": {
+      "canonical": "卡特琳娜·科納羅",
+      "normalized": "卡特琳娜·科納羅",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡特琳娜·科納羅</span></span>"
+     },
+     "pageid": 7221720,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Gentile_Bellini_002.jpg/330px-Gentile_Bellini_002.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 426
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Gentile_Bellini_002.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1132,
+      "height": 1462
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94739414",
+     "tid": "77ab9500-f941-11f1-b596-cd1ba5fa2b08",
+     "timestamp": "2026-10-03T21:19:56Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%89%B9%E7%90%B3%E5%A8%9C%C2%B7%E7%A7%91%E7%B4%8D%E7%BE%85",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%89%B9%E7%90%B3%E5%A8%9C%C2%B7%E7%A7%91%E7%B4%8D%E7%BE%85?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%89%B9%E7%90%B3%E5%A8%9C%C2%B7%E7%A7%91%E7%B4%8D%E7%BE%85?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E7%89%B9%E7%90%B3%E5%A8%9C%C2%B7%E7%A7%91%E7%B4%8D%E7%BE%85"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%89%B9%E7%90%B3%E5%A8%9C%C2%B7%E7%A7%91%E7%B4%8D%E7%BE%85",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%A1%E7%89%B9%E7%90%B3%E5%A8%9C%C2%B7%E7%A7%91%E7%B4%8D%E7%BE%85",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%89%B9%E7%90%B3%E5%A8%9C%C2%B7%E7%A7%91%E7%B4%8D%E7%BE%85?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E7%89%B9%E7%90%B3%E5%A8%9C%C2%B7%E7%A7%91%E7%B4%8D%E7%BE%85"
+      }
+     },
+     "extract": "卡特琳娜·科納羅，賽普勒斯女王，也是耶路撒冷和亚美尼亚王后。她嫁给塞浦路斯国王雅克二世为王后，1473—1474年间为年幼的儿子雅克三世摄政，雅克三世死后她成为女王，1474年至1489年在位。\n",
+     "extract_html": "<p><b>卡特琳娜·科納羅</b>，賽普勒斯女王，也是耶路撒冷和亚美尼亚王后。她嫁给塞浦路斯国王雅克二世为王后，1473—1474年间为年幼的儿子雅克三世摄政，雅克三世死后她成为女王，1474年至1489年在位。\n</p>",
+     "normalizedtitle": "卡特琳娜·科納羅"
+    },
+    {
+     "type": "standard",
+     "title": "塞浦路斯岛",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">塞浦路斯岛</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q644636",
+     "titles": {
+      "canonical": "塞浦路斯岛",
+      "normalized": "塞浦路斯岛",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">塞浦路斯岛</span></span>"
+     },
+     "pageid": 676861,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cyprus_topo.png/330px-Cyprus_topo.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 253
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/41/Cyprus_topo.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1500,
+      "height": 1150
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94657802",
+     "tid": "526abda0-f6fa-11f1-849b-08229ef8e8d9",
+     "timestamp": "2026-09-30T03:34:51Z",
+     "description": "地中海的第三大島",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B2%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B2%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B2%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B2%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B2%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B2%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B2%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A1%9E%E6%B5%A6%E8%B7%AF%E6%96%AF%E5%B2%9B"
+      }
+     },
+     "extract": "塞浦路斯岛位于西亚，是地中海的第三大岛（在意大利的西西里岛和撒丁岛之后），位于奇里乞亚以南，东西长240公里，南北宽100公里。塞浦路斯是地中海東部盆地的一個島。它是地中海第三大島嶼，僅次於義大利西西里島和撒丁島，也是世界面積第80大島嶼。它位於安納托利亞半島以南，但屬於塞浦路斯島弧。從地理上看，塞浦路斯位於西亞，但該國在政治地理上被認為是歐洲國家。塞浦路斯也長期受到希臘和間歇性的安納托利亞、黎凡特、拜占庭、土耳其和西歐的影響。\n",
+     "extract_html": "<p><b>塞浦路斯岛</b>位于西亚，是地中海的第三大岛（在意大利的西西里岛和撒丁岛之后），位于奇里乞亚以南，东西长240公里，南北宽100公里。塞浦路斯是地中海東部盆地的一個島。它是地中海第三大島嶼，僅次於義大利西西里島和撒丁島，也是世界面積第80大島嶼。它位於安納托利亞半島以南，但屬於塞浦路斯島弧。從地理上看，塞浦路斯位於西亞，但該國在政治地理上被認為是歐洲國家。塞浦路斯也長期受到希臘和間歇性的安納托利亞、黎凡特、拜占庭、土耳其和西歐的影響。\n</p>",
+     "normalizedtitle": "塞浦路斯岛"
+    }
+   ],
+   "year": 1489
+  }
+ ]
+}

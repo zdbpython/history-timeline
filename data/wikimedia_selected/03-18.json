@@ -1,0 +1,1242 @@
+{
+ "selected": [
+  {
+   "text": "中国北平的学生和市民举行游行示威，北洋政府武力镇压，造成47人死亡，三·一八惨案发生。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1926年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1926年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5259",
+     "titles": {
+      "canonical": "1926年",
+      "normalized": "1926年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1926年</span></span>"
+     },
+     "pageid": 22989,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95990898",
+     "tid": "581f1bb0-f911-11f1-89af-c07b1ac2b243",
+     "timestamp": "2026-12-05T12:04:49Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1926%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1926%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1926%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1926%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1926%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1926%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1926%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1926%E5%B9%B4"
+      }
+     },
+     "extract": "1926年是一個平年，第一天從星期五開始。\n",
+     "extract_html": "<p><b>1926年</b>是一個平年，第一天從星期五開始。\n</p>",
+     "normalizedtitle": "1926年"
+    },
+    {
+     "type": "standard",
+     "title": "中國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q29520",
+     "titles": {
+      "canonical": "中國",
+      "normalized": "中國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中國</span></span>"
+     },
+     "pageid": 263,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chinaimg.png/330px-Chinaimg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chinaimg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96118432",
+     "tid": "c28ba0e0-f970-11f1-bb8a-22c5f9c8740a",
+     "timestamp": "2026-12-16T06:48:17Z",
+     "description": "具有歷史、文化意義。現今政治上通常指稱中華人民共和國，少數情形會指涉中華民國",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 34.207,
+      "lon": 113.829
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9C%8B"
+      }
+     },
+     "extract": "中國是涵蓋亞歐大陸東部廣大面積的地域、以及在此建立的國家，以汉族為主體民族、在傳統觀念下，其指位於天下正中的國家。\n",
+     "extract_html": "<p><b>中國</b>是涵蓋亞歐大陸東部廣大面積的地域、以及在此建立的國家，以汉族為主體民族、在傳統觀念下，其指位於天下正中的國家。\n</p>",
+     "normalizedtitle": "中國"
+    },
+    {
+     "type": "standard",
+     "title": "北平市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北平市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17579219",
+     "titles": {
+      "canonical": "北平市",
+      "normalized": "北平市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北平市</span></span>"
+     },
+     "pageid": 636619,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/The_Forbidden_City%2C_Peking.jpg/330px-The_Forbidden_City%2C_Peking.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 250
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c6/The_Forbidden_City%2C_Peking.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1020,
+      "height": 773
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96081627",
+     "tid": "f5feec30-f915-11f1-86b6-bcee96e5663f",
+     "timestamp": "2026-12-13T04:39:15Z",
+     "description": "中華民國大陸時期直轄市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%B9%B3%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%B9%B3%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%B9%B3%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E5%B9%B3%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%B9%B3%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8C%97%E5%B9%B3%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E5%B9%B3%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E5%B9%B3%E5%B8%82"
+      }
+     },
+     "extract": "北平市，簡稱「平」或「平市」，是中華民國大陸時期的12個院轄市之一。1912年至1928年間，是中華民國首都，彼時稱作「京兆地方」（俗稱「北京」）。1928年東北易幟，中華民國結束分裂局面，國都歸於南京，更名為「北平」，並先後為中華民國的特別市、河北省的省轄市、院轄市。\n",
+     "extract_html": "<p><b>北平市</b>，簡稱「<b>平</b>」或「<b>平市</b>」，是中華民國大陸時期的12個院轄市之一。1912年至1928年間，是中華民國首都，彼時稱作「京兆地方」（俗稱「北京」）。1928年東北易幟，中華民國結束分裂局面，國都歸於南京，更名為「北平」，並先後為中華民國的特別市、河北省的省轄市、院轄市。\n</p>",
+     "normalizedtitle": "北平市"
+    },
+    {
+     "type": "standard",
+     "title": "北洋政府",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北洋政府</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q814959",
+     "titles": {
+      "canonical": "北洋政府",
+      "normalized": "北洋政府",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北洋政府</span></span>"
+     },
+     "pageid": 12034,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_China_%281912%E2%80%931928%29.svg/langzh-330px-Flag_of_China_%281912%E2%80%931928%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_China_%281912%E2%80%931928%29.svg/langzh-960px-Flag_of_China_%281912%E2%80%931928%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 960,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95248531",
+     "tid": "7b3ed940-f912-11f1-8e23-8c4d397d8e2d",
+     "timestamp": "2026-10-25T01:44:07Z",
+     "description": "1913-1928年的中華民國政府",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E6%94%BF%E5%BA%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E6%94%BF%E5%BA%9C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E6%94%BF%E5%BA%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E6%B4%8B%E6%94%BF%E5%BA%9C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E6%94%BF%E5%BA%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8C%97%E6%B4%8B%E6%94%BF%E5%BA%9C",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E6%94%BF%E5%BA%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E6%B4%8B%E6%94%BF%E5%BA%9C"
+      }
+     },
+     "extract": "北洋政府，正式名稱為中華民國政府，又稱北京政府，指中華民國建國初期，以京兆地方為首都的中央政府。因為大總統和國務總理主要由北洋军閥出身，被南京國民政府貶抑為「北洋政府」。\n",
+     "extract_html": "<p><b>北洋政府</b>，正式名稱為<b>中華民國政府</b>，又稱<b>北京政府</b>，指中華民國建國初期，以京兆地方為首都的中央政府。因為大總統和國務總理主要由北洋军閥出身，被南京國民政府貶抑為「北洋政府」。\n</p>",
+     "normalizedtitle": "北洋政府"
+    },
+    {
+     "type": "standard",
+     "title": "三一八惨案",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">三一八惨案</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q835565",
+     "titles": {
+      "canonical": "三一八惨案",
+      "normalized": "三一八惨案",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">三一八惨案</span></span>"
+     },
+     "pageid": 69016,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/318-1.jpg/330px-318-1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 191
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/318-1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 400,
+      "height": 231
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95732905",
+     "tid": "e3dbe5d0-f7d5-11f1-a39c-af092d970110",
+     "timestamp": "2026-11-21T04:19:47Z",
+     "description": "1926年北洋政府武力镇压国共两党发动的群众运动的事件",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E4%B8%80%E5%85%AB%E6%83%A8%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%89%E4%B8%80%E5%85%AB%E6%83%A8%E6%A1%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%89%E4%B8%80%E5%85%AB%E6%83%A8%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%89%E4%B8%80%E5%85%AB%E6%83%A8%E6%A1%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E4%B8%80%E5%85%AB%E6%83%A8%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%89%E4%B8%80%E5%85%AB%E6%83%A8%E6%A1%88",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%89%E4%B8%80%E5%85%AB%E6%83%A8%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%89%E4%B8%80%E5%85%AB%E6%83%A8%E6%A1%88"
+      }
+     },
+     "extract": "三一八惨案，又稱三一八事件，发生於1926年3月18日，是中華民國北京政府武力镇压國共兩黨領導的示威群众的事件。\n",
+     "extract_html": "<p><b>三一八惨案</b>，又稱三一八事件，发生於1926年3月18日，是中華民國北京政府武力镇压國共兩黨領導的示威群众的事件。\n</p>",
+     "normalizedtitle": "三一八惨案"
+    }
+   ],
+   "year": 1926
+  },
+  {
+   "text": "波兰、俄罗斯、乌克兰在拉脱维亚里加签署确定边界的《里加和约》，波苏战争结束。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1921年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1921年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2162",
+     "titles": {
+      "canonical": "1921年",
+      "normalized": "1921年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1921年</span></span>"
+     },
+     "pageid": 11660,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95753913",
+     "tid": "53db9390-f82a-11f1-ba20-9d89f382e941",
+     "timestamp": "2026-11-22T07:31:46Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1921%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1921%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1921%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1921%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1921%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1921%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1921%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1921%E5%B9%B4"
+      }
+     },
+     "extract": "1921年是一個平年，第一天從星期六開始。\n",
+     "extract_html": "<p><b>1921年</b>是一個平年，第一天從星期六開始。\n</p>",
+     "normalizedtitle": "1921年"
+    },
+    {
+     "type": "standard",
+     "title": "波兰第二共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波兰第二共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q207272",
+     "titles": {
+      "canonical": "波兰第二共和国",
+      "normalized": "波兰第二共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波兰第二共和国</span></span>"
+     },
+     "pageid": 514363,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Poland_%281928%E2%80%931980%29.svg/langzh-330px-Flag_of_Poland_%281928%E2%80%931980%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Poland_%281928%E2%80%931980%29.svg/langzh-1280px-Flag_of_Poland_%281928%E2%80%931980%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1280,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92950293",
+     "tid": "c76f0870-f918-11f1-b7e3-9b48ec5ec7a9",
+     "timestamp": "2026-06-04T19:00:49Z",
+     "description": "1918-1939年間的波蘭",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 52.21666667,
+      "lon": 21
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%85%B0%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%85%B0%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%85%B0%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E5%85%B0%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%85%B0%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%A2%E5%85%B0%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%85%B0%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E5%85%B0%E7%AC%AC%E4%BA%8C%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "波兰第二共和国 是指第一次世界大战和第二次世界大战期间的波兰政权。其正式国名为波兰共和国，1918年在第一次世界大战之后重新建立。1939年，波兰遭到纳粹德国、苏联和斯洛伐克共和国的入侵，标志着第二次世界大战欧洲战场的开始。因此又稱战间期波兰。\n",
+     "extract_html": "<p><b>波兰第二共和国</b> 是指第一次世界大战和第二次世界大战期间的波兰政权。其正式国名为<b>波兰共和国</b>，1918年在第一次世界大战之后重新建立。1939年，波兰遭到纳粹德国、苏联和斯洛伐克共和国的入侵，标志着第二次世界大战欧洲战场的开始。因此又稱<b>战间期波兰</b>。\n</p>",
+     "normalizedtitle": "波兰第二共和国"
+    },
+    {
+     "type": "standard",
+     "title": "俄罗斯苏维埃联邦社会主义共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">俄罗斯苏维埃联邦社会主义共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2184",
+     "titles": {
+      "canonical": "俄罗斯苏维埃联邦社会主义共和国",
+      "normalized": "俄罗斯苏维埃联邦社会主义共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">俄罗斯苏维埃联邦社会主义共和国</span></span>"
+     },
+     "pageid": 90231,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_%281954%E2%80%931991%29.svg/langzh-330px-Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_%281954%E2%80%931991%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_%281954%E2%80%931991%29.svg/langzh-1280px-Flag_of_the_Russian_Soviet_Federative_Socialist_Republic_%281954%E2%80%931991%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95697254",
+     "tid": "0c86d3d0-f918-11f1-a697-a6a23d490998",
+     "timestamp": "2026-11-19T09:39:24Z",
+     "description": "1917年建立的社會主義國家，後成為蘇聯最大的加盟國，1991年蘇聯解體後改制為俄羅斯聯邦",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E8%8B%8F%E7%BB%B4%E5%9F%83%E8%81%94%E9%82%A6%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E8%8B%8F%E7%BB%B4%E5%9F%83%E8%81%94%E9%82%A6%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E8%8B%8F%E7%BB%B4%E5%9F%83%E8%81%94%E9%82%A6%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BF%84%E7%BD%97%E6%96%AF%E8%8B%8F%E7%BB%B4%E5%9F%83%E8%81%94%E9%82%A6%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E8%8B%8F%E7%BB%B4%E5%9F%83%E8%81%94%E9%82%A6%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BF%84%E7%BD%97%E6%96%AF%E8%8B%8F%E7%BB%B4%E5%9F%83%E8%81%94%E9%82%A6%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E8%8B%8F%E7%BB%B4%E5%9F%83%E8%81%94%E9%82%A6%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BF%84%E7%BD%97%E6%96%AF%E8%8B%8F%E7%BB%B4%E5%9F%83%E8%81%94%E9%82%A6%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "俄罗斯苏维埃联邦社会主义共和国，舊譯「全俄社会主义劳农委员会联邦共和国」，简称「蘇俄」，又译「俄罗斯联邦苏维埃社会主义共和国」，是苏联加盟共和国。蘇俄是蘇聯面積最大的一級行政區，面积佔苏联總面積的75%，人口佔苏联總人口的50%，作为蘇聯的主要加盟共和國，其首府莫斯科也是苏联的首都。\n",
+     "extract_html": "<p><b>俄罗斯苏维埃联邦社会主义共和国</b>，舊譯「全俄社会主义劳农委员会联邦共和国」，简称「<b>蘇俄</b>」，又译「俄罗斯联邦苏维埃社会主义共和国」，是苏联加盟共和国。蘇俄是蘇聯面積最大的一級行政區，面积佔苏联總面積的75%，人口佔苏联總人口的50%，作为蘇聯的主要加盟共和國，其首府莫斯科也是苏联的首都。\n</p>",
+     "normalizedtitle": "俄罗斯苏维埃联邦社会主义共和国"
+    },
+    {
+     "type": "standard",
+     "title": "乌克兰苏维埃社会主义共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乌克兰苏维埃社会主义共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q133356",
+     "titles": {
+      "canonical": "乌克兰苏维埃社会主义共和国",
+      "normalized": "乌克兰苏维埃社会主义共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乌克兰苏维埃社会主义共和国</span></span>"
+     },
+     "pageid": 90349,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Flag_of_the_Ukrainian_Soviet_Socialist_Republic_%281949%E2%80%931991%29.svg/langzh-330px-Flag_of_the_Ukrainian_Soviet_Socialist_Republic_%281949%E2%80%931991%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Flag_of_the_Ukrainian_Soviet_Socialist_Republic_%281949%E2%80%931991%29.svg/langzh-1280px-Flag_of_the_Ukrainian_Soviet_Socialist_Republic_%281949%E2%80%931991%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95170553",
+     "tid": "b2e1eb10-f9f5-11f1-b6e5-4d3153a0c8d3",
+     "timestamp": "2026-10-19T16:05:12Z",
+     "description": "苏联加盟共和国",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 50.45,
+      "lon": 30.5
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%85%8B%E5%85%B0%E8%8B%8F%E7%BB%B4%E5%9F%83%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%85%8B%E5%85%B0%E8%8B%8F%E7%BB%B4%E5%9F%83%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%85%8B%E5%85%B0%E8%8B%8F%E7%BB%B4%E5%9F%83%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%8C%E5%85%8B%E5%85%B0%E8%8B%8F%E7%BB%B4%E5%9F%83%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%85%8B%E5%85%B0%E8%8B%8F%E7%BB%B4%E5%9F%83%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B9%8C%E5%85%8B%E5%85%B0%E8%8B%8F%E7%BB%B4%E5%9F%83%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%85%8B%E5%85%B0%E8%8B%8F%E7%BB%B4%E5%9F%83%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%8C%E5%85%8B%E5%85%B0%E8%8B%8F%E7%BB%B4%E5%9F%83%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "乌克兰苏维埃社会主义共和国是前苏联的加盟共和国，国土位于东欧，南临黑海，毗邻摩尔达维亚苏维埃社会主义共和国、白俄罗斯苏维埃社会主义共和国和俄罗斯苏维埃联邦社会主义共和国，和捷克斯洛伐克的接壤点为苏联国土的西极点。根据1989年的苏联人口普查，乌克兰人口为51,706,746，于各加盟共和国中仅次于俄罗斯。乌克兰共产党为该国唯一执政党。\n",
+     "extract_html": "<p><b>乌克兰苏维埃社会主义共和国</b>是前苏联的加盟共和国，国土位于东欧，南临黑海，毗邻摩尔达维亚苏维埃社会主义共和国、白俄罗斯苏维埃社会主义共和国和俄罗斯苏维埃联邦社会主义共和国，和捷克斯洛伐克的接壤点为苏联国土的西极点。根据1989年的苏联人口普查，乌克兰人口为51,706,746，于各加盟共和国中仅次于俄罗斯。乌克兰共产党为该国唯一执政党。\n</p>",
+     "normalizedtitle": "乌克兰苏维埃社会主义共和国"
+    },
+    {
+     "type": "standard",
+     "title": "里加",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">里加</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1773",
+     "titles": {
+      "canonical": "里加",
+      "normalized": "里加",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">里加</span></span>"
+     },
+     "pageid": 91983,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/House_of_Blackheads_at_Dusk_3%2C_Riga%2C_Latvia_-_Diliff.jpg/330px-House_of_Blackheads_at_Dusk_3%2C_Riga%2C_Latvia_-_Diliff.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 249
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/House_of_Blackheads_at_Dusk_3%2C_Riga%2C_Latvia_-_Diliff.jpg/3840px-House_of_Blackheads_at_Dusk_3%2C_Riga%2C_Latvia_-_Diliff.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 6000,
+      "height": 4527
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93293400",
+     "tid": "781784c0-f916-11f1-a2bc-5f46ffa0b17d",
+     "timestamp": "2026-07-02T16:33:01Z",
+     "description": "拉脱维亚首都",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%8A%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%8A%A0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%8A%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%8C%E5%8A%A0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%8A%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%87%8C%E5%8A%A0",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%8A%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%8C%E5%8A%A0"
+      }
+     },
+     "extract": "里加 是拉脫維亞的首都，北欧地区波羅的海國家中最大、最繁忙的城市，位於波羅的海東岸邊，道加瓦河出海口。\n",
+     "extract_html": "<p><b>里加</b> 是拉脫維亞的首都，北欧地区波羅的海國家中最大、最繁忙的城市，位於波羅的海東岸邊，道加瓦河出海口。\n</p>",
+     "normalizedtitle": "里加"
+    },
+    {
+     "type": "standard",
+     "title": "里加和约",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">里加和约</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1076469",
+     "titles": {
+      "canonical": "里加和约",
+      "normalized": "里加和约",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">里加和约</span></span>"
+     },
+     "pageid": 514067,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Rzeczpospolita_1789-1920.png/330px-Rzeczpospolita_1789-1920.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 253
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Rzeczpospolita_1789-1920.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2000,
+      "height": 1534
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90160018",
+     "tid": "66a7cb80-f918-11f1-882f-07fc78656b5d",
+     "timestamp": "2025-11-21T19:46:36Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%8A%A0%E5%92%8C%E7%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%8A%A0%E5%92%8C%E7%BA%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%8A%A0%E5%92%8C%E7%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%8C%E5%8A%A0%E5%92%8C%E7%BA%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%8A%A0%E5%92%8C%E7%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%87%8C%E5%8A%A0%E5%92%8C%E7%BA%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%8C%E5%8A%A0%E5%92%8C%E7%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%8C%E5%8A%A0%E5%92%8C%E7%BA%A6"
+      }
+     },
+     "extract": "《里加和约》 也称《里加条约》，由波兰第二共和国、俄罗斯苏维埃联邦社会主义共和国和乌克兰苏维埃社会主义共和国于1921年3月18日在今拉脱维亚里加签署，标誌着波苏战争的结束。\n",
+     "extract_html": "<p>《<b>里加和约</b>》 也称《<b>里加条约</b>》，由波兰第二共和国、俄罗斯苏维埃联邦社会主义共和国和乌克兰苏维埃社会主义共和国于1921年3月18日在今拉脱维亚里加签署，标誌着波苏战争的结束。\n</p>",
+     "normalizedtitle": "里加和约"
+    },
+    {
+     "type": "standard",
+     "title": "波苏战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波苏战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q186284",
+     "titles": {
+      "canonical": "波苏战争",
+      "normalized": "波苏战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波苏战争</span></span>"
+     },
+     "pageid": 513954,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Karabin_maszynowy_na_stanowisku_na_froncie_wschodnim.jpg/330px-Karabin_maszynowy_na_stanowisku_na_froncie_wschodnim.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 210
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Karabin_maszynowy_na_stanowisku_na_froncie_wschodnim.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1105,
+      "height": 704
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93853638",
+     "tid": "e68f5340-f918-11f1-9111-310060aa89d4",
+     "timestamp": "2026-08-11T15:38:57Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8B%8F%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8B%8F%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8B%8F%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E8%8B%8F%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8B%8F%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%A2%E8%8B%8F%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E8%8B%8F%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E8%8B%8F%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "波苏战争或苏波战争 是第一次世界大战结束后，在苏维埃俄国与波兰第二共和国这兩个新成立的政权之间进行的一场战争。战争是由两国对扩张领土和扩大影响力的企图所引起。\n",
+     "extract_html": "<p><b>波苏战争</b>或<b>苏波战争</b> 是第一次世界大战结束后，在苏维埃俄国与波兰第二共和国这兩个新成立的政权之间进行的一场战争。战争是由两国对扩张领土和扩大影响力的企图所引起。\n</p>",
+     "normalizedtitle": "波苏战争"
+    }
+   ],
+   "year": 1921
+  },
+  {
+   "text": "由於法國在普法戰爭中慘敗，國民自衛軍成員在巴黎建立短暫政權巴黎公社（圖）。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1871年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1871年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7746",
+     "titles": {
+      "canonical": "1871年",
+      "normalized": "1871年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1871年</span></span>"
+     },
+     "pageid": 15400,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860372",
+     "tid": "85741c10-f82a-11f1-8274-247960cd5f9c",
+     "timestamp": "2026-05-31T01:08:18Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1871%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1871%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1871%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1871年"
+    },
+    {
+     "type": "standard",
+     "title": "普法戰爭",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">普法戰爭</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q46083",
+     "titles": {
+      "canonical": "普法戰爭",
+      "normalized": "普法戰爭",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">普法戰爭</span></span>"
+     },
+     "pageid": 1519012,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alfred_Dehodencq_-_Le_d%C3%A9part_des_mobiles%2C_en_juillet_1870_-_P2834_-_Mus%C3%A9e_Carnavalet.jpg/330px-Alfred_Dehodencq_-_Le_d%C3%A9part_des_mobiles%2C_en_juillet_1870_-_P2834_-_Mus%C3%A9e_Carnavalet.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 228
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alfred_Dehodencq_-_Le_d%C3%A9part_des_mobiles%2C_en_juillet_1870_-_P2834_-_Mus%C3%A9e_Carnavalet.jpg/3840px-Alfred_Dehodencq_-_Le_d%C3%A9part_des_mobiles%2C_en_juillet_1870_-_P2834_-_Mus%C3%A9e_Carnavalet.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5730,
+      "height": 3958
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95867818",
+     "tid": "b2796540-f9f5-11f1-9a63-8068e4afddd8",
+     "timestamp": "2026-11-27T23:22:41Z",
+     "description": "普魯士王國與法蘭西第二帝國於1870-1871年爆發的戰爭，也是德意志帝國統一前的最後一場戰爭",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD"
+      }
+     },
+     "extract": "普法戰爭，法国稱1870年法德戰爭，在德國稱德法戰爭，是一場在普魯士王國與法蘭西第二帝國之間爆發的戰爭，雙方的目标是爭奪歐洲西部的陸上霸權。这场战争是德國統一運動中的第三場也是最後一場戰爭，最終普魯士大獲全勝，以建立起統一的德意志帝國而告終。\n",
+     "extract_html": "<p><b>普法戰爭</b>，法国稱<b>1870年法德戰爭</b>，在德國稱<b>德法戰爭</b>，是一場在普魯士王國與法蘭西第二帝國之間爆發的戰爭，雙方的目标是爭奪歐洲西部的陸上霸權。这场战争是德國統一運動中的第三場也是最後一場戰爭，最終普魯士大獲全勝，以建立起統一的德意志帝國而告終。\n</p>",
+     "normalizedtitle": "普法戰爭"
+    },
+    {
+     "type": "standard",
+     "title": "国民自卫军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">国民自卫军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1059047",
+     "titles": {
+      "canonical": "国民自卫军",
+      "normalized": "国民自卫军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">国民自卫军</span></span>"
+     },
+     "pageid": 3325358,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Logo_de_la_Garde_Nationale_Fran%C3%A7aise_%282016%29.svg/langzh-330px-Logo_de_la_Garde_Nationale_Fran%C3%A7aise_%282016%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Logo_de_la_Garde_Nationale_Fran%C3%A7aise_%282016%29.svg/langzh-500px-Logo_de_la_Garde_Nationale_Fran%C3%A7aise_%282016%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 452,
+      "height": 452
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95423359",
+     "tid": "a0861440-f6ae-11f1-a43f-2f3c70363f3a",
+     "timestamp": "2026-11-06T01:19:51Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E6%B0%91%E8%87%AA%E5%8D%AB%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E6%B0%91%E8%87%AA%E5%8D%AB%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E6%B0%91%E8%87%AA%E5%8D%AB%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%BD%E6%B0%91%E8%87%AA%E5%8D%AB%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E6%B0%91%E8%87%AA%E5%8D%AB%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9B%BD%E6%B0%91%E8%87%AA%E5%8D%AB%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E6%B0%91%E8%87%AA%E5%8D%AB%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%BD%E6%B0%91%E8%87%AA%E5%8D%AB%E5%86%9B"
+      }
+     },
+     "extract": "国民自卫军，又译国民警卫队，是法国大革命时期，各城市效仿巴黎的国民自卫军组建的民兵组织。这是一支区别于正规军的独立军事力量，最初由拉法耶特侯爵指挥。国民自卫军在革命早期发挥了重要作用，执政府建立后被拿破仑部分解除武装，仅在1809年和1814年被召回用以保卫法兰西。在皇帝被流放后，国民自卫军重建并继续在19世纪的每一次革命中扮演重要角色，直到巴黎公社遭到镇压后被下令解散。2016年，法國政府第三度組建國民自衛軍，以應對國內一系列的恐怖攻擊行動，同時作為法國軍隊及警察的預備役。\n",
+     "extract_html": "<p><b>国民自卫军</b>，又译<b>国民警卫队</b>，是法国大革命时期，各城市效仿巴黎的国民自卫军组建的民兵组织。这是一支区别于正规军的独立军事力量，最初由拉法耶特侯爵指挥。国民自卫军在革命早期发挥了重要作用，执政府建立后被拿破仑部分解除武装，仅在1809年和1814年被召回用以保卫法兰西。在皇帝被流放后，国民自卫军重建并继续在19世纪的每一次革命中扮演重要角色，直到巴黎公社遭到镇压后被下令解散。2016年，法國政府第三度組建國民自衛軍，以應對國內一系列的<span class=\"ilh-all\"><span class=\"ilh-page\">恐怖攻擊行動</span></span>，同時作為法國軍隊及警察的預備役。\n</p>",
+     "normalizedtitle": "国民自卫军"
+    },
+    {
+     "type": "standard",
+     "title": "巴黎",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q90",
+     "titles": {
+      "canonical": "巴黎",
+      "normalized": "巴黎",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎</span></span>"
+     },
+     "pageid": 2740,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/3840px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4592,
+      "height": 2870
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96119476",
+     "tid": "45a0cf40-f92c-11f1-b7cc-e41629d044dc",
+     "timestamp": "2026-12-16T08:39:43Z",
+     "description": "法國首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.856613,
+      "lon": 2.352222
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E9%BB%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E"
+      }
+     },
+     "extract": "巴黎 是法國的首都及最大都市，同時是法蘭西島大區首府，為法國的政治、经济與文化中心，隸屬法蘭西島大區之下的巴黎省（編號第75省），市與省的轄域重疊相同。目前的巴黎市轄區範圍大致為舊巴黎城牆內（環城大道內側），依照發展歷史共分成20個區，自從1860年代開始就沒有重大變化。截至2019年為止，巴黎市内人口超過216萬，巴黎都會區的人口則逾1,300萬，是歐洲最大的都會區之一。\n",
+     "extract_html": "<p><b>巴黎</b> 是法國的首都及最大都市，同時是法蘭西島大區首府，為法國的政治、经济與文化中心，隸屬法蘭西島大區之下的<b>巴黎省</b>（編號第75省），市與省的轄域重疊相同。目前的巴黎市轄區範圍大致為舊巴黎城牆內（環城大道內側），依照發展歷史共分成20個區，自從1860年代開始就沒有重大變化。截至2019年為止，巴黎市内人口超過216萬，巴黎都會區的人口則逾1,300萬，是歐洲最大的都會區之一。\n</p>",
+     "normalizedtitle": "巴黎"
+    },
+    {
+     "type": "standard",
+     "title": "巴黎公社",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎公社</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q133132",
+     "titles": {
+      "canonical": "巴黎公社",
+      "normalized": "巴黎公社",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎公社</span></span>"
+     },
+     "pageid": 31118,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Barricade18March1871_%28cropped%29.jpg/330px-Barricade18March1871_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Barricade18March1871_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1920,
+      "height": 1276
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95586845",
+     "tid": "06126110-f925-11f1-a038-3415cdc71e7a",
+     "timestamp": "2026-11-14T07:56:11Z",
+     "description": "1871年内的一个短暂政权",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.8567,
+      "lon": 2.3522
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE"
+      }
+     },
+     "extract": "巴黎公社 是一个在1871年3月18日（共和历79年风月27日）到5月28日（牧月8日）统治巴黎并且宣布要接管法国全境的政府。由于公社卫队杀了两名法国将军，加上公社拒绝承認法蘭西第三共和國，總統阿道夫·梯也爾決定派陸軍清場，最终导致了被称为“流血周”的严厉镇压。\n",
+     "extract_html": "<p><b>巴黎公社</b> 是一个在1871年3月18日（共和历79年风月27日）到5月28日（牧月8日）统治巴黎并且宣布要接管法国全境的政府。由于公社卫队杀了两名法国将军，加上公社拒绝承認法蘭西第三共和國，總統阿道夫·梯也爾決定派陸軍清場，最终导致了被称为“流血周”的严厉镇压。\n</p>",
+     "normalizedtitle": "巴黎公社"
+    }
+   ],
+   "year": 1871
+  },
+  {
+   "text": "在西吉斯蒙德逝世後，德意志選帝侯選舉阿爾布雷希特二世繼任羅馬人的國王。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1438年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1438年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6377",
+     "titles": {
+      "canonical": "1438年",
+      "normalized": "1438年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1438年</span></span>"
+     },
+     "pageid": 14958,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92854846",
+     "tid": "4ba9cc50-f5b9-11f1-a471-948f1ffd7208",
+     "timestamp": "2026-05-30T12:12:50Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1438%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1438%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1438%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1438%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1438%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1438%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1438%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1438%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1438年"
+    },
+    {
+     "type": "standard",
+     "title": "西吉斯蒙德_(神圣罗马帝国)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西吉斯蒙德 (神圣罗马帝国)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q57124",
+     "titles": {
+      "canonical": "西吉斯蒙德_(神圣罗马帝国)",
+      "normalized": "西吉斯蒙德 (神圣罗马帝国)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西吉斯蒙德 (神圣罗马帝国)</span></span>"
+     },
+     "pageid": 303168,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Albrecht_D%C3%BCrer_082.jpg/330px-Albrecht_D%C3%BCrer_082.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 612
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Albrecht_D%C3%BCrer_082.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 792,
+      "height": 1468
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92914510",
+     "tid": "832c92e0-f873-11f1-b209-34e58fea6669",
+     "timestamp": "2026-06-02T04:03:40Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%90%89%E6%96%AF%E8%92%99%E5%BE%B7_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%90%89%E6%96%AF%E8%92%99%E5%BE%B7_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%90%89%E6%96%AF%E8%92%99%E5%BE%B7_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E5%90%89%E6%96%AF%E8%92%99%E5%BE%B7_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%90%89%E6%96%AF%E8%92%99%E5%BE%B7_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E5%90%89%E6%96%AF%E8%92%99%E5%BE%B7_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%90%89%E6%96%AF%E8%92%99%E5%BE%B7_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E5%90%89%E6%96%AF%E8%92%99%E5%BE%B7_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      }
+     },
+     "extract": "盧森堡的西吉斯蒙德 是卢森堡王朝的神聖羅馬帝國皇帝（1433年—1437年在位）。生于纽伦堡，是查理四世的儿子。他是勃兰登堡选帝侯，1411年被选举为罗马人民的国王，1433年加冕为神聖羅馬皇帝，他同时还是匈牙利國王（1387年—1437年在位）和波希米亚国王（1419年—1437年在位）。他被認為受過高等教育，會講多國語言（包括匈牙利語、德語、拉丁語、法語和義大利語），並熱衷於參加馬上比武在內的騎士比賽。\n",
+     "extract_html": "<p><b>盧森堡的西吉斯蒙德</b> 是卢森堡王朝的神聖羅馬帝國皇帝（1433年—1437年在位）。生于纽伦堡，是查理四世的儿子。他是勃兰登堡选帝侯，1411年被选举为罗马人民的国王，1433年加冕为神聖羅馬皇帝，他同时还是匈牙利國王（1387年—1437年在位）和波希米亚国王（1419年—1437年在位）。他被認為受過高等教育，會講多國語言（包括匈牙利語、德語、拉丁語、法語和義大利語），並熱衷於參加馬上比武在內的騎士比賽。\n</p>",
+     "normalizedtitle": "西吉斯蒙德 (神圣罗马帝国)"
+    },
+    {
+     "type": "standard",
+     "title": "选帝侯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">选帝侯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q22722",
+     "titles": {
+      "canonical": "选帝侯",
+      "normalized": "选帝侯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">选帝侯</span></span>"
+     },
+     "pageid": 7825,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Balduineum_Wahl_Heinrich_VII.jpg/330px-Balduineum_Wahl_Heinrich_VII.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 237
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/51/Balduineum_Wahl_Heinrich_VII.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1446,
+      "height": 1037
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93552113",
+     "tid": "1ed74b00-f5f3-11f1-bd9a-9729339d9094",
+     "timestamp": "2026-07-20T04:57:00Z",
+     "description": "神圣罗马帝国选举委员会成员，选举国王和当时的罗马皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%80%89%E5%B8%9D%E4%BE%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%80%89%E5%B8%9D%E4%BE%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%80%89%E5%B8%9D%E4%BE%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%80%89%E5%B8%9D%E4%BE%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%80%89%E5%B8%9D%E4%BE%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%80%89%E5%B8%9D%E4%BE%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%80%89%E5%B8%9D%E4%BE%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%80%89%E5%B8%9D%E4%BE%AF"
+      }
+     },
+     "extract": "选帝侯，簡稱選侯，意指拥有选举罗马人民的国王的权利的德意志诸侯，选帝侯在不同时期数量时有变化，但在大多数时候为七人，即科隆總教區總主教、美因茨總教區總主教、特里爾總教區總主教、萊茵-普法爾茨伯爵、萨克森-维滕贝格公爵、勃蘭登堡藩侯與波希米亞國王。擁有選舉皇帝權力的教區與國家稱為選侯國。选举出的国王经教宗加冕即可称为神圣罗马帝国皇帝。神聖羅馬帝國滅亡後，选帝侯封號仍為德意志帝國所使用，但已无实权。\n",
+     "extract_html": "<p><b>选帝侯</b>，簡稱<b>選侯</b>，意指拥有选举罗马人民的国王的权利的德意志诸侯，选帝侯在不同时期数量时有变化，但在大多数时候为七人，即科隆總教區總主教、美因茨總教區總主教、特里爾總教區總主教、萊茵-普法爾茨伯爵、萨克森-维滕贝格公爵、勃蘭登堡藩侯與波希米亞國王。擁有選舉皇帝權力的教區與國家稱為<b>選侯國</b>。选举出的国王经教宗加冕即可称为神圣罗马帝国皇帝。神聖羅馬帝國滅亡後，选帝侯封號仍為德意志帝國所使用，但已无实权。\n</p>",
+     "normalizedtitle": "选帝侯"
+    },
+    {
+     "type": "standard",
+     "title": "羅馬人的國王",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅馬人的國王</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q782985",
+     "titles": {
+      "canonical": "羅馬人的國王",
+      "normalized": "羅馬人的國王",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅馬人的國王</span></span>"
+     },
+     "pageid": 7481296,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Anton_von_Maron_006.png/330px-Anton_von_Maron_006.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 467
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Anton_von_Maron_006.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1138,
+      "height": 1609
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93074092",
+     "tid": "cfa1ede0-f928-11f1-be13-a518ae4e1aac",
+     "timestamp": "2026-06-15T08:11:34Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E4%BA%BA%E7%9A%84%E5%9C%8B%E7%8E%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E4%BA%BA%E7%9A%84%E5%9C%8B%E7%8E%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E4%BA%BA%E7%9A%84%E5%9C%8B%E7%8E%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E9%A6%AC%E4%BA%BA%E7%9A%84%E5%9C%8B%E7%8E%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E4%BA%BA%E7%9A%84%E5%9C%8B%E7%8E%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%85%E9%A6%AC%E4%BA%BA%E7%9A%84%E5%9C%8B%E7%8E%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E4%BA%BA%E7%9A%84%E5%9C%8B%E7%8E%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E9%A6%AC%E4%BA%BA%E7%9A%84%E5%9C%8B%E7%8E%8B"
+      }
+     },
+     "extract": "羅馬人的國王 是自亨利二世统治开始，德意志国王經由选帝侯的御选選出後所采用的头衔，该头衔基本上等同于需要教宗加冕的神聖羅馬皇帝。\n",
+     "extract_html": "<p><b>羅馬人的國王</b> 是自亨利二世统治开始，德意志国王經由选帝侯的<span class=\"ilh-all\"><span class=\"ilh-page\">御选</span></span>選出後所采用的头衔，该头衔基本上等同于需要教宗加冕的神聖羅馬皇帝。\n</p>",
+     "normalizedtitle": "羅馬人的國王"
+    }
+   ],
+   "year": 1438
+  },
+  {
+   "text": "法國卡佩王朝國王腓力四世以火刑處死聖殿騎士團最後一任大團長雅克·德·莫萊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1314年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1314年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5740",
+     "titles": {
+      "canonical": "1314年",
+      "normalized": "1314年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1314年</span></span>"
+     },
+     "pageid": 14837,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92832554",
+     "tid": "acf51f40-f56a-11f1-a22a-72c170db8880",
+     "timestamp": "2026-05-28T22:26:24Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1314%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1314%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1314%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1314%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1314%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1314%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1314%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1314%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1314年"
+    },
+    {
+     "type": "standard",
+     "title": "卡佩王朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡佩王朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2937731",
+     "titles": {
+      "canonical": "卡佩王朝",
+      "normalized": "卡佩王朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡佩王朝</span></span>"
+     },
+     "pageid": 64730,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Arms_of_the_Kingdom_of_France_%28Ancien%29.svg/langzh-330px-Arms_of_the_Kingdom_of_France_%28Ancien%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 505
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Arms_of_the_Kingdom_of_France_%28Ancien%29.svg/langzh-500px-Arms_of_the_Kingdom_of_France_%28Ancien%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 331,
+      "height": 507
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89679644",
+     "tid": "b2420190-f9f5-11f1-a9fc-e39203c041f4",
+     "timestamp": "2025-10-26T08:27:34Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E4%BD%A9%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E4%BD%A9%E7%8E%8B%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E4%BD%A9%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E4%BD%A9%E7%8E%8B%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E4%BD%A9%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%A1%E4%BD%A9%E7%8E%8B%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E4%BD%A9%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E4%BD%A9%E7%8E%8B%E6%9C%9D"
+      }
+     },
+     "extract": "卡佩王朝，或稱卡佩家族主支 是法国歷史上的一個王朝，存在于987年—1328年，上承加洛林王朝，下接瓦卢瓦王朝。\n",
+     "extract_html": "<p><b>卡佩王朝</b>，或稱<b>卡佩家族主支</b> 是法国歷史上的一個王朝，存在于987年—1328年，上承加洛林王朝，下接瓦卢瓦王朝。\n</p>",
+     "normalizedtitle": "卡佩王朝"
+    },
+    {
+     "type": "standard",
+     "title": "腓力四世_(法兰西)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">腓力四世 (法兰西)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q130969",
+     "titles": {
+      "canonical": "腓力四世_(法兰西)",
+      "normalized": "腓力四世 (法兰西)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">腓力四世 (法兰西)</span></span>"
+     },
+     "pageid": 145098,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Philip_iv_and_family._2_%28detail_crop%29.jpg/330px-Philip_iv_and_family._2_%28detail_crop%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 605
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/Philip_iv_and_family._2_%28detail_crop%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 352,
+      "height": 645
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94071759",
+     "tid": "bf371c50-f45a-11f1-a257-7d36d584ce2c",
+     "timestamp": "2026-08-27T20:33:48Z",
+     "description": "卡佩王朝君主",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%85%93%E5%8A%9B%E5%9B%9B%E4%B8%96_(%E6%B3%95%E5%85%B0%E8%A5%BF)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%85%93%E5%8A%9B%E5%9B%9B%E4%B8%96_(%E6%B3%95%E5%85%B0%E8%A5%BF)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%85%93%E5%8A%9B%E5%9B%9B%E4%B8%96_(%E6%B3%95%E5%85%B0%E8%A5%BF)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%85%93%E5%8A%9B%E5%9B%9B%E4%B8%96_(%E6%B3%95%E5%85%B0%E8%A5%BF)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%85%93%E5%8A%9B%E5%9B%9B%E4%B8%96_(%E6%B3%95%E5%85%B0%E8%A5%BF)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%85%93%E5%8A%9B%E5%9B%9B%E4%B8%96_(%E6%B3%95%E5%85%B0%E8%A5%BF)",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%85%93%E5%8A%9B%E5%9B%9B%E4%B8%96_(%E6%B3%95%E5%85%B0%E8%A5%BF)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%85%93%E5%8A%9B%E5%9B%9B%E4%B8%96_(%E6%B3%95%E5%85%B0%E8%A5%BF)"
+      }
+     },
+     "extract": "腓力四世，被稱為美男子腓力，是1285年至1314年間的法蘭西國王。透過與納瓦拉女王胡安娜一世的婚姻，1284年至1305年間他亦是為納瓦拉國王及香檳伯爵腓力一世。他雖以英俊的外表著稱，其冷酷專制的性格使他有着鐵王 的綽號。\n",
+     "extract_html": "<p><b>腓力四世</b>，被稱為<b>美男子腓力</b>，是1285年至1314年間的法蘭西國王。透過與納瓦拉女王胡安娜一世的婚姻，1284年至1305年間他亦是為納瓦拉國王及香檳伯爵<b>腓力一世</b>。他雖以英俊的外表著稱，其冷酷專制的性格使他有着<b>鐵王</b> 的綽號。\n</p>",
+     "normalizedtitle": "腓力四世 (法兰西)"
+    },
+    {
+     "type": "standard",
+     "title": "圣殿骑士团",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">圣殿骑士团</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q41300",
+     "titles": {
+      "canonical": "圣殿骑士团",
+      "normalized": "圣殿骑士团",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">圣殿骑士团</span></span>"
+     },
+     "pageid": 166972,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Templarsign.jpg/330px-Templarsign.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 334
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/43/Templarsign.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 362,
+      "height": 366
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94988462",
+     "tid": "85993c80-f707-11f1-b1f8-11d2e8e6fc4d",
+     "timestamp": "2026-10-13T01:52:47Z",
+     "description": "中世纪欧洲骑士团体",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E6%AE%BF%E9%AA%91%E5%A3%AB%E5%9B%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E6%AE%BF%E9%AA%91%E5%A3%AB%E5%9B%A2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E6%AE%BF%E9%AA%91%E5%A3%AB%E5%9B%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%A3%E6%AE%BF%E9%AA%91%E5%A3%AB%E5%9B%A2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E6%AE%BF%E9%AA%91%E5%A3%AB%E5%9B%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%A3%E6%AE%BF%E9%AA%91%E5%A3%AB%E5%9B%A2",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E6%AE%BF%E9%AA%91%E5%A3%AB%E5%9B%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%A3%E6%AE%BF%E9%AA%91%E5%A3%AB%E5%9B%A2"
+      }
+     },
+     "extract": "圣殿骑士团 或神庙骑士团，正式全名為“基督和所罗门圣殿的贫苦骑士团”，是存在于中世纪的天主教军事修士会，乃三大骑士团之一。其成员称为“圣殿骑士”，而高级成员则获许穿着骑士团标志性的绘有红色十字之白色长袍。\n",
+     "extract_html": "<p><b>圣殿骑士团</b> 或<b>神庙骑士团</b>，正式全名為“<b>基督和所罗门圣殿的贫苦骑士团</b>”，是存在于中世纪的天主教军事修士会，乃三大骑士团之一。其成员称为“圣殿骑士”，而高级成员则获许穿着骑士团标志性的绘有红色十字之白色长袍。\n</p>",
+     "normalizedtitle": "圣殿骑士团"
+    }
+   ],
+   "year": 1314
+  }
+ ]
+}

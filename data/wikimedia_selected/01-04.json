@@ -1,0 +1,980 @@
+{
+ "selected": [
+  {
+   "text": "位於境內的完工啟用，為世界最高的結構物。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2010年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2010年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1995",
+     "titles": {
+      "canonical": "2010年",
+      "normalized": "2010年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2010年</span></span>"
+     },
+     "pageid": 153717,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94909050",
+     "tid": "ce157060-f689-11f1-ad03-9964dafa37cb",
+     "timestamp": "2026-10-10T10:48:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2010%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2010%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2010%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2010%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2010%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2010%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2010%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2010%E5%B9%B4"
+      }
+     },
+     "extract": "2010年是一個平年，第一天是星期五。\n",
+     "extract_html": "<p><b>2010年</b>是一個平年，第一天是星期五。\n</p>",
+     "normalizedtitle": "2010年"
+    },
+    {
+     "type": "standard",
+     "title": "杜拜",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">杜拜</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q612",
+     "titles": {
+      "canonical": "杜拜",
+      "normalized": "杜拜",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">杜拜</span></span>"
+     },
+     "pageid": 226957,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dubai%2C_United_Arab_Emirates_%28Unsplash_suv4vuJsH6g%29.jpg/330px-Dubai%2C_United_Arab_Emirates_%28Unsplash_suv4vuJsH6g%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Dubai%2C_United_Arab_Emirates_%28Unsplash_suv4vuJsH6g%29.jpg/3840px-Dubai%2C_United_Arab_Emirates_%28Unsplash_suv4vuJsH6g%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4288,
+      "height": 2848
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95982664",
+     "tid": "f5fa3140-f915-11f1-9e5d-63842a2a0024",
+     "timestamp": "2026-12-04T21:22:19Z",
+     "description": "阿拉伯聯合大公國最大都市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 25.26305556,
+      "lon": 55.29722222
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%8B%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%8B%9C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%8B%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%9C%E6%8B%9C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%8B%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%9C%E6%8B%9C",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E6%8B%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%9C%E6%8B%9C"
+      }
+     },
+     "extract": "迪拜 是阿拉伯联合酋长国人口最多的城市，也是中东地区的经济和金融中心。位於阿拉伯湾東南岸，為该国七个酋长国之一迪拜酋长国的首府。\n",
+     "extract_html": "<p><b>迪拜</b> 是阿拉伯联合酋长国人口最多的城市，也是中东地区的经济和金融中心。位於阿拉伯湾東南岸，為该国七个酋长国之一迪拜酋长国的首府。\n</p>",
+     "normalizedtitle": "杜拜"
+    },
+    {
+     "type": "standard",
+     "title": "哈利法塔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈利法塔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12495",
+     "titles": {
+      "canonical": "哈利法塔",
+      "normalized": "哈利法塔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈利法塔</span></span>"
+     },
+     "pageid": 141497,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/9/9f/%E5%93%88%E9%87%8C%E7%99%BC%E5%A1%94.jpg/330px-%E5%93%88%E9%87%8C%E7%99%BC%E5%A1%94.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 578
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/9/9f/%E5%93%88%E9%87%8C%E7%99%BC%E5%A1%94.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3279,
+      "height": 5740
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95482433",
+     "tid": "ab2db140-f560-11f1-b6e5-462f1941e40d",
+     "timestamp": "2026-11-09T11:46:48Z",
+     "description": "位於阿拉伯聯合酋長國的摩天大樓",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 25.19722222,
+      "lon": 55.27405556
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%88%A9%E6%B3%95%E5%A1%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%88%A9%E6%B3%95%E5%A1%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%88%A9%E6%B3%95%E5%A1%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E5%88%A9%E6%B3%95%E5%A1%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%88%A9%E6%B3%95%E5%A1%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%93%88%E5%88%A9%E6%B3%95%E5%A1%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%88%A9%E6%B3%95%E5%A1%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E5%88%A9%E6%B3%95%E5%A1%94"
+      }
+     },
+     "extract": "哈利法塔，在落成前稱為杜拜塔，是一座位於阿拉伯聯合大公國杜拜境內的摩天大樓，為當前世界第一高樓與人工構造物，高度為828米（2,717英尺），樓層總數163層，造價達15億美元。自2009年封頂以來一直是世界上最高的建築，打破了多項高度記錄。\n",
+     "extract_html": "<p><b>哈利法塔</b>，在落成前稱為<b>杜拜塔</b>，是一座位於阿拉伯聯合大公國杜拜境內的摩天大樓，為當前世界第一高樓與人工構造物，高度為828米（2,717英尺），樓層總數163層，造價達15億美元。自2009年封頂以來一直是世界上最高的建築，打破了多項高度記錄。\n</p>",
+     "normalizedtitle": "哈利法塔"
+    },
+    {
+     "type": "standard",
+     "title": "世界最高結構物列表",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">世界最高結構物列表</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11833101",
+     "titles": {
+      "canonical": "世界最高結構物列表",
+      "normalized": "世界最高結構物列表",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">世界最高結構物列表</span></span>"
+     },
+     "pageid": 3179692,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Tallest_structures_in_2023.jpg/330px-Tallest_structures_in_2023.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 398
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/31/Tallest_structures_in_2023.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 983,
+      "height": 1185
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95741713",
+     "tid": "42ed8410-f845-11f1-be26-ce4662e14836",
+     "timestamp": "2026-11-21T14:27:10Z",
+     "description": "维基媒体列表条目",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E6%9C%80%E9%AB%98%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E6%9C%80%E9%AB%98%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E6%9C%80%E9%AB%98%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%96%E7%95%8C%E6%9C%80%E9%AB%98%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E6%9C%80%E9%AB%98%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%96%E7%95%8C%E6%9C%80%E9%AB%98%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E6%9C%80%E9%AB%98%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%96%E7%95%8C%E6%9C%80%E9%AB%98%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8"
+      }
+     },
+     "extract": "世界最高結構物列表包括人類歷史上已完成、興建中、興建時停工但仍未完成以及已摧毀的建築物與非建築結構物。位於阿拉伯聯合大公國杜拜境內的哈里發塔高度為829.84公尺，為當今世界上最高的人造結構物。\n",
+     "extract_html": "<p><b>世界最高結構物列表</b>包括人類歷史上已完成、興建中、興建時停工但仍未完成以及已摧毀的建築物與非建築結構物。位於阿拉伯聯合大公國杜拜境內的哈里發塔高度為829.84公尺，為當今世界上最高的人造結構物。\n</p>",
+     "normalizedtitle": "世界最高結構物列表"
+    }
+   ],
+   "year": 2010
+  },
+  {
+   "text": "美國音樂雜誌《》首次公布音樂榜單，後來成為西洋音樂界重要的評比依據。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1936年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1936年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18649",
+     "titles": {
+      "canonical": "1936年",
+      "normalized": "1936年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1936年</span></span>"
+     },
+     "pageid": 6887,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95338977",
+     "tid": "384b75a0-f9f1-11f1-8dc3-a8807ab84e08",
+     "timestamp": "2026-10-30T10:45:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1936%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1936%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1936%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1936年"
+    },
+    {
+     "type": "standard",
+     "title": "告示牌_(雜誌)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">告示牌 (雜誌)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q485240",
+     "titles": {
+      "canonical": "告示牌_(雜誌)",
+      "normalized": "告示牌 (雜誌)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">告示牌 (雜誌)</span></span>"
+     },
+     "pageid": 680631,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/2/2e/BillboardMagazine_201712.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 220,
+      "height": 270
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/2/2e/BillboardMagazine_201712.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 220,
+      "height": 270
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95788442",
+     "tid": "e09b1560-f917-11f1-996d-bdb3dc7d3797",
+     "timestamp": "2026-11-24T02:05:04Z",
+     "description": "美國音樂雜誌",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%A4%BA%E7%89%8C_(%E9%9B%9C%E8%AA%8C)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%A4%BA%E7%89%8C_(%E9%9B%9C%E8%AA%8C)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%A4%BA%E7%89%8C_(%E9%9B%9C%E8%AA%8C)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%91%8A%E7%A4%BA%E7%89%8C_(%E9%9B%9C%E8%AA%8C)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%A4%BA%E7%89%8C_(%E9%9B%9C%E8%AA%8C)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%91%8A%E7%A4%BA%E7%89%8C_(%E9%9B%9C%E8%AA%8C)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%A4%BA%E7%89%8C_(%E9%9B%9C%E8%AA%8C)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%91%8A%E7%A4%BA%E7%89%8C_(%E9%9B%9C%E8%AA%8C)"
+      }
+     },
+     "extract": "《公告牌》 是美国娱乐杂志兼媒体品牌，由Eldridge Industries下属的公告牌-好莱坞报道传媒集团 所持有。该杂志提供与音乐行业相关的排行榜、新闻、视频、观点、评论、事件和风格。《公告牌》特别以其制作的音乐排行榜闻名，其中包括公告牌百强单曲榜和公告牌专辑榜，它们分别追踪不同音乐风格中最受欢迎的单曲和专辑。它还举办活动展会，拥有一家出版社并且经营多个电视节目。\n",
+     "extract_html": "<p>《<b>公告牌</b>》 是美国娱乐杂志兼媒体品牌，由<span class=\"ilh-all\"><span class=\"ilh-page\">Eldridge Industries</span></span>下属的公告牌-好莱坞报道传媒集团 所持有。该杂志提供与音乐行业相关的排行榜、新闻、视频、观点、评论、事件和风格。《公告牌》特别以其制作的音乐排行榜闻名，其中包括公告牌百强单曲榜和公告牌专辑榜，它们分别追踪不同音乐风格中最受欢迎的单曲和专辑。它还举办活动展会，拥有一家出版社并且经营多个电视节目。\n</p>",
+     "normalizedtitle": "告示牌 (雜誌)"
+    },
+    {
+     "type": "standard",
+     "title": "告示牌榜單",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">告示牌榜單</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19754079",
+     "titles": {
+      "canonical": "告示牌榜單",
+      "normalized": "告示牌榜單",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">告示牌榜單</span></span>"
+     },
+     "pageid": 3825574,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95598484",
+     "tid": "9db010e0-f91f-11f1-bbbd-b1c5683ac1fb",
+     "timestamp": "2026-11-14T21:06:28Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%A4%BA%E7%89%8C%E6%A6%9C%E5%96%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%A4%BA%E7%89%8C%E6%A6%9C%E5%96%AE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%A4%BA%E7%89%8C%E6%A6%9C%E5%96%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%91%8A%E7%A4%BA%E7%89%8C%E6%A6%9C%E5%96%AE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%A4%BA%E7%89%8C%E6%A6%9C%E5%96%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%91%8A%E7%A4%BA%E7%89%8C%E6%A6%9C%E5%96%AE",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%A4%BA%E7%89%8C%E6%A6%9C%E5%96%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%91%8A%E7%A4%BA%E7%89%8C%E6%A6%9C%E5%96%AE"
+      }
+     },
+     "extract": "公告牌榜单展示了单曲或专辑在美国及其他地方的相对受欢迎程度，每期公告牌榜单都会刊载在《公告牌》杂志上。“公告牌商业 ”是公告牌榜单在互联网的拓展，它还额外提供其他的每周榜单。 除了每周榜单之外，公告牌榜单还会发布年度榜单及十年榜單。 公告牌榜单还会根据音乐类型制订专门的榜单，例如：节奏蓝调、乡村音乐、摇滚乐及其他目前所有的音乐类型。对于公告牌榜单的许多榜单来说，其排名的依据可能是唱片销售量、电台点播量或流媒体在线播放量。但是对于公告牌榜单的主要榜单之一公告牌百强单曲榜来说，这三个数据都在其制订榜单的依据中。 而对于公告牌二百强专辑榜来说，无论是实体唱片销量，还是整张数位专辑及串流專輯的销量，都计算在专辑销量内。\n",
+     "extract_html": "<p><b>公告牌榜单</b>展示了单曲或专辑在美国及其他地方的相对受欢迎程度，每期公告牌榜单都会刊载在《公告牌》杂志上。“公告牌商业 ”是公告牌榜单在互联网的拓展，它还额外提供其他的每周榜单。 除了每周榜单之外，公告牌榜单还会发布年度榜单及十年榜單。 公告牌榜单还会根据音乐类型制订专门的榜单，例如：节奏蓝调、乡村音乐、摇滚乐及其他目前所有的音乐类型。对于公告牌榜单的许多榜单来说，其排名的依据可能是唱片销售量、电台点播量或流媒体在线播放量。但是对于公告牌榜单的主要榜单之一公告牌百强单曲榜来说，这三个数据都在其制订榜单的依据中。 而对于公告牌二百强专辑榜来说，无论是实体唱片销量，还是整张数位专辑及串流專輯的销量，都计算在<span class=\"ilh-all\"><span class=\"ilh-page\">专辑销量</span></span>内。\n</p>",
+     "normalizedtitle": "告示牌榜單"
+    }
+   ],
+   "year": 1936
+  },
+  {
+   "text": "英國青年知識分子在倫敦成立費邊社，主張透過漸進改良方式走向社會主義。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1884年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1884年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7819",
+     "titles": {
+      "canonical": "1884年",
+      "normalized": "1884年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1884年</span></span>"
+     },
+     "pageid": 4397,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860425",
+     "tid": "12922ca0-f99c-11f1-8813-d746fdfe2617",
+     "timestamp": "2026-05-31T01:14:05Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1884%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1884%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1884%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1884%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1884%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1884%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1884%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1884%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1884年"
+    },
+    {
+     "type": "standard",
+     "title": "费边社",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">费边社</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q192186",
+     "titles": {
+      "canonical": "费边社",
+      "normalized": "费边社",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">费边社</span></span>"
+     },
+     "pageid": 167402,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90986842",
+     "tid": "24284be0-f995-11f1-b3f8-e748db89af89",
+     "timestamp": "2026-01-04T15:10:54Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E8%BE%B9%E7%A4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E8%BE%B9%E7%A4%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E8%BE%B9%E7%A4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B4%B9%E8%BE%B9%E7%A4%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E8%BE%B9%E7%A4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B4%B9%E8%BE%B9%E7%A4%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E8%BE%B9%E7%A4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B4%B9%E8%BE%B9%E7%A4%BE"
+      }
+     },
+     "extract": "费边社 是英国的一个社会主义團體，成立於1884年，由一群中产阶级知识分子所发起，以古羅馬名將費邊（Fabius）做為學社名稱的來源，意即師法費邊有名的漸進求勝的策略。其奉行的思想被称为費邊主義（Fabianism），又稱費邊社會主義。费边社的传统重在务实的社会建设，倡导建立互助互爱的社会服务，其實質在於把資本主義社會傳統的自由政治與社會主義傳統的民主政治相結合，從而推行和平憲政和市政社會主義的道路。主张通过渐进温和的改良主义方式来走向社會主義，而非透过列宁主义所主张的阶级革命，并强调通过教育的途径让权力回到知识精英的手中。\n",
+     "extract_html": "<p><b>费边社</b> 是英国的一个社会主义團體，成立於1884年，由一群中产阶级知识分子所发起，以古羅馬名將費邊（Fabius）做為學社名稱的來源，意即師法費邊有名的漸進求勝的策略。其奉行的思想被称为<b>費邊主義</b>（Fabianism），又稱<b>費邊社會主義</b>。费边社的传统重在务实的社会建设，倡导建立互助互爱的社会服务，其實質在於把資本主義社會傳統的自由政治與社會主義傳統的民主政治相結合，從而推行和平憲政和市政社會主義的道路。主张通过渐进温和的改良主义方式来走向社會主義，而非透过列宁主义所主张的阶级革命，并强调通过教育的途径让权力回到知识精英的手中。\n</p>",
+     "normalizedtitle": "费边社"
+    },
+    {
+     "type": "standard",
+     "title": "改良主义",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">改良主义</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q878445",
+     "titles": {
+      "canonical": "改良主义",
+      "normalized": "改良主义",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">改良主义</span></span>"
+     },
+     "pageid": 38604,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94256724",
+     "tid": "4b0c62e0-f6c1-11f1-85ff-e6dc7cfa64df",
+     "timestamp": "2026-09-09T05:49:15Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%94%B9%E8%89%AF%E4%B8%BB%E4%B9%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%94%B9%E8%89%AF%E4%B8%BB%E4%B9%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%94%B9%E8%89%AF%E4%B8%BB%E4%B9%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%94%B9%E8%89%AF%E4%B8%BB%E4%B9%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%94%B9%E8%89%AF%E4%B8%BB%E4%B9%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%94%B9%E8%89%AF%E4%B8%BB%E4%B9%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%94%B9%E8%89%AF%E4%B8%BB%E4%B9%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%94%B9%E8%89%AF%E4%B8%BB%E4%B9%89"
+      }
+     },
+     "extract": "改良主义，是相对激进革命而言主张渐进改革的思潮。\n",
+     "extract_html": "<p><b>改良主义</b>，是相对激进革命而言主张渐进改革的思潮。\n</p>",
+     "normalizedtitle": "改良主义"
+    },
+    {
+     "type": "standard",
+     "title": "社会主义",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">社会主义</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7272",
+     "titles": {
+      "canonical": "社会主义",
+      "normalized": "社会主义",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">社会主义</span></span>"
+     },
+     "pageid": 5483,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95209016",
+     "tid": "ae5dafe0-f89f-11f1-8f26-eec31cf7ec3e",
+     "timestamp": "2026-10-22T05:30:09Z",
+     "description": "一系列政治理论和相关的经济社会体系结构",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A4%BE%E4%BC%9A%E4%B8%BB%E4%B9%89"
+      }
+     },
+     "extract": "社會主義 是一種政治、社會、經濟哲學，包括各種以社會共有生产资料為特點的經濟與社會體系。其中，社會共有生產資料可以透过国家拥有、集体拥有、工人自治、劳工合作甚至公民持股达成。虽然社会主义种类千千万万，没有一种定义可以概括，但是每一种都认为应该由社会控制生产资料。\n",
+     "extract_html": "<p><b>社會主義</b> 是一種政治、社會、經濟哲學，包括各種以<span class=\"ilh-all\"><span class=\"ilh-page\">社會共有</span></span>生产资料為特點的經濟與<span class=\"ilh-all\"><span class=\"ilh-page\">社會體系</span></span>。其中，社會共有生產資料可以透过国家拥有、<span class=\"ilh-all\"><span class=\"ilh-page\">集体拥有</span></span>、工人自治、劳工合作甚至公民持股达成。虽然社会主义种类千千万万，没有一种定义可以概括，但是每一种都认为应该由社会控制生产资料。\n</p>",
+     "normalizedtitle": "社会主义"
+    }
+   ],
+   "year": 1884
+  },
+  {
+   "text": "被賣為奴隸的非裔美國人所羅門·諾薩普重獲自由，其口述回憶錄《》（圖）成為描述奴隸制度的代表性著作。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1853年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1853年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7666",
+     "titles": {
+      "canonical": "1853年",
+      "normalized": "1853年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1853年</span></span>"
+     },
+     "pageid": 15380,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860309",
+     "tid": "e08da7e0-f917-11f1-91a8-a8eaeb1af92b",
+     "timestamp": "2026-05-31T01:01:06Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1853%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1853%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1853%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1853%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1853%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1853%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1853%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1853%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1853年"
+    },
+    {
+     "type": "standard",
+     "title": "美國奴隸制度",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國奴隸制度</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q118382",
+     "titles": {
+      "canonical": "美國奴隸制度",
+      "normalized": "美國奴隸制度",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國奴隸制度</span></span>"
+     },
+     "pageid": 795155,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/US_Slave_Free_1789-1861.gif/330px-US_Slave_Free_1789-1861.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 200
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/US_Slave_Free_1789-1861.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 774,
+      "height": 468
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94790682",
+     "tid": "f78c4500-f83b-11f1-9ff9-85b70cf6dd4a",
+     "timestamp": "2026-10-06T07:55:22Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6"
+      }
+     },
+     "extract": "美国奴隶制度是美国在18世纪至19世纪合法的奴隶制度。奴隶制起源于不列颠对北美殖民早期，并在1776年《独立宣言》中被十三个殖民地承认。当美国建国时，虽然自由的有色人种已经存在，但是奴隶大多数是非洲后裔，显示种族在体制和遗产上起了决定性的因素。在独立战争后，废奴主义法律和情绪逐渐在北方各州中散布，但在1800年起棉花工业的快速发展使得南方各州与奴隶制强烈地联系在一起，並且试图将奴隶制扩散到新开辟的西方领域。國内對奴隸制度的觀點，則延梅森-迪克森线成极端的分化，并分裂了马里兰州（蓄奴）和宾夕法尼亚州（解放）。\n",
+     "extract_html": "<p><b>美国奴隶制度</b>是美国在18世纪至19世纪合法的奴隶制度。奴隶制起源于<span class=\"mw-disambig\">不列颠</span>对北美殖民早期，并在1776年《独立宣言》中被十三个殖民地承认。当美国建国时，虽然自由的有色人种已经存在，但是奴隶大多数是非洲后裔，显示种族在体制和遗产上起了决定性的因素。在独立战争后，废奴主义法律和情绪逐渐在北方各州中散布，但在1800年起棉花工业的快速发展使得南方各州与奴隶制强烈地联系在一起，並且试图将奴隶制扩散到新开辟的西方领域。國内對奴隸制度的觀點，則延梅森-迪克森线成极端的分化，并分裂了马里兰州（蓄奴）和宾夕法尼亚州（解放）。\n</p>",
+     "normalizedtitle": "美國奴隸制度"
+    },
+    {
+     "type": "standard",
+     "title": "所羅門·諾薩普",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">所羅門·諾薩普</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3489578",
+     "titles": {
+      "canonical": "所羅門·諾薩普",
+      "normalized": "所羅門·諾薩普",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">所羅門·諾薩普</span></span>"
+     },
+     "pageid": 3626463,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Solomon_Northup_001_%28cropped%29.jpg/330px-Solomon_Northup_001_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 413
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solomon_Northup_001_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1935,
+      "height": 2420
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88267267",
+     "tid": "9d591740-f91f-11f1-af6f-068a86552f6e",
+     "timestamp": "2025-07-14T15:59:35Z",
+     "description": "非裔美国作家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%89%80%E7%BE%85%E9%96%80%C2%B7%E8%AB%BE%E8%96%A9%E6%99%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%89%80%E7%BE%85%E9%96%80%C2%B7%E8%AB%BE%E8%96%A9%E6%99%AE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%89%80%E7%BE%85%E9%96%80%C2%B7%E8%AB%BE%E8%96%A9%E6%99%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%89%80%E7%BE%85%E9%96%80%C2%B7%E8%AB%BE%E8%96%A9%E6%99%AE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%89%80%E7%BE%85%E9%96%80%C2%B7%E8%AB%BE%E8%96%A9%E6%99%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%89%80%E7%BE%85%E9%96%80%C2%B7%E8%AB%BE%E8%96%A9%E6%99%AE",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%89%80%E7%BE%85%E9%96%80%C2%B7%E8%AB%BE%E8%96%A9%E6%99%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%89%80%E7%BE%85%E9%96%80%C2%B7%E8%AB%BE%E8%96%A9%E6%99%AE"
+      }
+     },
+     "extract": "所羅門·諾薩普，美國黑人，1808年在紐約密涅瓦出生，1864年至1875年間去世。1841年，所羅門·諾薩普在華盛頓被綁架，成為奴隸。所羅門·諾薩普著有自傳《為奴十二年》，2013年这部自传被拍摄为电影《為奴十二年》。\n",
+     "extract_html": "<p><b>所羅門·諾薩普</b>，美國黑人，1808年在紐約密涅瓦出生，1864年至1875年間去世。1841年，所羅門·諾薩普在華盛頓被綁架，成為奴隸。所羅門·諾薩普著有自傳《為奴十二年》，2013年这部自传被拍摄为电影《為奴十二年》。\n</p>",
+     "normalizedtitle": "所羅門·諾薩普"
+    },
+    {
+     "type": "standard",
+     "title": "被奪走的十二年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">被奪走的十二年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7857661",
+     "titles": {
+      "canonical": "被奪走的十二年",
+      "normalized": "被奪走的十二年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">被奪走的十二年</span></span>"
+     },
+     "pageid": 5597059,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Solomon_Northup_001.jpg/330px-Solomon_Northup_001.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 478
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Solomon_Northup_001.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2116,
+      "height": 3062
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94743459",
+     "tid": "9dd8a780-f91f-11f1-af50-0c750553e9b8",
+     "timestamp": "2026-10-04T03:12:11Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A2%AB%E5%A5%AA%E8%B5%B0%E7%9A%84%E5%8D%81%E4%BA%8C%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A2%AB%E5%A5%AA%E8%B5%B0%E7%9A%84%E5%8D%81%E4%BA%8C%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A2%AB%E5%A5%AA%E8%B5%B0%E7%9A%84%E5%8D%81%E4%BA%8C%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A2%AB%E5%A5%AA%E8%B5%B0%E7%9A%84%E5%8D%81%E4%BA%8C%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A2%AB%E5%A5%AA%E8%B5%B0%E7%9A%84%E5%8D%81%E4%BA%8C%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A2%AB%E5%A5%AA%E8%B5%B0%E7%9A%84%E5%8D%81%E4%BA%8C%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A2%AB%E5%A5%AA%E8%B5%B0%E7%9A%84%E5%8D%81%E4%BA%8C%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A2%AB%E5%A5%AA%E8%B5%B0%E7%9A%84%E5%8D%81%E4%BA%8C%E5%B9%B4"
+      }
+     },
+     "extract": "《被奪走的十二年》 是美裔黑人所羅門·諾薩普根據自身經歷的一部口述自傳，再由作家大衛·威爾遜編輯成書，於1853年出版。自傳講述諾薩普在華盛頓被綁架，再輾轉被賣到路易斯安那作為奴隸。由於此書描述了當時美國販賣黑奴的狀況，以及路易斯安那種植糖及棉花的貿易，因此《被奪走的十二年》極具歷史意義。同時間，自傳內容多次被改編成不同媒體，包括於2013年同時贏得金球獎最佳劇情片及奧斯卡最佳影片獎的電影《被奪走的十二年》。\n",
+     "extract_html": "<p>《<b>被奪走的十二年</b>》 是美裔黑人所羅門·諾薩普根據自身經歷的一部口述自傳，再由作家大衛·威爾遜編輯成書，於1853年出版。自傳講述諾薩普在華盛頓被綁架，再輾轉被賣到路易斯安那作為奴隸。由於此書描述了當時美國販賣黑奴的狀況，以及路易斯安那種植糖及棉花的貿易，因此《被奪走的十二年》極具歷史意義。同時間，自傳內容多次被改編成不同媒體，包括於2013年同時贏得金球獎最佳劇情片及奧斯卡最佳影片獎的電影《被奪走的十二年》。\n</p>",
+     "normalizedtitle": "被奪走的十二年"
+    }
+   ],
+   "year": 1853
+  },
+  {
+   "text": "荷蘭共和國、法蘭西王國和大不列顛王國在海牙組成對抗西班牙的三國同盟。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1717年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1717年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6895",
+     "titles": {
+      "canonical": "1717年",
+      "normalized": "1717年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1717年</span></span>"
+     },
+     "pageid": 15238,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92859837",
+     "tid": "00a179a0-f6d7-11f1-b9f5-2e89dbc81d47",
+     "timestamp": "2026-05-30T23:48:12Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1717%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1717%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1717%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1717%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1717%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1717%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1717%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1717%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1717年"
+    },
+    {
+     "type": "standard",
+     "title": "荷蘭共和國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷蘭共和國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q170072",
+     "titles": {
+      "canonical": "荷蘭共和國",
+      "normalized": "荷蘭共和國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷蘭共和國</span></span>"
+     },
+     "pageid": 904543,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Statenvlag.svg/langzh-330px-Statenvlag.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Statenvlag.svg/langzh-960px-Statenvlag.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95822117",
+     "tid": "e0814bd0-f917-11f1-85a1-bfa225235249",
+     "timestamp": "2026-11-25T14:56:51Z",
+     "description": "尼德蘭的前身",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B"
+      }
+     },
+     "extract": "尼德蘭七省联合共和國，又稱聯省，史称荷蘭共和國，是於1581年至1795年間位於現在的荷蘭及比利時北部地區（佛兰德地區）的國家。其前身是1579年成立的乌得勒支同盟。1794年9月，法兰西革命军入侵荷蘭，荷蘭共和國滅亡。1795年1月，法蘭西第一共和國在荷蘭共和國的領土上建立了一個名為巴達維亞共和國的傀儡政權。\n",
+     "extract_html": "<p><b>尼德蘭七省联合共和國</b>，又稱<b>聯省</b>，史称<b>荷蘭共和國</b>，是於1581年至1795年間位於現在的荷蘭及比利時北部地區（佛兰德地區）的國家。其前身是1579年成立的乌得勒支同盟。1794年9月，法兰西革命军入侵荷蘭，荷蘭共和國滅亡。1795年1月，法蘭西第一共和國在荷蘭共和國的領土上建立了一個名為巴達維亞共和國的傀儡政權。\n</p>",
+     "normalizedtitle": "荷蘭共和國"
+    },
+    {
+     "type": "standard",
+     "title": "法蘭西王國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法蘭西王國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q70972",
+     "titles": {
+      "canonical": "法蘭西王國",
+      "normalized": "法蘭西王國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法蘭西王國</span></span>"
+     },
+     "pageid": 530277,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Royal_Standard_of_the_King_of_France.svg/langzh-330px-Royal_Standard_of_the_King_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Royal_Standard_of_the_King_of_France.svg/langzh-1280px-Royal_Standard_of_the_King_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95235139",
+     "tid": "4336b790-f9f1-11f1-9b5d-f246c2d3b06d",
+     "timestamp": "2026-10-24T10:47:12Z",
+     "description": "西歐國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E8%98%AD%E8%A5%BF%E7%8E%8B%E5%9C%8B"
+      }
+     },
+     "extract": "法蘭西王國 是中世纪及近世時期法國各個政治實體的總稱。該國自建國至1848年二月革命，一直是歐洲最富強的國家之一，在文化、艺术、科学方面影響深遠，並於17世紀憑藉冠絕全歐的軍事、人口及中央集权的政府，成為超级大国與歐洲霸主，致其語言法语和文化成為當時的國際通用語和上流風尚。\n",
+     "extract_html": "<p><b>法蘭西王國</b> 是中世纪及近世時期法國各個政治實體的總稱。該國自建國至1848年二月革命，一直是歐洲最富強的國家之一，在文化、艺术、科学方面影響深遠，並於17世紀憑藉冠絕全歐的軍事、人口及中央集权的政府，成為超级大国與歐洲霸主，致其語言法语和文化成為當時的國際通用語和上流風尚。\n</p>",
+     "normalizedtitle": "法蘭西王國"
+    },
+    {
+     "type": "standard",
+     "title": "大不列顛王國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大不列顛王國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q161885",
+     "titles": {
+      "canonical": "大不列顛王國",
+      "normalized": "大不列顛王國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大不列顛王國</span></span>"
+     },
+     "pageid": 4514,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/langzh-330px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/langzh-1280px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95678140",
+     "tid": "1dd0d330-f9f3-11f1-9d7a-551331a13a89",
+     "timestamp": "2026-11-18T12:40:55Z",
+     "description": "西歐從1707年至1801年之間存在的王國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A1%9B%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A1%9B%E7%8E%8B%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A1%9B%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A1%9B%E7%8E%8B%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A1%9B%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A1%9B%E7%8E%8B%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A1%9B%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A1%9B%E7%8E%8B%E5%9C%8B"
+      }
+     },
+     "extract": "大不列顛王國 為英國歷史上由英格兰王国與苏格兰王国據《1707年聯合法令》合併組成的王國，合併後並於伦敦西敏宫新設聯合政府與議會。自1603年蘇格蘭國王詹姆斯六世成為英格蘭國王詹姆斯一世以來，這兩個王國就一直由同一位君主所統治。《1800年联合法令》生效後，大不列顛王國再與愛爾蘭王國合併組成大不列颠及爱尔兰联合王国。1922年爱尔兰自由邦独立，英国國號改為「大不列顛及北愛爾蘭聯合王國」至今。\n",
+     "extract_html": "<p><b>大不列顛王國</b> 為英國歷史上由英格兰王国與苏格兰王国據《1707年聯合法令》合併組成的王國，合併後並於伦敦西敏宫新設聯合政府與議會。自1603年蘇格蘭國王詹姆斯六世成為英格蘭國王詹姆斯一世以來，這兩個王國就一直由同一位君主所統治。《1800年联合法令》生效後，大不列顛王國再與愛爾蘭王國合併組成大不列颠及爱尔兰联合王国。1922年爱尔兰自由邦独立，英国國號改為「大不列顛及北愛爾蘭聯合王國」至今。\n</p>",
+     "normalizedtitle": "大不列顛王國"
+    },
+    {
+     "type": "standard",
+     "title": "海牙",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">海牙</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q36600",
+     "titles": {
+      "canonical": "海牙",
+      "normalized": "海牙",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">海牙</span></span>"
+     },
+     "pageid": 85593,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cityscape_of_The_Hague%2C_viewed_from_Het_Plein_%28The_Square%29.jpg/330px-Cityscape_of_The_Hague%2C_viewed_from_Het_Plein_%28The_Square%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 174
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cityscape_of_The_Hague%2C_viewed_from_Het_Plein_%28The_Square%29.jpg/3840px-Cityscape_of_The_Hague%2C_viewed_from_Het_Plein_%28The_Square%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4599,
+      "height": 2430
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93811979",
+     "tid": "e19c31b0-f917-11f1-94c6-dbcd1cd43abf",
+     "timestamp": "2026-08-08T08:54:42Z",
+     "description": "荷蘭南荷蘭省城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E7%89%99",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E7%89%99?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E7%89%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B5%B7%E7%89%99"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E7%89%99",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B5%B7%E7%89%99",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B5%B7%E7%89%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B5%B7%E7%89%99"
+      }
+     },
+     "extract": "海牙，當地人又稱之為斯赫拉芬哈赫，是荷蘭南荷蘭省的省會，擁有人口52.6萬（2017年），也是繼阿姆斯特丹和鹿特丹之後的荷蘭第三大城。海牙連其周邊的其他八個市鎮形成大海牙地區（Haaglanden），是鹿特丹–海牙都會區和蘭斯台德（Randstad）城市群的一部份。海牙市徽是鸛鳥徽。\n",
+     "extract_html": "<p><b>海牙</b>，當地人又稱之為<b>斯赫拉芬哈赫</b>，是荷蘭南荷蘭省的省會，擁有人口52.6萬（2017年），也是繼阿姆斯特丹和鹿特丹之後的荷蘭第三大城。海牙連其周邊的其他八個市鎮形成大海牙地區（Haaglanden），是鹿特丹–海牙都會區和蘭斯台德（Randstad）城市群的一部份。海牙市徽是鸛鳥徽。\n</p>",
+     "normalizedtitle": "海牙"
+    },
+    {
+     "type": "standard",
+     "title": "三國同盟_(1717年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">三國同盟 (1717年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q283511",
+     "titles": {
+      "canonical": "三國同盟_(1717年)",
+      "normalized": "三國同盟 (1717年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">三國同盟 (1717年)</span></span>"
+     },
+     "pageid": 8572489,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "82925510",
+     "tid": "b8fb1830-f858-11f1-930d-14e82a469a5e",
+     "timestamp": "2024-06-05T06:49:40Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F_(1717%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F_(1717%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F_(1717%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F_(1717%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F_(1717%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F_(1717%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F_(1717%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%89%E5%9C%8B%E5%90%8C%E7%9B%9F_(1717%E5%B9%B4)"
+      }
+     },
+     "extract": "三國同盟是指在1717年1月4日，荷蘭共和國尼德蘭三級會議、法蘭西王國攝政王奧爾良公爵菲利普二世和大不列顛王國國王喬治一世在海牙簽署的一項防禦條約，旨在對抗西班牙王國。這三個國家擔心西班牙成為超級大國，打破歐洲之間的權力平衡，並試圖維持1713年至1715年間《烏得勒支和約》的協議。結果這激怒西班牙和其他國家，並導致邊緣政策。1718年，在神聖羅馬皇帝查理六世即位後，三國同盟發展成為四國同盟。\n",
+     "extract_html": "<p><b>三國同盟</b>是指在1717年1月4日，荷蘭共和國尼德蘭三級會議、法蘭西王國攝政王奧爾良公爵菲利普二世和大不列顛王國國王喬治一世在海牙簽署的一項防禦條約，旨在對抗<span class=\"ilh-all\"><span class=\"ilh-page\">西班牙王國</span></span>。這三個國家擔心西班牙成為超級大國，打破歐洲之間的權力平衡，並試圖維持1713年至1715年間《烏得勒支和約》的協議。結果這激怒西班牙和其他國家，並導致邊緣政策。1718年，在神聖羅馬皇帝查理六世即位後，三國同盟發展成為四國同盟。\n</p>",
+     "normalizedtitle": "三國同盟 (1717年)"
+    }
+   ],
+   "year": 1717
+  }
+ ]
+}

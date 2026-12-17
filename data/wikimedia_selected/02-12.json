@@ -1,0 +1,874 @@
+{
+ "selected": [
+  {
+   "text": "美國太空探測器會合-舒梅克號（圖）登陸愛神星，為第一個登陸小行星的探測器。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2001年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2001年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1988",
+     "titles": {
+      "canonical": "2001年",
+      "normalized": "2001年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2001年</span></span>"
+     },
+     "pageid": 4353,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94776253",
+     "tid": "2ab960c0-f7fb-11f1-a431-fac9e35ab59d",
+     "timestamp": "2026-10-05T16:22:41Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2001%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2001%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2001%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2001%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2001%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2001%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2001%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2001%E5%B9%B4"
+      }
+     },
+     "extract": "2001年是一個平年，第一天是星期一。\n",
+     "extract_html": "<p><b>2001年</b>是一個平年，第一天是星期一。\n</p>",
+     "normalizedtitle": "2001年"
+    },
+    {
+     "type": "standard",
+     "title": "會合-舒梅克號",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">會合-舒梅克號</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q217188",
+     "titles": {
+      "canonical": "會合-舒梅克號",
+      "normalized": "會合-舒梅克號",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">會合-舒梅克號</span></span>"
+     },
+     "pageid": 693369,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Near_Shoemaker.jpg/330px-Near_Shoemaker.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 233
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/27/Near_Shoemaker.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 512,
+      "height": 361
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95907830",
+     "tid": "f646a3a0-f851-11f1-bbe3-56b744e5bbe2",
+     "timestamp": "2026-11-29T18:08:19Z",
+     "description": "美国太空探测卫星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%83%E5%90%88-%E8%88%92%E6%A2%85%E5%85%8B%E8%99%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%83%E5%90%88-%E8%88%92%E6%A2%85%E5%85%8B%E8%99%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%83%E5%90%88-%E8%88%92%E6%A2%85%E5%85%8B%E8%99%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%83%E5%90%88-%E8%88%92%E6%A2%85%E5%85%8B%E8%99%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%83%E5%90%88-%E8%88%92%E6%A2%85%E5%85%8B%E8%99%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%83%E5%90%88-%E8%88%92%E6%A2%85%E5%85%8B%E8%99%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%83%E5%90%88-%E8%88%92%E6%A2%85%E5%85%8B%E8%99%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%83%E5%90%88-%E8%88%92%E6%A2%85%E5%85%8B%E8%99%9F"
+      }
+     },
+     "extract": "會合-舒梅克號 是美國太空總署的太空探測衛星，會合-舒梅克號這個名稱則是為了紀念天文學家尤金·舒梅克 而命名的。會合-舒梅克號計畫主要目標是以超過1年的時間研究愛神星，並傳回愛神星內部構造、組成、礦物學、質量分布及磁場等數據。次要目標則包括研究風化層的特性、小行星與太陽風的相互作用、小行星表面可能出現的地質活動（例如塵埃或氣體）及小行星的自轉狀態。這些數據將幫助科學家理解小行星的普遍特徵，隕石和彗星之間的關係及太陽系早期的情況。為了達成這些目標，太空船配備一臺X光/伽瑪射線光譜儀、近紅外線成像光譜儀、裝有CCD成像探測器的多重光譜照相機、雷射測距儀和一個磁力計。科學家也使用近距離追踪系統進行無線電科學實驗來估計小行星的重力場。儀器的總重量為56公斤，並需要81瓦特的電源來運轉。會合-舒梅克號也是第1艘登陸小行星的探測器。\n",
+     "extract_html": "<p><b>會合-舒梅克號</b> 是美國太空總署的太空探測衛星，會合-舒梅克號這個名稱則是為了紀念天文學家尤金·舒梅克 而命名的。會合-舒梅克號計畫主要目標是以超過1年的時間研究愛神星，並傳回愛神星內部構造、組成、礦物學、質量分布及磁場等數據。次要目標則包括研究風化層的特性、小行星與太陽風的相互作用、小行星表面可能出現的地質活動（例如塵埃或氣體）及小行星的自轉狀態。這些數據將幫助科學家理解小行星的普遍特徵，隕石和彗星之間的關係及太陽系早期的情況。為了達成這些目標，太空船配備一臺X光/伽瑪射線光譜儀、近紅外線成像光譜儀、裝有CCD成像探測器的多重光譜照相機、雷射測距儀和一個磁力計。科學家也使用近距離追踪系統進行無線電科學實驗來估計小行星的重力場。儀器的總重量為56公斤，並需要81瓦特的電源來運轉。會合-舒梅克號也是第1艘登陸小行星的探測器。\n</p>",
+     "normalizedtitle": "會合-舒梅克號"
+    },
+    {
+     "type": "standard",
+     "title": "小行星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">小行星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1022867",
+     "titles": {
+      "canonical": "小行星",
+      "normalized": "小行星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">小行星</span></span>"
+     },
+     "pageid": 35734,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Vesta_in_natural_color.jpg/330px-Vesta_in_natural_color.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/51/Vesta_in_natural_color.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1220,
+      "height": 1220
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95779294",
+     "tid": "e2c94000-f917-11f1-89f9-4fbd14d98832",
+     "timestamp": "2026-11-23T13:32:46Z",
+     "description": "既不是行星也不是彗星的天體",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E8%A1%8C%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E8%A1%8C%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E8%A1%8C%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%8F%E8%A1%8C%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E8%A1%8C%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%8F%E8%A1%8C%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E8%A1%8C%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%8F%E8%A1%8C%E6%98%9F"
+      }
+     },
+     "extract": "小行星 是环绕恒星运动的小天体。以太陽系而言，小行星环绕太阳运动，屬於太陽系小天體（SSSB），但體積和質量大小介於流星體和矮行星之間，直徑可從1公尺至1,000公里不等，包括在這個尺寸下太陽系裡非彗星的所有小天體。数量众多的小行星可分为各种小行星群，包括小行星带、近地小行星、特洛伊天體、半人馬小行星、古柏帶天體和其他海王星外天體。\n",
+     "extract_html": "<p><b>小行星</b> 是环绕恒星运动的小天体。以太陽系而言，小行星环绕太阳运动，屬於太陽系小天體（SSSB），但體積和質量大小介於流星體和矮行星之間，直徑可從1公尺至1,000公里不等，包括在這個尺寸下太陽系裡非彗星的所有小天體。数量众多的小行星可分为各种小行星群，包括小行星带、近地小行星、特洛伊天體、半人馬小行星、古柏帶天體和其他海王星外天體。\n</p>",
+     "normalizedtitle": "小行星"
+    }
+   ],
+   "year": 2001
+  },
+  {
+   "text": "攝政皇太后隆裕太后代表末代皇帝溥儀頒布退位詔書，結束清朝的統治。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1912年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1912年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2077",
+     "titles": {
+      "canonical": "1912年",
+      "normalized": "1912年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1912年</span></span>"
+     },
+     "pageid": 9664,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860483",
+     "tid": "42bd41d0-f9f1-11f1-a9b8-cf516a5b8384",
+     "timestamp": "2026-05-31T01:21:31Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1912%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1912%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1912%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1912%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1912%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1912%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1912%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1912%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1912年"
+    },
+    {
+     "type": "standard",
+     "title": "隆裕太后",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">隆裕太后</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1370907",
+     "titles": {
+      "canonical": "隆裕太后",
+      "normalized": "隆裕太后",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">隆裕太后</span></span>"
+     },
+     "pageid": 488805,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/An_Early_Imperial_Portrait_of_Empress_Longyu.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 284,
+      "height": 510
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/An_Early_Imperial_Portrait_of_Empress_Longyu.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 284,
+      "height": 510
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95553346",
+     "tid": "d4d1f7a0-f848-11f1-b162-b0f11897720a",
+     "timestamp": "2026-11-12T15:05:23Z",
+     "description": "光绪帝皇后",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9A%86%E8%A3%95%E5%A4%AA%E5%90%8E"
+      }
+     },
+     "extract": "孝定景皇后，叶赫那拉氏，世居地叶赫，一说蘇完，本名无记载，或称乳名喜格，又稱隆裕皇后、光緒帝皇后、隆裕太后。她是光绪帝的表姐和嫡妻，慈禧太后之弟都統桂祥的女兒，是清朝最後一位皇太后，亦是中國史上最後一位太后。\n",
+     "extract_html": "<p><b>孝定景皇后</b>，叶赫那拉氏，世居地叶赫，一说蘇完，本名无记载，或称乳名<b>喜格</b>，又稱<b>隆裕皇后</b>、<b>光緒帝皇后</b>、<b>隆裕太后</b>。她是光绪帝的表姐和嫡妻，慈禧太后之弟都統桂祥的女兒，是清朝最後一位皇太后，亦是中國史上最後一位太后。\n</p>",
+     "normalizedtitle": "隆裕太后"
+    },
+    {
+     "type": "standard",
+     "title": "溥仪",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">溥仪</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q185152",
+     "titles": {
+      "canonical": "溥仪",
+      "normalized": "溥仪",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">溥仪</span></span>"
+     },
+     "pageid": 2661,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/%E6%BA%A5%E4%BB%AA.jpg/330px-%E6%BA%A5%E4%BB%AA.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 429
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/%E6%BA%A5%E4%BB%AA.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2538,
+      "height": 3300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96004915",
+     "tid": "40d6e9a0-f593-11f1-8c63-9f08b5ceef39",
+     "timestamp": "2026-12-06T15:48:31Z",
+     "description": "中国历史上最后一位皇帝，清朝最后一位皇帝，满洲国傀儡皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%AA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%AA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%AA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BA%A5%E4%BB%AA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%AA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%BA%A5%E4%BB%AA",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BA%A5%E4%BB%AA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BA%A5%E4%BB%AA"
+      }
+     },
+     "extract": "溥（pǔ）儀，爱新觉罗氏，是清朝及中国歷史上最後一位皇帝，也是满洲国的唯一一位君主。\n",
+     "extract_html": "<p><b>溥（pǔ）儀</b>，爱新觉罗氏，是清朝及中国歷史上最後一位皇帝，也是满洲国的唯一一位君主。\n</p>",
+     "normalizedtitle": "溥仪"
+    },
+    {
+     "type": "standard",
+     "title": "宣統帝退位詔書",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">宣統帝退位詔書</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1657621",
+     "titles": {
+      "canonical": "宣統帝退位詔書",
+      "normalized": "宣統帝退位詔書",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">宣統帝退位詔書</span></span>"
+     },
+     "pageid": 306580,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95397071",
+     "tid": "0e5f93e0-f846-11f1-a404-9cf22b6e7112",
+     "timestamp": "2026-11-04T03:05:04Z",
+     "description": "清末帝溥儀退位文件",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%A3%E7%B5%B1%E5%B8%9D%E9%80%80%E4%BD%8D%E8%A9%94%E6%9B%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AE%A3%E7%B5%B1%E5%B8%9D%E9%80%80%E4%BD%8D%E8%A9%94%E6%9B%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%A3%E7%B5%B1%E5%B8%9D%E9%80%80%E4%BD%8D%E8%A9%94%E6%9B%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%A3%E7%B5%B1%E5%B8%9D%E9%80%80%E4%BD%8D%E8%A9%94%E6%9B%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%A3%E7%B5%B1%E5%B8%9D%E9%80%80%E4%BD%8D%E8%A9%94%E6%9B%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AE%A3%E7%B5%B1%E5%B8%9D%E9%80%80%E4%BD%8D%E8%A9%94%E6%9B%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%A3%E7%B5%B1%E5%B8%9D%E9%80%80%E4%BD%8D%E8%A9%94%E6%9B%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%A3%E7%B5%B1%E5%B8%9D%E9%80%80%E4%BD%8D%E8%A9%94%E6%9B%B8"
+      }
+     },
+     "extract": "《退位诏书》，又称《清室退位诏书》，是中国清朝隆裕太后於宣统三年十二月二十五日（1912年2月12日）颁布的诏书，其宣告大清帝国的灭亡，同时将清朝统治权移交中华民国临时政府，确立中华民国为清朝唯一继承国。清朝政府於該詔書中正式承認中華民國，使中華民國順利自清朝承繼中國主權，成為中國合法代表政權。\n",
+     "extract_html": "<p>《<b>退位诏书</b>》，又称《<b>清室退位诏书</b>》，是中国清朝隆裕太后於宣统三年十二月二十五日（1912年2月12日）颁布的诏书，其宣告大清帝国的灭亡，同时将清朝统治权移交中华民国临时政府，确立中华民国为清朝唯一继承国。清朝政府於該詔書中正式承認中華民國，使中華民國順利自清朝承繼中國主權，成為中國合法代表政權。\n</p>",
+     "normalizedtitle": "宣統帝退位詔書"
+    },
+    {
+     "type": "standard",
+     "title": "清朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">清朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8733",
+     "titles": {
+      "canonical": "清朝",
+      "normalized": "清朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">清朝</span></span>"
+     },
+     "pageid": 2090,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Flag_of_China_%281889%E2%80%931912%29.svg/langzh-330px-Flag_of_China_%281889%E2%80%931912%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Flag_of_China_%281889%E2%80%931912%29.svg/langzh-960px-Flag_of_China_%281889%E2%80%931912%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 341
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95838747",
+     "tid": "7e609d90-f910-11f1-87f5-210dd953a796",
+     "timestamp": "2026-11-26T11:12:54Z",
+     "description": "中國歷史上最後一個帝制皇朝，由滿族建立和主導，存在於17世紀至20世紀初。",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%85%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B8%85%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%85%E6%9C%9D"
+      }
+     },
+     "extract": "清朝（1636年5月15日或1644年6月6日—1912年2月12日），國号大清，并使用中國 、中華大清国、大清国、大清帝國等名稱为自称，是中国历史上由滿族建立的大一統朝代，亦為中國歷史上最後一個帝制皇朝。民間有时俗称为满清。清朝皇族起源为爱新觉罗氏努尔哈赤，自皇太极定國號大清起，清朝共經歷11位皇帝。\n",
+     "extract_html": "<p><b>清朝</b>（1636年5月15日或1644年6月6日—1912年2月12日），國号<b>大清</b>，并使用<b>中國</b> 、<b>中華大清国</b>、<b>大清国</b>、<b>大清帝國</b>等名稱为自称，是中国历史上由滿族建立的大一統朝代，亦為中國歷史上最後一個帝制<span class=\"mw-disambig\">皇朝</span>。民間有时俗称为<b>满清</b>。清朝皇族起源为爱新觉罗氏努尔哈赤，自皇太极定國號大清起，清朝共經歷11位皇帝。\n</p>",
+     "normalizedtitle": "清朝"
+    }
+   ],
+   "year": 1912
+  },
+  {
+   "text": "智利最高執政官貝爾納多·奧希金斯批准獨立宣言，宣布成立智利共和國。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1818年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1818年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6964",
+     "titles": {
+      "canonical": "1818年",
+      "normalized": "1818年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1818年</span></span>"
+     },
+     "pageid": 15342,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860171",
+     "tid": "627825e0-f586-11f1-9a71-69368a725fca",
+     "timestamp": "2026-05-31T00:36:54Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1818%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1818%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1818%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1818%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1818%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1818%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1818%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1818%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1818年"
+    },
+    {
+     "type": "standard",
+     "title": "智利獨立宣言",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">智利獨立宣言</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1657253",
+     "titles": {
+      "canonical": "智利獨立宣言",
+      "normalized": "智利獨立宣言",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">智利獨立宣言</span></span>"
+     },
+     "pageid": 4497093,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Proclamacion_de_la_independencia-congreso01.jpg/330px-Proclamacion_de_la_independencia-congreso01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 236
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Proclamacion_de_la_independencia-congreso01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 479,
+      "height": 342
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92837252",
+     "tid": "f64df6a0-f851-11f1-b152-e5bf5b03a398",
+     "timestamp": "2026-05-29T06:37:32Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%BA%E5%88%A9%E7%8D%A8%E7%AB%8B%E5%AE%A3%E8%A8%80",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%99%BA%E5%88%A9%E7%8D%A8%E7%AB%8B%E5%AE%A3%E8%A8%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%BA%E5%88%A9%E7%8D%A8%E7%AB%8B%E5%AE%A3%E8%A8%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%BA%E5%88%A9%E7%8D%A8%E7%AB%8B%E5%AE%A3%E8%A8%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%BA%E5%88%A9%E7%8D%A8%E7%AB%8B%E5%AE%A3%E8%A8%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%99%BA%E5%88%A9%E7%8D%A8%E7%AB%8B%E5%AE%A3%E8%A8%80",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%BA%E5%88%A9%E7%8D%A8%E7%AB%8B%E5%AE%A3%E8%A8%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%BA%E5%88%A9%E7%8D%A8%E7%AB%8B%E5%AE%A3%E8%A8%80"
+      }
+     },
+     "extract": "《智利獨立宣言》 是一份宣布智利從西班牙帝國獨立的獨立宣言文件，它在1818年1月於康塞普西翁起草，並且在1818年2月12日於塔爾卡獲得智利最高執行官貝爾納多·奧希金斯批准。1818年2月12日查卡布科戰役一週年時，智利正式舉行的獨立典禮。\n",
+     "extract_html": "<p>《<b>智利獨立宣言</b>》 是一份宣布智利從西班牙帝國獨立的獨立宣言文件，它在1818年1月於康塞普西翁起草，並且在1818年2月12日於塔爾卡獲得智利最高執行官貝爾納多·奧希金斯批准。1818年2月12日查卡布科戰役一週年時，智利正式舉行的獨立典禮。\n</p>",
+     "normalizedtitle": "智利獨立宣言"
+    },
+    {
+     "type": "standard",
+     "title": "智利",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">智利</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q298",
+     "titles": {
+      "canonical": "智利",
+      "normalized": "智利",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">智利</span></span>"
+     },
+     "pageid": 7183,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langzh-330px-Flag_of_Chile.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/langzh-960px-Flag_of_Chile.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95931525",
+     "tid": "79feca10-f910-11f1-9b43-a98d3febe983",
+     "timestamp": "2026-11-30T21:16:57Z",
+     "description": "南美洲國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%BA%E5%88%A9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%99%BA%E5%88%A9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%BA%E5%88%A9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%BA%E5%88%A9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%BA%E5%88%A9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%99%BA%E5%88%A9",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%BA%E5%88%A9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%BA%E5%88%A9"
+      }
+     },
+     "extract": "智利共和国，通稱智利，是位於南美洲的国家，智利西部与南部濒临太平洋，北靠秘鲁，东邻玻利维亚及阿根廷。為南美洲國家聯盟的前成員國。除此之外，智利与厄瓜多尔相同，是两個不与巴西相接的南美洲国家之一。\n",
+     "extract_html": "<p><b>智利共和国</b>，通稱<b>智利</b>，是位於南美洲的国家，智利西部与南部濒临太平洋，北靠秘鲁，东邻玻利维亚及阿根廷。為南美洲國家聯盟的前成員國。除此之外，智利与厄瓜多尔相同，是两個不与巴西相接的南美洲国家之一。\n</p>",
+     "normalizedtitle": "智利"
+    }
+   ],
+   "year": 1818
+  },
+  {
+   "text": "英國上將詹姆士·奧格爾索普率領殖民者在薩凡納河建立喬治亞省首府薩凡納。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1733年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1733年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6972",
+     "titles": {
+      "canonical": "1733年",
+      "normalized": "1733年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1733年</span></span>"
+     },
+     "pageid": 15254,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92859907",
+     "tid": "5eb112d0-f6e6-11f1-bf2a-e58843364fd9",
+     "timestamp": "2026-05-30T23:59:33Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1733%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1733%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1733%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1733%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1733%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1733%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1733%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1733%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1733年"
+    },
+    {
+     "type": "standard",
+     "title": "詹姆士·奧格爾索普",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">詹姆士·奧格爾索普</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q527835",
+     "titles": {
+      "canonical": "詹姆士·奧格爾索普",
+      "normalized": "詹姆士·奧格爾索普",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">詹姆士·奧格爾索普</span></span>"
+     },
+     "pageid": 5681699,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/James_Edward_Oglethorpe_by_Alfred_Edmund_Dyer.jpg/330px-James_Edward_Oglethorpe_by_Alfred_Edmund_Dyer.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 409
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/James_Edward_Oglethorpe_by_Alfred_Edmund_Dyer.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 645,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91493968",
+     "tid": "a95500a0-f9f5-11f1-ab8a-d5f617b2a923",
+     "timestamp": "2026-02-12T03:19:34Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E5%A3%AB%C2%B7%E5%A5%A7%E6%A0%BC%E7%88%BE%E7%B4%A2%E6%99%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E5%A3%AB%C2%B7%E5%A5%A7%E6%A0%BC%E7%88%BE%E7%B4%A2%E6%99%AE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E5%A3%AB%C2%B7%E5%A5%A7%E6%A0%BC%E7%88%BE%E7%B4%A2%E6%99%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A9%B9%E5%A7%86%E5%A3%AB%C2%B7%E5%A5%A7%E6%A0%BC%E7%88%BE%E7%B4%A2%E6%99%AE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E5%A3%AB%C2%B7%E5%A5%A7%E6%A0%BC%E7%88%BE%E7%B4%A2%E6%99%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A9%B9%E5%A7%86%E5%A3%AB%C2%B7%E5%A5%A7%E6%A0%BC%E7%88%BE%E7%B4%A2%E6%99%AE",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E5%A3%AB%C2%B7%E5%A5%A7%E6%A0%BC%E7%88%BE%E7%B4%A2%E6%99%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A9%B9%E5%A7%86%E5%A3%AB%C2%B7%E5%A5%A7%E6%A0%BC%E7%88%BE%E7%B4%A2%E6%99%AE"
+      }
+     },
+     "extract": "詹姆士·愛德華·奧格爾索普，英國陸軍上將、英國國會議員、慈善家，同時也是殖民地佐治亞省創始人。作為社會改革者，他希望在新世界重新安置仍然可以貢獻的英國窮人，最初著重於負債人監獄的設置。\n",
+     "extract_html": "<p><b>詹姆士·愛德華·奧格爾索普</b>，英國陸軍上將、英國國會議員、慈善家，同時也是殖民地佐治亞省創始人。作為社會改革者，他希望在新世界重新安置仍然可以貢獻的英國窮人，最初著重於負債人監獄的設置。\n</p>",
+     "normalizedtitle": "詹姆士·奧格爾索普"
+    },
+    {
+     "type": "standard",
+     "title": "薩凡納河",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">薩凡納河</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q370750",
+     "titles": {
+      "canonical": "薩凡納河",
+      "normalized": "薩凡納河",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">薩凡納河</span></span>"
+     },
+     "pageid": 8381982,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Savannahrivermap.png/330px-Savannahrivermap.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 329
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Savannahrivermap.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1938,
+      "height": 1935
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94776361",
+     "tid": "c0ec9f10-f93d-11f1-b6da-506828d29402",
+     "timestamp": "2026-10-05T16:30:01Z",
+     "description": "美国河流",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D%E6%B2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D%E6%B2%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D%E6%B2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%96%A9%E5%87%A1%E7%B4%8D%E6%B2%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D%E6%B2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%96%A9%E5%87%A1%E7%B4%8D%E6%B2%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D%E6%B2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%96%A9%E5%87%A1%E7%B4%8D%E6%B2%B3"
+      }
+     },
+     "extract": "萨凡纳河 是美国东南部的一条河流，它构成了南卡罗来纳州和佐治亚州之间的大部分边界。萨凡纳的两条支流图加卢河和查图加河构成了边界的最北端。萨凡纳河流域延伸到北卡罗来纳州境内阿巴拉契亚山脉的东南侧，以东部大陆分水岭为界。这条河长约301英里（484公里）。萨凡纳河由图加卢河和塞内卡河汇合而成。如今这个汇合处被淹没在哈特韦尔湖之下，故在地圖上僅能看到一條西北-東南流向的河流。\n",
+     "extract_html": "<p><b>萨凡纳河</b> 是美国东南部的一条河流，它构成了南卡罗来纳州和佐治亚州之间的大部分边界。萨凡纳的两条支流图加卢河和查图加河构成了边界的最北端。萨凡纳河流域延伸到北卡罗来纳州境内阿巴拉契亚山脉的东南侧，以东部大陆分水岭为界。这条河长约301英里（484公里）。萨凡纳河由图加卢河和塞内卡河汇合而成。如今这个汇合处被淹没在哈特韦尔湖之下，故在地圖上僅能看到一條西北-東南流向的河流。\n</p>",
+     "normalizedtitle": "薩凡納河"
+    },
+    {
+     "type": "standard",
+     "title": "佐治亞省",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">佐治亞省</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q785035",
+     "titles": {
+      "canonical": "佐治亞省",
+      "normalized": "佐治亞省",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">佐治亞省</span></span>"
+     },
+     "pageid": 6654547,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Red_ensign_of_Great_Britain_%281707%E2%80%931800%2C_square_canton%29.svg/langzh-330px-Red_ensign_of_Great_Britain_%281707%E2%80%931800%2C_square_canton%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Red_ensign_of_Great_Britain_%281707%E2%80%931800%2C_square_canton%29.svg/langzh-1920px-Red_ensign_of_Great_Britain_%281707%E2%80%931800%2C_square_canton%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1458,
+      "height": 972
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95135487",
+     "tid": "dffb3260-f797-11f1-abd6-1565e98f334f",
+     "timestamp": "2026-10-18T04:11:10Z",
+     "description": "英国北美殖民地",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BD%90%E6%B2%BB%E4%BA%9E%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BD%90%E6%B2%BB%E4%BA%9E%E7%9C%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BD%90%E6%B2%BB%E4%BA%9E%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BD%90%E6%B2%BB%E4%BA%9E%E7%9C%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BD%90%E6%B2%BB%E4%BA%9E%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BD%90%E6%B2%BB%E4%BA%9E%E7%9C%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BD%90%E6%B2%BB%E4%BA%9E%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BD%90%E6%B2%BB%E4%BA%9E%E7%9C%81"
+      }
+     },
+     "extract": "佐治亞省，又稱佐治亞殖民地，是英屬美洲南方殖民地之一，此殖民地是大不列顛王國建立的十三殖民地最後一個，後來成為美國一部分。在起初的批地中，該省有一條狹窄的地帶延長至太平洋。\n",
+     "extract_html": "<p><b>佐治亞省</b>，又稱<b>佐治亞殖民地</b>，是英屬美洲南方殖民地之一，此殖民地是大不列顛王國建立的十三殖民地最後一個，後來成為美國一部分。在起初的批地中，該省有一條狹窄的地帶延長至太平洋。\n</p>",
+     "normalizedtitle": "佐治亞省"
+    },
+    {
+     "type": "standard",
+     "title": "薩凡納",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">薩凡納</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q83813",
+     "titles": {
+      "canonical": "薩凡納",
+      "normalized": "薩凡納",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">薩凡納</span></span>"
+     },
+     "pageid": 184642,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Savannah%2C_GA_at_night.jpg/330px-Savannah%2C_GA_at_night.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 183
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/17/Savannah%2C_GA_at_night.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2969,
+      "height": 1643
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95068463",
+     "tid": "a137a340-f91a-11f1-8ff0-1d14f59cbfa2",
+     "timestamp": "2026-10-15T18:55:27Z",
+     "description": "美國佐治亞州查塔姆縣的縣城",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%96%A9%E5%87%A1%E7%B4%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%96%A9%E5%87%A1%E7%B4%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%96%A9%E5%87%A1%E7%B4%8D"
+      }
+     },
+     "extract": "薩凡納 是美国南方喬治亞州查塔姆郡的郡治，也是州內最古老的城市，於1733年在薩凡納河畔建立，成為喬治亞州的英國殖民首府，曾經一度是喬治亞州的首府。薩凡納是美國獨立革命時期和美國內戰期間的戰略港口，現在仍是一個工業中心和海港，亦為1996年亞特蘭大奧運帆船比賽的主辦城市。\n",
+     "extract_html": "<p><b>薩凡納</b> 是美国南方喬治亞州查塔姆郡的郡治，也是州內最古老的城市，於1733年在薩凡納河畔建立，成為喬治亞州的英國殖民首府，曾經一度是喬治亞州的首府。薩凡納是美國獨立革命時期和美國內戰期間的戰略港口，現在仍是一個工業中心和海港，亦為1996年亞特蘭大奧運帆船比賽的主辦城市。\n</p>",
+     "normalizedtitle": "薩凡納"
+    }
+   ],
+   "year": 1733
+  },
+  {
+   "text": "圣地亚哥建城。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1541年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1541年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6516",
+     "titles": {
+      "canonical": "1541年",
+      "normalized": "1541年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1541年</span></span>"
+     },
+     "pageid": 15065,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855782",
+     "tid": "40db3390-f7fd-11f1-980b-ddf31112de32",
+     "timestamp": "2026-05-30T13:33:20Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1541%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1541%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1541%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1541%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1541%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1541%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1541%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1541%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1541年"
+    },
+    {
+     "type": "standard",
+     "title": "圣地亚哥_(智利)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">圣地亚哥 (智利)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2887",
+     "titles": {
+      "canonical": "圣地亚哥_(智利)",
+      "normalized": "圣地亚哥 (智利)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">圣地亚哥 (智利)</span></span>"
+     },
+     "pageid": 106000,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Montaje_de_Santiago_de_Chile_%28202103220%29.jpg/330px-Montaje_de_Santiago_de_Chile_%28202103220%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 577
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Montaje_de_Santiago_de_Chile_%28202103220%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1867,
+      "height": 3264
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93604237",
+     "tid": "2d6d1c20-f919-11f1-8435-97f118e40837",
+     "timestamp": "2026-07-22T08:28:20Z",
+     "description": "智利首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -33.45,
+      "lon": -70.66666667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%9C%B0%E4%BA%9A%E5%93%A5_(%E6%99%BA%E5%88%A9)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%9C%B0%E4%BA%9A%E5%93%A5_(%E6%99%BA%E5%88%A9)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%9C%B0%E4%BA%9A%E5%93%A5_(%E6%99%BA%E5%88%A9)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%A3%E5%9C%B0%E4%BA%9A%E5%93%A5_(%E6%99%BA%E5%88%A9)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%9C%B0%E4%BA%9A%E5%93%A5_(%E6%99%BA%E5%88%A9)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%A3%E5%9C%B0%E4%BA%9A%E5%93%A5_(%E6%99%BA%E5%88%A9)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E5%9C%B0%E4%BA%9A%E5%93%A5_(%E6%99%BA%E5%88%A9)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%A3%E5%9C%B0%E4%BA%9A%E5%93%A5_(%E6%99%BA%E5%88%A9)"
+      }
+     },
+     "extract": "聖地牙哥，又稱圣地亚哥·德·智利，座落於智利中部的中央谷地，海拔約520公尺，是智利的首都和最大城市，也是聖地亞哥首都大區的首府，總人口約為800萬，其中600萬以上居住在城市周邊地區。\n",
+     "extract_html": "<p><b>聖地牙哥</b>，又稱<b>圣地亚哥·德·智利</b>，座落於智利中部的<span class=\"ilh-all\"><span class=\"ilh-page\">中央谷地</span></span>，海拔約520公尺，是智利的首都和最大城市，也是聖地亞哥首都大區的首府，總人口約為800萬，其中600萬以上居住在城市周邊地區。\n</p>",
+     "normalizedtitle": "圣地亚哥 (智利)"
+    }
+   ],
+   "year": 1541
+  }
+ ]
+}

@@ -1,0 +1,1434 @@
+{
+ "selected": [
+  {
+   "text": "聯合國大會在英國倫敦衛理公會中央禮堂召開首次會議，共計56個會員國代表參與。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1946年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18610",
+     "titles": {
+      "canonical": "1946年",
+      "normalized": "1946年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>"
+     },
+     "pageid": 24956,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860629",
+     "tid": "9572f550-f82a-11f1-82b4-ea84234b8af8",
+     "timestamp": "2026-05-31T01:35:28Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1946%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      }
+     },
+     "extract": "1946年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1946年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1946年"
+    },
+    {
+     "type": "standard",
+     "title": "联合国大会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国大会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q47423",
+     "titles": {
+      "canonical": "联合国大会",
+      "normalized": "联合国大会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国大会</span></span>"
+     },
+     "pageid": 35297,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/langzh-330px-Emblem_of_the_United_Nations.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 281
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/langzh-960px-Emblem_of_the_United_Nations.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 436
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95742855",
+     "tid": "ec0ff460-f5cf-11f1-8b08-f7dd588b3437",
+     "timestamp": "2026-11-21T16:04:21Z",
+     "description": "联合国的主要机构",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A"
+      }
+     },
+     "extract": "联合国大会（简称联大）是联合国主要机构之一。\n",
+     "extract_html": "<p><b>联合国大会</b>（简称<b>联大</b>）是联合国主要机构之一。\n</p>",
+     "normalizedtitle": "联合国大会"
+    },
+    {
+     "type": "standard",
+     "title": "聯合國大會第一屆會",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國大會第一屆會</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17045192",
+     "titles": {
+      "canonical": "聯合國大會第一屆會",
+      "normalized": "聯合國大會第一屆會",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國大會第一屆會</span></span>"
+     },
+     "pageid": 8602226,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Bundesarchiv_Bild_183-39998-0427%2C_Paul-Henri_Spaak.jpg/330px-Bundesarchiv_Bild_183-39998-0427%2C_Paul-Henri_Spaak.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 459
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Bundesarchiv_Bild_183-39998-0427%2C_Paul-Henri_Spaak.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 575,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93962868",
+     "tid": "25d0a530-f857-11f1-b207-1421e83fd0d4",
+     "timestamp": "2026-08-20T07:35:18Z",
+     "description": "聯合國大會常會",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC%E4%B8%80%E5%B1%86%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC%E4%B8%80%E5%B1%86%E6%9C%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC%E4%B8%80%E5%B1%86%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC%E4%B8%80%E5%B1%86%E6%9C%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC%E4%B8%80%E5%B1%86%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC%E4%B8%80%E5%B1%86%E6%9C%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC%E4%B8%80%E5%B1%86%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC%E4%B8%80%E5%B1%86%E6%9C%83"
+      }
+     },
+     "extract": "聯合國大會第一屆會 是指在1946年1月10日，在英國倫敦衛理公會中央禮堂召開的聯合國大會。比利時政治人物保羅-亨利·斯巴克以28票對23票擊敗特呂格韋·賴伊，當選首任聯合國大會主席。其後特呂格韋·賴伊則擔任首任聯合國秘書長。1946年10月23日，聯合國大會第一屆會在美國紐約法拉盛草原可樂娜公園召開第二次會議。\n",
+     "extract_html": "<p><b>聯合國大會第一屆會</b> 是指在1946年1月10日，在英國倫敦衛理公會中央禮堂召開的聯合國大會。比利時政治人物保羅-亨利·斯巴克以28票對23票擊敗特呂格韋·賴伊，當選首任聯合國大會主席。其後特呂格韋·賴伊則擔任首任聯合國秘書長。1946年10月23日，聯合國大會第一屆會在美國紐約法拉盛草原可樂娜公園召開第二次會議。\n</p>",
+     "normalizedtitle": "聯合國大會第一屆會"
+    },
+    {
+     "type": "standard",
+     "title": "聯合國會員國列表",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國會員國列表</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19696543",
+     "titles": {
+      "canonical": "聯合國會員國列表",
+      "normalized": "聯合國會員國列表",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國會員國列表</span></span>"
+     },
+     "pageid": 1369,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93448846",
+     "tid": "edb858c0-f836-11f1-839c-6f35e88f2a7d",
+     "timestamp": "2026-07-13T16:53:21Z",
+     "description": "維基媒體列表條目",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8"
+      }
+     },
+     "extract": "聯合國會員國是聯合國大會的正式成員，在聯合國大會中擁有平等的代表權。截至2024年，聯合國一共有193個會員國。\n",
+     "extract_html": "<p><b>聯合國會員國</b>是聯合國大會的正式成員，在聯合國大會中擁有平等的代表權。截至2024年，聯合國一共有193個會員國。\n</p>",
+     "normalizedtitle": "聯合國會員國列表"
+    }
+   ],
+   "year": 1946
+  },
+  {
+   "text": "法蘭西第三共和國國防政府將領安托万·尚兹在薩爾特省的勒芒地区与普魯士的腓特烈·卡爾所率領之北德意志聯邦及普鲁士王国聯軍爆发决定性的勒芒战役。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1871年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1871年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7746",
+     "titles": {
+      "canonical": "1871年",
+      "normalized": "1871年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1871年</span></span>"
+     },
+     "pageid": 15400,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860372",
+     "tid": "85741c10-f82a-11f1-8274-247960cd5f9c",
+     "timestamp": "2026-05-31T01:08:18Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1871%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1871%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1871%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1871年"
+    },
+    {
+     "type": "standard",
+     "title": "法兰西第三共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法兰西第三共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q70802",
+     "titles": {
+      "canonical": "法兰西第三共和国",
+      "normalized": "法兰西第三共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法兰西第三共和国</span></span>"
+     },
+     "pageid": 129022,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-330px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-960px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95234450",
+     "tid": "de44bbf0-f47a-11f1-89b6-b596c1ac6d5a",
+     "timestamp": "2026-10-24T10:13:21Z",
+     "description": "1870年至1940年法国",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.81666667,
+      "lon": 2.48333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "法兰西第三共和国 是近代法國於1870年法兰西第二帝国崩潰至1940年7月10日维希法国成立間的政體，為議會共和國。該國是世界第二大殖民帝国，長期在農業、工業、软实力及軍事上位列全球前列，但在適齡人口數量與政治穩定上則遠不及其他強國，最終在第二次世界大戰中崩潰。\n",
+     "extract_html": "<p><b>法兰西第三共和国</b> 是近代法國於1870年法兰西第二帝国崩潰至1940年7月10日维希法国成立間的政體，為議會共和國。該國是世界第二大殖民帝国，長期在農業、工業、软实力及軍事上位列全球前列，但在適齡人口數量與政治穩定上則遠不及其他強國，最終在第二次世界大戰中崩潰。\n</p>",
+     "normalizedtitle": "法兰西第三共和国"
+    },
+    {
+     "type": "standard",
+     "title": "國防政府",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國防政府</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2358315",
+     "titles": {
+      "canonical": "國防政府",
+      "normalized": "國防政府",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國防政府</span></span>"
+     },
+     "pageid": 7169797,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/General_Louis_Jules_Trochu.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 173,
+      "height": 250
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/General_Louis_Jules_Trochu.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 173,
+      "height": 250
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91275398",
+     "tid": "25549760-f857-11f1-86bf-23b8978cd41b",
+     "timestamp": "2026-01-26T20:49:00Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%98%B2%E6%94%BF%E5%BA%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%98%B2%E6%94%BF%E5%BA%9C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%98%B2%E6%94%BF%E5%BA%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E9%98%B2%E6%94%BF%E5%BA%9C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%98%B2%E6%94%BF%E5%BA%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%8B%E9%98%B2%E6%94%BF%E5%BA%9C",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%98%B2%E6%94%BF%E5%BA%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E9%98%B2%E6%94%BF%E5%BA%9C"
+      }
+     },
+     "extract": "国防政府 是法蘭西第三共和國的第一屆政府，執政時間為1870年9月4日至1871年2月13日。普法戰爭期間，法國皇帝拿破仑三世被普鲁士军队俘虏，1870年9月4日，法蘭西第二帝國被推翻，由共和派和保皇派组成臨時政府，法蘭西第三共和國成立。路易·朱爾·特羅胥擔任首脑兼陆军部长。色當會戰后，普魯士軍隊逼近巴黎，临时政府宣布更名为“ 国防政府”。9月19日，普魯士軍隊包围巴黎。國防政府積極尋求外援，但無濟於事。1871年1月28日，國防政府与普魯士签订《停战和巴黎停战协定》，該條約规定法国必需解除常規武装，向普魯士赔款2亿法郎，限期召开“国民议会”，批准“和约草案”。2月13日，國防政府在波尔多召开國民議會，批准“和约草案”，並選舉以阿道夫·梯也爾為首的政府替代國防政府，國防政府任期結束。\n",
+     "extract_html": "<p><b>国防政府</b> 是法蘭西第三共和國的第一屆政府，執政時間為1870年9月4日至1871年2月13日。普法戰爭期間，法國皇帝拿破仑三世被普鲁士军队俘虏，1870年9月4日，法蘭西第二帝國被推翻，由共和派和保皇派组成臨時政府，法蘭西第三共和國成立。路易·朱爾·特羅胥擔任首脑兼陆军部长。色當會戰后，普魯士軍隊逼近巴黎，临时政府宣布更名为“ 国防政府”。9月19日，普魯士軍隊包围巴黎。國防政府積極尋求外援，但無濟於事。1871年1月28日，國防政府与普魯士签订《停战和巴黎停战协定》，該條約规定法国必需解除常規武装，向普魯士赔款2亿法郎，限期召开“国民议会”，批准“和约草案”。2月13日，國防政府在波尔多召开國民議會，批准“和约草案”，並選舉以阿道夫·梯也爾為首的政府替代國防政府，國防政府任期結束。\n</p>",
+     "normalizedtitle": "國防政府"
+    },
+    {
+     "type": "standard",
+     "title": "萨尔特省",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">萨尔特省</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12740",
+     "titles": {
+      "canonical": "萨尔特省",
+      "normalized": "萨尔特省",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">萨尔特省</span></span>"
+     },
+     "pageid": 185976,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Abbaye_Saint-Pierre_de_la_Couture.JPG/330px-Abbaye_Saint-Pierre_de_la_Couture.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Abbaye_Saint-Pierre_de_la_Couture.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2272,
+      "height": 1704
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90074566",
+     "tid": "2d9c2a50-f6c7-11f1-a7e3-1826f78fcd47",
+     "timestamp": "2025-11-18T10:32:05Z",
+     "description": "法国卢瓦尔河地区大区省份",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.28333333,
+      "lon": 0.21666667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B0%94%E7%89%B9%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B0%94%E7%89%B9%E7%9C%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B0%94%E7%89%B9%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%90%A8%E5%B0%94%E7%89%B9%E7%9C%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B0%94%E7%89%B9%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%90%A8%E5%B0%94%E7%89%B9%E7%9C%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%90%A8%E5%B0%94%E7%89%B9%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%90%A8%E5%B0%94%E7%89%B9%E7%9C%81"
+      }
+     },
+     "extract": "萨尔特省 是法國卢瓦尔河地区大区所轄的省份，得名于萨尔特河。該省編號為72。萨尔特省是法国大西部的入口，连接卢瓦尔河谷、布列塔尼和巴黎盆地。萨尔特省是法国西部森林面积最大的地方，真正的绿色宝库。她有长达5000公里的带路标的不同类型徒步道路，长达4000公里的适合水上运动的河流。\n",
+     "extract_html": "<p><b>萨尔特省</b> 是法國卢瓦尔河地区大区所轄的省份，得名于萨尔特河。該省編號為72。萨尔特省是法国大西部的入口，连接卢瓦尔河谷、布列塔尼和巴黎盆地。萨尔特省是法国西部森林面积最大的地方，真正的绿色宝库。她有长达5000公里的带路标的不同类型徒步道路，长达4000公里的适合水上运动的河流。\n</p>",
+     "normalizedtitle": "萨尔特省"
+    },
+    {
+     "type": "standard",
+     "title": "勒芒",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">勒芒</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1476",
+     "titles": {
+      "canonical": "勒芒",
+      "normalized": "勒芒",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">勒芒</span></span>"
+     },
+     "pageid": 440436,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Montage_du_Mans.jpg/330px-Montage_du_Mans.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 372
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Montage_du_Mans.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1025,
+      "height": 1156
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94747932",
+     "tid": "e702f210-f917-11f1-8f49-771df4caf67f",
+     "timestamp": "2026-10-04T08:04:15Z",
+     "description": "法国萨尔特省市镇与省会",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.00416667,
+      "lon": 0.19694444
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8B%92%E8%8A%92",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8B%92%E8%8A%92?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8B%92%E8%8A%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8B%92%E8%8A%92"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8B%92%E8%8A%92",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8B%92%E8%8A%92",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8B%92%E8%8A%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8B%92%E8%8A%92"
+      }
+     },
+     "extract": "勒芒，法国西北部城市，卢瓦尔河地区大区萨尔特省的一个市镇，也是该省的省会和人口最多的市镇，下辖勒芒区。勒芒位于萨尔特省中部，其市镇面积为52.81平方公里，2023年1月1日时人口数量为146249人，在法国城市中排名第22位。\n",
+     "extract_html": "<p><b>勒芒</b>，法国西北部城市，卢瓦尔河地区大区萨尔特省的一个市镇，也是该省的省会和人口最多的市镇，下辖勒芒区。勒芒位于萨尔特省中部，其市镇面积为52.81平方公里，2023年1月1日时人口数量为146249人，在法国城市中排名第22位。\n</p>",
+     "normalizedtitle": "勒芒"
+    },
+    {
+     "type": "standard",
+     "title": "普魯士的腓特烈·卡爾_(1828年—1885年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">普魯士的腓特烈·卡爾 (1828年—1885年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q60505",
+     "titles": {
+      "canonical": "普魯士的腓特烈·卡爾_(1828年—1885年)",
+      "normalized": "普魯士的腓特烈·卡爾 (1828年—1885年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">普魯士的腓特烈·卡爾 (1828年—1885年)</span></span>"
+     },
+     "pageid": 7350242,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Friedrich_Karl_von_Preu%C3%9Fen.jpg/330px-Friedrich_Karl_von_Preu%C3%9Fen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 516
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Friedrich_Karl_von_Preu%C3%9Fen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1133,
+      "height": 1773
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94567499",
+     "tid": "64a085c0-f797-11f1-8b01-efa865e1d2b8",
+     "timestamp": "2026-09-25T21:06:13Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%9A%84%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E7%88%BE_(1828%E5%B9%B4%E2%80%941885%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%9A%84%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E7%88%BE_(1828%E5%B9%B4%E2%80%941885%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%9A%84%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E7%88%BE_(1828%E5%B9%B4%E2%80%941885%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%9A%84%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E7%88%BE_(1828%E5%B9%B4%E2%80%941885%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%9A%84%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E7%88%BE_(1828%E5%B9%B4%E2%80%941885%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%9A%84%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E7%88%BE_(1828%E5%B9%B4%E2%80%941885%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%9A%84%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E7%88%BE_(1828%E5%B9%B4%E2%80%941885%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%9A%84%E8%85%93%E7%89%B9%E7%83%88%C2%B7%E5%8D%A1%E7%88%BE_(1828%E5%B9%B4%E2%80%941885%E5%B9%B4)"
+      }
+     },
+     "extract": "普魯士的腓特烈·卡爾·尼古勞斯，德國陸軍將領及貴族，最高軍階為元帥，活躍於德意志统一戰爭，被視為是當時最出色的將領之一。其家族為霍亨索倫王朝，是普魯士國王腓特烈·威廉三世的孫子，父母為普魯士卡爾王子與薩克森-魏瑪-艾森納赫的瑪麗。\n",
+     "extract_html": "<p><b>普魯士的腓特烈·卡爾·尼古勞斯</b>，德國陸軍將領及貴族，最高軍階為元帥，活躍於德意志统一戰爭，被視為是當時最出色的將領之一。其家族為霍亨索倫王朝，是普魯士國王腓特烈·威廉三世的孫子，父母為普魯士卡爾王子與薩克森-魏瑪-艾森納赫的瑪麗。\n</p>",
+     "normalizedtitle": "普魯士的腓特烈·卡爾 (1828年—1885年)"
+    },
+    {
+     "type": "standard",
+     "title": "普魯士王國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">普魯士王國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q27306",
+     "titles": {
+      "canonical": "普魯士王國",
+      "normalized": "普魯士王國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">普魯士王國</span></span>"
+     },
+     "pageid": 1097664,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Flag_of_Prussia_%281892-1918%29.svg/langzh-330px-Flag_of_Prussia_%281892-1918%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Flag_of_Prussia_%281892-1918%29.svg/langzh-960px-Flag_of_Prussia_%281892-1918%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 540
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95872536",
+     "tid": "a14ec820-f9f3-11f1-8830-0ac06d60534c",
+     "timestamp": "2026-11-28T04:31:41Z",
+     "description": "歐洲國家（1701－1918年）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%8E%8B%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%8E%8B%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%8E%8B%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%AE%E9%AD%AF%E5%A3%AB%E7%8E%8B%E5%9C%8B"
+      }
+     },
+     "extract": "普魯士王國 是一個由德意志人建立的王國，存在於1701年至1918年間。它是1871年德意志統一的最大推手，並是德意志帝國的領導者。雖然其國名為普魯士，但其首都柏林與统治基础位於勃蘭登堡侯国。\n",
+     "extract_html": "<p><b>普魯士王國</b> 是一個由德意志人建立的王國，存在於1701年至1918年間。它是1871年德意志統一的最大推手，並是德意志帝國的領導者。雖然其國名為普魯士，但其首都柏林與统治基础位於勃蘭登堡侯国。\n</p>",
+     "normalizedtitle": "普魯士王國"
+    },
+    {
+     "type": "standard",
+     "title": "勒芒之戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">勒芒之戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q40559",
+     "titles": {
+      "canonical": "勒芒之戰",
+      "normalized": "勒芒之戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">勒芒之戰</span></span>"
+     },
+     "pageid": 7012768,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Bataille_du_Mans.jpg/330px-Bataille_du_Mans.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 226
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/68/Bataille_du_Mans.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3155,
+      "height": 2160
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94270416",
+     "tid": "2550c6d0-f857-11f1-a3ec-372e9867a1ec",
+     "timestamp": "2026-09-10T00:51:06Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8B%92%E8%8A%92%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8B%92%E8%8A%92%E4%B9%8B%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8B%92%E8%8A%92%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8B%92%E8%8A%92%E4%B9%8B%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8B%92%E8%8A%92%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8B%92%E8%8A%92%E4%B9%8B%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8B%92%E8%8A%92%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8B%92%E8%8A%92%E4%B9%8B%E6%88%B0"
+      }
+     },
+     "extract": "勒芒之戰 是1871年1月10日至12日普法战争期间，法国在萨尔特省的勒芒地区，对普鲁士王国的一场决定性會戰。法军在會戰中失败后，结束了法军在法国西部的所有抵抗活动。\n",
+     "extract_html": "<p><b>勒芒之戰</b> 是1871年1月10日至12日普法战争期间，法国在萨尔特省的勒芒地区，对普鲁士王国的一场决定性會戰。法军在會戰中失败后，结束了法军在法国西部的所有抵抗活动。\n</p>",
+     "normalizedtitle": "勒芒之戰"
+    }
+   ],
+   "year": 1871
+  },
+  {
+   "text": "英國倫敦派丁頓車站和法靈頓站之間的大都會線通車，為世界上第一條地鐵路線。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1863年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1863年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7701",
+     "titles": {
+      "canonical": "1863年",
+      "normalized": "1863年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1863年</span></span>"
+     },
+     "pageid": 15391,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860363",
+     "tid": "eddc8e80-f605-11f1-86bd-4c58f3ad8240",
+     "timestamp": "2026-05-31T01:08:00Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1863%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1863%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1863%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1863%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1863%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1863%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1863%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1863%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1863年"
+    },
+    {
+     "type": "standard",
+     "title": "伦敦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦敦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q84",
+     "titles": {
+      "canonical": "伦敦",
+      "normalized": "伦敦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦敦</span></span>"
+     },
+     "pageid": 3443,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/London_from_a_hot_air_balloon.jpg/330px-London_from_a_hot_air_balloon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 224
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/London_from_a_hot_air_balloon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3816,
+      "height": 2592
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93999849",
+     "tid": "a1c44550-f458-11f1-9906-f07f72707404",
+     "timestamp": "2026-08-22T15:30:48Z",
+     "description": "英國的首都與最大城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%A6%E6%95%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%A6%E6%95%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%A6%E6%95%A6"
+      }
+     },
+     "extract": "伦敦 是英国首都，也是英國最大都市以及其構成國英格蘭的首府，總人口約8,866,180人。位于泰晤士河流域，于公元50年由罗马人建立，当名为「伦蒂尼恩」，在此后两个世纪内为这一地区最重要的定居点之一。伦敦的历史核心区——倫敦市一直维持其中世纪的界限，面积606.95平方英里（1,572.0平方公里）；自19世纪起，“伦敦”一称亦用于指稱围绕这一核心区发展的周围地带。这一城区集合自1965年起构成大倫敦行政区，由32個倫敦自治市鎮加上倫敦市組成，由倫敦市長（大倫敦市長）及伦敦议会管辖，為英格蘭的大區之一；其中僅有倫敦市、西敏市等2個市鎮擁有法定的城市地位。\n",
+     "extract_html": "<p><b>伦敦</b> 是英国首都，也是英國最大都市以及其構成國英格蘭的首府，總人口約8,866,180人。位于泰晤士河流域，于公元50年由罗马人建立，当名为「伦蒂尼恩」，在此后两个世纪内为这一地区最重要的定居点之一。伦敦的历史核心区——倫敦市一直维持其中世纪的界限，面积606.95平方英里（1,572.0平方公里）；自19世纪起，“伦敦”一称亦用于指稱围绕这一核心区发展的周围地带。这一城区集合自1965年起构成大倫敦行政区，由32個倫敦自治市鎮加上倫敦市組成，由倫敦市長（大倫敦市長）及伦敦议会管辖，為英格蘭的大區之一；其中僅有倫敦市、西敏市等2個市鎮擁有法定的城市地位。\n</p>",
+     "normalizedtitle": "伦敦"
+    },
+    {
+     "type": "standard",
+     "title": "倫敦帕丁頓站",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">倫敦帕丁頓站</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q214788",
+     "titles": {
+      "canonical": "倫敦帕丁頓站",
+      "normalized": "倫敦帕丁頓站",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">倫敦帕丁頓站</span></span>"
+     },
+     "pageid": 619511,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Paddington_Station_2026-07-08.jpg/330px-Paddington_Station_2026-07-08.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Paddington_Station_2026-07-08.jpg/3840px-Paddington_Station_2026-07-08.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94618959",
+     "tid": "17812c90-f418-11f1-959b-3edfd04d1493",
+     "timestamp": "2026-09-28T05:59:22Z",
+     "description": "英國國鐵車站",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%B8%95%E4%B8%81%E9%A0%93%E7%AB%99",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%B8%95%E4%B8%81%E9%A0%93%E7%AB%99?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%B8%95%E4%B8%81%E9%A0%93%E7%AB%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%80%AB%E6%95%A6%E5%B8%95%E4%B8%81%E9%A0%93%E7%AB%99"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%B8%95%E4%B8%81%E9%A0%93%E7%AB%99",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%80%AB%E6%95%A6%E5%B8%95%E4%B8%81%E9%A0%93%E7%AB%99",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%B8%95%E4%B8%81%E9%A0%93%E7%AB%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%80%AB%E6%95%A6%E5%B8%95%E4%B8%81%E9%A0%93%E7%AB%99"
+      }
+     },
+     "extract": "帕丁頓站 位於英國大倫敦帕丁頓地區，是國家鐵路局與倫敦地鐵的鐵路車站，擁有悠久的歷史，自從1838年就是大西部鐵路 在倫敦的終點站。現在許多主線上的車站，都是由伊桑巴德·金德姆·布魯內爾所設計的，歷史可以追溯到1854年。\n",
+     "extract_html": "<p><b>帕丁頓站</b> 位於英國大倫敦帕丁頓地區，是國家鐵路局與倫敦地鐵的鐵路車站，擁有悠久的歷史，自從1838年就是大西部鐵路 在倫敦的終點站。現在許多主線上的車站，都是由伊桑巴德·金德姆·布魯內爾所設計的，歷史可以追溯到1854年。\n</p>",
+     "normalizedtitle": "倫敦帕丁頓站"
+    },
+    {
+     "type": "standard",
+     "title": "法靈頓站",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法靈頓站</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q800754",
+     "titles": {
+      "canonical": "法靈頓站",
+      "normalized": "法靈頓站",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法靈頓站</span></span>"
+     },
+     "pageid": 5248846,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Farringdon_station_Crossrail_entrance_2020.jpg/330px-Farringdon_station_Crossrail_entrance_2020.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 247
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/62/Farringdon_station_Crossrail_entrance_2020.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3763,
+      "height": 2822
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93294366",
+     "tid": "0916f4e0-f92d-11f1-9043-5b69c7bd8757",
+     "timestamp": "2026-07-02T17:24:47Z",
+     "description": "英国的铁路车站",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 51.52,
+      "lon": -0.1053
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E9%9D%88%E9%A0%93%E7%AB%99",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E9%9D%88%E9%A0%93%E7%AB%99?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E9%9D%88%E9%A0%93%E7%AB%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E9%9D%88%E9%A0%93%E7%AB%99"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E9%9D%88%E9%A0%93%E7%AB%99",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E9%9D%88%E9%A0%93%E7%AB%99",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E9%9D%88%E9%A0%93%E7%AB%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E9%9D%88%E9%A0%93%E7%AB%99"
+      }
+     },
+     "extract": "法靈頓站 是英國倫敦地鐵、英國國鐵和伊利沙伯綫的鐵路轉乘站，位於伊斯靈頓區克勒肯維爾。本站開通於1863年1月10日，當時是大都會鐵路的端點站，是世界首批地鐵站之一。本站位於倫敦第1收費區。\n",
+     "extract_html": "<p><b>法靈頓站</b> 是英國倫敦地鐵、英國國鐵和伊利沙伯綫的鐵路轉乘站，位於伊斯靈頓區克勒肯維爾。本站開通於1863年1月10日，當時是大都會鐵路的端點站，是世界首批地鐵站之一。本站位於倫敦第1收費區。\n</p>",
+     "normalizedtitle": "法靈頓站"
+    },
+    {
+     "type": "standard",
+     "title": "大都會線",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大都會線</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19891",
+     "titles": {
+      "canonical": "大都會線",
+      "normalized": "大都會線",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大都會線</span></span>"
+     },
+     "pageid": 588554,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Underground_21319.JPG/330px-London_Underground_21319.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/London_Underground_21319.JPG/3840px-London_Underground_21319.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94885637",
+     "tid": "e75a39d0-f917-11f1-a3f0-f3527a208c92",
+     "timestamp": "2026-10-09T15:13:05Z",
+     "description": "倫敦地鐵路線，世界上最古老的地下鐵路",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%83%BD%E6%9C%83%E7%B7%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%83%BD%E6%9C%83%E7%B7%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%83%BD%E6%9C%83%E7%B7%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E9%83%BD%E6%9C%83%E7%B7%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%83%BD%E6%9C%83%E7%B7%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E9%83%BD%E6%9C%83%E7%B7%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%83%BD%E6%9C%83%E7%B7%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E9%83%BD%E6%9C%83%E7%B7%9A"
+      }
+     },
+     "extract": "大都會線 為倫敦地鐵的一條線路，在地鐵圖上以紫紅色表示。該線於1863年1月10日通車，是世界上最古老的地下鐵路。該綫現在起於位於倫敦市的阿爾德門站，止於白金漢郡的阿默舍姆站及切舍姆站，另有兩條支線分別至位于希靈登区的鄂克斯橋站及位于赫特福德郡的沃特福德站。\n",
+     "extract_html": "<p><b>大都會線</b> 為倫敦地鐵的一條線路，在地鐵圖上以紫紅色表示。該線於1863年1月10日通車，是世界上最古老的地下鐵路。該綫現在起於位於倫敦市的阿爾德門站，止於白金漢郡的阿默舍姆站及切舍姆站，另有兩條支線分別至位于希靈登区的鄂克斯橋站及位于赫特福德郡的沃特福德站。\n</p>",
+     "normalizedtitle": "大都會線"
+    },
+    {
+     "type": "standard",
+     "title": "伦敦地铁",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦敦地铁</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q20075",
+     "titles": {
+      "canonical": "伦敦地铁",
+      "normalized": "伦敦地铁",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦敦地铁</span></span>"
+     },
+     "pageid": 4597,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Underground.svg/langzh-330px-Underground.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 268
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Underground.svg/langzh-500px-Underground.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 440,
+      "height": 357
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94810839",
+     "tid": "7335da10-f8ee-11f1-a36f-3ebcd9e8cf0e",
+     "timestamp": "2026-10-07T03:26:17Z",
+     "description": "世界上最古老的地下鐵系統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%A6%E6%95%A6%E5%9C%B0%E9%93%81"
+      }
+     },
+     "extract": "倫敦地鐵或倫敦地下鐵 是英國英格蘭東南部的都市軌道運輸系統，服務範圍包括大倫敦、白金漢郡、埃塞克斯郡及赫特福德郡。倫敦地鐵是世界上最古老的地下鐵系統，起源於1863年1月10日通車的大都會鐵路，第一條運行地下電力牽引列車的路線則是1890年開通的城市及南倫敦鐵路（現為北線的一部分）。\n",
+     "extract_html": "<p><b>倫敦地鐵</b>或<b>倫敦地下鐵</b> 是英國英格蘭東南部的都市軌道運輸系統，服務範圍包括大倫敦、白金漢郡、埃塞克斯郡及赫特福德郡。倫敦地鐵是世界上最古老的地下鐵系統，起源於1863年1月10日通車的大都會鐵路，第一條運行地下電力牽引列車的路線則是1890年開通的城市及南倫敦鐵路（現為北線的一部分）。\n</p>",
+     "normalizedtitle": "伦敦地铁"
+    }
+   ],
+   "year": 1863
+  },
+  {
+   "text": "美國思想家·潘恩出版小冊子《常識》，主張自大英帝國獨立。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1776年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1776年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7703",
+     "titles": {
+      "canonical": "1776年",
+      "normalized": "1776年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1776年</span></span>"
+     },
+     "pageid": 15297,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860027",
+     "tid": "50719960-f9f2-11f1-baf0-b384c384ffc1",
+     "timestamp": "2026-05-31T00:13:32Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1776%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1776%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1776%E5%B9%B4"
+      }
+     },
+     "extract": "\n1776年是閏年；開始的第一天在格里曆是星期一；在儒略曆是星期五。截至1776年，格里曆比儒略曆提前11天，直到1923年。\n",
+     "extract_html": "<p><br />\n<b>1776年</b>是閏年；開始的第一天在格里曆是星期一；在儒略曆是星期五。截至1776年，格里曆比儒略曆提前11天，直到1923年。\n</p>",
+     "normalizedtitle": "1776年"
+    },
+    {
+     "type": "standard",
+     "title": "托马斯·潘恩",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">托马斯·潘恩</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q126462",
+     "titles": {
+      "canonical": "托马斯·潘恩",
+      "normalized": "托马斯·潘恩",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">托马斯·潘恩</span></span>"
+     },
+     "pageid": 34868,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Laurent_Dabos_%E2%80%93_Thomas_Paine_%E2%80%93_Google_Art_Project.jpg/330px-Laurent_Dabos_%E2%80%93_Thomas_Paine_%E2%80%93_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 430
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Laurent_Dabos_%E2%80%93_Thomas_Paine_%E2%80%93_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3631,
+      "height": 4727
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93644658",
+     "tid": "c1edcfd0-f576-11f1-8add-2db22a7765ea",
+     "timestamp": "2026-07-25T15:03:04Z",
+     "description": "英美政治活动家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E6%BD%98%E6%81%A9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E6%BD%98%E6%81%A9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E6%BD%98%E6%81%A9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E6%BD%98%E6%81%A9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E6%BD%98%E6%81%A9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E6%BD%98%E6%81%A9",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E6%BD%98%E6%81%A9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E6%BD%98%E6%81%A9"
+      }
+     },
+     "extract": "托马斯·潘恩，英裔美国思想家、作家、政治活动家、理论家、革命家、激进民主主义者。生于英国诺福克郡，曾继承父业做过裁缝，后来做过教师、税务官员，37岁前在英国度过，之后移居英属北美殖民地，之后参加了美国独立运动。在此期间他撰写了铿锵有力并广为流传的小册子《常识》（1776年）极大地鼓舞了北美民众的独立情绪，并在战争期间完成了系列小册子《美利坚的危机》（1776—1783年），成为美国开国元勋之一。\n",
+     "extract_html": "<p><b>托马斯·潘恩</b>，英裔美国思想家、作家、政治活动家、理论家、革命家、激进民主主义者。生于英国诺福克郡，曾继承父业做过裁缝，后来做过教师、税务官员，37岁前在英国度过，之后移居英属北美殖民地，之后参加了美国独立运动。在此期间他撰写了铿锵有力并广为流传的小册子《常识》（1776年）极大地鼓舞了北美民众的独立情绪，并在战争期间完成了系列小册子《<span class=\"ilh-all\"><span class=\"ilh-page\">美利坚的危机</span></span>》（1776—1783年），成为美国开国元勋之一。\n</p>",
+     "normalizedtitle": "托马斯·潘恩"
+    },
+    {
+     "type": "standard",
+     "title": "常識_(小冊子)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">常識 (小冊子)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q843940",
+     "titles": {
+      "canonical": "常識_(小冊子)",
+      "normalized": "常識 (小冊子)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">常識 (小冊子)</span></span>"
+     },
+     "pageid": 1170337,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Commonsense.jpg/330px-Commonsense.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 518
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Commonsense.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 510,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94422105",
+     "tid": "25c92080-f91a-11f1-9a64-c85570789c06",
+     "timestamp": "2026-09-18T08:37:40Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%B8%E8%AD%98_(%E5%B0%8F%E5%86%8A%E5%AD%90)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B8%B8%E8%AD%98_(%E5%B0%8F%E5%86%8A%E5%AD%90)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%B8%E8%AD%98_(%E5%B0%8F%E5%86%8A%E5%AD%90)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%B8%E8%AD%98_(%E5%B0%8F%E5%86%8A%E5%AD%90)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%B8%E8%AD%98_(%E5%B0%8F%E5%86%8A%E5%AD%90)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B8%B8%E8%AD%98_(%E5%B0%8F%E5%86%8A%E5%AD%90)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%B8%E8%AD%98_(%E5%B0%8F%E5%86%8A%E5%AD%90)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%B8%E8%AD%98_(%E5%B0%8F%E5%86%8A%E5%AD%90)"
+      }
+     },
+     "extract": "《常識》 是美國思想家托馬斯·潘恩於1776年1月出版的一本五十頁小冊子，其中系統論證了北美洲十三個英國殖民地獨立的合理性和必要性。2003年美國邦諾書店統計，《常識》位居影響美國歷史的二十本書的榜首。在問世二百年之後，《常識》才有了中譯本。\n",
+     "extract_html": "<p>《<b>常識</b>》 是美國思想家托馬斯·潘恩於1776年1月出版的一本五十頁小冊子，其中系統論證了北美洲十三個英國殖民地獨立的合理性和必要性。2003年美國邦諾書店統計，《常識》位居影響美國歷史的二十本書的榜首。在問世二百年之後，《常識》才有了中譯本。\n</p>",
+     "normalizedtitle": "常識 (小冊子)"
+    },
+    {
+     "type": "standard",
+     "title": "十三殖民地",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">十三殖民地</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q179997",
+     "titles": {
+      "canonical": "十三殖民地",
+      "normalized": "十三殖民地",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">十三殖民地</span></span>"
+     },
+     "pageid": 801146,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Red_ensign_of_Great_Britain_%281707%E2%80%931800%2C_square_canton%29.svg/langzh-330px-Red_ensign_of_Great_Britain_%281707%E2%80%931800%2C_square_canton%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Red_ensign_of_Great_Britain_%281707%E2%80%931800%2C_square_canton%29.svg/langzh-1920px-Red_ensign_of_Great_Britain_%281707%E2%80%931800%2C_square_canton%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1458,
+      "height": 972
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94252414",
+     "tid": "b8279810-f9b7-11f1-9fb2-147ebe6fe344",
+     "timestamp": "2026-09-08T23:57:14Z",
+     "description": "17至18世紀英國在北美大西洋沿岸建立的十三個自治殖民地，後來成為美國建國基礎。",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%81%E4%B8%89%E6%AE%96%E6%B0%91%E5%9C%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%81%E4%B8%89%E6%AE%96%E6%B0%91%E5%9C%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%81%E4%B8%89%E6%AE%96%E6%B0%91%E5%9C%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%81%E4%B8%89%E6%AE%96%E6%B0%91%E5%9C%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%81%E4%B8%89%E6%AE%96%E6%B0%91%E5%9C%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%81%E4%B8%89%E6%AE%96%E6%B0%91%E5%9C%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%81%E4%B8%89%E6%AE%96%E6%B0%91%E5%9C%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%81%E4%B8%89%E6%AE%96%E6%B0%91%E5%9C%B0"
+      }
+     },
+     "extract": "十三殖民地，又譯北美十三州、十三州殖民地，是指大英帝國於17世紀初至18世紀初，在北美洲大西洋沿岸陸續建立的十三個英屬殖民地。這些殖民地的建立始於1607年維珍尼亞詹姆斯敦的設立，終於1733年佐治亞殖民地的成立，並在18世紀後半葉於美國獨立戰爭期間集體脫離英國統治，最終合併為美利堅合眾國。\n",
+     "extract_html": "<p><b>十三殖民地</b>，又譯<b>北美十三州</b>、<b>十三州殖民地</b>，是指大英帝國於17世紀初至18世紀初，在北美洲大西洋沿岸陸續建立的十三個英屬殖民地。這些殖民地的建立始於1607年維珍尼亞詹姆斯敦的設立，終於1733年佐治亞殖民地的成立，並在18世紀後半葉於美國獨立戰爭期間集體脫離英國統治，最終合併為美利堅合眾國。\n</p>",
+     "normalizedtitle": "十三殖民地"
+    },
+    {
+     "type": "standard",
+     "title": "大英帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大英帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8680",
+     "titles": {
+      "canonical": "大英帝国",
+      "normalized": "大英帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大英帝国</span></span>"
+     },
+     "pageid": 67516,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/langzh-330px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/langzh-1280px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95325931",
+     "tid": "072bc740-f4ba-11f1-a277-1f0a0388249d",
+     "timestamp": "2026-10-29T08:59:29Z",
+     "description": "歷史國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "大英帝国 指英格兰王国以及《1707年聯合法令》生效以来由英国统治的殖民帝国，是歷史上領土面積最大的帝國，亦被称做“日不落帝国”。大英帝國的最大面積曾達3400萬平方公里（一说为3550万平方公里），其帝国的领土及管辖范围囊括英格兰王国以及《1707年聯合法令》生效以来的英国管辖的自治領、殖民地及其它类型之领土。\n",
+     "extract_html": "<p><b>大英帝国</b> 指英格兰王国以及《1707年聯合法令》生效以来由英国统治的殖民帝国，是歷史上領土面積最大的帝國，亦被称做“日不落帝国”。大英帝國的最大面積曾達3400萬平方公里（一说为3550万平方公里），其帝国的领土及管辖范围囊括英格兰王国以及《1707年聯合法令》生效以来的英国管辖的自治領、殖民地及其它类型之领土。\n</p>",
+     "normalizedtitle": "大英帝国"
+    },
+    {
+     "type": "standard",
+     "title": "美國革命",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國革命</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q192769",
+     "titles": {
+      "canonical": "美國革命",
+      "normalized": "美國革命",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國革命</span></span>"
+     },
+     "pageid": 82890,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg/330px-Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 217
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Declaration_of_Independence_%281819%29%2C_by_John_Trumbull.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3000,
+      "height": 1970
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95501837",
+     "tid": "86281b30-f919-11f1-afbf-4b0da5182bb7",
+     "timestamp": "2026-11-10T08:57:02Z",
+     "description": "一連串導致十三殖民地從英國獨立，並成為美國的事件",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E9%9D%A9%E5%91%BD"
+      }
+     },
+     "extract": "美國革命 又稱美國独立革命，泛指北美十三殖民地脫離大英帝國，並創建美利堅合眾國的一連串事件與思潮。歷史學界普遍視1760年代的抗稅運動為美國革命的源頭，經歷美國獨立戰爭（1775-1783年），最後以美國制憲會議（1787年）結束。\n",
+     "extract_html": "<p><b>美國革命</b> 又稱<b>美國独立革命</b>，泛指北美十三殖民地脫離大英帝國，並創建美利堅合眾國的一連串事件與思潮。歷史學界普遍視1760年代的抗稅運動為美國革命的源頭，經歷美國獨立戰爭（1775-1783年），最後以美國制憲會議（1787年）結束。\n</p>",
+     "normalizedtitle": "美國革命"
+    }
+   ],
+   "year": 1776
+  },
+  {
+   "text": "波西米亚国王，卢森堡的查理四世在纽伦堡颁布了黄金诏书（圖）。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1356年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1356年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6130",
+     "titles": {
+      "canonical": "1356年",
+      "normalized": "1356年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1356年</span></span>"
+     },
+     "pageid": 14879,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93161371",
+     "tid": "975e38a0-f82c-11f1-8dc5-462feffcefad",
+     "timestamp": "2026-06-22T07:18:32Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1356%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1356%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1356%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1356%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1356%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1356%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1356%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1356%E5%B9%B4"
+      }
+     },
+     "extract": "1356年是一個閏年，第一天是星期四。\n",
+     "extract_html": "<p><b>1356年</b>是一個閏年，第一天是星期四。\n</p>",
+     "normalizedtitle": "1356年"
+    },
+    {
+     "type": "standard",
+     "title": "波希米亚",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波希米亚</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q39193",
+     "titles": {
+      "canonical": "波希米亚",
+      "normalized": "波希米亚",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波希米亚</span></span>"
+     },
+     "pageid": 55898,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Karlstejn_castle_Czech_Republic.JPG/330px-Karlstejn_castle_Czech_Republic.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/11/Karlstejn_castle_Czech_Republic.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1504,
+      "height": 1128
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95053150",
+     "tid": "df8582e0-f6f7-11f1-9d2f-c3bffdfc0576",
+     "timestamp": "2026-10-15T07:46:53Z",
+     "description": "歷史上位於捷克境內的一片區域",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 50,
+      "lon": 15
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%B8%8C%E7%B1%B3%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%B8%8C%E7%B1%B3%E4%BA%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%B8%8C%E7%B1%B3%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E5%B8%8C%E7%B1%B3%E4%BA%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%B8%8C%E7%B1%B3%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%A2%E5%B8%8C%E7%B1%B3%E4%BA%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%B8%8C%E7%B1%B3%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E5%B8%8C%E7%B1%B3%E4%BA%9A"
+      }
+     },
+     "extract": "切赫 、波希米亞 是古中歐地名及現代捷克地名，佔據了古捷克地區西部三分之二的區域。\n",
+     "extract_html": "<p><b>切赫</b> 、<b>波希米亞</b> 是古中歐地名及現代捷克地名，佔據了古捷克地區西部三分之二的區域。\n</p>",
+     "normalizedtitle": "波希米亚"
+    },
+    {
+     "type": "standard",
+     "title": "卢森堡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卢森堡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q32",
+     "titles": {
+      "canonical": "卢森堡",
+      "normalized": "卢森堡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卢森堡</span></span>"
+     },
+     "pageid": 5440,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/langzh-330px-Flag_of_Luxembourg.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/langzh-960px-Flag_of_Luxembourg.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 307
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96097725",
+     "tid": "9feb4080-f9f3-11f1-b306-3b1553d23f43",
+     "timestamp": "2026-12-14T11:53:51Z",
+     "description": "歐洲國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E6%A3%AE%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E6%A3%AE%E5%A0%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E6%A3%AE%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A2%E6%A3%AE%E5%A0%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E6%A3%AE%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%A2%E6%A3%AE%E5%A0%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A2%E6%A3%AE%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A2%E6%A3%AE%E5%A0%A1"
+      }
+     },
+     "extract": "卢森堡大公国，简称卢森堡，坐落于西欧腹地，是一座被比利时、德国与法国环绕的內陸國家。其首都卢森堡市作为欧盟四大法定办公地之一，集中行使着多项欧盟职能，尤其是作为歐洲聯盟法院的驻地，掌控着欧盟的最高司法权。\n",
+     "extract_html": "<p><b>卢森堡大公国</b>，简称<b>卢森堡</b>，坐落于西欧腹地，是一座被比利时、德国与法国环绕的內陸國家。其首都卢森堡市作为<span class=\"ilh-all\"><span class=\"ilh-page\">欧盟四大法定办公地</span></span>之一，集中行使着多项欧盟职能，尤其是作为歐洲聯盟法院的驻地，掌控着欧盟的最高司法权。\n</p>",
+     "normalizedtitle": "卢森堡"
+    },
+    {
+     "type": "standard",
+     "title": "查理四世_(神圣罗马帝国)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查理四世 (神圣罗马帝国)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q155669",
+     "titles": {
+      "canonical": "查理四世_(神圣罗马帝国)",
+      "normalized": "查理四世 (神圣罗马帝国)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查理四世 (神圣罗马帝国)</span></span>"
+     },
+     "pageid": 152290,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Charles_IV-John_Ocko_votive_picture-fragment.jpg/330px-Charles_IV-John_Ocko_votive_picture-fragment.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 491
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/16/Charles_IV-John_Ocko_votive_picture-fragment.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2045,
+      "height": 3043
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94050745",
+     "tid": "e5afe530-f917-11f1-87a8-1f9deb0f2bb4",
+     "timestamp": "2026-08-26T07:47:40Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E7%90%86%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9F%A5%E7%90%86%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E7%90%86%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      }
+     },
+     "extract": "查理四世 卢森堡王朝的波希米亚国王卡雷尔一世（1346年－1378年在位）和罗马人民的国王卡尔四世（1347年－1378年在位），意大利國王卡洛四世。神聖羅馬皇帝查理四世（1355年加冕），盧森堡伯爵。他统治时期是中世纪捷克最强盛文明的「黃金時代」，他也是查理大學的創辦人之一，又因其博學多聞，被譽為「哲學家皇帝」。\n",
+     "extract_html": "<p><b>查理四世</b> 卢森堡王朝的波希米亚国王卡雷尔一世（1346年－1378年在位）和罗马人民的国王卡尔四世（1347年－1378年在位），意大利國王卡洛四世。神聖羅馬皇帝查理四世（1355年加冕），盧森堡伯爵。他统治时期是中世纪捷克最强盛文明的「黃金時代」，他也是查理大學的創辦人之一，又因其博學多聞，被譽為「哲學家皇帝」。\n</p>",
+     "normalizedtitle": "查理四世 (神圣罗马帝国)"
+    },
+    {
+     "type": "standard",
+     "title": "纽伦堡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">纽伦堡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2090",
+     "titles": {
+      "canonical": "纽伦堡",
+      "normalized": "纽伦堡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">纽伦堡</span></span>"
+     },
+     "pageid": 151205,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nuremberg%2C_view_from_Sinwell_Tower_2012.06.16_-_panoramio.jpg/330px-Nuremberg%2C_view_from_Sinwell_Tower_2012.06.16_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 152
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/52/Nuremberg%2C_view_from_Sinwell_Tower_2012.06.16_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2785,
+      "height": 1280
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88114439",
+     "tid": "e677a200-f917-11f1-a957-a86b962545fa",
+     "timestamp": "2025-07-05T13:10:04Z",
+     "description": "德国巴伐利亚州非县辖城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%BD%E4%BC%A6%E5%A0%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%BD%E4%BC%A6%E5%A0%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%BD%E4%BC%A6%E5%A0%A1"
+      }
+     },
+     "extract": "纽伦堡 是德国巴伐利亚州中弗兰肯行政区的中心城市，巴伐利亚州的第二大城市，仅次于首府慕尼黑。纽伦堡与它的两座姊妹城市菲尔特和埃尔朗根相邻极近，城区相连，常被称作“大纽伦堡地区”。第二次世界大战结束之后曾在此举行针对纳粹德国战犯的纽伦堡审判。\n",
+     "extract_html": "<p><b>纽伦堡</b> 是德国巴伐利亚州中弗兰肯行政区的中心城市，巴伐利亚州的第二大城市，仅次于首府慕尼黑。纽伦堡与它的两座姊妹城市菲尔特和埃尔朗根相邻极近，城区相连，常被称作“大纽伦堡地区”。第二次世界大战结束之后曾在此举行针对纳粹德国战犯的纽伦堡审判。\n</p>",
+     "normalizedtitle": "纽伦堡"
+    }
+   ],
+   "year": 1356
+  }
+ ]
+}

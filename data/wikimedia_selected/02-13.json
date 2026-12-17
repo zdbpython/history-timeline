@@ -1,0 +1,1160 @@
+{
+ "selected": [
+  {
+   "text": "總理陸克文正式向「失竊的一代」人士道歉，承諾將改善原住民的。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2008年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2004",
+     "titles": {
+      "canonical": "2008年",
+      "normalized": "2008年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年</span></span>"
+     },
+     "pageid": 54055,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fissure.jpg/330px-Fissure.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 496
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Fissure.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 532,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728418",
+     "tid": "b30b67a0-f82a-11f1-b6c2-9073b0543c00",
+     "timestamp": "2026-11-20T22:53:53Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2008%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4"
+      }
+     },
+     "extract": "2008年是一個閏年，第一天是星期二。\n",
+     "extract_html": "<p><b>2008年</b>是一個閏年，第一天是星期二。\n</p>",
+     "normalizedtitle": "2008年"
+    },
+    {
+     "type": "standard",
+     "title": "陆克文",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">陆克文</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q43135",
+     "titles": {
+      "canonical": "陆克文",
+      "normalized": "陆克文",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">陆克文</span></span>"
+     },
+     "pageid": 505923,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Kevin_Rudd_DFAT_%28smile%29_%28cropped%29.jpg/330px-Kevin_Rudd_DFAT_%28smile%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Kevin_Rudd_DFAT_%28smile%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3710,
+      "height": 4950
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93800003",
+     "tid": "1bc1cfc0-f6c6-11f1-b458-b34dd10f05b2",
+     "timestamp": "2026-08-07T07:14:15Z",
+     "description": "澳大利亞第26任總理、現任駐美大使",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%99%86%E5%85%8B%E6%96%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%99%86%E5%85%8B%E6%96%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%99%86%E5%85%8B%E6%96%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%99%86%E5%85%8B%E6%96%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%99%86%E5%85%8B%E6%96%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%99%86%E5%85%8B%E6%96%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%99%86%E5%85%8B%E6%96%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%99%86%E5%85%8B%E6%96%87"
+      }
+     },
+     "extract": "凯文·迈克尔·拉德，AC，汉名陆克文，是澳大利亚外交官、前工党籍政治人物。陆克文出生于澳大利亚昆士兰州楠伯，毕业于澳大利亚国立大学和牛津大学，主修中国方面的研究。从政期间，曾任澳大利亚工党领袖、联邦外交部长等职，并於2007至2010年间以及2013年两度出任澳大利亞總理，还曾担任过亚洲协会主席、澳大利亚驻美国大使等职务。\n",
+     "extract_html": "<p><b>凯文·迈克尔·拉德</b>，AC，汉名<b>陆克文</b>，是澳大利亚外交官、前工党籍政治人物。陆克文出生于澳大利亚昆士兰州楠伯，毕业于澳大利亚国立大学和牛津大学，主修中国方面的研究。从政期间，曾任澳大利亚工党领袖、联邦外交部长等职，并於2007至2010年间以及2013年两度出任澳大利亞總理，还曾担任过亚洲协会主席、澳大利亚驻美国大使等职务。\n</p>",
+     "normalizedtitle": "陆克文"
+    },
+    {
+     "type": "standard",
+     "title": "失竊的一代",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">失竊的一代</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q639836",
+     "titles": {
+      "canonical": "失竊的一代",
+      "normalized": "失竊的一代",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">失竊的一代</span></span>"
+     },
+     "pageid": 708061,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/RedfernApology2.JPG/330px-RedfernApology2.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/51/RedfernApology2.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3072,
+      "height": 2304
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91650547",
+     "tid": "ecc3f590-f855-11f1-9259-4d02e09cd330",
+     "timestamp": "2026-02-24T06:17:25Z",
+     "description": "澳洲政府從澳洲土著和托雷斯海峽島民強行帶走的兒童後裔",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%B1%E7%AB%8A%E7%9A%84%E4%B8%80%E4%BB%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%B1%E7%AB%8A%E7%9A%84%E4%B8%80%E4%BB%A3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%B1%E7%AB%8A%E7%9A%84%E4%B8%80%E4%BB%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%B1%E7%AB%8A%E7%9A%84%E4%B8%80%E4%BB%A3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%B1%E7%AB%8A%E7%9A%84%E4%B8%80%E4%BB%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%B1%E7%AB%8A%E7%9A%84%E4%B8%80%E4%BB%A3",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%B1%E7%AB%8A%E7%9A%84%E4%B8%80%E4%BB%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%B1%E7%AB%8A%E7%9A%84%E4%B8%80%E4%BB%A3"
+      }
+     },
+     "extract": "失竊的一代，也译作被偷走的一代，是澳大利亚政府从澳大利亚原住民和托雷斯海峡岛民处强行带走的儿童后裔。澳洲聯邦政府、州政府及教会根据各自议会法令，在“同化政策”名义下，实为种族歧视與文化滅絕手段，从原住民和托雷斯海峡岛民家庭带走儿童，主要发生在1905至1967年，一些地方直到1970年代仍有混血儿童被带走。\n",
+     "extract_html": "<p><b>失竊的一代</b>，也译作<b>被偷走的一代</b>，是澳大利亚政府从澳大利亚原住民和托雷斯海峡岛民处强行带走的儿童后裔。澳洲聯邦政府、州政府及教会根据各自议会法令，在“同化政策”名义下，实为种族歧视與文化滅絕手段，从原住民和托雷斯海峡岛民家庭带走儿童，主要发生在1905至1967年，一些地方直到1970年代仍有混血儿童被带走。\n</p>",
+     "normalizedtitle": "失竊的一代"
+    },
+    {
+     "type": "standard",
+     "title": "澳大利亚原住民",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">澳大利亚原住民</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q170355",
+     "titles": {
+      "canonical": "澳大利亚原住民",
+      "normalized": "澳大利亚原住民",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">澳大利亚原住民</span></span>"
+     },
+     "pageid": 273273,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94736199",
+     "tid": "adbe3430-f631-11f1-8d68-3537ef5c0bcb",
+     "timestamp": "2026-10-03T16:55:12Z",
+     "description": "澳大利亚的最早居民",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%8E%9F%E4%BD%8F%E6%B0%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%8E%9F%E4%BD%8F%E6%B0%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%8E%9F%E4%BD%8F%E6%B0%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%8E%9F%E4%BD%8F%E6%B0%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%8E%9F%E4%BD%8F%E6%B0%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%8E%9F%E4%BD%8F%E6%B0%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%8E%9F%E4%BD%8F%E6%B0%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%8E%9F%E4%BD%8F%E6%B0%91"
+      }
+     },
+     "extract": "澳大利亚原住民 他们还被称为：First Nation people，是澳大利亚土著和托雷斯海峡岛民的總稱，是歐洲人殖民大洋洲之前居住在澳洲大陸及其附近島嶼的原住民族群的後代。\n",
+     "extract_html": "<p><b>澳大利亚原住民</b> 他们还被称为：First Nation people，是澳大利亚土著和托雷斯海峡岛民的總稱，是歐洲人殖民大洋洲之前居住在澳洲大陸及其附近島嶼的原住民族群的後代。\n</p>",
+     "normalizedtitle": "澳大利亚原住民"
+    }
+   ],
+   "year": 2008
+  },
+  {
+   "text": "英國空軍和美國空軍對德國東部實施大規模空襲（圖），造成2.5萬人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1945年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1945年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5240",
+     "titles": {
+      "canonical": "1945年",
+      "normalized": "1945年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1945年</span></span>"
+     },
+     "pageid": 18474,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95861647",
+     "tid": "072dca50-f8b0-11f1-8800-14136cfc66be",
+     "timestamp": "2026-11-27T12:52:57Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1945%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1945%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1945%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1945年"
+    },
+    {
+     "type": "standard",
+     "title": "英國皇家空軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英國皇家空軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q165862",
+     "titles": {
+      "canonical": "英國皇家空軍",
+      "normalized": "英國皇家空軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英國皇家空軍</span></span>"
+     },
+     "pageid": 669716,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/RAF-Badge.svg/langzh-330px-RAF-Badge.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 312
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/RAF-Badge.svg/langzh-960px-RAF-Badge.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 638,
+      "height": 603
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95027469",
+     "tid": "75b50ba0-f982-11f1-bded-bbd49dcb8f4b",
+     "timestamp": "2026-10-14T09:37:16Z",
+     "description": "英軍軍種",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E7%A9%BA%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E7%A9%BA%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E7%A9%BA%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E7%A9%BA%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E7%A9%BA%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E7%A9%BA%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E7%A9%BA%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E7%A9%BA%E8%BB%8D"
+      }
+     },
+     "extract": "皇家空軍，亦稱英國皇家空軍或英國空軍，為英國軍隊的航空作戰軍種，創設於1918年4月1日，為世界上第一支編成獨立軍種的空中武裝單位。在一战胜过同盟国后，英国皇家空军成为了该时期最庞大的空军。自创设以來，英国皇家空军在英國軍事史扮演了重要角色，尤其是在第二次世界大战中的不列颠战役。皇家空軍現時有800架以上飛行器，及32940位常備兵員。\n",
+     "extract_html": "<p><b>皇家空軍</b>，亦稱<b>英國皇家空軍</b>或<b>英國空軍</b>，為英國軍隊的航空作戰軍種，創設於1918年4月1日，為世界上第一支編成獨立軍種的空中武裝單位。在一战胜过同盟国后，英国皇家空军成为了该时期最庞大的空军。自创设以來，英国皇家空军在英國軍事史扮演了重要角色，尤其是在第二次世界大战中的不列颠战役。皇家空軍現時有800架以上飛行器，及32940位常備兵員。\n</p>",
+     "normalizedtitle": "英國皇家空軍"
+    },
+    {
+     "type": "standard",
+     "title": "美國陸軍航空軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國陸軍航空軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q741723",
+     "titles": {
+      "canonical": "美國陸軍航空軍",
+      "normalized": "美國陸軍航空軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國陸軍航空軍</span></span>"
+     },
+     "pageid": 795466,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/US_Army_Air_Corps_Hap_Arnold_Wings.svg/langzh-330px-US_Army_Air_Corps_Hap_Arnold_Wings.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/US_Army_Air_Corps_Hap_Arnold_Wings.svg/langzh-330px-US_Army_Air_Corps_Hap_Arnold_Wings.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 320,
+      "height": 320
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95033696",
+     "tid": "a467d490-f91a-11f1-aaca-9317bfd889de",
+     "timestamp": "2026-10-14T14:13:07Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D"
+      }
+     },
+     "extract": "美國陸軍航空軍 是美國空軍的前身，1941年由美國陸軍航空兵團改組而成。第二次世界大戰期間，為世界上規模最大的軍事航空部隊。在1944年的全盛時期，擁有編制240萬員、近8萬架飛機及783個常設基地。\n",
+     "extract_html": "<p><b>美國陸軍航空軍</b> 是美國空軍的前身，1941年由美國陸軍航空兵團改組而成。第二次世界大戰期間，為世界上規模最大的軍事航空部隊。在1944年的全盛時期，擁有編制240萬員、近8萬架飛機及783個常設基地。\n</p>",
+     "normalizedtitle": "美國陸軍航空軍"
+    },
+    {
+     "type": "standard",
+     "title": "德累斯顿",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德累斯顿</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1731",
+     "titles": {
+      "canonical": "德累斯顿",
+      "normalized": "德累斯顿",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德累斯顿</span></span>"
+     },
+     "pageid": 180982,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Frauenkirche_Dresden_%28bei_Nacht%29.jpg/330px-Frauenkirche_Dresden_%28bei_Nacht%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Frauenkirche_Dresden_%28bei_Nacht%29.jpg/3840px-Frauenkirche_Dresden_%28bei_Nacht%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5178,
+      "height": 3236
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96047481",
+     "tid": "7f77af70-f9ab-11f1-afd5-4b4df3f9906c",
+     "timestamp": "2026-12-10T06:46:59Z",
+     "description": "德国萨克森自由州首府",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF"
+      }
+     },
+     "extract": "德累斯顿 是德國萨克森自由州的首府，德国东部重要的文化、政治和经济中心，位於德國中部偏東的易北河谷地。德累斯顿的城市人口超过56万，都会区人口共有125万，而該城市所在的萨克森三角城市聚集区共有320万人，被列为德国主要大城市之一。\n",
+     "extract_html": "<p><b>德累斯顿</b> 是德國萨克森自由州的首府，德国东部重要的文化、政治和经济中心，位於德國中部偏東的易北河谷地。德累斯顿的城市人口超过56万，都会区人口共有125万，而該城市所在的萨克森三角城市聚集区共有320万人，被列为德国主要大城市之一。\n</p>",
+     "normalizedtitle": "德累斯顿"
+    },
+    {
+     "type": "standard",
+     "title": "德累斯顿轰炸",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德累斯顿轰炸</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q152142",
+     "titles": {
+      "canonical": "德累斯顿轰炸",
+      "normalized": "德累斯顿轰炸",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德累斯顿轰炸</span></span>"
+     },
+     "pageid": 119237,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Fotothek_df_ps_0000010_Blick_vom_Rathausturm.jpg/330px-Fotothek_df_ps_0000010_Blick_vom_Rathausturm.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Fotothek_df_ps_0000010_Blick_vom_Rathausturm.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3000,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95985341",
+     "tid": "ce97e400-f6cf-11f1-8058-27a9780a5946",
+     "timestamp": "2026-12-05T01:34:58Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E8%BD%B0%E7%82%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E8%BD%B0%E7%82%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E8%BD%B0%E7%82%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E8%BD%B0%E7%82%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E8%BD%B0%E7%82%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E8%BD%B0%E7%82%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E8%BD%B0%E7%82%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E7%B4%AF%E6%96%AF%E9%A1%BF%E8%BD%B0%E7%82%B8"
+      }
+     },
+     "extract": "德累斯顿轰炸 是第二次世界大战期间盟军对德国东部城市德累斯顿实施的一系列大规模空袭，是二战期间极具争议性的轰炸事件。1945年2月13日至15日，英国皇家空军（RAF）和美国陆军航空军（USAAF）联合发动了四次袭击，共派出772架RAF和527架USAAF的重型轰炸机，投下超过3,900吨的炸弹和燃烧弹。这场轰炸造成德累斯顿市中心超过1,600英亩的土地被摧毁，最多有25,000人在袭击中丧生。这次袭击亦在战后引发了对其合理性的研究，并成为战时的道德争议之一。\n",
+     "extract_html": "<p><b>德累斯顿轰炸</b> 是第二次世界大战期间盟军对德国东部城市德累斯顿实施的一系列大规模空袭，是二战期间极具争议性的轰炸事件。1945年2月13日至15日，英国皇家空军（RAF）和美国陆军航空军（USAAF）联合发动了四次袭击，共派出772架RAF和527架USAAF的重型轰炸机，投下超过3,900吨的炸弹和燃烧弹。这场轰炸造成德累斯顿市中心超过1,600英亩的土地被摧毁，最多有25,000人在袭击中丧生。这次袭击亦在战后引发了对其合理性的研究，并成为战时的道德争议之一。\n</p>",
+     "normalizedtitle": "德累斯顿轰炸"
+    }
+   ],
+   "year": 1945
+  },
+  {
+   "text": "比利時布魯塞爾政府對污染嚴重的塞訥河展開覆蓋工程，並推進都市更新。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1867年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1867年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7715",
+     "titles": {
+      "canonical": "1867年",
+      "normalized": "1867年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1867年</span></span>"
+     },
+     "pageid": 12001,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860367",
+     "tid": "3839c260-f9f1-11f1-bd77-c63e471d972b",
+     "timestamp": "2026-05-31T01:08:08Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1867%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1867%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1867%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1867%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1867%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1867%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1867%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1867%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1867年"
+    },
+    {
+     "type": "standard",
+     "title": "布鲁塞尔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">布鲁塞尔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q239",
+     "titles": {
+      "canonical": "布鲁塞尔",
+      "normalized": "布鲁塞尔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">布鲁塞尔</span></span>"
+     },
+     "pageid": 35572,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg/330px-Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3788,
+      "height": 2274
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96122407",
+     "tid": "cf0bf100-f98c-11f1-a44a-11ce4fabbb56",
+     "timestamp": "2026-12-16T13:40:38Z",
+     "description": "比利時首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 50.84666667,
+      "lon": 4.3525
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%83%E9%B2%81%E5%A1%9E%E5%B0%94"
+      }
+     },
+     "extract": "布鲁塞尔，全称布鲁塞尔城，是比利时的首都，布鲁塞尔首都大区和弗拉芒大區的首府，也是欧洲联盟的主要行政机构所在地。布鲁塞尔城位于該國中部布鲁塞尔首都大区，属于比利时法语社群和弗拉芒社群，法语和荷蘭語均为官方语言（但法语使用者居多），面积33.09平方千米，2024年1月1日人口为195,546人。首都大区面积162平方千米，人口超過120萬人，是比利時人口最稠密和最富有的地區。若延伸至根特、安特衛普、鲁汶和瓦隆布拉班特，該地區則擁有超過500萬人口。\n",
+     "extract_html": "<p><b>布鲁塞尔</b>，全称<b>布鲁塞尔城</b>，是比利时的首都，布鲁塞尔首都大区和弗拉芒大區的首府，也是欧洲联盟的主要行政机构所在地。布鲁塞尔城位于該國中部布鲁塞尔首都大区，属于比利时法语社群和弗拉芒社群，法语和荷蘭語均为官方语言（但法语使用者居多），面积33.09平方千米，2024年1月1日人口为195,546人。首都大区面积162平方千米，人口超過120萬人，是比利時人口最稠密和最富有的地區。若延伸至根特、安特衛普、鲁汶和瓦隆布拉班特，該地區則擁有超過500萬人口。\n</p>",
+     "normalizedtitle": "布鲁塞尔"
+    },
+    {
+     "type": "standard",
+     "title": "覆蓋塞訥河",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">覆蓋塞訥河</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q610373",
+     "titles": {
+      "canonical": "覆蓋塞訥河",
+      "normalized": "覆蓋塞訥河",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">覆蓋塞訥河</span></span>"
+     },
+     "pageid": 8584241,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93470446",
+     "tid": "ed3220b0-f855-11f1-ac3b-dd31cb1df388",
+     "timestamp": "2026-07-15T03:40:29Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A6%86%E8%93%8B%E5%A1%9E%E8%A8%A5%E6%B2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A6%86%E8%93%8B%E5%A1%9E%E8%A8%A5%E6%B2%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A6%86%E8%93%8B%E5%A1%9E%E8%A8%A5%E6%B2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A6%86%E8%93%8B%E5%A1%9E%E8%A8%A5%E6%B2%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A6%86%E8%93%8B%E5%A1%9E%E8%A8%A5%E6%B2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A6%86%E8%93%8B%E5%A1%9E%E8%A8%A5%E6%B2%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A6%86%E8%93%8B%E5%A1%9E%E8%A8%A5%E6%B2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A6%86%E8%93%8B%E5%A1%9E%E8%A8%A5%E6%B2%B3"
+      }
+     },
+     "extract": "覆蓋塞訥河 是指在1867年2月13日至1871年期間，比利時布魯塞爾對主要河流實行的覆蓋和改道工程。過去塞訥河是流經布魯塞爾城市的主要水道，並且也是其歷史發展的重要一環。但隨著人口增長和工業發展，塞訥河的衛生汙染日益嚴重。到了19世紀，塞訥河已經充斥著大量腐爛的廢棄物，並對公眾健康構成嚴重的威脅。同時塞訥河還經常氾濫，淹沒布魯塞爾部分工人社區。\n",
+     "extract_html": "<p><b>覆蓋塞訥河</b> 是指在1867年2月13日至1871年期間，比利時布魯塞爾對主要河流實行的覆蓋和改道工程。過去塞訥河是流經布魯塞爾城市的主要水道，並且也是其歷史發展的重要一環。但隨著人口增長和工業發展，塞訥河的衛生汙染日益嚴重。到了19世紀，塞訥河已經充斥著大量腐爛的廢棄物，並對公眾健康構成嚴重的威脅。同時塞訥河還經常氾濫，淹沒布魯塞爾部分工人社區。\n</p>",
+     "normalizedtitle": "覆蓋塞訥河"
+    },
+    {
+     "type": "standard",
+     "title": "市區更新",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">市區更新</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q920600",
+     "titles": {
+      "canonical": "市區更新",
+      "normalized": "市區更新",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">市區更新</span></span>"
+     },
+     "pageid": 932872,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Redevelopement_in_shinjuku.jpg/330px-Redevelopement_in_shinjuku.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 230
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/68/Redevelopement_in_shinjuku.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2976,
+      "height": 2076
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95361916",
+     "tid": "8c93b420-f676-11f1-a575-ec19e11c7e0f",
+     "timestamp": "2026-11-01T09:36:27Z",
+     "description": "都市內區域的整建計畫或工程",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%82%E5%8D%80%E6%9B%B4%E6%96%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B8%82%E5%8D%80%E6%9B%B4%E6%96%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%82%E5%8D%80%E6%9B%B4%E6%96%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%82%E5%8D%80%E6%9B%B4%E6%96%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%82%E5%8D%80%E6%9B%B4%E6%96%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B8%82%E5%8D%80%E6%9B%B4%E6%96%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%82%E5%8D%80%E6%9B%B4%E6%96%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%82%E5%8D%80%E6%9B%B4%E6%96%B0"
+      }
+     },
+     "extract": "市區更新，又稱都市再開發、城市改造、都市復興、舊區改造或市區重建，在台灣簡稱都更，是指都市內因為早期欠缺城市規劃或是建築物日久失修，而作出全面或部份性的重新興建或整理及修緝計劃或工程。\n",
+     "extract_html": "<p><b>市區更新</b>，又稱<b>都市再開發</b>、<b>城市改造</b>、<b>都市復興</b>、<b>舊區改造</b>或<b>市區重建</b>，在台灣簡稱<b>都更</b>，是指都市內因為早期欠缺城市規劃或是建築物日久失修，而作出全面或部份性的重新興建或整理及修緝計劃或工程。\n</p>",
+     "normalizedtitle": "市區更新"
+    }
+   ],
+   "year": 1867
+  },
+  {
+   "text": "英格蘭國會宣布威廉三世和瑪麗二世成為英格蘭、蘇格蘭和愛爾蘭的共治君主。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1689年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1689年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7674",
+     "titles": {
+      "canonical": "1689年",
+      "normalized": "1689年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1689年</span></span>"
+     },
+     "pageid": 9377,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92414136",
+     "tid": "4e0c4d20-f8c9-11f1-99c6-aacbb67f2197",
+     "timestamp": "2026-04-25T15:51:36Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1689%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1689%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1689%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1689%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1689%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1689%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1689%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1689%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1689年"
+    },
+    {
+     "type": "standard",
+     "title": "英格蘭國會",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭國會</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1130737",
+     "titles": {
+      "canonical": "英格蘭國會",
+      "normalized": "英格蘭國會",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭國會</span></span>"
+     },
+     "pageid": 5219996,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Coat_of_Arms_of_England_%281558-1603%29.svg/langzh-330px-Coat_of_Arms_of_England_%281558-1603%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Coat_of_Arms_of_England_%281558-1603%29.svg/langzh-1920px-Coat_of_Arms_of_England_%281558-1603%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1550,
+      "height": 1550
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91510788",
+     "tid": "9e586630-f91c-11f1-820d-5a23cc9881ae",
+     "timestamp": "2026-02-13T09:21:29Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%9C%8B%E6%9C%83"
+      }
+     },
+     "extract": "英格蘭國會 是英格兰王国立法機關。英格蘭國會的歷史可以追溯至1066年，最初是英格蘭國王威廉一世成立的一個理事會。1215年大憲章頒布之後逐漸發展為一個兩院制議會。英格蘭以後之後逐漸限制君主的權利包括繞過議會徵稅，其和君主的鬥爭也直接成為英國內戰和光榮革命的導火索。《1707年聯合法令》生效時，英格蘭國會和苏格兰王国议会合併為大不列顛國會。\n",
+     "extract_html": "<p><b>英格蘭國會</b> 是英格兰王国立法機關。英格蘭國會的歷史可以追溯至1066年，最初是英格蘭國王威廉一世成立的一個理事會。1215年大憲章頒布之後逐漸發展為一個兩院制議會。英格蘭以後之後逐漸限制君主的權利包括繞過議會徵稅，其和君主的鬥爭也直接成為英國內戰和光榮革命的導火索。《1707年聯合法令》生效時，英格蘭國會和苏格兰王国议会合併為大不列顛國會。\n</p>",
+     "normalizedtitle": "英格蘭國會"
+    },
+    {
+     "type": "standard",
+     "title": "威廉三世_(英格兰)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">威廉三世 (英格兰)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q129987",
+     "titles": {
+      "canonical": "威廉三世_(英格兰)",
+      "normalized": "威廉三世 (英格兰)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">威廉三世 (英格兰)</span></span>"
+     },
+     "pageid": 106767,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/WilliamIII_Sig.svg/langzh-330px-WilliamIII_Sig.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 176
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/WilliamIII_Sig.svg/langzh-250px-WilliamIII_Sig.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 152,
+      "height": 81
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95952540",
+     "tid": "8d814990-f754-11f1-8e0d-836a6382d583",
+     "timestamp": "2026-12-02T14:19:47Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%E4%B8%89%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%E4%B8%89%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%E4%B8%89%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A8%81%E5%BB%89%E4%B8%89%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%E4%B8%89%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A8%81%E5%BB%89%E4%B8%89%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%E4%B8%89%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A8%81%E5%BB%89%E4%B8%89%E4%B8%96_(%E8%8B%B1%E6%A0%BC%E5%85%B0)"
+      }
+     },
+     "extract": "奧蘭治親王威廉三世，全名威廉·亨利，出生即為奧蘭治親王，1672年7月任荷兰省、泽兰省执政，1674年4月26日任乌德勒支省、海尔德兰省及上艾瑟尔省执政，1689年即位为英格兰和爱尔兰国王威廉三世 、苏格兰国王威廉二世。\n",
+     "extract_html": "<p><b>奧蘭治親王威廉三世</b>，全名<b>威廉·亨利</b>，出生即為奧蘭治親王，1672年7月任荷兰省、泽兰省执政，1674年4月26日任乌德勒支省、海尔德兰省及上艾瑟尔省执政，1689年即位为英格兰和爱尔兰国王<b>威廉三世</b> 、苏格兰国王<b>威廉二世</b>。\n</p>",
+     "normalizedtitle": "威廉三世 (英格兰)"
+    },
+    {
+     "type": "standard",
+     "title": "英格兰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格兰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q21",
+     "titles": {
+      "canonical": "英格兰",
+      "normalized": "英格兰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格兰</span></span>"
+     },
+     "pageid": 11799,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/langzh-330px-Flag_of_England.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/langzh-960px-Flag_of_England.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 800,
+      "height": 480
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95096547",
+     "tid": "78f4f690-f991-11f1-b847-0bf520a2a507",
+     "timestamp": "2026-10-16T17:43:36Z",
+     "description": "西北欧的非主权国家，英国的最大构成国",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E5%85%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E5%85%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E5%85%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E5%85%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E5%85%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E6%A0%BC%E5%85%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E5%85%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E5%85%B0"
+      }
+     },
+     "extract": "英格蘭，又稱作英國、英倫，漢語舊稱“英吉利”，是一個西歐國家，為英國的構成國之一，位於大不列顛島東南部，蘇格蘭以南，威爾斯以東，是英國面積最大、人口最多、經濟最發達的一個地区。雖然就傳統上一般可以認為其政治地位相當於一個國家，但以國際通行標準上其仍然是一級行政區。\n",
+     "extract_html": "<p><b>英格蘭</b>，又稱作<b>英國</b>、<b>英倫</b>，漢語舊稱“<b><span class=\"mw-disambig\">英吉利</span></b>”，是一個西歐國家，為英國的構成國之一，位於大不列顛島東南部，蘇格蘭以南，威爾斯以東，是英國面積最大、人口最多、經濟最發達的一個地区。雖然就傳統上一般可以認為其政治地位相當於一個國家，但以國際通行標準上其仍然是一級行政區。\n</p>",
+     "normalizedtitle": "英格兰"
+    },
+    {
+     "type": "standard",
+     "title": "蘇格蘭",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蘇格蘭</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q22",
+     "titles": {
+      "canonical": "蘇格蘭",
+      "normalized": "蘇格蘭",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蘇格蘭</span></span>"
+     },
+     "pageid": 43346,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Scotland.svg/langzh-330px-Flag_of_Scotland.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Scotland.svg/langzh-1280px-Flag_of_Scotland.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95709877",
+     "tid": "b40e3920-f910-11f1-abb6-941327969453",
+     "timestamp": "2026-11-20T01:38:16Z",
+     "description": "英国的构成主体之一",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%A0%BC%E8%98%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%A0%BC%E8%98%AD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%A0%BC%E8%98%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%98%87%E6%A0%BC%E8%98%AD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%A0%BC%E8%98%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%98%87%E6%A0%BC%E8%98%AD",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%A0%BC%E8%98%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%98%87%E6%A0%BC%E8%98%AD"
+      }
+     },
+     "extract": "蘇格蘭，古稱阿尔巴，是聯合王國四個構成國之一。蘇格蘭位於大不列顛島北部，英格兰之北，被大西洋環繞包圍，東部濱臨北海，西南濱臨北海海峽和愛爾蘭海，由約790多個島嶼組成。以花呢格紋、風笛音樂、畜牧業與威士忌而聞名。雖然外交、軍事、金融、總體經濟政策等事務上受英國政府及英國國會管轄，但蘇格蘭對於內部的立法、行政上，擁有高度自治，在英國内規模僅次於英格蘭。\n",
+     "extract_html": "<p><b>蘇格蘭</b>，古稱<b>阿尔巴</b>，是聯合王國四個構成國之一。蘇格蘭位於大不列顛島北部，英格兰之北，被大西洋環繞包圍，東部濱臨北海，西南濱臨北海海峽和愛爾蘭海，由約790多個島嶼組成。以花呢格紋、風笛音樂、畜牧業與威士忌而聞名。雖然外交、軍事、金融、總體經濟政策等事務上受英國政府及英國國會管轄，但蘇格蘭對於內部的立法、行政上，擁有高度自治，在英國内規模僅次於英格蘭。\n</p>",
+     "normalizedtitle": "蘇格蘭"
+    },
+    {
+     "type": "standard",
+     "title": "爱尔兰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">爱尔兰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q27",
+     "titles": {
+      "canonical": "爱尔兰",
+      "normalized": "爱尔兰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">爱尔兰</span></span>"
+     },
+     "pageid": 7208,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/langzh-330px-Flag_of_Ireland.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/langzh-1280px-Flag_of_Ireland.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95904168",
+     "tid": "11d521a0-f690-11f1-9160-92df14888bee",
+     "timestamp": "2026-11-29T14:23:01Z",
+     "description": "西歐國家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 53.5,
+      "lon": -7.63333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%88%B1%E5%B0%94%E5%85%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%88%B1%E5%B0%94%E5%85%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%88%B1%E5%B0%94%E5%85%B0"
+      }
+     },
+     "extract": "爱尔兰，也稱為爱尔兰共和国，是一个位于西歐的沿海国家。其领土位于爱尔兰岛，涵盖该岛的大部分地区。全国人口约540万。首都及最大城市为都柏林。该国家仅与英國的構成國北爱尔兰享有陆地边界。除此之外，爱尔兰四周被大西洋环绕，其南临凯尔特海，东南接聖佐治海峽，东面为爱尔兰海。\n",
+     "extract_html": "<p><b>爱尔兰</b>，也稱為<b>爱尔兰共和国</b>，是一个位于西歐的沿海国家。其领土位于爱尔兰岛，涵盖该岛的大部分地区。全国人口约540万。首都及最大城市为都柏林。该国家仅与英國的構成國北爱尔兰享有陆地边界。除此之外，爱尔兰四周被大西洋环绕，其南临凯尔特海，东南接聖佐治海峽，东面为爱尔兰海。\n</p>",
+     "normalizedtitle": "爱尔兰"
+    },
+    {
+     "type": "standard",
+     "title": "光荣革命",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">光荣革命</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q189508",
+     "titles": {
+      "canonical": "光荣革命",
+      "normalized": "光荣革命",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">光荣革命</span></span>"
+     },
+     "pageid": 22021,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/William_of_Orange_III_and_his_Dutch_army_land_in_Brixham%2C_1688.jpg/330px-William_of_Orange_III_and_his_Dutch_army_land_in_Brixham%2C_1688.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 229
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/William_of_Orange_III_and_his_Dutch_army_land_in_Brixham%2C_1688.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1557,
+      "height": 1081
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95420664",
+     "tid": "974dc150-f520-11f1-98df-825369e296dc",
+     "timestamp": "2026-11-05T17:13:20Z",
+     "description": "英國歷史事件",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%89%E8%8D%A3%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%89%E8%8D%A3%E9%9D%A9%E5%91%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%89%E8%8D%A3%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%89%E8%8D%A3%E9%9D%A9%E5%91%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%89%E8%8D%A3%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%89%E8%8D%A3%E9%9D%A9%E5%91%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%89%E8%8D%A3%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%89%E8%8D%A3%E9%9D%A9%E5%91%BD"
+      }
+     },
+     "extract": "光荣革命 是英格兰於1688年到1689年間發生的一场不流血政变，導因於國王與国会權力之爭以及英格蘭教會及天主教會這兩個基督教教會之爭。英格蘭國會中輝格黨以及部分支持新教（英格蘭教會）的托利黨人聯合起義；將信奉天主教會的詹姆斯二世國王驱逐，改由詹姆斯之女玛丽二世與夫婿威廉三世，兩伉儷君主共治英格兰、苏格兰和爱尔兰。光榮革命催生了《1689年權利法案》，是英国历史上君主立宪制形成的重要事件。\n",
+     "extract_html": "<p><b>光荣革命</b> 是英格兰於1688年到1689年間發生的一场不流血政变，導因於國王與国会權力之爭以及英格蘭教會及天主教會這兩個基督教教會之爭。英格蘭國會中輝格黨以及部分支持新教（英格蘭教會）的托利黨人聯合起義；將信奉天主教會的詹姆斯二世國王驱逐，改由詹姆斯之女玛丽二世與夫婿威廉三世，兩伉儷君主共治英格兰、苏格兰和爱尔兰。光榮革命催生了《1689年權利法案》，是英国历史上君主立宪制形成的重要事件。\n</p>",
+     "normalizedtitle": "光荣革命"
+    }
+   ],
+   "year": 1689
+  },
+  {
+   "text": "在與英格蘭國王亨利八世離婚後，凯瑟琳·霍华德因通姦罪而被斬首處死。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1542年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1542年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6520",
+     "titles": {
+      "canonical": "1542年",
+      "normalized": "1542年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1542年</span></span>"
+     },
+     "pageid": 15067,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855750",
+     "tid": "56aa9210-f82a-11f1-ad50-708eb13a8455",
+     "timestamp": "2026-05-30T13:30:39Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1542%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1542%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1542%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1542%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1542%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1542%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1542%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1542%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1542年"
+    },
+    {
+     "type": "standard",
+     "title": "亨利八世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亨利八世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q38370",
+     "titles": {
+      "canonical": "亨利八世",
+      "normalized": "亨利八世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亨利八世</span></span>"
+     },
+     "pageid": 30091,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Coat_of_Arms_of_England_%281509-1554%29.svg/langzh-330px-Coat_of_Arms_of_England_%281509-1554%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Coat_of_Arms_of_England_%281509-1554%29.svg/langzh-1920px-Coat_of_Arms_of_England_%281509-1554%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1550,
+      "height": 1550
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95443968",
+     "tid": "385d4ff0-f9f1-11f1-b0a0-97e643feb36b",
+     "timestamp": "2026-11-07T14:56:49Z",
+     "description": "1509至1547年的英格蘭國王",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%85%AB%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%85%AB%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%85%AB%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%A8%E5%88%A9%E5%85%AB%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%85%AB%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%A8%E5%88%A9%E5%85%AB%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%85%AB%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%A8%E5%88%A9%E5%85%AB%E4%B8%96"
+      }
+     },
+     "extract": "亨利八世，為都鐸王朝第二任英格蘭國王，1509年4月22日繼位。他是亨利七世与约克的伊丽莎白之次子，原非王位第一继承人——其兄威尔士亲王亚瑟于1502年去世后，亨利成为王储。亨利八世初為愛爾蘭領主，1542年《爱尔兰王位法》通过后，改称爱尔兰国王。\n",
+     "extract_html": "<p><b>亨利八世</b>，為都鐸王朝第二任英格蘭國王，1509年4月22日繼位。他是亨利七世与约克的伊丽莎白之次子，原非王位第一继承人——其兄威尔士亲王亚瑟于1502年去世后，亨利成为王储。亨利八世初為愛爾蘭領主，1542年《爱尔兰王位法》通过后，改称爱尔兰国王。\n</p>",
+     "normalizedtitle": "亨利八世"
+    },
+    {
+     "type": "standard",
+     "title": "凯瑟琳·霍华德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">凯瑟琳·霍华德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q188926",
+     "titles": {
+      "canonical": "凯瑟琳·霍华德",
+      "normalized": "凯瑟琳·霍华德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">凯瑟琳·霍华德</span></span>"
+     },
+     "pageid": 190634,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/CatherineHoward.jpg/330px-CatherineHoward.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 331
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/74/CatherineHoward.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 519,
+      "height": 520
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94164773",
+     "tid": "37dbf790-f918-11f1-9b09-997ef60848dc",
+     "timestamp": "2026-09-02T21:55:08Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E9%9C%8D%E5%8D%8E%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E9%9C%8D%E5%8D%8E%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E9%9C%8D%E5%8D%8E%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E9%9C%8D%E5%8D%8E%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E9%9C%8D%E5%8D%8E%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E9%9C%8D%E5%8D%8E%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E9%9C%8D%E5%8D%8E%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%87%AF%E7%91%9F%E7%90%B3%C2%B7%E9%9C%8D%E5%8D%8E%E5%BE%B7"
+      }
+     },
+     "extract": "凯瑟琳·霍华德，名字亦可拼写作Katherine。英格蘭國王亨利八世第五任妻子，諾福克公爵第二個孫女，埃德蒙·霍华德的女儿，瑪麗一世、伊莉莎白一世的繼母，被称为“无刺的玫瑰”，同時她也是亨利八世的六個王后中，最漂亮的一個。克里維斯的安妮於1540年7月與亨利八世離異後一個月，她與國王結婚。婚礼于7月28日在萨里郡的奥特兰宫举行。一年後被托馬斯·克蘭麥指控婚前曾與一位音樂家和一位親屬發生過肉體關係，1541年與亨利八世離婚，一年後她以通姦罪遭斬首（1542年2月13日）。1543年亨利八世與凱薩琳·帕爾結婚。\n",
+     "extract_html": "<p><b>凯瑟琳·霍华德</b>，名字亦可拼写作Katherine。英格蘭國王亨利八世第五任妻子，諾福克公爵第二個孫女，<span class=\"ilh-all\"><span class=\"ilh-page\">埃德蒙·霍华德</span></span>的女儿，瑪麗一世、伊莉莎白一世的繼母，被称为“无刺的玫瑰”，同時她也是亨利八世的六個王后中，最漂亮的一個。克里維斯的安妮於1540年7月與亨利八世離異後一個月，她與國王結婚。婚礼于7月28日在萨里郡的<span class=\"ilh-all\"><span class=\"ilh-page\">奥特兰宫</span></span>举行。一年後被托馬斯·克蘭麥指控婚前曾與一位音樂家和一位親屬發生過肉體關係，1541年與亨利八世離婚，一年後她以通姦罪遭斬首（1542年2月13日）。1543年亨利八世與凱薩琳·帕爾結婚。\n</p>",
+     "normalizedtitle": "凯瑟琳·霍华德"
+    },
+    {
+     "type": "standard",
+     "title": "通奸",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">通奸</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q234213",
+     "titles": {
+      "canonical": "通奸",
+      "normalized": "通奸",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">通奸</span></span>"
+     },
+     "pageid": 111119,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94029426",
+     "tid": "164d1a10-f7e1-11f1-8b0c-ef5cd9b37bc1",
+     "timestamp": "2026-08-24T15:25:03Z",
+     "description": "婚外性行為的類型",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%A5%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%A5%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%A5%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%80%9A%E5%A5%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%A5%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%80%9A%E5%A5%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%A5%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%80%9A%E5%A5%B8"
+      }
+     },
+     "extract": "通姦又稱為婚外性行為，是法律和道德性質的名稱。一般指在一定情況下發生而違反法律或道德的人類性行為，通常泛指有配偶者与第三者出于自愿发生性关系的行为。\n",
+     "extract_html": "<p><b>通姦</b>又稱為<b>婚外性行為，</b>是法律和道德性質的名稱。一般指在一定情況下發生而違反法律或道德的人類性行為，通常泛指有配偶者与第三者出于自愿发生性关系的行为。\n</p>",
+     "normalizedtitle": "通奸"
+    }
+   ],
+   "year": 1542
+  }
+ ]
+}

@@ -1,0 +1,978 @@
+{
+ "selected": [
+  {
+   "text": "中国民主促进会成立。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1946年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18610",
+     "titles": {
+      "canonical": "1946年",
+      "normalized": "1946年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>"
+     },
+     "pageid": 24956,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860629",
+     "tid": "9572f550-f82a-11f1-82b4-ea84234b8af8",
+     "timestamp": "2026-05-31T01:35:28Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1946%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      }
+     },
+     "extract": "1946年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1946年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1946年"
+    },
+    {
+     "type": "standard",
+     "title": "中国民主促进会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国民主促进会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1133583",
+     "titles": {
+      "canonical": "中国民主促进会",
+      "normalized": "中国民主促进会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国民主促进会</span></span>"
+     },
+     "pageid": 10464,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Central_Committee_of_the_China_Association_for_Promoting_Democracy_%2820241129163727%29.jpg/330px-Central_Committee_of_the_China_Association_for_Promoting_Democracy_%2820241129163727%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Central_Committee_of_the_China_Association_for_Promoting_Democracy_%2820241129163727%29.jpg/3840px-Central_Committee_of_the_China_Association_for_Promoting_Democracy_%2820241129163727%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 3912,
+      "height": 2608
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96113767",
+     "tid": "f69fd960-f910-11f1-9549-c65f1603ff15",
+     "timestamp": "2026-12-15T18:21:18Z",
+     "description": "中華人民共和國的民主黨派",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E4%BF%83%E8%BF%9B%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E4%BF%83%E8%BF%9B%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E4%BF%83%E8%BF%9B%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E4%BF%83%E8%BF%9B%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E4%BF%83%E8%BF%9B%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E4%BF%83%E8%BF%9B%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E4%BF%83%E8%BF%9B%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E6%B0%91%E4%B8%BB%E4%BF%83%E8%BF%9B%E4%BC%9A"
+      }
+     },
+     "extract": "中国民主促进会，简称民进，是中华人民共和国排名第四的民主党派，现为全国人大常委会内的第三大党，会员总人数在民主党派中排第四，在全国政党中排第五。\n",
+     "extract_html": "<p><b>中国民主促进会</b>，简称<b>民进</b>，是中华人民共和国排名第四的民主党派，现为全国人大常委会内的第三大党，会员总人数在民主党派中排第四，在全国政党中排第五。\n</p>",
+     "normalizedtitle": "中国民主促进会"
+    }
+   ],
+   "year": 1946
+  },
+  {
+   "text": "墨西哥将军圣塔·安那率领的军队在围城13天之后，成功占领（圖）德克萨斯共和国要塞阿拉莫。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1836年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1836年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7601",
+     "titles": {
+      "canonical": "1836年",
+      "normalized": "1836年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1836年</span></span>"
+     },
+     "pageid": 15363,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860235",
+     "tid": "135ac030-f5e0-11f1-95ce-3e7592fd45b8",
+     "timestamp": "2026-05-31T00:46:45Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1836%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1836%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1836%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1836年"
+    },
+    {
+     "type": "standard",
+     "title": "得克萨斯革命",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">得克萨斯革命</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q638530",
+     "titles": {
+      "canonical": "得克萨斯革命",
+      "normalized": "得克萨斯革命",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">得克萨斯革命</span></span>"
+     },
+     "pageid": 940877,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Sam_Houston_at_San_Jacinto.jpg/330px-Sam_Houston_at_San_Jacinto.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 270
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sam_Houston_at_San_Jacinto.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2643,
+      "height": 2160
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95506125",
+     "tid": "d97a6dc0-f9cc-11f1-b9e5-821496e2cda0",
+     "timestamp": "2026-11-10T11:36:09Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E9%9D%A9%E5%91%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E9%9D%A9%E5%91%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E9%9D%A9%E5%91%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E9%9D%A9%E5%91%BD"
+      }
+     },
+     "extract": "得克萨斯革命 亦稱得克萨斯独立战争，是1835年10月2日至1836年4月21日间在墨西哥和当时其屬地得克萨斯之间爆发的一场战争。1835年墨西哥总统安东尼奥·洛佩斯·德圣安纳废除1824年宪法，采纳了一份反联邦制的宪法后，墨西哥政府与美国在墨西哥的移民之间的冲突不断上升。很快在整个墨西哥爆发暴乱。1835年10月2日冈萨雷斯之战爆发，标志着得克萨斯革命的开始。一开始得克萨斯在戈利亚德和圣安东尼奥获得了一些胜利，但是数月后在同处被墨西哥军队击败。\n",
+     "extract_html": "<p><b>得克萨斯革命</b> 亦稱<b>得克萨斯独立战争</b>，是1835年10月2日至1836年4月21日间在墨西哥和当时其屬地得克萨斯之间爆发的一场战争。1835年墨西哥总统安东尼奥·洛佩斯·德圣安纳废除1824年宪法，采纳了一份反联邦制的宪法后，墨西哥政府与美国在墨西哥的移民之间的冲突不断上升。很快在整个墨西哥爆发暴乱。1835年10月2日冈萨雷斯之战爆发，标志着得克萨斯革命的开始。一开始得克萨斯在戈利亚德和圣安东尼奥获得了一些胜利，但是数月后在同处被墨西哥军队击败。\n</p>",
+     "normalizedtitle": "得克萨斯革命"
+    },
+    {
+     "type": "standard",
+     "title": "阿拉摩之戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉摩之戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q235344",
+     "titles": {
+      "canonical": "阿拉摩之戰",
+      "normalized": "阿拉摩之戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉摩之戰</span></span>"
+     },
+     "pageid": 1740060,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Mission_San_Antonio_aka_Alamo.jpg/330px-Mission_San_Antonio_aka_Alamo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mission_San_Antonio_aka_Alamo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2160,
+      "height": 1440
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94316253",
+     "tid": "56f261e0-f919-11f1-864b-cb52d0d9678f",
+     "timestamp": "2026-09-12T12:10:15Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0"
+      }
+     },
+     "extract": "阿拉摩之戰（1836年2月23日－1836年3月6日）是德克萨斯脱离墨西哥独立中的一个关键事件。\n",
+     "extract_html": "<p><b>阿拉摩之戰</b>（1836年2月23日－1836年3月6日）是德克萨斯脱离墨西哥独立中的一个关键事件。\n</p>",
+     "normalizedtitle": "阿拉摩之戰"
+    },
+    {
+     "type": "standard",
+     "title": "德克萨斯共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德克萨斯共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q170588",
+     "titles": {
+      "canonical": "德克萨斯共和国",
+      "normalized": "德克萨斯共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德克萨斯共和国</span></span>"
+     },
+     "pageid": 150174,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Flag_of_Texas_%281839%E2%80%931879%29.svg/langzh-330px-Flag_of_Texas_%281839%E2%80%931879%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Flag_of_Texas_%281839%E2%80%931879%29.svg/langzh-1280px-Flag_of_Texas_%281839%E2%80%931879%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1080,
+      "height": 720
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94598941",
+     "tid": "b05aa3f0-f9f5-11f1-8ee7-77eefd34c1c7",
+     "timestamp": "2026-09-27T03:55:34Z",
+     "description": "一個存在於1836年3月2日至1846年2月19日的北美獨立主權國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "德克萨斯共和国，又译得克萨斯共和国或德萨斯共和国，清徐繼畬於1844年所著《瀛寰志略》中譯作得撒，亦称孤星共和國，是一個於1836年自墨西哥獨立出來的國家，九年後（1845年）經公投決議併入美國，成為其一州。\n",
+     "extract_html": "<p><b>德克萨斯共和国</b>，又译<b>得克萨斯共和国</b>或<b>德萨斯共和国</b>，清徐繼畬於1844年所著《瀛寰志略》中譯作<b>得撒</b>，亦称<b>孤星共和國</b>，是一個於1836年自墨西哥獨立出來的國家，九年後（1845年）經公投決議併入美國，成為其一州。\n</p>",
+     "normalizedtitle": "德克萨斯共和国"
+    },
+    {
+     "type": "standard",
+     "title": "阿拉莫_(得克萨斯州)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉莫 (得克萨斯州)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2636724",
+     "titles": {
+      "canonical": "阿拉莫_(得克萨斯州)",
+      "normalized": "阿拉莫 (得克萨斯州)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉莫 (得克萨斯州)</span></span>"
+     },
+     "pageid": 240771,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sanantonio_alamo.jpg/330px-Sanantonio_alamo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 240
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/37/Sanantonio_alamo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 582
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94702445",
+     "tid": "8d4e8cf0-f919-11f1-a514-c22563fd3c04",
+     "timestamp": "2026-10-02T05:57:32Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%8E%AB_(%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E5%B7%9E)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%8E%AB_(%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E5%B7%9E)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%8E%AB_(%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E5%B7%9E)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E8%8E%AB_(%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E5%B7%9E)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%8E%AB_(%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E5%B7%9E)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%8B%89%E8%8E%AB_(%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E5%B7%9E)",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%8E%AB_(%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E5%B7%9E)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E8%8E%AB_(%E5%BE%97%E5%85%8B%E8%90%A8%E6%96%AF%E5%B7%9E)"
+      }
+     },
+     "extract": "阿拉莫 是位于美国德克萨斯州圣安东尼奥市区的一座由传教站扩建成的要塞，在德克萨斯革命中曾有重要地位。\n",
+     "extract_html": "<p><b>阿拉莫</b> 是位于美国德克萨斯州圣安东尼奥市区的一座由传教站扩建成的要塞，在德克萨斯革命中曾有重要地位。\n</p>",
+     "normalizedtitle": "阿拉莫 (得克萨斯州)"
+    }
+   ],
+   "year": 1836
+  },
+  {
+   "text": "英國皇家學會秘書亨利·奧爾登伯格出版世界上最早的《自然科學會報》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1665年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1665年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7582",
+     "titles": {
+      "canonical": "1665年",
+      "normalized": "1665年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1665年</span></span>"
+     },
+     "pageid": 13331,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856819",
+     "tid": "75e542a0-f8ee-11f1-8c5b-79429f5591ec",
+     "timestamp": "2026-05-30T15:17:53Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1665%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1665%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1665%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1665%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1665%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1665%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1665%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1665%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1665年"
+    },
+    {
+     "type": "standard",
+     "title": "皇家学会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">皇家学会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q123885",
+     "titles": {
+      "canonical": "皇家学会",
+      "normalized": "皇家学会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">皇家学会</span></span>"
+     },
+     "pageid": 3349,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Coat_of_arms_of_the_Royal_Society.svg/langzh-330px-Coat_of_arms_of_the_Royal_Society.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 312
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Coat_of_arms_of_the_Royal_Society.svg/langzh-1280px-Coat_of_arms_of_the_Royal_Society.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1057,
+      "height": 1000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95246665",
+     "tid": "ba2e2c30-f964-11f1-bc68-bbd2239aeb44",
+     "timestamp": "2026-10-24T23:27:28Z",
+     "description": "代表英國政府資助科學發展的組織，成立於1660年",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 51.50598056,
+      "lon": -0.13246111
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%AD%A6%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%AD%A6%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%AD%A6%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9A%87%E5%AE%B6%E5%AD%A6%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%AD%A6%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%9A%87%E5%AE%B6%E5%AD%A6%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%AD%A6%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9A%87%E5%AE%B6%E5%AD%A6%E4%BC%9A"
+      }
+     },
+     "extract": "倫敦皇家自然知識促進學會，簡稱皇家学会，是英国资助科学发展的组织，成立于1660年，并于1662年、1663年、1669年领到皇家的各种特許狀。学会宗旨是促进自然科学的发展，它是世界上历史最长而又从未中断过的科学学会，在英国起着国家科学院的作用。英國君主是学会的保护人。\n",
+     "extract_html": "<p><b>倫敦皇家自然知識促進學會</b>，簡稱<b>皇家学会</b>，是英国资助科学发展的组织，成立于1660年，并于1662年、1663年、1669年领到皇家的各种特許狀。学会宗旨是促进自然科学的发展，它是世界上历史最长而又从未中断过的科学学会，在英国起着国家科学院的作用。英國君主是学会的保护人。\n</p>",
+     "normalizedtitle": "皇家学会"
+    },
+    {
+     "type": "standard",
+     "title": "亨利·奧爾登伯格",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亨利·奧爾登伯格</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q700422",
+     "titles": {
+      "canonical": "亨利·奧爾登伯格",
+      "normalized": "亨利·奧爾登伯格",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亨利·奧爾登伯格</span></span>"
+     },
+     "pageid": 8592123,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Jan_van_Cleve_%28III%29_-_Portrait_of_Henry_Oldenburg.jpg/330px-Jan_van_Cleve_%28III%29_-_Portrait_of_Henry_Oldenburg.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Jan_van_Cleve_%28III%29_-_Portrait_of_Henry_Oldenburg.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2857,
+      "height": 3810
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95144761",
+     "tid": "682be060-f94d-11f1-b168-93f379224558",
+     "timestamp": "2026-10-18T10:51:30Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E5%A5%A7%E7%88%BE%E7%99%BB%E4%BC%AF%E6%A0%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E5%A5%A7%E7%88%BE%E7%99%BB%E4%BC%AF%E6%A0%BC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E5%A5%A7%E7%88%BE%E7%99%BB%E4%BC%AF%E6%A0%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%A8%E5%88%A9%C2%B7%E5%A5%A7%E7%88%BE%E7%99%BB%E4%BC%AF%E6%A0%BC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E5%A5%A7%E7%88%BE%E7%99%BB%E4%BC%AF%E6%A0%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%A8%E5%88%A9%C2%B7%E5%A5%A7%E7%88%BE%E7%99%BB%E4%BC%AF%E6%A0%BC",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%C2%B7%E5%A5%A7%E7%88%BE%E7%99%BB%E4%BC%AF%E6%A0%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%A8%E5%88%A9%C2%B7%E5%A5%A7%E7%88%BE%E7%99%BB%E4%BC%AF%E6%A0%BC"
+      }
+     },
+     "extract": "亨利·奧爾登伯格 是德意志神學家、外交官、科學家和自然哲學家，被譽為現代科學學術同行評審的創始人之一。約在1618年，亨利·奧爾登伯格在不來梅出生，並曾經學習神學，其後還在英國擔任貴族教師。除了德語之外，他能夠流利使用法語、義大利語和英語，甚至還學習過荷蘭語。亨利·奧爾登伯格曾經擔任特命全權大使，並派往英格蘭與奧立佛·克倫威爾談判。在第一次英荷戰爭期間，他希望克倫威爾能繼續維持不來梅與英格蘭的貿易開放，而克倫威爾也同意支持不來梅自瑞典獨立。\n",
+     "extract_html": "<p><b>亨利·奧爾登伯格</b> 是德意志神學家、外交官、科學家和自然哲學家，被譽為現代科學<span class=\"ilh-all\"><span class=\"ilh-page\">學術同行評審</span></span>的創始人之一。約在1618年，亨利·奧爾登伯格在不來梅出生，並曾經學習神學，其後還在英國擔任貴族教師。除了德語之外，他能夠流利使用法語、義大利語和英語，甚至還學習過荷蘭語。亨利·奧爾登伯格曾經擔任特命全權大使，並派往英格蘭與奧立佛·克倫威爾談判。在第一次英荷戰爭期間，他希望克倫威爾能繼續維持不來梅與英格蘭的貿易開放，而克倫威爾也同意支持不來梅自瑞典獨立。\n</p>",
+     "normalizedtitle": "亨利·奧爾登伯格"
+    }
+   ],
+   "year": 1665
+  },
+  {
+   "text": "葡萄牙探險家·麥哲倫率領船隊環航地球時，發現馬里亞納群島南端的關島。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1521年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1521年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6288",
+     "titles": {
+      "canonical": "1521年",
+      "normalized": "1521年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1521年</span></span>"
+     },
+     "pageid": 15045,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855512",
+     "tid": "afd44ed0-f9a6-11f1-84f6-51021e723cea",
+     "timestamp": "2026-05-30T13:14:47Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1521%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1521%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1521%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1521年"
+    },
+    {
+     "type": "standard",
+     "title": "斐迪南·麥哲倫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">斐迪南·麥哲倫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1496",
+     "titles": {
+      "canonical": "斐迪南·麥哲倫",
+      "normalized": "斐迪南·麥哲倫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">斐迪南·麥哲倫</span></span>"
+     },
+     "pageid": 52571,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Retrato_de_Hernando_de_Magallanes.jpg/330px-Retrato_de_Hernando_de_Magallanes.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 416
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/Retrato_de_Hernando_de_Magallanes.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1029,
+      "height": 1298
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95721053",
+     "tid": "4ccebc10-f921-11f1-bc60-ecb1a7bf604a",
+     "timestamp": "2026-11-20T13:52:31Z",
+     "description": "葡萄牙探险家（1480—1521）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%96%90%E8%BF%AA%E5%8D%97%C2%B7%E9%BA%A5%E5%93%B2%E5%80%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%96%90%E8%BF%AA%E5%8D%97%C2%B7%E9%BA%A5%E5%93%B2%E5%80%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%96%90%E8%BF%AA%E5%8D%97%C2%B7%E9%BA%A5%E5%93%B2%E5%80%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%96%90%E8%BF%AA%E5%8D%97%C2%B7%E9%BA%A5%E5%93%B2%E5%80%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%96%90%E8%BF%AA%E5%8D%97%C2%B7%E9%BA%A5%E5%93%B2%E5%80%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%96%90%E8%BF%AA%E5%8D%97%C2%B7%E9%BA%A5%E5%93%B2%E5%80%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%96%90%E8%BF%AA%E5%8D%97%C2%B7%E9%BA%A5%E5%93%B2%E5%80%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%96%90%E8%BF%AA%E5%8D%97%C2%B7%E9%BA%A5%E5%93%B2%E5%80%AB"
+      }
+     },
+     "extract": "斐迪南·麥哲倫，是一位葡萄牙探險家，因策劃並領導1519-1522年西班牙對東印度群島的探險而聞名。在這次远征中，他還發現了麥哲倫海峽，使他的艦隊得以從大西洋進入太平洋，完成了歐洲人第一次經太平洋到達亞洲的航行。麥哲倫在航行途中死於菲律賓，他的船員在西班牙人胡安·塞巴斯蒂安·埃爾卡諾的指揮下，於1522年返回西班牙，實現了歷史上第一次環球航行。\n",
+     "extract_html": "<p><b>斐迪南·麥哲倫</b>，是一位葡萄牙探險家，因策劃並領導1519-1522年西班牙對東印度群島的探險而聞名。在這次远征中，他還發現了麥哲倫海峽，使他的艦隊得以從大西洋進入太平洋，完成了歐洲人第一次經太平洋到達亞洲的航行。麥哲倫在航行途中死於菲律賓，他的船員在西班牙人胡安·塞巴斯蒂安·埃爾卡諾的指揮下，於1522年返回西班牙，實現了歷史上第一次環球航行。\n</p>",
+     "normalizedtitle": "斐迪南·麥哲倫"
+    },
+    {
+     "type": "standard",
+     "title": "地球",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">地球</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2",
+     "titles": {
+      "canonical": "地球",
+      "normalized": "地球",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">地球</span></span>"
+     },
+     "pageid": 5414300,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Earth_in_True_Color_from_Himawari_9.png/330px-Earth_in_True_Color_from_Himawari_9.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Earth_in_True_Color_from_Himawari_9.png/3840px-Earth_in_True_Color_from_Himawari_9.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 11000,
+      "height": 11000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95770539",
+     "tid": "31bc1c30-f91f-11f1-b01e-9c287b3feea9",
+     "timestamp": "2026-11-23T03:45:41Z",
+     "description": "太陽系中距離太陽第三近的行星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%B0%E7%90%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%B0%E7%90%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%B0%E7%90%83"
+      }
+     },
+     "extract": "地球是太阳系中由內向外的第三顆行星，与太阳平均距离149,597,870公里（1天文單位），位于太阳系宜居带正中位置。地球质量约为5.972×1024公斤，平均半径约6,371公里，平均密度5.52g/cm3，是太阳系最大的一个岩石行星，也是太阳系所有天体中密度最高的。地球同时进行自转和公转运动，每自转一次为一太阳日（即一昼夜），每公转一周为一太阳年；地球自转的轨道面称为赤道面，公转轨道面称为黄道面，两者之间因转轴倾角产生的夹角称为黄赤交角，由此造成太阳直射点的纬度变化产生了四季的变化更替。作为标准行星，地球已完全独占邻近的轨道，在整个地球轨道上只在L4拉格朗日点的位置留有两个同轨道共振的地球特洛伊（2010 TK7和2020 XL5），但仍有大量近地天体可能会受地球引力影响而靠近甚至穿越地球轨道。地球仅有一顆真正意义上的天然卫星——月球，在其形成后不久就已被潮汐锁定；另外还有七个已知的越地小行星因公转周期与地球相近而被视作准卫星。\n",
+     "extract_html": "<p><b>地球</b>是太阳系中由內向外的第三顆行星，与太阳平均距离149,597,870公里（1天文單位），位于太阳系宜居带正中位置。地球质量约为5.972×10<sup>24</sup>公斤，平均半径约6,371公里，平均密度5.52<span>g/cm<sup>3</sup></span>，是太阳系最大的一个岩石行星，也是太阳系所有天体中密度最高的。地球同时进行自转和公转运动，每自转一次为一太阳日（即一昼夜），每公转一周为一太阳年；地球自转的轨道面称为赤道面，公转轨道面称为黄道面，两者之间因转轴倾角产生的夹角称为黄赤交角，由此造成太阳直射点的纬度变化产生了四季的变化更替。作为标准行星，地球已完全独占邻近的轨道，在整个地球轨道上只在<span>L<sub>4</sub>拉格朗日点</span>的位置留有两个同轨道共振的地球特洛伊（<span>2010 TK<sub>7</sub></span>和2020 XL5），但仍有大量近地天体可能会受地球引力影响而靠近甚至穿越地球轨道。地球仅有一顆真正意义上的天然卫星——月球，在其形成后不久就已被潮汐锁定；另外还有七个已知的越地小行星因公转周期与地球相近而被视作准卫星。\n</p>",
+     "normalizedtitle": "地球"
+    },
+    {
+     "type": "standard",
+     "title": "马里亚纳群岛",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">马里亚纳群岛</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q153732",
+     "titles": {
+      "canonical": "马里亚纳群岛",
+      "normalized": "马里亚纳群岛",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">马里亚纳群岛</span></span>"
+     },
+     "pageid": 34063,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/MariannesALSPDC.svg/langzh-330px-MariannesALSPDC.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 319
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/MariannesALSPDC.svg/langzh-1280px-MariannesALSPDC.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1035,
+      "height": 1001
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95970599",
+     "tid": "b86ef310-f60e-11f1-a6d7-76097266994f",
+     "timestamp": "2026-12-04T01:21:59Z",
+     "description": "位於西太平洋的群島",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 16.79402222,
+      "lon": 145.93138889
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E9%87%8C%E4%BA%9A%E7%BA%B3%E7%BE%A4%E5%B2%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E9%87%8C%E4%BA%9A%E7%BA%B3%E7%BE%A4%E5%B2%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E9%87%8C%E4%BA%9A%E7%BA%B3%E7%BE%A4%E5%B2%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A9%AC%E9%87%8C%E4%BA%9A%E7%BA%B3%E7%BE%A4%E5%B2%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E9%87%8C%E4%BA%9A%E7%BA%B3%E7%BE%A4%E5%B2%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A9%AC%E9%87%8C%E4%BA%9A%E7%BA%B3%E7%BE%A4%E5%B2%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E9%87%8C%E4%BA%9A%E7%BA%B3%E7%BE%A4%E5%B2%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A9%AC%E9%87%8C%E4%BA%9A%E7%BA%B3%E7%BE%A4%E5%B2%9B"
+      }
+     },
+     "extract": "馬里亞納群岛 ——直到20世纪初还被称为莱德隆群岛（Ladrone），西班牙语意为“强盗群岛”，为麦哲伦所命名，北太平洋上南北纵列的15座火山岛和一些珊瑚岛组成。源自日本附近延伸的海底山脉，马里亚纳群岛位于海底山脉南端；马里亚纳群岛最南至关岛，总长1565英里，总面积396平方英里。\n主要岛屿：关岛、塞班岛、罗塔岛和天宁岛",
+     "extract_html": "<p><b>馬里亞納群岛</b> ——直到20世纪初还被称为莱德隆群岛（Ladrone），西班牙语意为“强盗群岛”，为麦哲伦所命名，北太平洋上南北纵列的15座火山岛和一些珊瑚岛组成。源自日本附近延伸的海底山脉，马里亚纳群岛位于海底山脉南端；马里亚纳群岛最南至关岛，总长1565英里，总面积396平方英里。\n</p><ul><li>主要岛屿：关岛、塞班岛、罗塔岛和天宁岛</li></ul>",
+     "normalizedtitle": "马里亚纳群岛"
+    },
+    {
+     "type": "standard",
+     "title": "關島",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">關島</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q16635",
+     "titles": {
+      "canonical": "關島",
+      "normalized": "關島",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">關島</span></span>"
+     },
+     "pageid": 66658,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Flag_of_Guam.svg/langzh-330px-Flag_of_Guam.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 177
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Flag_of_Guam.svg/langzh-960px-Flag_of_Guam.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 738,
+      "height": 396
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94059216",
+     "tid": "7b9500d0-f918-11f1-8a32-f842f03ebcc6",
+     "timestamp": "2026-08-27T00:35:25Z",
+     "description": "西太平洋島嶼・美國的非合併建制屬地",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 13.45,
+      "lon": 144.78333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%97%9C%E5%B3%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%97%9C%E5%B3%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%97%9C%E5%B3%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%97%9C%E5%B3%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%97%9C%E5%B3%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%97%9C%E5%B3%B6",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%97%9C%E5%B3%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%97%9C%E5%B3%B6"
+      }
+     },
+     "extract": "關島 為西太平洋一島嶼，屬美國四個已通過《組織法》的非建制屬地之一，其首府為阿加尼亚，最大城市則為迪迪多。關島2015年人口约為16.2萬，面積544平方公里，人口密度為每平方公里297人，為马里亚纳群岛最大及最南端的島嶼，也是密克罗尼西亚群岛的最大島嶼。關島的最高點為閃電山，海拔高度為406公尺。\n",
+     "extract_html": "<p><b>關島</b> 為西太平洋一島嶼，屬美國四個已通過《組織法》的非建制屬地之一，其首府為阿加尼亚，最大城市則為迪迪多。關島2015年人口约為16.2萬，面積544平方公里，人口密度為每平方公里297人，為马里亚纳群岛最大及最南端的島嶼，也是密克罗尼西亚群岛的最大島嶼。關島的最高點為閃電山，海拔高度為406公尺。\n</p>",
+     "normalizedtitle": "關島"
+    }
+   ],
+   "year": 1521
+  },
+  {
+   "text": "阿拔斯帝國在首都薩邁拉處決拒絕皈依的42名東羅馬帝國官員。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "845年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">845年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q25103",
+     "titles": {
+      "canonical": "845年",
+      "normalized": "845年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">845年</span></span>"
+     },
+     "pageid": 14370,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95403302",
+     "tid": "174312d0-f7e1-11f1-998c-7aac436fa1cf",
+     "timestamp": "2026-11-04T12:55:40Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/845%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/845%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/845%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:845%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/845%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/845%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/845%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:845%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "845年"
+    },
+    {
+     "type": "standard",
+     "title": "阿拔斯王朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拔斯王朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12536",
+     "titles": {
+      "canonical": "阿拔斯王朝",
+      "normalized": "阿拔斯王朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拔斯王朝</span></span>"
+     },
+     "pageid": 65464,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Abbasid_banner.svg/langzh-330px-Abbasid_banner.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Abbasid_banner.svg/langzh-1280px-Abbasid_banner.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95988055",
+     "tid": "565a6b10-f60d-11f1-9ebb-7cd33f29afb2",
+     "timestamp": "2026-12-05T07:10:17Z",
+     "description": "阿拉伯帝國的第二個朝代",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%94%E6%96%AF%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%94%E6%96%AF%E7%8E%8B%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%94%E6%96%AF%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%94%E6%96%AF%E7%8E%8B%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%94%E6%96%AF%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%8B%94%E6%96%AF%E7%8E%8B%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%94%E6%96%AF%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%94%E6%96%AF%E7%8E%8B%E6%9C%9D"
+      }
+     },
+     "extract": "阿拔斯王朝，即阿拔斯哈里發國，中國史書稱黑衣大食，是以伊拉克為政治中心的哈里發國，也是阿拉伯帝国的第二個世襲王朝。其統治的時期史稱“伊斯蘭黃金時代”。\n",
+     "extract_html": "<p><b>阿拔斯王朝</b>，即<b>阿拔斯哈里發國</b>，中國史書稱<b>黑衣大食</b>，是以伊拉克為政治中心的哈里發國，也是阿拉伯帝国的第二個世襲王朝。其統治的時期史稱“伊斯蘭黃金時代”。\n</p>",
+     "normalizedtitle": "阿拔斯王朝"
+    },
+    {
+     "type": "standard",
+     "title": "薩邁拉",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">薩邁拉</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q170047",
+     "titles": {
+      "canonical": "薩邁拉",
+      "normalized": "薩邁拉",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">薩邁拉</span></span>"
+     },
+     "pageid": 562053,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D8%B5%D9%88%D8%B1%D9%87_%D9%81%D9%8A_%D8%A7%D8%AC%D9%88%D8%A7%D8%A1_%D9%85%D8%B7%D8%B1%D9%8A%D9%87_%D9%84%D9%84%D9%85%D8%A3%D8%B0%D9%86%D9%87_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%8A%D9%87_%D9%81%D9%8A_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82.jpg/330px-%D8%B5%D9%88%D8%B1%D9%87_%D9%81%D9%8A_%D8%A7%D8%AC%D9%88%D8%A7%D8%A1_%D9%85%D8%B7%D8%B1%D9%8A%D9%87_%D9%84%D9%84%D9%85%D8%A3%D8%B0%D9%86%D9%87_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%8A%D9%87_%D9%81%D9%8A_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/%D8%B5%D9%88%D8%B1%D9%87_%D9%81%D9%8A_%D8%A7%D8%AC%D9%88%D8%A7%D8%A1_%D9%85%D8%B7%D8%B1%D9%8A%D9%87_%D9%84%D9%84%D9%85%D8%A3%D8%B0%D9%86%D9%87_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%8A%D9%87_%D9%81%D9%8A_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82.jpg/3840px-%D8%B5%D9%88%D8%B1%D9%87_%D9%81%D9%8A_%D8%A7%D8%AC%D9%88%D8%A7%D8%A1_%D9%85%D8%B7%D8%B1%D9%8A%D9%87_%D9%84%D9%84%D9%85%D8%A3%D8%B0%D9%86%D9%87_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%8A%D9%87_%D9%81%D9%8A_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4108,
+      "height": 2740
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94262662",
+     "tid": "9befb9a0-f9d7-11f1-b965-e6d1fd011dc6",
+     "timestamp": "2026-09-09T12:46:49Z",
+     "coordinates": {
+      "lat": 34.19833333,
+      "lon": 43.87416667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%96%A9%E9%82%81%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%96%A9%E9%82%81%E6%8B%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%96%A9%E9%82%81%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%96%A9%E9%82%81%E6%8B%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%96%A9%E9%82%81%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%96%A9%E9%82%81%E6%8B%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%96%A9%E9%82%81%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%96%A9%E9%82%81%E6%8B%89"
+      }
+     },
+     "extract": "薩邁拉 是伊拉克薩拉赫丁省的一座城市，位於首都巴格達西北125公里、底格里斯河東岸。2003年估計人口為348,700。2007年，联合国教科文组织将萨迈拉古城列为世界遗产。\n",
+     "extract_html": "<p><b>薩邁拉</b> 是伊拉克薩拉赫丁省的一座城市，位於首都巴格達西北125公里、底格里斯河東岸。2003年估計人口為348,700。2007年，联合国教科文组织将萨迈拉古城列为世界遗产。\n</p>",
+     "normalizedtitle": "薩邁拉"
+    },
+    {
+     "type": "standard",
+     "title": "伊斯兰教",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊斯兰教</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q432",
+     "titles": {
+      "canonical": "伊斯兰教",
+      "normalized": "伊斯兰教",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊斯兰教</span></span>"
+     },
+     "pageid": 403342,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Supplicating_Pilgrim_at_Masjid_Al_Haram._Mecca%2C_Saudi_Arabia.jpg/330px-Supplicating_Pilgrim_at_Masjid_Al_Haram._Mecca%2C_Saudi_Arabia.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/17/Supplicating_Pilgrim_at_Masjid_Al_Haram._Mecca%2C_Saudi_Arabia.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1600,
+      "height": 1200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95679601",
+     "tid": "8a46b640-f93c-11f1-9cba-7c2ab2278500",
+     "timestamp": "2026-11-18T14:03:59Z",
+     "description": "由穆罕默德在7世紀創立的一神教，以《古蘭經》和《聖訓》的教義為基礎",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E5%85%B0%E6%95%99",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E5%85%B0%E6%95%99?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E5%85%B0%E6%95%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E6%96%AF%E5%85%B0%E6%95%99"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E5%85%B0%E6%95%99",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%8A%E6%96%AF%E5%85%B0%E6%95%99",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E5%85%B0%E6%95%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E6%96%AF%E5%85%B0%E6%95%99"
+      }
+     },
+     "extract": "伊斯兰教 是以《古蘭經》為基礎，聖訓為輔助的一神教宗教，世界三大宗教之一。穆斯林（伊斯蘭教信徒）相信《古蘭經》為造物主命天使給其最後使者穆罕默德逐字逐句的啟示，而聖訓則是穆罕默德的言行錄。\n",
+     "extract_html": "<p><b>伊斯兰教</b> 是以《古蘭經》為基礎，聖訓為輔助的一神教宗教，世界三大宗教之一。穆斯林（伊斯蘭教信徒）相信《古蘭經》為造物主命天使給其最後使者穆罕默德逐字逐句的啟示，而聖訓則是穆罕默德的言行錄。\n</p>",
+     "normalizedtitle": "伊斯兰教"
+    },
+    {
+     "type": "standard",
+     "title": "阿莫里烏姆四十二烈士",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿莫里烏姆四十二烈士</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3565151",
+     "titles": {
+      "canonical": "阿莫里烏姆四十二烈士",
+      "normalized": "阿莫里烏姆四十二烈士",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿莫里烏姆四十二烈士</span></span>"
+     },
+     "pageid": 8592103,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "87477111",
+     "tid": "d052a150-f859-11f1-a540-2a56f78f233a",
+     "timestamp": "2025-05-28T00:25:06Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%AB%E9%87%8C%E7%83%8F%E5%A7%86%E5%9B%9B%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%AB%E9%87%8C%E7%83%8F%E5%A7%86%E5%9B%9B%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%AB%E9%87%8C%E7%83%8F%E5%A7%86%E5%9B%9B%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E8%8E%AB%E9%87%8C%E7%83%8F%E5%A7%86%E5%9B%9B%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%AB%E9%87%8C%E7%83%8F%E5%A7%86%E5%9B%9B%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E8%8E%AB%E9%87%8C%E7%83%8F%E5%A7%86%E5%9B%9B%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%AB%E9%87%8C%E7%83%8F%E5%A7%86%E5%9B%9B%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E8%8E%AB%E9%87%8C%E7%83%8F%E5%A7%86%E5%9B%9B%E5%8D%81%E4%BA%8C%E7%83%88%E5%A3%AB"
+      }
+     },
+     "extract": "阿莫里烏姆四十二烈士 是指在838年時，阿拔斯帝國洗劫阿莫里烏姆時俘虜的42名東羅馬帝國高級官員。到了845年，這群人在遭到阿拔斯帝國囚禁7年後，因為拒絕接受命令宣誓和皈依伊斯蘭教，最終遭到處死。天主教會和東正教會將3月6日列為紀念他們的紀念日，並將其視為聖徒。\n",
+     "extract_html": "<p><b>阿莫里烏姆四十二烈士</b> 是指在838年時，阿拔斯帝國<span class=\"ilh-all\"><span class=\"ilh-page\">洗劫阿莫里烏姆</span></span>時俘虜的42名東羅馬帝國高級官員。到了845年，這群人在遭到阿拔斯帝國囚禁7年後，因為拒絕接受命令宣誓和皈依伊斯蘭教，最終遭到處死。天主教會和東正教會將3月6日列為紀念他們的紀念日，並將其視為聖徒。\n</p>",
+     "normalizedtitle": "阿莫里烏姆四十二烈士"
+    }
+   ],
+   "year": 845
+  }
+ ]
+}

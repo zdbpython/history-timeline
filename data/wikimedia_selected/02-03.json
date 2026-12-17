@@ -1,0 +1,1092 @@
+{
+ "selected": [
+  {
+   "text": "中华人民共和国丽江市发生7级地震，共有309人死亡，4070人重伤，12987人轻伤，7.86亿元人民币的直接损失。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1996年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1996年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2070",
+     "titles": {
+      "canonical": "1996年",
+      "normalized": "1996年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1996年</span></span>"
+     },
+     "pageid": 5142,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94634970",
+     "tid": "b45c0b00-f910-11f1-9f82-ac184587fd18",
+     "timestamp": "2026-09-29T02:57:35Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1996%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1996%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1996%E5%B9%B4"
+      }
+     },
+     "extract": "1996年是一個閏年，第一天是星期一。\n",
+     "extract_html": "<p><b>1996年</b>是一個閏年，第一天是星期一。\n</p>",
+     "normalizedtitle": "1996年"
+    },
+    {
+     "type": "standard",
+     "title": "丽江市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">丽江市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q205914",
+     "titles": {
+      "canonical": "丽江市",
+      "normalized": "丽江市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">丽江市</span></span>"
+     },
+     "pageid": 56468,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Black_Dragon_%E9%BB%91%E9%BE%99%E6%BD%AD_%285496141333%29.jpg/330px-Black_Dragon_%E9%BB%91%E9%BE%99%E6%BD%AD_%285496141333%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Black_Dragon_%E9%BB%91%E9%BE%99%E6%BD%AD_%285496141333%29.jpg/3840px-Black_Dragon_%E9%BB%91%E9%BE%99%E6%BD%AD_%285496141333%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96077963",
+     "tid": "f1efec40-f918-11f1-869f-3a2990075777",
+     "timestamp": "2026-12-12T19:29:49Z",
+     "description": "中國雲南省的地級市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 26.8548,
+      "lon": 100.2274
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%BD%E6%B1%9F%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%BD%E6%B1%9F%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%BD%E6%B1%9F%E5%B8%82"
+      }
+     },
+     "extract": "丽江市是中华人民共和国云南省下辖的地级市，位于云南省西北部。市境西北接迪庆州，西连怒江州，西南界大理州，东南临楚雄州，东邻四川省攀枝花市，东北通四川省凉山州。地处横断山脉北段向云贵高原过渡带，有闻名的玉龙雪山，并有泸沽湖、程海等湖泊，金沙江流经市境。全市面积20,555平方千米，2020年总人口125.39万，少数民族人口比例超过五成，市人民政府驻古城区。丽江是古代丝绸之路和茶马古道的中转站，丽江古城始建于大理国。1986年国务院将丽江列为国家历史文化名城。丽江是中国重要的旅游城镇之一，被《米其林旅游指南》评为“三星级旅游推荐”（最高级别）。\n",
+     "extract_html": "<p><b>丽江市</b>是中华人民共和国云南省下辖的地级市，位于云南省西北部。市境西北接迪庆州，西连怒江州，西南界大理州，东南临楚雄州，东邻四川省攀枝花市，东北通四川省凉山州。地处横断山脉北段向云贵高原过渡带，有闻名的玉龙雪山，并有泸沽湖、程海等湖泊，金沙江流经市境。全市面积20,555平方千米，2020年总人口125.39万，少数民族人口比例超过五成，市人民政府驻古城区。丽江是古代丝绸之路和茶马古道的中转站，丽江古城始建于大理国。1986年国务院将丽江列为国家历史文化名城。丽江是中国重要的旅游城镇之一，被《米其林旅游指南》评为“三星级旅游推荐”（最高级别）。\n</p>",
+     "normalizedtitle": "丽江市"
+    },
+    {
+     "type": "standard",
+     "title": "1996年丽江地震",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1996年丽江地震</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q4591500",
+     "titles": {
+      "canonical": "1996年丽江地震",
+      "normalized": "1996年丽江地震",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1996年丽江地震</span></span>"
+     },
+     "pageid": 6053182,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/M_6.6_-_Sichuan-Yunnan_border_region%2C_China_-_intensity.jpg/330px-M_6.6_-_Sichuan-Yunnan_border_region%2C_China_-_intensity.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 387
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1c/M_6.6_-_Sichuan-Yunnan_border_region%2C_China_-_intensity.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 612,
+      "height": 718
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93893293",
+     "tid": "f2c9db10-f924-11f1-a985-081518f39127",
+     "timestamp": "2026-08-14T15:53:29Z",
+     "coordinates": {
+      "lat": 27.291,
+      "lon": 100.276
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4%E4%B8%BD%E6%B1%9F%E5%9C%B0%E9%9C%87",
+       "revisions": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4%E4%B8%BD%E6%B1%9F%E5%9C%B0%E9%9C%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4%E4%B8%BD%E6%B1%9F%E5%9C%B0%E9%9C%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1996%E5%B9%B4%E4%B8%BD%E6%B1%9F%E5%9C%B0%E9%9C%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4%E4%B8%BD%E6%B1%9F%E5%9C%B0%E9%9C%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1996%E5%B9%B4%E4%B8%BD%E6%B1%9F%E5%9C%B0%E9%9C%87",
+       "edit": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4%E4%B8%BD%E6%B1%9F%E5%9C%B0%E9%9C%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1996%E5%B9%B4%E4%B8%BD%E6%B1%9F%E5%9C%B0%E9%9C%87"
+      }
+     },
+     "extract": "1996年丽江地震是指1996年2月3日发生于中华人民共和国云南省丽江地区丽江纳西族自治县（今丽江市玉龙纳西族自治县）的一次强烈地震。本次地震的震中位于北纬27.291度、东经100.276度，地震规模为Ms 7.0级、Mw 6.6级，震源深度约11.1千米，最大烈度为10度（X）。受本次地震影响，共有309人遇难，4070人重伤，12987人轻伤，共造成7.86亿（一说30.5亿）元人民币的直接损失。本次地震是云南滇西北地区自1976年宁蒗地震以来20年间最强烈的一次地震。\n",
+     "extract_html": "<p><b>1996年丽江地震</b>是指1996年2月3日发生于中华人民共和国云南省丽江地区丽江纳西族自治县（今丽江市玉龙纳西族自治县）的一次强烈地震。本次地震的震中位于北纬27.291度、东经100.276度，地震规模为<span>M<sub>s</sub></span> 7.0级、<span>M<sub>w</sub></span> 6.6级，震源深度约11.1千米，最大烈度为10度（X）。受本次地震影响，共有309人遇难，4070人重伤，12987人轻伤，共造成7.86亿（一说30.5亿）元人民币的直接损失。本次地震是云南滇西北地区自1976年宁蒗地震以来20年间最强烈的一次地震。\n</p>",
+     "normalizedtitle": "1996年丽江地震"
+    },
+    {
+     "type": "standard",
+     "title": "人民币",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">人民币</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q39099",
+     "titles": {
+      "canonical": "人民币",
+      "normalized": "人民币",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">人民币</span></span>"
+     },
+     "pageid": 483,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/5/51/100-2015-b.jpg/330px-100-2015-b.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 164
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/5/51/100-2015-b.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 448,
+      "height": 222
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96110096",
+     "tid": "a7ac0b90-f9f5-11f1-b1ac-6daad3400042",
+     "timestamp": "2026-12-15T11:02:19Z",
+     "description": "中华人民共和国法定货币",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E5%B8%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E5%B8%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E5%B8%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%BA%E6%B0%91%E5%B8%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E5%B8%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%BA%E6%B0%91%E5%B8%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E6%B0%91%E5%B8%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%BA%E6%B0%91%E5%B8%81"
+      }
+     },
+     "extract": "人民币，全稱中國人民銀行券，为中华人民共和国的法定货币，1948年12月1日开始流通，由中国人民银行发行。目前市场流通的主要为第五套人民币。\n",
+     "extract_html": "<p><b>人民币</b>，全稱<b>中國人民銀行券</b>，为中华人民共和国的法定货币，1948年12月1日开始流通，由中国人民银行发行。目前市场流通的主要为第五套人民币。\n</p>",
+     "normalizedtitle": "人民币"
+    }
+   ],
+   "year": 1996
+  },
+  {
+   "text": "教宗若望保祿二世在印度加爾各答接見德蘭修女（圖）。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1986年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1986年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2430",
+     "titles": {
+      "canonical": "1986年",
+      "normalized": "1986年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1986年</span></span>"
+     },
+     "pageid": 6027,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94268051",
+     "tid": "397aff10-f7fb-11f1-9998-a4e96a9ed5a9",
+     "timestamp": "2026-09-09T20:18:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1986%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1986%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1986%E5%B9%B4"
+      }
+     },
+     "extract": "1986年是一個平年，第一天是星期三。\n",
+     "extract_html": "<p><b>1986年</b>是一個平年，第一天是星期三。\n</p>",
+     "normalizedtitle": "1986年"
+    },
+    {
+     "type": "standard",
+     "title": "教宗",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">教宗</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19546",
+     "titles": {
+      "canonical": "教宗",
+      "normalized": "教宗",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">教宗</span></span>"
+     },
+     "pageid": 5836,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Emblem_of_the_Holy_See_usual.svg/langzh-330px-Emblem_of_the_Holy_See_usual.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 449
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Emblem_of_the_Holy_See_usual.svg/langzh-960px-Emblem_of_the_Holy_See_usual.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 675,
+      "height": 918
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95704268",
+     "tid": "32199d10-f9f1-11f1-a79b-7f456c0a66e8",
+     "timestamp": "2026-11-19T17:47:24Z",
+     "description": "全世界天主教會的領袖",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%99%E5%AE%97"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%95%99%E5%AE%97",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%99%E5%AE%97"
+      }
+     },
+     "extract": "教宗，又称教皇，是羅馬主教，為普世天主教會的最高領袖、以及梵蒂岡城國國家元首，在天主教會傳統上認為是耶穌十二宗徒之長聖伯多祿权柄的继承人，被天主教会视为“基督在世之代表”。根據現行宗座宪章，教宗由符合資格的樞機透過秘密會議选举產生，通常终身任职。其主教座，即聖座，為普世天主教會的最高领导机构，在國際社會擁有特別的主權地位。現任（第267任）教宗是良十四世，於2025年5月8日當選。\n",
+     "extract_html": "<p><b>教宗</b>，又称<b>教皇</b>，是羅馬主教，為普世天主教會的最高領袖、以及梵蒂岡城國國家元首，在天主教會傳統上認為是耶穌十二宗徒之長聖伯多祿权柄的继承人，被天主教会视为“<span class=\"ilh-all\"><span class=\"ilh-page\">基督在世之代表</span></span>”。根據現行宗座宪章，教宗由符合資格的樞機透過秘密會議选举產生，通常终身任职。其主教座，即聖座，為普世天主教會的最高领导机构，在國際社會擁有特別的主權地位。現任（第267任）教宗是良十四世，於2025年5月8日當選。\n</p>",
+     "normalizedtitle": "教宗"
+    },
+    {
+     "type": "standard",
+     "title": "若望保祿二世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">若望保祿二世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q989",
+     "titles": {
+      "canonical": "若望保祿二世",
+      "normalized": "若望保祿二世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">若望保祿二世</span></span>"
+     },
+     "pageid": 1173159,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/George_H_W_Bush_and_Pope_John_Paul_II_%28cropped%29.jpg/330px-George_H_W_Bush_and_Pope_John_Paul_II_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 489
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d8/George_H_W_Bush_and_Pope_John_Paul_II_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 589,
+      "height": 872
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96032067",
+     "tid": "801734b0-f9b4-11f1-a62e-ba8dd172244a",
+     "timestamp": "2026-12-08T22:42:37Z",
+     "description": "天主教會第264任教宗",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%A5%E6%9C%9B%E4%BF%9D%E7%A5%BF%E4%BA%8C%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%A5%E6%9C%9B%E4%BF%9D%E7%A5%BF%E4%BA%8C%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%A5%E6%9C%9B%E4%BF%9D%E7%A5%BF%E4%BA%8C%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%A5%E6%9C%9B%E4%BF%9D%E7%A5%BF%E4%BA%8C%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%A5%E6%9C%9B%E4%BF%9D%E7%A5%BF%E4%BA%8C%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%A5%E6%9C%9B%E4%BF%9D%E7%A5%BF%E4%BA%8C%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%A5%E6%9C%9B%E4%BF%9D%E7%A5%BF%E4%BA%8C%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%A5%E6%9C%9B%E4%BF%9D%E7%A5%BF%E4%BA%8C%E4%B8%96"
+      }
+     },
+     "extract": "聖若望保祿二世 是天主教會第264任教宗，本名嘉祿·若瑟·沃伊蒂瓦，波蘭出身，於1978年10月16日被選為教宗，是首位波蘭裔及斯拉夫裔教宗，也是自1522年亞德六世離世後近五百年來第一位非意大利人出身的教宗，在位時間是史上第三長，僅次於聖伯多祿和庇護九世。\n",
+     "extract_html": "<p>聖<b>若望保祿二世</b> 是天主教會第264任教宗，本名<b>嘉祿·若瑟·沃伊蒂瓦</b>，波蘭出身，於1978年10月16日被選為教宗，是首位波蘭裔及斯拉夫裔教宗，也是自1522年亞德六世離世後近五百年來第一位非意大利人出身的教宗，在位時間是史上第三長，僅次於聖伯多祿和庇護九世。\n</p>",
+     "normalizedtitle": "若望保祿二世"
+    },
+    {
+     "type": "standard",
+     "title": "印度",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">印度</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q668",
+     "titles": {
+      "canonical": "印度",
+      "normalized": "印度",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">印度</span></span>"
+     },
+     "pageid": 450221,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/langzh-330px-Flag_of_India.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/langzh-960px-Flag_of_India.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96029050",
+     "tid": "1e853480-f942-11f1-b514-1886dfa30a32",
+     "timestamp": "2026-12-08T15:10:05Z",
+     "description": "亚洲国家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%B0%E5%BA%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%B0%E5%BA%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%B0%E5%BA%A6"
+      }
+     },
+     "extract": "印度共和国，通称印度，是位于南亚次大陆上的国家，面积位列世界第七，是亞洲面积第三大的国家，實際控制领土面积约316万6千平方公里。印度人口众多，列世界首位。截至2026年8月，印度拥有接近14.8億人口。按国内生产总值计算，印度现在已經成为世界第四大经济体。\n",
+     "extract_html": "<p><b>印度共和国</b>，通称<b>印度</b>，是位于南亚次大陆上的国家，面积位列世界第七，是亞洲面积第三大的国家，實際控制领土面积约316万6千平方公里。印度人口众多，列世界首位。截至2026年8月，印度拥有接近14.8億人口。按国内生产总值计算，印度现在已經成为世界第四大经济体。\n</p>",
+     "normalizedtitle": "印度"
+    },
+    {
+     "type": "standard",
+     "title": "加尔各答",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">加尔各答</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1348",
+     "titles": {
+      "canonical": "加尔各答",
+      "normalized": "加尔各答",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">加尔各答</span></span>"
+     },
+     "pageid": 38205,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Kolkata_Imgs.jpg/330px-Kolkata_Imgs.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 511
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Kolkata_Imgs.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 564,
+      "height": 873
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95533297",
+     "tid": "6751d1b0-f6a8-11f1-8c93-8bf3e2b887f1",
+     "timestamp": "2026-11-11T15:37:51Z",
+     "description": "印度西孟加拉邦首府城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 22.57,
+      "lon": 88.37
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%B0%94%E5%90%84%E7%AD%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%B0%94%E5%90%84%E7%AD%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%B0%94%E5%90%84%E7%AD%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8A%A0%E5%B0%94%E5%90%84%E7%AD%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%B0%94%E5%90%84%E7%AD%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8A%A0%E5%B0%94%E5%90%84%E7%AD%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%B0%94%E5%90%84%E7%AD%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8A%A0%E5%B0%94%E5%90%84%E7%AD%94"
+      }
+     },
+     "extract": "加爾各答 是印度西孟加拉邦首府。它位于印度东部恒河三角洲地区，胡格利河（恒河一条支流）的东岸。该市有人口4,486,679人，大都市区人口为14,112,536人（2011年），属印度第三大大都会区（仅次于孟买和德里）和印度第七大城市。近年來，加爾各答已成為印度經濟第三大大都會區。\n",
+     "extract_html": "<p><b>加爾各答</b> 是印度西孟加拉邦首府。它位于印度东部恒河三角洲地区，胡格利河（恒河一条支流）的东岸。该市有人口4,486,679人，大都市区人口为14,112,536人（2011年），属印度第三大大都会区（仅次于孟买和德里）和印度第七大城市。近年來，加爾各答已成為印度經濟第三大大都會區。\n</p>",
+     "normalizedtitle": "加尔各答"
+    },
+    {
+     "type": "standard",
+     "title": "德蕾莎修女",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德蕾莎修女</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q30547",
+     "titles": {
+      "canonical": "德蕾莎修女",
+      "normalized": "德蕾莎修女",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德蕾莎修女</span></span>"
+     },
+     "pageid": 57153,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mother_Teresa_1.jpg/330px-Mother_Teresa_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 455
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mother_Teresa_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2190,
+      "height": 3018
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95540647",
+     "tid": "b72926c0-f739-11f1-ae51-ca8dd4cb9c4b",
+     "timestamp": "2026-11-12T02:10:57Z",
+     "description": "阿爾巴尼亞裔印度籍的天主教修女、傳教士、聖人",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E8%95%BE%E8%8E%8E%E4%BF%AE%E5%A5%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E8%95%BE%E8%8E%8E%E4%BF%AE%E5%A5%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E8%95%BE%E8%8E%8E%E4%BF%AE%E5%A5%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E8%95%BE%E8%8E%8E%E4%BF%AE%E5%A5%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E8%95%BE%E8%8E%8E%E4%BF%AE%E5%A5%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E8%95%BE%E8%8E%8E%E4%BF%AE%E5%A5%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E8%95%BE%E8%8E%8E%E4%BF%AE%E5%A5%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E8%95%BE%E8%8E%8E%E4%BF%AE%E5%A5%B3"
+      }
+     },
+     "extract": "瑪莉·特蕾莎·博亚久，本名阿涅泽·冈婕·博亚久，天主教会名加爾各答的德肋撒修女 （或加爾各答德肋撒修女、加爾各答的聖德肋撒），世稱德蕾莎修女 、聖特蕾莎修女，是阿尔巴尼亚裔印度籍天主教會修女、传教士及聖人。德雷莎修女生于鄂圖曼帝國科索沃省的斯科普里（今北马其顿共和国首都）。在马其顿生活近十八年后，特蕾莎迁往爱尔兰，后迁往印度，在該地度过後半生。\n",
+     "extract_html": "<p><b>瑪莉·特蕾莎·博亚久</b>，本名<b>阿涅泽·冈婕·博亚久</b>，天主教会名<b>加爾各答的德肋撒修女</b> （或<b>加爾各答德肋撒修女</b>、<b>加爾各答的聖德肋撒</b>），世稱<b>德蕾莎修女</b> 、<b>聖特蕾莎修女</b>，是阿尔巴尼亚裔印度籍天主教會修女、传教士及聖人。德雷莎修女生于鄂圖曼帝國<span class=\"ilh-all\"><span class=\"ilh-page\">科索沃省</span></span>的斯科普里（今北马其顿共和国首都）。在马其顿生活近十八年后，特蕾莎迁往爱尔兰，后迁往印度，在該地度过後半生。\n</p>",
+     "normalizedtitle": "德蕾莎修女"
+    }
+   ],
+   "year": 1986
+  },
+  {
+   "text": "苏联太空探测器月球9号成功降落在月球表面上，成为首颗在月球软着陆的机器人太空载具。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1966年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1966年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2649",
+     "titles": {
+      "canonical": "1966年",
+      "normalized": "1966年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1966年</span></span>"
+     },
+     "pageid": 2696,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/1966-07_1966%E5%B9%B4%E6%B2%B3%E5%8C%97%E5%9C%B0%E9%9C%87%E8%B5%88%E7%81%BE.jpg/330px-1966-07_1966%E5%B9%B4%E6%B2%B3%E5%8C%97%E5%9C%B0%E9%9C%87%E8%B5%88%E7%81%BE.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 246
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/1966-07_1966%E5%B9%B4%E6%B2%B3%E5%8C%97%E5%9C%B0%E9%9C%87%E8%B5%88%E7%81%BE.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 752,
+      "height": 561
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96129806",
+     "tid": "aef1ff20-f9e8-11f1-b748-c95b6420c7fc",
+     "timestamp": "2026-12-17T07:08:37Z",
+     "description": "1960年代的第7个年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1966%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1966%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1966%E5%B9%B4"
+      }
+     },
+     "extract": "1966年是一个平年，第一天从星期六开始。\n",
+     "extract_html": "<p><b>1966年</b>是一个平年，第一天从星期六开始。\n</p>",
+     "normalizedtitle": "1966年"
+    },
+    {
+     "type": "standard",
+     "title": "月球9号",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">月球9号</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1159933",
+     "titles": {
+      "canonical": "月球9号",
+      "normalized": "月球9号",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">月球9号</span></span>"
+     },
+     "pageid": 735665,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Luna_9_Musee_du_Bourget_P1010505.JPG/330px-Luna_9_Musee_du_Bourget_P1010505.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 498
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Luna_9_Musee_du_Bourget_P1010505.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3264,
+      "height": 4928
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96117808",
+     "tid": "3f6fea70-f913-11f1-82f2-6fd2e4837fb9",
+     "timestamp": "2026-12-16T05:40:46Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%839%E5%8F%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%839%E5%8F%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%839%E5%8F%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%88%E7%90%839%E5%8F%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%839%E5%8F%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%88%E7%90%839%E5%8F%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%839%E5%8F%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%88%E7%90%839%E5%8F%B7"
+      }
+     },
+     "extract": "月球9号 是苏联发射的一颗月球探测器。它是世界上第一颗在月球上成功实现软着陆的月球探测器。\n",
+     "extract_html": "<p><b>月球9号</b> 是苏联发射的一颗月球探测器。它是世界上第一颗在月球上成功实现软着陆的月球探测器。\n</p>",
+     "normalizedtitle": "月球9号"
+    },
+    {
+     "type": "standard",
+     "title": "月球",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">月球</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q405",
+     "titles": {
+      "canonical": "月球",
+      "normalized": "月球",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">月球</span></span>"
+     },
+     "pageid": 3376,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Full_Moon_Luc_Viatour.jpg/330px-Full_Moon_Luc_Viatour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 333
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Full_Moon_Luc_Viatour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1411,
+      "height": 1424
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997785",
+     "tid": "f7d18fe0-f942-11f1-93e7-18772f5667c2",
+     "timestamp": "2026-12-06T04:38:33Z",
+     "description": "地球唯一的天然衛星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%88%E7%90%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%88%E7%90%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%88%E7%90%83"
+      }
+     },
+     "extract": "月球，俗称月亮，是地球唯一的天然衛星，直徑約等于地球的1/4，質量约为地球的1/81，相对于所环绕的行星，是体积和质量最大的卫星，并且是太陽系中第五大的衛星，也是太阳系内密度第二高的卫星，仅次于木卫一。\n",
+     "extract_html": "<p><b>月球</b>，俗称<b>月亮</b>，是地球唯一的天然衛星，直徑約等于地球的1/4，質量约为地球的1/81，相对于所环绕的行星，是体积和质量最大的卫星，并且是太陽系中第五大的衛星，也是太阳系内密度第二高的卫星，仅次于木卫一。\n</p>",
+     "normalizedtitle": "月球"
+    }
+   ],
+   "year": 1966
+  },
+  {
+   "text": "关东军残部在东北通化市发动暴动，随即被中共政权平定。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1946年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18610",
+     "titles": {
+      "canonical": "1946年",
+      "normalized": "1946年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>"
+     },
+     "pageid": 24956,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860629",
+     "tid": "9572f550-f82a-11f1-82b4-ea84234b8af8",
+     "timestamp": "2026-05-31T01:35:28Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1946%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      }
+     },
+     "extract": "1946年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1946年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1946年"
+    },
+    {
+     "type": "standard",
+     "title": "关东军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">关东军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q646394",
+     "titles": {
+      "canonical": "关东军",
+      "normalized": "关东军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">关东军</span></span>"
+     },
+     "pageid": 48921,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Kwantung_Army_Headquarters.JPG/330px-Kwantung_Army_Headquarters.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 128
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kwantung_Army_Headquarters.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 604,
+      "height": 234
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95075495",
+     "tid": "59968400-f912-11f1-bb6c-bd5d9a2ee02d",
+     "timestamp": "2026-10-16T01:42:57Z",
+     "description": "1919-1945年驻扎在中国东北的日军部队",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%B3%E4%B8%9C%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%B3%E4%B8%9C%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%B3%E4%B8%9C%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%B3%E4%B8%9C%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%B3%E4%B8%9C%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%B3%E4%B8%9C%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%B3%E4%B8%9C%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%B3%E4%B8%9C%E5%86%9B"
+      }
+     },
+     "extract": "關東軍是1919年至1945年大日本帝國駐紮在中国东北地区（1932年至1945年间满洲国）的部隊。\n",
+     "extract_html": "<p><b>關東軍</b>是1919年至1945年大日本帝國駐紮在中国东北地区（1932年至1945年间满洲国）的部隊。\n</p>",
+     "normalizedtitle": "关东军"
+    },
+    {
+     "type": "standard",
+     "title": "通化市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">通化市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q92324",
+     "titles": {
+      "canonical": "通化市",
+      "normalized": "通化市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">通化市</span></span>"
+     },
+     "pageid": 12700,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Views_from_Yuhuang_Mountain%2C_Tonghua_1.jpg/330px-Views_from_Yuhuang_Mountain%2C_Tonghua_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Views_from_Yuhuang_Mountain%2C_Tonghua_1.jpg/3840px-Views_from_Yuhuang_Mountain%2C_Tonghua_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96078182",
+     "tid": "f2063360-f918-11f1-b40f-ed30ce2a246b",
+     "timestamp": "2026-12-12T20:09:08Z",
+     "description": "中国吉林省的地级市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 41.728,
+      "lon": 125.94
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8C%96%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8C%96%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8C%96%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%80%9A%E5%8C%96%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8C%96%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%80%9A%E5%8C%96%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8C%96%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%80%9A%E5%8C%96%E5%B8%82"
+      }
+     },
+     "extract": "通化市是中华人民共和国吉林省下辖的地级市，位于吉林省东南部。市境东接白山市，北界吉林市，西北达辽源市，西南邻辽宁省抚顺市、本溪市、丹东市，东南抵朝鲜民主主义人民共和国。地处长白山腹地，浑江上游，中部为龙岗山，南部为老岭。浑江自东往西贯穿中部，南部鸭绿江为中朝界河，北部有辉发河及其支流大沙河、一统河、三统河，市人民政府驻东昌区。通化為國民政府時期安東省省會，其境内的集安是高句丽旧都，现为国家历史文化名城。\n",
+     "extract_html": "<p><b>通化市</b>是中华人民共和国吉林省下辖的地级市，位于吉林省东南部。市境东接白山市，北界吉林市，西北达辽源市，西南邻辽宁省抚顺市、本溪市、丹东市，东南抵朝鲜民主主义人民共和国。地处长白山腹地，浑江上游，中部为龙岗山，南部为老岭。浑江自东往西贯穿中部，南部鸭绿江为中朝界河，北部有辉发河及其支流大沙河、一统河、三统河，市人民政府驻东昌区。通化為國民政府時期安東省省會，其境内的集安是高句丽旧都，现为国家历史文化名城。\n</p>",
+     "normalizedtitle": "通化市"
+    },
+    {
+     "type": "standard",
+     "title": "通化事件",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">通化事件</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11639553",
+     "titles": {
+      "canonical": "通化事件",
+      "normalized": "通化事件",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">通化事件</span></span>"
+     },
+     "pageid": 5577766,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93417806",
+     "tid": "d3875850-f3ec-11f1-bb66-ef4d3e454c63",
+     "timestamp": "2026-07-11T11:37:23Z",
+     "description": "1946年2月3日在通化市发生的原日本关东军旧部和国民政府人员武装进攻中共东北民主联军驻防部队事件",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8C%96%E4%BA%8B%E4%BB%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8C%96%E4%BA%8B%E4%BB%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8C%96%E4%BA%8B%E4%BB%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%80%9A%E5%8C%96%E4%BA%8B%E4%BB%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8C%96%E4%BA%8B%E4%BB%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%80%9A%E5%8C%96%E4%BA%8B%E4%BB%B6",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8C%96%E4%BA%8B%E4%BB%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%80%9A%E5%8C%96%E4%BA%8B%E4%BB%B6"
+      }
+     },
+     "extract": "通化事件（亦称通化二·三事件、通化二·三反革命暴乱、通化日军反革命暴乱），1946年2月3日，中華民國安東省（今為吉林省）通化市的原日本关东军旧部和中华民国政府人员武裝進攻中共东北民主联军驻防部队。东北民主联军事先掌握了情報，以少胜多，以一千余人的兵力獲勝。中共方面称击毙一千余人，俘虏三千余人。亦有百余伤兵被日本兵杀害。\n",
+     "extract_html": "<p><b>通化事件</b>（亦称<b>通化二·三事件</b>、<b>通化二·三反革命暴乱</b>、<b>通化日军反革命暴乱</b>），1946年2月3日，中華民國安東省（今為吉林省）通化市的原日本关东军旧部和中华民国政府人员武裝進攻中共东北民主联军驻防部队。东北民主联军事先掌握了情報，以少胜多，以一千余人的兵力獲勝。中共方面称击毙一千余人，俘虏三千余人。亦有百余伤兵被日本兵杀害。\n</p>",
+     "normalizedtitle": "通化事件"
+    }
+   ],
+   "year": 1946
+  },
+  {
+   "text": "奥斯曼帝国蘇丹穆拉德二世去世，其子穆罕默德二世继承王位。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1451年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1451年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6455",
+     "titles": {
+      "canonical": "1451年",
+      "normalized": "1451年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1451年</span></span>"
+     },
+     "pageid": 14971,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92854902",
+     "tid": "c3d3f900-f6f7-11f1-b06a-754e52a4db68",
+     "timestamp": "2026-05-30T12:17:50Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1451%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1451%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1451%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1451%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1451%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1451%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1451%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1451%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1451年"
+    },
+    {
+     "type": "standard",
+     "title": "奥斯曼帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥斯曼帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12560",
+     "titles": {
+      "canonical": "奥斯曼帝国",
+      "normalized": "奥斯曼帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥斯曼帝国</span></span>"
+     },
+     "pageid": 1846,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg/langzh-330px-Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg/langzh-1280px-Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95678181",
+     "tid": "8ad622c0-f9f1-11f1-aea0-5484c9893591",
+     "timestamp": "2026-11-18T12:43:15Z",
+     "description": "歷史國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "鄂圖曼帝國，西方又称土耳其帝国，是1299年至1923年間存在於近東地區的帝国，得名自開國君主奥斯曼一世。以伊斯兰教遜尼派为国教，其最大疆域跨越歐、亞、非三大洲，涵蓋東歐、西亞及北非的大部份區域，西接摩洛哥，東抵裏海及波斯灣，北及今奧地利和烏克蘭，南及今蘇丹與葉門，在文化上亦為東西薈萃。\n",
+     "extract_html": "<p><b>鄂圖曼帝國</b>，西方又称<b>土耳其帝国</b>，是1299年至1923年間存在於近東地區的帝国，得名自開國君主奥斯曼一世。以伊斯兰教遜尼派为国教，其最大疆域跨越歐、亞、非三大洲，涵蓋東歐、西亞及北非的大部份區域，西接摩洛哥，東抵裏海及波斯灣，北及今奧地利和烏克蘭，南及今蘇丹與葉門，在文化上亦為東西薈萃。\n</p>",
+     "normalizedtitle": "奥斯曼帝国"
+    },
+    {
+     "type": "standard",
+     "title": "苏丹_(称谓)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏丹 (称谓)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q43292",
+     "titles": {
+      "canonical": "苏丹_(称谓)",
+      "normalized": "苏丹 (称谓)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏丹 (称谓)</span></span>"
+     },
+     "pageid": 89300,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/The_Kara-Khanid_ruler_Ilig_Khan_on_horse_submitting_to_Mahmud_of_Ghazni_riding_an_elephant%2C_Persian_painting%2C_1306-14.jpg/330px-The_Kara-Khanid_ruler_Ilig_Khan_on_horse_submitting_to_Mahmud_of_Ghazni_riding_an_elephant%2C_Persian_painting%2C_1306-14.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 180
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/The_Kara-Khanid_ruler_Ilig_Khan_on_horse_submitting_to_Mahmud_of_Ghazni_riding_an_elephant%2C_Persian_painting%2C_1306-14.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2925,
+      "height": 1593
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95061567",
+     "tid": "276938c0-f916-11f1-a00a-6eef70f3251e",
+     "timestamp": "2026-10-15T13:28:46Z",
+     "description": "伊斯兰教称谓",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9_(%E7%A7%B0%E8%B0%93)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9_(%E7%A7%B0%E8%B0%93)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9_(%E7%A7%B0%E8%B0%93)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%8F%E4%B8%B9_(%E7%A7%B0%E8%B0%93)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9_(%E7%A7%B0%E8%B0%93)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%8F%E4%B8%B9_(%E7%A7%B0%E8%B0%93)",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9_(%E7%A7%B0%E8%B0%93)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%8F%E4%B8%B9_(%E7%A7%B0%E8%B0%93)"
+      }
+     },
+     "extract": "苏丹，阿拉伯語音譯詞，有「力量」、「統治權」等含義，後衍生為伊斯兰国家的统治者头衔，在11世纪廣泛使用於伊斯兰国家的君主稱號。由苏丹统治的國家称为“苏丹国”（سلطنة）。\n",
+     "extract_html": "<p><b>苏丹</b>，阿拉伯語音譯詞，有「力量」、「統治權」等含義，後衍生為伊斯兰国家的统治者头衔，在11世纪廣泛使用於伊斯兰国家的君主稱號。由苏丹统治的國家称为“<b>苏丹国</b>”（سلطنة）。\n</p>",
+     "normalizedtitle": "苏丹 (称谓)"
+    },
+    {
+     "type": "standard",
+     "title": "穆拉德二世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">穆拉德二世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q131394",
+     "titles": {
+      "canonical": "穆拉德二世",
+      "normalized": "穆拉德二世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">穆拉德二世</span></span>"
+     },
+     "pageid": 736990,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Paolo_Veronese_%28Nachfolger%29_-_Sultan_Murad_II._-_2237_-_Bavarian_State_Painting_Collections.jpg/330px-Paolo_Veronese_%28Nachfolger%29_-_Sultan_Murad_II._-_2237_-_Bavarian_State_Painting_Collections.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 429
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Paolo_Veronese_%28Nachfolger%29_-_Sultan_Murad_II._-_2237_-_Bavarian_State_Painting_Collections.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 661,
+      "height": 859
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93973558",
+     "tid": "32aec640-f9f3-11f1-bb7e-46c3a809cdfa",
+     "timestamp": "2026-08-20T18:06:29Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8B%89%E5%BE%B7%E4%BA%8C%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8B%89%E5%BE%B7%E4%BA%8C%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8B%89%E5%BE%B7%E4%BA%8C%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A9%86%E6%8B%89%E5%BE%B7%E4%BA%8C%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8B%89%E5%BE%B7%E4%BA%8C%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A9%86%E6%8B%89%E5%BE%B7%E4%BA%8C%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8B%89%E5%BE%B7%E4%BA%8C%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A9%86%E6%8B%89%E5%BE%B7%E4%BA%8C%E4%B8%96"
+      }
+     },
+     "extract": "穆拉德二世 是鄂圖曼帝國蘇丹。\n",
+     "extract_html": "<p><b>穆拉德二世</b> 是鄂圖曼帝國蘇丹。\n</p>",
+     "normalizedtitle": "穆拉德二世"
+    },
+    {
+     "type": "standard",
+     "title": "穆罕默德二世_(奥斯曼帝国)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">穆罕默德二世 (奥斯曼帝国)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q34503",
+     "titles": {
+      "canonical": "穆罕默德二世_(奥斯曼帝国)",
+      "normalized": "穆罕默德二世 (奥斯曼帝国)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">穆罕默德二世 (奥斯曼帝国)</span></span>"
+     },
+     "pageid": 117027,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg/330px-Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 445
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3132,
+      "height": 4226
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93973566",
+     "tid": "a8436990-f9f5-11f1-802c-0ef1747bc970",
+     "timestamp": "2026-08-20T18:07:20Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7%E4%BA%8C%E4%B8%96_(%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7%E4%BA%8C%E4%B8%96_(%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7%E4%BA%8C%E4%B8%96_(%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7%E4%BA%8C%E4%B8%96_(%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7%E4%BA%8C%E4%B8%96_(%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7%E4%BA%8C%E4%B8%96_(%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD)",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7%E4%BA%8C%E4%B8%96_(%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7%E4%BA%8C%E4%B8%96_(%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD)"
+      }
+     },
+     "extract": "穆罕默德二世，綽號「征服者」蘇丹穆罕默德，奥斯曼帝国苏丹，于1444年至1446年及1451年至1481年两度在位。\n",
+     "extract_html": "<p><b>穆罕默德二世</b>，綽號<b>「征服者」蘇丹穆罕默德</b>，奥斯曼帝国苏丹，于1444年至1446年及1451年至1481年两度在位。\n</p>",
+     "normalizedtitle": "穆罕默德二世 (奥斯曼帝国)"
+    }
+   ],
+   "year": 1451
+  }
+ ]
+}

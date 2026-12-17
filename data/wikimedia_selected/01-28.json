@@ -1,0 +1,832 @@
+{
+ "selected": [
+  {
+   "text": "美國挑戰者號在發射升空73秒後爆炸解體（圖），造成7名死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1986年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1986年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2430",
+     "titles": {
+      "canonical": "1986年",
+      "normalized": "1986年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1986年</span></span>"
+     },
+     "pageid": 6027,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94268051",
+     "tid": "397aff10-f7fb-11f1-9998-a4e96a9ed5a9",
+     "timestamp": "2026-09-09T20:18:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1986%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1986%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1986%E5%B9%B4"
+      }
+     },
+     "extract": "1986年是一個平年，第一天是星期三。\n",
+     "extract_html": "<p><b>1986年</b>是一個平年，第一天是星期三。\n</p>",
+     "normalizedtitle": "1986年"
+    },
+    {
+     "type": "standard",
+     "title": "挑戰者號太空梭",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">挑戰者號太空梭</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q54382",
+     "titles": {
+      "canonical": "挑戰者號太空梭",
+      "normalized": "挑戰者號太空梭",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">挑戰者號太空梭</span></span>"
+     },
+     "pageid": 71397,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Space_Shuttle_Challenger_lands_for_the_first_time%2C_completing_STS-6.jpg/330px-Space_Shuttle_Challenger_lands_for_the_first_time%2C_completing_STS-6.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 251
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Space_Shuttle_Challenger_lands_for_the_first_time%2C_completing_STS-6.jpg/3840px-Space_Shuttle_Challenger_lands_for_the_first_time%2C_completing_STS-6.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 8455,
+      "height": 6422
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93393114",
+     "tid": "dadcf0c0-f918-11f1-8c65-652f440f3c87",
+     "timestamp": "2026-07-10T06:22:23Z",
+     "description": "美國太空穿梭機",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8C%91%E6%88%B0%E8%80%85%E8%99%9F%E5%A4%AA%E7%A9%BA%E6%A2%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8C%91%E6%88%B0%E8%80%85%E8%99%9F%E5%A4%AA%E7%A9%BA%E6%A2%AD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8C%91%E6%88%B0%E8%80%85%E8%99%9F%E5%A4%AA%E7%A9%BA%E6%A2%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8C%91%E6%88%B0%E8%80%85%E8%99%9F%E5%A4%AA%E7%A9%BA%E6%A2%AD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8C%91%E6%88%B0%E8%80%85%E8%99%9F%E5%A4%AA%E7%A9%BA%E6%A2%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8C%91%E6%88%B0%E8%80%85%E8%99%9F%E5%A4%AA%E7%A9%BA%E6%A2%AD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8C%91%E6%88%B0%E8%80%85%E8%99%9F%E5%A4%AA%E7%A9%BA%E6%A2%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8C%91%E6%88%B0%E8%80%85%E8%99%9F%E5%A4%AA%E7%A9%BA%E6%A2%AD"
+      }
+     },
+     "extract": "挑戰者號太空梭 是由罗克韦尔国际製造、美國國家航空暨太空總署操作的航天飞机轨道器。其名稱源自一艘十九世紀的科學考察船。挑戰者號是繼哥倫比亞號太空梭之後第二架進入太空的太空梭軌道艙，並於1983年4月執行STS-6首航。\n",
+     "extract_html": "<p><b>挑戰者號太空梭</b> 是由罗克韦尔国际製造、美國國家航空暨太空總署操作的航天飞机轨道器。其名稱源自一艘十九世紀的<span class=\"ilh-all\"><span class=\"ilh-page\">科學考察船</span></span>。挑戰者號是繼哥倫比亞號太空梭之後第二架進入太空的太空梭軌道艙，並於1983年4月執行STS-6首航。\n</p>",
+     "normalizedtitle": "挑戰者號太空梭"
+    },
+    {
+     "type": "standard",
+     "title": "STS-51-L",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">STS-51-L</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19050",
+     "titles": {
+      "canonical": "STS-51-L",
+      "normalized": "STS-51-L",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">STS-51-L</span></span>"
+     },
+     "pageid": 376450,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/STS-51-L.svg/langzh-330px-STS-51-L.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 302
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/STS-51-L.svg/langzh-960px-STS-51-L.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 692,
+      "height": 633
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "80845653",
+     "tid": "da66fd70-f918-11f1-8f0c-420605f8bbe2",
+     "timestamp": "2024-02-09T00:36:47Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/STS-51-L",
+       "revisions": "https://zh.wikipedia.org/wiki/STS-51-L?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/STS-51-L?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:STS-51-L"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/STS-51-L",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/STS-51-L",
+       "edit": "https://zh.wikipedia.org/wiki/STS-51-L?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:STS-51-L"
+      }
+     },
+     "extract": "STS-51-L（原先编号STS-33）是历史上第25次航天飞机任务，也是挑战者号航天飞机的第10次太空飞行。发射73秒后，航天飞机于升空过程中突然爆炸，七名宇航员全部遇难。\n",
+     "extract_html": "<p><b>STS-51-L</b>（原先编号STS-33）是历史上第25次航天飞机任务，也是挑战者号航天飞机的第10次太空飞行。发射73秒后，航天飞机于升空过程中突然爆炸，七名宇航员全部遇难。\n</p>",
+     "normalizedtitle": "STS-51-L"
+    }
+   ],
+   "year": 1986
+  },
+  {
+   "text": "中国东北抗日联军建立。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1936年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1936年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18649",
+     "titles": {
+      "canonical": "1936年",
+      "normalized": "1936年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1936年</span></span>"
+     },
+     "pageid": 6887,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95338977",
+     "tid": "384b75a0-f9f1-11f1-8dc3-a8807ab84e08",
+     "timestamp": "2026-10-30T10:45:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1936%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1936%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1936%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1936年"
+    },
+    {
+     "type": "standard",
+     "title": "东北抗日联军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">东北抗日联军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q707629",
+     "titles": {
+      "canonical": "东北抗日联军",
+      "normalized": "东北抗日联军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">东北抗日联军</span></span>"
+     },
+     "pageid": 130402,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Collections_in_Zhao_Shangzhi_Memorial_Hall_05.jpg/330px-Collections_in_Zhao_Shangzhi_Memorial_Hall_05.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 197
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Collections_in_Zhao_Shangzhi_Memorial_Hall_05.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3359,
+      "height": 2002
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94104033",
+     "tid": "fdb60030-f94c-11f1-b8e0-3bc638eb611a",
+     "timestamp": "2026-08-30T08:45:26Z",
+     "description": "中共领导的抗日游击队",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E6%8A%97%E6%97%A5%E8%81%94%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E6%8A%97%E6%97%A5%E8%81%94%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E6%8A%97%E6%97%A5%E8%81%94%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%9C%E5%8C%97%E6%8A%97%E6%97%A5%E8%81%94%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E6%8A%97%E6%97%A5%E8%81%94%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%9C%E5%8C%97%E6%8A%97%E6%97%A5%E8%81%94%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E6%8A%97%E6%97%A5%E8%81%94%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%9C%E5%8C%97%E6%8A%97%E6%97%A5%E8%81%94%E5%86%9B"
+      }
+     },
+     "extract": "东北抗日联军，简称东北抗联、抗联。是抗日战争初期，中共满洲省委依照中共中央《八一宣言》建立抗日民族统一战线的主张和中共驻共产国际代表团的指示，将所领导的抗日武装联合东北地方抗日义勇军改编而成的抗日武装力量。前期由中国共产党领导，但随着中共进行长征和临时中央上海局遭破坏而与之失去联系，先后受中共驻共产国际代表团和苏联领导，1945年8月重新取得与中共的联系。\n",
+     "extract_html": "<p><b>东北抗日联军，</b>简称<b>东北抗联、抗联</b>。是抗日战争初期，中共满洲省委依照中共中央《八一宣言》建立抗日民族统一战线的主张和中共驻共产国际代表团的指示，将所领导的抗日武装联合东北地方抗日义勇军改编而成的抗日武装力量。前期由中国共产党领导，但随着中共进行长征和临时中央上海局遭破坏而与之失去联系，先后受中共驻共产国际代表团和苏联领导，1945年8月重新取得与中共的联系。\n</p>",
+     "normalizedtitle": "东北抗日联军"
+    }
+   ],
+   "year": 1936
+  },
+  {
+   "text": "神聖羅馬皇帝查理五世召集沃爾姆斯議會，討論馬丁·路德和宗教改革的影響。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1521年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1521年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6288",
+     "titles": {
+      "canonical": "1521年",
+      "normalized": "1521年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1521年</span></span>"
+     },
+     "pageid": 15045,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855512",
+     "tid": "afd44ed0-f9a6-11f1-84f6-51021e723cea",
+     "timestamp": "2026-05-30T13:14:47Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1521%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1521%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1521%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1521年"
+    },
+    {
+     "type": "standard",
+     "title": "查理五世_(神圣罗马帝国)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查理五世 (神圣罗马帝国)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q32500",
+     "titles": {
+      "canonical": "查理五世_(神圣罗马帝国)",
+      "normalized": "查理五世 (神圣罗马帝国)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查理五世 (神圣罗马帝国)</span></span>"
+     },
+     "pageid": 70201,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Titiaan_%28ca.1487%E2%80%931576%29_Keizer_Karel_V_-_Alte_Pinakothek_25-01-2017_15-22-18.JPG/330px-Titiaan_%28ca.1487%E2%80%931576%29_Keizer_Karel_V_-_Alte_Pinakothek_25-01-2017_15-22-18.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 550
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Titiaan_%28ca.1487%E2%80%931576%29_Keizer_Karel_V_-_Alte_Pinakothek_25-01-2017_15-22-18.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2256,
+      "height": 3758
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92983401",
+     "tid": "9c546350-f770-11f1-a934-11a1ca2ed3c4",
+     "timestamp": "2026-06-07T17:09:08Z",
+     "description": "神圣罗马帝国皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      }
+     },
+     "extract": "查理五世，神聖羅馬皇帝查理五世（1519年－1556年在位），奧地利大公查理一世（1519年－1521年在位）、西班牙国王卡洛斯一世（1516年－1556年在位）、西西里国王卡洛二世（1516年－1556年在位）、那不勒斯国王卡洛四世（1516年－1556年在位）及尼德蘭領主等王銜。其治下的哈布斯堡君主國國力及幅員皆達巔峰，遍及中歐、東歐、美洲，奠定西班牙帝國於歐洲的霸權。\n",
+     "extract_html": "<p><b>查理五世</b>，神聖羅馬皇帝<b>查理五世</b>（1519年－1556年在位），奧地利大公<b>查理一世</b>（1519年－1521年在位）、西班牙国王<b>卡洛斯一世</b>（1516年－1556年在位）、西西里国王<b>卡洛二世</b>（1516年－1556年在位）、那不勒斯国王<b>卡洛四世</b>（1516年－1556年在位）及尼德蘭領主等王銜。其治下的哈布斯堡君主國國力及幅員皆達巔峰，遍及中歐、東歐、美洲，奠定西班牙帝國於歐洲的霸權。\n</p>",
+     "normalizedtitle": "查理五世 (神圣罗马帝国)"
+    },
+    {
+     "type": "standard",
+     "title": "馬丁·路德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">馬丁·路德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9554",
+     "titles": {
+      "canonical": "馬丁·路德",
+      "normalized": "馬丁·路德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">馬丁·路德</span></span>"
+     },
+     "pageid": 7348,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29_%28cropped%29.jpg/330px-Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 390
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1999,
+      "height": 2363
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95161104",
+     "tid": "df521890-f9f1-11f1-8ba4-04b41e6688a4",
+     "timestamp": "2026-10-19T07:02:45Z",
+     "description": "神學家（1483—1546）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7"
+      }
+     },
+     "extract": "馬丁·路德 OSA，德意志神學家、哲學家，神圣罗马帝国教會司鐸兼神學教授。其於16世紀初發起德意志宗教改革，后来扩展为影響全歐洲的宗教改革，並促成新教的興起。路德強烈質疑贖罪券，反對聖座關於藉金錢換取上帝赦罪的教導。1517年，路德在維滕貝格諸聖堂門前貼出了《關於贖罪券效能的辯論》（即《九十五條論綱》），討論教會腐敗問題，并分別於1520年和1521年拒絕教宗良十世與神聖羅馬皇帝查理五世要求他撤回相關文件的命令。这導致路德最终被聖座判處破門律，同时被帝國定罪。\n",
+     "extract_html": "<p><b>馬丁·路德</b> OSA，德意志神學家、哲學家，神圣罗马帝国教會司鐸兼神學教授。其於16世紀初發起德意志宗教改革，后来扩展为影響全歐洲的宗教改革，並促成新教的興起。路德強烈質疑贖罪券，反對聖座關於藉金錢換取上帝赦罪的教導。1517年，路德在維滕貝格諸聖堂門前貼出了《關於贖罪券效能的辯論》（即《九十五條論綱》），討論教會腐敗問題，并分別於1520年和1521年拒絕教宗良十世與神聖羅馬皇帝查理五世要求他撤回相關文件的命令。这導致路德最终被聖座判處破門律，同时被帝國定罪。\n</p>",
+     "normalizedtitle": "馬丁·路德"
+    },
+    {
+     "type": "standard",
+     "title": "宗教改革",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">宗教改革</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12562",
+     "titles": {
+      "canonical": "宗教改革",
+      "normalized": "宗教改革",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">宗教改革</span></span>"
+     },
+     "pageid": 173221,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/95Thesen.jpg/330px-95Thesen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 246
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/81/95Thesen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 654,
+      "height": 488
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95519747",
+     "tid": "562d35f0-f941-11f1-9a39-9af407429348",
+     "timestamp": "2026-11-11T00:46:41Z",
+     "description": "基督教在16世纪至17世纪的教派分裂及改革運動",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%97%E6%95%99%E6%94%B9%E9%9D%A9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AE%97%E6%95%99%E6%94%B9%E9%9D%A9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%97%E6%95%99%E6%94%B9%E9%9D%A9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%97%E6%95%99%E6%94%B9%E9%9D%A9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%97%E6%95%99%E6%94%B9%E9%9D%A9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AE%97%E6%95%99%E6%94%B9%E9%9D%A9",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%97%E6%95%99%E6%94%B9%E9%9D%A9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%97%E6%95%99%E6%94%B9%E9%9D%A9"
+      }
+     },
+     "extract": "宗教改革 是指西方基督教在16世纪至17世纪的神學改革運動，源於天主教會內部對教宗與教會當局在宗教及政治權力上的挑戰，主要由馬丁·路德、約翰·加爾文、烏利希·慈運理、亨利八世等神學家及政治領袖发起。其直接造成基督教的第二次大分裂，形成今日基督教三大分支之一的新教。\n",
+     "extract_html": "<p><b>宗教改革</b> 是指西方基督教在16世纪至17世纪的神學改革運動，源於天主教會內部對教宗與教會當局在宗教及政治權力上的挑戰，主要由馬丁·路德、約翰·加爾文、烏利希·慈運理、亨利八世等神學家及政治領袖发起。其直接造成基督教的第二次大分裂，形成今日基督教三大分支之一的新教。\n</p>",
+     "normalizedtitle": "宗教改革"
+    }
+   ],
+   "year": 1521
+  },
+  {
+   "text": "教宗額我略七世在卡諾莎城堡會見神聖羅馬皇帝亨利四世，並解除對其的絕罰。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1077年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1077年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19441",
+     "titles": {
+      "canonical": "1077年",
+      "normalized": "1077年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1077年</span></span>"
+     },
+     "pageid": 14602,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92792643",
+     "tid": "1823a990-f646-11f1-981f-24d1895b9a5f",
+     "timestamp": "2026-05-25T14:10:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1077%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1077%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1077%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1077%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1077%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1077%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1077%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1077%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1077年"
+    },
+    {
+     "type": "standard",
+     "title": "額我略七世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">額我略七世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q133063",
+     "titles": {
+      "canonical": "額我略七世",
+      "normalized": "額我略七世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">額我略七世</span></span>"
+     },
+     "pageid": 66811,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gregory_VII.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 253,
+      "height": 479
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gregory_VII.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 253,
+      "height": 479
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90114567",
+     "tid": "b92188b0-f918-11f1-bdbe-b556c209d4c5",
+     "timestamp": "2025-11-20T02:34:34Z",
+     "description": "天主教會第157任教宗",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A1%8D%E6%88%91%E7%95%A5%E4%B8%83%E4%B8%96"
+      }
+     },
+     "extract": "聖額我略七世 原名索瓦纳的希尔德布兰德，於圖夏出生。他于1073年4月22日當选教宗，同年6月30日即位至1085年5月25日為止。他是以一致欢呼的方式當選教宗。\n",
+     "extract_html": "<p>聖<b>額我略七世</b> 原名<b>索瓦纳的希尔德布兰德</b>，於<span class=\"ilh-all\"><span class=\"ilh-page\">圖夏</span></span>出生。他于1073年4月22日當选教宗，同年6月30日即位至1085年5月25日為止。他是以一致欢呼的方式當選教宗。\n</p>",
+     "normalizedtitle": "額我略七世"
+    },
+    {
+     "type": "standard",
+     "title": "亨利四世_(神圣罗马帝国)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亨利四世 (神圣罗马帝国)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q60094",
+     "titles": {
+      "canonical": "亨利四世_(神圣罗马帝国)",
+      "normalized": "亨利四世 (神圣罗马帝国)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亨利四世 (神圣罗马帝国)</span></span>"
+     },
+     "pageid": 65449,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Heinrich_Regen.jpg/330px-Heinrich_Regen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 197
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Heinrich_Regen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1738,
+      "height": 1038
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95851508",
+     "tid": "8abd0a60-f75d-11f1-97bd-d9510fb683c9",
+     "timestamp": "2026-11-27T02:25:54Z",
+     "description": "神聖羅馬帝國皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%A8%E5%88%A9%E5%9B%9B%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      }
+     },
+     "extract": "亨利四世，萨利安王朝的第三位罗马人民的国王（1056年—1105年在位）和神聖羅馬皇帝（1084年加冕）。他也是德意志的巴伐利亚公爵。亨利四世在他的統治末期（1103年）曾首次頒佈“天主的和平”，禁止諸侯私戰。他与教宗格里高利七世之间围绕主教叙任权爆发了激烈的叙任权斗争。\n",
+     "extract_html": "<p><b>亨利四世</b>，萨利安王朝的第三位罗马人民的国王（1056年—1105年在位）和神聖羅馬皇帝（1084年加冕）。他也是德意志的巴伐利亚公爵。亨利四世在他的統治末期（1103年）曾首次頒佈“天主的和平”，禁止諸侯私戰。他与教宗格里高利七世之间围绕主教叙任权爆发了激烈的叙任权斗争。\n</p>",
+     "normalizedtitle": "亨利四世 (神圣罗马帝国)"
+    },
+    {
+     "type": "standard",
+     "title": "叙任权斗争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">叙任权斗争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q154764",
+     "titles": {
+      "canonical": "叙任权斗争",
+      "normalized": "叙任权斗争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">叙任权斗争</span></span>"
+     },
+     "pageid": 1019632,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Investiturewoodcut.jpg/330px-Investiturewoodcut.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 378
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/11/Investiturewoodcut.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2297,
+      "height": 2631
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94821830",
+     "tid": "41afb4e0-f57c-11f1-ac03-676a8b860ca4",
+     "timestamp": "2026-10-07T11:52:01Z",
+     "description": "中世紀歐洲最著名的重大衝突事件之一",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%99%E4%BB%BB%E6%9D%83%E6%96%97%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8F%99%E4%BB%BB%E6%9D%83%E6%96%97%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%99%E4%BB%BB%E6%9D%83%E6%96%97%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%99%E4%BB%BB%E6%9D%83%E6%96%97%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%99%E4%BB%BB%E6%9D%83%E6%96%97%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8F%99%E4%BB%BB%E6%9D%83%E6%96%97%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%99%E4%BB%BB%E6%9D%83%E6%96%97%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%99%E4%BB%BB%E6%9D%83%E6%96%97%E4%BA%89"
+      }
+     },
+     "extract": "叙任权斗争 或叙任权争夺，指的是一系列發生在西歐中世纪的重大冲突事件，矛盾双方為天主教会和世俗君主。在11和12世纪之际，数位教宗挑战和指责西欧君主所握有的圣职任命权和授予权。\n",
+     "extract_html": "<p><b>叙任权斗争</b> 或<b>叙任权争夺</b>，指的是一系列發生在西歐中世纪的重大冲突事件，矛盾双方為天主教会和世俗君主。在11和12世纪之际，数位教宗挑战和指责西欧君主所握有的圣职任命权和授予权。\n</p>",
+     "normalizedtitle": "叙任权斗争"
+    }
+   ],
+   "year": 1077
+  },
+  {
+   "text": "哈里發阿里·本·阿比·塔利卜遭到暗殺，宣告穆罕默德死後開啟的正統哈里發時期結束。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "661年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">661年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q30084",
+     "titles": {
+      "canonical": "661年",
+      "normalized": "661年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">661年</span></span>"
+     },
+     "pageid": 14111,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92766353",
+     "tid": "4097b000-f7ff-11f1-8ec6-f573bc7b79ac",
+     "timestamp": "2026-05-23T14:18:10Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/661%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/661%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/661%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:661%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/661%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/661%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/661%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:661%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "661年"
+    },
+    {
+     "type": "standard",
+     "title": "哈里发",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈里发</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q65997",
+     "titles": {
+      "canonical": "哈里发",
+      "normalized": "哈里发",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈里发</span></span>"
+     },
+     "pageid": 130623,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/UsulALFiqh.svg/langzh-330px-UsulALFiqh.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/UsulALFiqh.svg/langzh-960px-UsulALFiqh.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 576,
+      "height": 576
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92224124",
+     "tid": "10e71ac0-f896-11f1-b7bc-be91ef66ddb6",
+     "timestamp": "2026-04-09T17:21:58Z",
+     "description": "以穆罕默德继承人自居的君主头衔",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%87%8C%E5%8F%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%87%8C%E5%8F%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%87%8C%E5%8F%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E9%87%8C%E5%8F%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%87%8C%E5%8F%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%93%88%E9%87%8C%E5%8F%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%87%8C%E5%8F%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E9%87%8C%E5%8F%91"
+      }
+     },
+     "extract": "哈里发，為哈里發國 與烏瑪的統治者，是伊斯兰教的宗教及世俗的最高统治者的称号。最早源自於，意為繼承者，指先知穆罕默德的繼承者。在穆罕默德死後，其弟子以「安拉使者的繼承者」 為名號，繼續領導伊斯蘭教，隨後稱號簡化為哈里發，所謂的四大哈里發為巴克爾、歐瑪爾、奧斯曼和阿里。\n",
+     "extract_html": "<p><b>哈里发</b>，為哈里發國 與烏瑪的統治者，是伊斯兰教的宗教及世俗的最高统治者的称号。最早源自於，意為繼承者，指先知穆罕默德的繼承者。在穆罕默德死後，其弟子以「安拉使者的繼承者」 為名號，繼續領導伊斯蘭教，隨後稱號簡化為哈里發，所謂的四大哈里發為巴克爾、歐瑪爾、奧斯曼和阿里。\n</p>",
+     "normalizedtitle": "哈里发"
+    },
+    {
+     "type": "standard",
+     "title": "阿里·本·阿比·塔利卜",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿里·本·阿比·塔利卜</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q39619",
+     "titles": {
+      "canonical": "阿里·本·阿比·塔利卜",
+      "normalized": "阿里·本·阿比·塔利卜",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿里·本·阿比·塔利卜</span></span>"
+     },
+     "pageid": 124611,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Rashidun_Caliph_Ali_ibn_Abi_Talib_-_%D8%B9%D9%84%D9%8A_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B7%D8%A7%D9%84%D8%A8.svg/langzh-330px-Rashidun_Caliph_Ali_ibn_Abi_Talib_-_%D8%B9%D9%84%D9%8A_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B7%D8%A7%D9%84%D8%A8.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Rashidun_Caliph_Ali_ibn_Abi_Talib_-_%D8%B9%D9%84%D9%8A_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B7%D8%A7%D9%84%D8%A8.svg/langzh-1280px-Rashidun_Caliph_Ali_ibn_Abi_Talib_-_%D8%B9%D9%84%D9%8A_%D8%A8%D9%86_%D8%A3%D8%A8%D9%8A_%D8%B7%D8%A7%D9%84%D8%A8.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 1200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95972483",
+     "tid": "494e9820-f9f4-11f1-ac10-8a8259c6f1b9",
+     "timestamp": "2026-12-04T04:37:55Z",
+     "description": "伊斯蘭先知穆罕默德的堂弟和女婿",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%C2%B7%E6%9C%AC%C2%B7%E9%98%BF%E6%AF%94%C2%B7%E5%A1%94%E5%88%A9%E5%8D%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%C2%B7%E6%9C%AC%C2%B7%E9%98%BF%E6%AF%94%C2%B7%E5%A1%94%E5%88%A9%E5%8D%9C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%C2%B7%E6%9C%AC%C2%B7%E9%98%BF%E6%AF%94%C2%B7%E5%A1%94%E5%88%A9%E5%8D%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%87%8C%C2%B7%E6%9C%AC%C2%B7%E9%98%BF%E6%AF%94%C2%B7%E5%A1%94%E5%88%A9%E5%8D%9C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%C2%B7%E6%9C%AC%C2%B7%E9%98%BF%E6%AF%94%C2%B7%E5%A1%94%E5%88%A9%E5%8D%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E9%87%8C%C2%B7%E6%9C%AC%C2%B7%E9%98%BF%E6%AF%94%C2%B7%E5%A1%94%E5%88%A9%E5%8D%9C",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%C2%B7%E6%9C%AC%C2%B7%E9%98%BF%E6%AF%94%C2%B7%E5%A1%94%E5%88%A9%E5%8D%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%87%8C%C2%B7%E6%9C%AC%C2%B7%E9%98%BF%E6%AF%94%C2%B7%E5%A1%94%E5%88%A9%E5%8D%9C"
+      }
+     },
+     "extract": "阿里·本·艾比·塔利卜，簡稱阿里 是先知穆罕默德（穆圣）的堂弟及女婿，在656年—661年統治阿拉伯帝国。穆罕默德開宗立派時，阿里也是首批接受啟示者之一，被稱為「安拉的雄獅」。\n",
+     "extract_html": "<p><b>阿里·本·艾比·塔利卜</b>，簡稱<b>阿里</b> 是先知穆罕默德（穆圣）的堂弟及女婿，在656年—661年統治阿拉伯帝国。穆罕默德開宗立派時，阿里也是首批接受啟示者之一，被稱為「安拉的雄獅」。\n</p>",
+     "normalizedtitle": "阿里·本·阿比·塔利卜"
+    },
+    {
+     "type": "standard",
+     "title": "穆罕默德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">穆罕默德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9458",
+     "titles": {
+      "canonical": "穆罕默德",
+      "normalized": "穆罕默德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">穆罕默德</span></span>"
+     },
+     "pageid": 40921,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Calligraphic_representation_of_Muhammad%27s_name.png/330px-Calligraphic_representation_of_Muhammad%27s_name.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 332
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Calligraphic_representation_of_Muhammad%27s_name.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1073,
+      "height": 1080
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95434748",
+     "tid": "6919e120-f911-11f1-864c-9623de825e10",
+     "timestamp": "2026-11-07T00:17:00Z",
+     "description": "阿拉伯政治領袖和伊斯蘭教的創始人",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7"
+      }
+     },
+     "extract": "穆罕默德 是伊斯蘭教的創立者及先知，早期穆斯林社群的政治、宗教及軍事領導人。他的全名是艾布·卡西姆·穆罕默德·本·阿卜杜拉·本·阿卜杜勒·穆塔里布·本·哈希姆，通稱「穆罕默德」；以往有馬哈麻、馬合麻等異譯，中國穆斯林又尊稱為穆聖、馬聖人。\n",
+     "extract_html": "<p><b>穆罕默德</b> 是伊斯蘭教的創立者及先知，早期穆斯林社群的政治、宗教及軍事領導人。他的全名是<b>艾布·卡西姆·穆罕默德·本·阿卜杜拉·本·阿卜杜勒·穆塔里布·本·哈希姆</b>，通稱「穆罕默德」；以往有<b>馬哈麻</b>、<b>馬合麻</b>等異譯，中國穆斯林又尊稱為<b>穆聖</b>、<b>馬聖人</b>。\n</p>",
+     "normalizedtitle": "穆罕默德"
+    }
+   ],
+   "year": 661
+  }
+ ]
+}

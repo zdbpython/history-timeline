@@ -1,0 +1,964 @@
+{
+ "selected": [
+  {
+   "text": "泰國皇家軍隊發動軍事政變，推翻時任總理差猜·春哈旺。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1991年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1991年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2062",
+     "titles": {
+      "canonical": "1991年",
+      "normalized": "1991年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1991年</span></span>"
+     },
+     "pageid": 5147,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95897298",
+     "tid": "ad615ab0-f5cf-11f1-8635-2ec463f1f70c",
+     "timestamp": "2026-11-29T07:42:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1991%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1991%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1991%E5%B9%B4"
+      }
+     },
+     "extract": "1991年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1991年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1991年"
+    },
+    {
+     "type": "standard",
+     "title": "泰国皇家军队",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泰国皇家军队</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q947702",
+     "titles": {
+      "canonical": "泰国皇家军队",
+      "normalized": "泰国皇家军队",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泰国皇家军队</span></span>"
+     },
+     "pageid": 805956,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Emblem_of_the_Royal_Thai_Armed_Forces_%282025%29.svg/langzh-330px-Emblem_of_the_Royal_Thai_Armed_Forces_%282025%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 411
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Emblem_of_the_Royal_Thai_Armed_Forces_%282025%29.svg/langzh-960px-Emblem_of_the_Royal_Thai_Armed_Forces_%282025%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 602,
+      "height": 750
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95039069",
+     "tid": "7653bc90-f7d5-11f1-bbfb-20a99df11110",
+     "timestamp": "2026-10-14T18:22:39Z",
+     "description": "泰國皇家武裝部隊",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9B%BD%E7%9A%87%E5%AE%B6%E5%86%9B%E9%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9B%BD%E7%9A%87%E5%AE%B6%E5%86%9B%E9%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9B%BD%E7%9A%87%E5%AE%B6%E5%86%9B%E9%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%B0%E5%9B%BD%E7%9A%87%E5%AE%B6%E5%86%9B%E9%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9B%BD%E7%9A%87%E5%AE%B6%E5%86%9B%E9%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%B0%E5%9B%BD%E7%9A%87%E5%AE%B6%E5%86%9B%E9%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%9B%BD%E7%9A%87%E5%AE%B6%E5%86%9B%E9%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%B0%E5%9B%BD%E7%9A%87%E5%AE%B6%E5%86%9B%E9%98%9F"
+      }
+     },
+     "extract": "泰国皇家军队 是泰王國的軍隊。泰王國皇家军队效忠于泰国国王和人民，但素有干政传统，自1932年開始頒布第一部泰王國憲法實施君主立憲後，至2013年軍方發動超過十八次的軍事政變，並在1992年前藉著軍政府長期掌權。近年的主要政變有1991年、2006年和2014年等军事政变。\n",
+     "extract_html": "<p><b>泰国皇家军队</b> 是泰王國的軍隊。泰王國皇家军队效忠于泰国国王和人民，但素有干政传统，自1932年開始頒布第一部<span class=\"ilh-all\"><span class=\"ilh-page\">泰王國憲法</span></span>實施君主立憲後，至2013年軍方發動超過十八次的軍事政變，並在1992年前藉著軍政府長期掌權。近年的主要政變有1991年、2006年和2014年等军事政变。\n</p>",
+     "normalizedtitle": "泰国皇家军队"
+    },
+    {
+     "type": "standard",
+     "title": "1991年泰国军事政变",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1991年泰国军事政变</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6585266",
+     "titles": {
+      "canonical": "1991年泰国军事政变",
+      "normalized": "1991年泰国军事政变",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1991年泰国军事政变</span></span>"
+     },
+     "pageid": 393070,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "87740061",
+     "tid": "cb23ce60-f7ec-11f1-9200-d77c85ae39ee",
+     "timestamp": "2025-06-13T23:42:34Z",
+     "description": "泰國境內的一次軍事政變",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4%E6%B3%B0%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%94%BF%E5%8F%98",
+       "revisions": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4%E6%B3%B0%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%94%BF%E5%8F%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4%E6%B3%B0%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%94%BF%E5%8F%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1991%E5%B9%B4%E6%B3%B0%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%94%BF%E5%8F%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4%E6%B3%B0%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%94%BF%E5%8F%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1991%E5%B9%B4%E6%B3%B0%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%94%BF%E5%8F%98",
+       "edit": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4%E6%B3%B0%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%94%BF%E5%8F%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1991%E5%B9%B4%E6%B3%B0%E5%9B%BD%E5%86%9B%E4%BA%8B%E6%94%BF%E5%8F%98"
+      }
+     },
+     "extract": "1991年泰國軍事政變，是泰国皇家军队以推翻當時泰國首相差猜·春哈旺而發動的军事政變。\n",
+     "extract_html": "<p><b>1991年泰國軍事政變</b>，是泰国皇家军队以推翻當時泰國首相差猜·春哈旺而發動的军事政變。\n</p>",
+     "normalizedtitle": "1991年泰国军事政变"
+    },
+    {
+     "type": "standard",
+     "title": "差猜·春哈旺",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">差猜·春哈旺</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q701841",
+     "titles": {
+      "canonical": "差猜·春哈旺",
+      "normalized": "差猜·春哈旺",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">差猜·春哈旺</span></span>"
+     },
+     "pageid": 206313,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Chatichai_Choonhavan.jpg/330px-Chatichai_Choonhavan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 452
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/78/Chatichai_Choonhavan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1394,
+      "height": 1908
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93146406",
+     "tid": "fa578d40-f82b-11f1-b3c7-104aa5ddf90f",
+     "timestamp": "2026-06-21T02:33:44Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%AE%E7%8C%9C%C2%B7%E6%98%A5%E5%93%88%E6%97%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%AE%E7%8C%9C%C2%B7%E6%98%A5%E5%93%88%E6%97%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%AE%E7%8C%9C%C2%B7%E6%98%A5%E5%93%88%E6%97%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%AE%E7%8C%9C%C2%B7%E6%98%A5%E5%93%88%E6%97%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%AE%E7%8C%9C%C2%B7%E6%98%A5%E5%93%88%E6%97%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%AE%E7%8C%9C%C2%B7%E6%98%A5%E5%93%88%E6%97%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%AE%E7%8C%9C%C2%B7%E6%98%A5%E5%93%88%E6%97%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%AE%E7%8C%9C%C2%B7%E6%98%A5%E5%93%88%E6%97%BA"
+      }
+     },
+     "extract": "差猜·春哈旺，泰国第17任泰國總理（1988年—1991年）。\n",
+     "extract_html": "<p><b>差猜·春哈旺</b>，泰国第17任泰國總理（1988年—1991年）。\n</p>",
+     "normalizedtitle": "差猜·春哈旺"
+    }
+   ],
+   "year": 1991
+  },
+  {
+   "text": "西班牙發生軍事政變，以失敗告終。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1981年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1981年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2437",
+     "titles": {
+      "canonical": "1981年",
+      "normalized": "1981年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1981年</span></span>"
+     },
+     "pageid": 22651,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92940733",
+     "tid": "38b90480-f9f1-11f1-88db-872ec4e8be41",
+     "timestamp": "2026-06-04T01:06:30Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1981%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1981%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1981%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1981年"
+    },
+    {
+     "type": "standard",
+     "title": "西班牙",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西班牙</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q29",
+     "titles": {
+      "canonical": "西班牙",
+      "normalized": "西班牙",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西班牙</span></span>"
+     },
+     "pageid": 971,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/langzh-330px-Flag_of_Spain.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/langzh-960px-Flag_of_Spain.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 750,
+      "height": 500
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96111030",
+     "tid": "808d5d40-f93f-11f1-8291-180084a0c04f",
+     "timestamp": "2026-12-15T12:44:44Z",
+     "description": "西南歐國家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 40.463667,
+      "lon": -3.74922
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E7%8F%AD%E7%89%99"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E7%8F%AD%E7%89%99",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E7%8F%AD%E7%89%99"
+      }
+     },
+     "extract": "西班牙王国，通稱西班牙，是位於欧洲南部的君主立宪制国家，首都及最大城市为马德里。其大部分领土位于伊比利亚半岛上，占到了伊比利亚半岛总面积之六分之五。西班牙其他领土还包括大西洋的加那利群岛、地中海的巴利阿里群島以及非洲的休达和梅利利亚。该国大陆南部与直布罗陀接壤；东南部靠地中海；北倚法国、安道尔和比斯开湾；西边是葡萄牙和大西洋。按面积算，西班牙为欧洲联盟的第二大国家，也是人口第四多的欧盟成员国。\n",
+     "extract_html": "<p><b>西班牙王国</b>，通稱<b>西班牙</b>，是位於欧洲南部的君主立宪制国家，首都及最大城市为马德里。其大部分领土位于伊比利亚半岛上，占到了伊比利亚半岛总面积之六分之五。西班牙其他领土还包括大西洋的加那利群岛、地中海的巴利阿里群島以及非洲的休达和梅利利亚。该国大陆南部与直布罗陀接壤；东南部靠地中海；北倚法国、安道尔和比斯开湾；西边是葡萄牙和大西洋。按面积算，西班牙为欧洲联盟的第二大国家，也是人口第四多的欧盟成员国。\n</p>",
+     "normalizedtitle": "西班牙"
+    },
+    {
+     "type": "standard",
+     "title": "1981年西班牙未遂政变",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1981年西班牙未遂政变</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q215337",
+     "titles": {
+      "canonical": "1981年西班牙未遂政变",
+      "normalized": "1981年西班牙未遂政变",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1981年西班牙未遂政变</span></span>"
+     },
+     "pageid": 6748216,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Congreso_de_los_diputados%2C_Tribuna%2C_Madrid%2C_Espa%C3%B1a%2C_2015_01.JPG/330px-Congreso_de_los_diputados%2C_Tribuna%2C_Madrid%2C_Espa%C3%B1a%2C_2015_01.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Congreso_de_los_diputados%2C_Tribuna%2C_Madrid%2C_Espa%C3%B1a%2C_2015_01.JPG/3840px-Congreso_de_los_diputados%2C_Tribuna%2C_Madrid%2C_Espa%C3%B1a%2C_2015_01.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93269487",
+     "tid": "b4707f50-f74d-11f1-b06e-7c28fc4a0e41",
+     "timestamp": "2026-07-01T05:49:36Z",
+     "description": "西班牙未遂政變",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4%E8%A5%BF%E7%8F%AD%E7%89%99%E6%9C%AA%E9%81%82%E6%94%BF%E5%8F%98",
+       "revisions": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4%E8%A5%BF%E7%8F%AD%E7%89%99%E6%9C%AA%E9%81%82%E6%94%BF%E5%8F%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4%E8%A5%BF%E7%8F%AD%E7%89%99%E6%9C%AA%E9%81%82%E6%94%BF%E5%8F%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1981%E5%B9%B4%E8%A5%BF%E7%8F%AD%E7%89%99%E6%9C%AA%E9%81%82%E6%94%BF%E5%8F%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4%E8%A5%BF%E7%8F%AD%E7%89%99%E6%9C%AA%E9%81%82%E6%94%BF%E5%8F%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1981%E5%B9%B4%E8%A5%BF%E7%8F%AD%E7%89%99%E6%9C%AA%E9%81%82%E6%94%BF%E5%8F%98",
+       "edit": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4%E8%A5%BF%E7%8F%AD%E7%89%99%E6%9C%AA%E9%81%82%E6%94%BF%E5%8F%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1981%E5%B9%B4%E8%A5%BF%E7%8F%AD%E7%89%99%E6%9C%AA%E9%81%82%E6%94%BF%E5%8F%98"
+      }
+     },
+     "extract": "1981年西班牙未遂政变，通称「23-F」，是1981年2月23日下午发生在西班牙的未遂政變。當日，西班牙国民警卫队中校安东尼奥·特赫罗带领约一百五十名军人，冲进眾議院，武力劫持正在开会的众议员和内阁成员，企图推翻政府。在胡安·卡洛斯国王的指挥下，政府军在政变发生18小时后和平解放众议院。\n",
+     "extract_html": "<p><b>1981年西班牙未遂政变</b>，通称「<b>23-F</b>」，是1981年2月23日下午发生在西班牙的未遂政變。當日，西班牙国民警卫队中校安东尼奥·特赫罗带领约一百五十名军人，冲进眾議院，武力劫持正在开会的众议员和内阁成员，企图推翻政府。在胡安·卡洛斯国王的指挥下，政府军在政变发生18小时后和平解放众议院。\n</p>",
+     "normalizedtitle": "1981年西班牙未遂政变"
+    }
+   ],
+   "year": 1981
+  },
+  {
+   "text": "日本民间军国主义团体黑龙会成立。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1901年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1901年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2035",
+     "titles": {
+      "canonical": "1901年",
+      "normalized": "1901年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1901年</span></span>"
+     },
+     "pageid": 12208,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860457",
+     "tid": "78df3420-f7ae-11f1-97c1-79c59bf5d1e6",
+     "timestamp": "2026-05-31T01:18:17Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1901%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1901%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1901%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1901%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1901%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1901%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1901%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1901%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1901年"
+    },
+    {
+     "type": "standard",
+     "title": "日本",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日本</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17",
+     "titles": {
+      "canonical": "日本",
+      "normalized": "日本",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日本</span></span>"
+     },
+     "pageid": 247418,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/langzh-330px-Flag_of_Japan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/langzh-960px-Flag_of_Japan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95813121",
+     "tid": "43553f40-f9f5-11f1-9c1d-ffdd18d4e781",
+     "timestamp": "2026-11-25T05:11:22Z",
+     "description": "東亞國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E6%9C%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%97%A5%E6%9C%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E6%9C%AC"
+      }
+     },
+     "extract": "日本國，通稱日本，是位於東亞的島嶼國家。國土全境以北海道、本州、四國、九州等4個本島為基礎的14,125座島嶼組成，周圍被太平洋及鄂霍次克海、日本海、东海等陆缘海環抱；東北與存有主權爭議的千島群島鄰接、西鄰朝鮮半島及俄屬遠東、西南則以琉球群島与臺灣、中国大陆隔海相望。日本全國以八大地方為基礎劃分為47個都道府縣，总面積約37.8萬平方公里，其中75%屬山地丘陵地帶。總人口約1.2億，其中逾3,300萬人居住在首都東京及周邊數縣構成的首都圈，人口規模居於世界各大都市圈前列。政治上施行单一制及议会制君主立宪制，君主天皇為國家及國民團結的象徵，實際的政治權力則由國會與首相所領導的內閣掌理。\n",
+     "extract_html": "<p><b>日本國</b>，通稱<b>日本</b>，是位於東亞的島嶼國家。國土全境以北海道、本州、四國、九州等4個本島為基礎的14,125座島嶼組成，周圍被太平洋及鄂霍次克海、日本海、东海等陆缘海環抱；東北與存有主權爭議的千島群島鄰接、西鄰朝鮮半島及俄屬遠東、西南則以琉球群島与臺灣、中国大陆隔海相望。日本全國以八大地方為基礎劃分為47個都道府縣，总面積約37.8萬平方公里，其中75%屬山地丘陵地帶。總人口約1.2億，其中逾3,300萬人居住在首都東京及周邊數縣構成的首都圈，人口規模居於世界各大都市圈前列。政治上施行单一制及议会制君主立宪制，君主天皇為國家及國民團結的象徵，實際的政治權力則由國會與首相所領導的內閣掌理。\n</p>",
+     "normalizedtitle": "日本"
+    },
+    {
+     "type": "standard",
+     "title": "军国主义",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">军国主义</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q177266",
+     "titles": {
+      "canonical": "军国主义",
+      "normalized": "军国主义",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">军国主义</span></span>"
+     },
+     "pageid": 179767,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Gari-Melchers-War-Highsmith.jpeg/330px-Gari-Melchers-War-Highsmith.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 113
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Gari-Melchers-War-Highsmith.jpeg/3840px-Gari-Melchers-War-Highsmith.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5436,
+      "height": 1865
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95747836",
+     "tid": "5650f1c0-f919-11f1-a16c-3e1966bad0a3",
+     "timestamp": "2026-11-22T00:14:07Z",
+     "description": "一種認為軍事力量是國家安全的基礎，並將保證軍事力量視作為社會最重要目標的意識形態。",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%86%9B%E5%9B%BD%E4%B8%BB%E4%B9%89"
+      }
+     },
+     "extract": "軍國主義，是軍隊在政治、經濟、教育、文化等各領域都具備強大影響力，而在一國的政治及行政層級上採取軍事優先的政治社會體制或意識形態；或是認為國家應保有強大軍事力量用以侵略、防衛或提升國家利益的意識形態。\n",
+     "extract_html": "<p><b>軍國主義</b>，是軍隊在政治、經濟、教育、文化等各領域都具備強大影響力，而在一國的政治及行政層級上採取軍事優先的政治社會體制或意識形態；或是認為國家應保有強大軍事力量用以侵略、防衛或提升國家利益的意識形態。\n</p>",
+     "normalizedtitle": "军国主义"
+    },
+    {
+     "type": "standard",
+     "title": "黑龙会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">黑龙会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q171850",
+     "titles": {
+      "canonical": "黑龙会",
+      "normalized": "黑龙会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">黑龙会</span></span>"
+     },
+     "pageid": 235117,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92987632",
+     "tid": "56664e80-f919-11f1-bbbf-d0abc6a14c74",
+     "timestamp": "2026-06-08T04:08:44Z",
+     "description": "秘密结社",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BB%91%E9%BE%99%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%BB%91%E9%BE%99%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BB%91%E9%BE%99%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BB%91%E9%BE%99%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BB%91%E9%BE%99%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%BB%91%E9%BE%99%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BB%91%E9%BE%99%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BB%91%E9%BE%99%E4%BC%9A"
+      }
+     },
+     "extract": "黑龙会，日本軍國主義和泛亞主義组织，成立于1901年。1945年遭勒令解散，2008年重建。\n",
+     "extract_html": "<p><b>黑龙会</b>，日本軍國主義和泛亞主義组织，成立于1901年。1945年遭勒令解散，2008年重建。\n</p>",
+     "normalizedtitle": "黑龙会"
+    }
+   ],
+   "year": 1901
+  },
+  {
+   "text": "墨西哥將領·德·聖安納率領軍隊襲擊軍隊，之戰（圖）爆發。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1836年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1836年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7601",
+     "titles": {
+      "canonical": "1836年",
+      "normalized": "1836年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1836年</span></span>"
+     },
+     "pageid": 15363,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860235",
+     "tid": "135ac030-f5e0-11f1-95ce-3e7592fd45b8",
+     "timestamp": "2026-05-31T00:46:45Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1836%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1836%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1836%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1836%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1836年"
+    },
+    {
+     "type": "standard",
+     "title": "安东尼奥·洛佩斯·德·圣安纳",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">安东尼奥·洛佩斯·德·圣安纳</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q189145",
+     "titles": {
+      "canonical": "安东尼奥·洛佩斯·德·圣安纳",
+      "normalized": "安东尼奥·洛佩斯·德·圣安纳",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">安东尼奥·洛佩斯·德·圣安纳</span></span>"
+     },
+     "pageid": 255718,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Presidente_Antonio_L%C3%B3pez_de_Santa_Anna.jpg/330px-Presidente_Antonio_L%C3%B3pez_de_Santa_Anna.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 393
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/51/Presidente_Antonio_L%C3%B3pez_de_Santa_Anna.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2569,
+      "height": 3060
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94578961",
+     "tid": "5756a1f0-f919-11f1-be10-350f423ed35d",
+     "timestamp": "2026-09-26T06:53:03Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%C2%B7%E6%B4%9B%E4%BD%A9%E6%96%AF%C2%B7%E5%BE%B7%C2%B7%E5%9C%A3%E5%AE%89%E7%BA%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%C2%B7%E6%B4%9B%E4%BD%A9%E6%96%AF%C2%B7%E5%BE%B7%C2%B7%E5%9C%A3%E5%AE%89%E7%BA%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%C2%B7%E6%B4%9B%E4%BD%A9%E6%96%AF%C2%B7%E5%BE%B7%C2%B7%E5%9C%A3%E5%AE%89%E7%BA%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%C2%B7%E6%B4%9B%E4%BD%A9%E6%96%AF%C2%B7%E5%BE%B7%C2%B7%E5%9C%A3%E5%AE%89%E7%BA%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%C2%B7%E6%B4%9B%E4%BD%A9%E6%96%AF%C2%B7%E5%BE%B7%C2%B7%E5%9C%A3%E5%AE%89%E7%BA%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%C2%B7%E6%B4%9B%E4%BD%A9%E6%96%AF%C2%B7%E5%BE%B7%C2%B7%E5%9C%A3%E5%AE%89%E7%BA%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%C2%B7%E6%B4%9B%E4%BD%A9%E6%96%AF%C2%B7%E5%BE%B7%C2%B7%E5%9C%A3%E5%AE%89%E7%BA%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%89%E4%B8%9C%E5%B0%BC%E5%A5%A5%C2%B7%E6%B4%9B%E4%BD%A9%E6%96%AF%C2%B7%E5%BE%B7%C2%B7%E5%9C%A3%E5%AE%89%E7%BA%B3"
+      }
+     },
+     "extract": "安东尼奥·德·帕杜亚·马里亚·塞韦里诺·洛佩斯·德·圣安纳-佩雷斯·德·莱夫龙，简称圣安纳，是19世纪墨西哥将军和独裁者，在1833年至1855年八次担任墨西哥总统。圣安纳幾乎為當時所有爭執的雙方作過戰。幾次戰鬥的勝利使他聲望大增，其中包括1829年抵抗西班牙重新占領墨西哥的戰鬥。但是他的失敗同樣使他聲名狼藉，1836年平定德克薩斯叛亂時，他於聖哈辛托被山姆·休斯頓擊敗並俘虜。1846年墨西哥戰爭爆發後，美國總統詹姆斯·諾克斯·波爾克派船送他回國執行和平使命，但他回國後反而領導墨西哥軍隊反對美國，直到1855年被擊敗而流亡國外。馬克西米連被扶植登上墨西哥皇位時，他表示願意為其效勞但同時也表示願與其反對者合作，均遭拒絕。最後1874年返回墨西哥在貧困中死去。\n",
+     "extract_html": "<p><b>安东尼奥·德·帕杜亚·马里亚·塞韦里诺·洛佩斯·德·圣安纳-佩雷斯·德·莱夫龙</b>，简称<b>圣安纳</b>，是19世纪墨西哥将军和独裁者，在1833年至1855年八次担任墨西哥总统。圣安纳幾乎為當時所有爭執的雙方作過戰。幾次戰鬥的勝利使他聲望大增，其中包括1829年抵抗西班牙重新占領墨西哥的戰鬥。但是他的失敗同樣使他聲名狼藉，1836年平定德克薩斯叛亂時，他於聖哈辛托被山姆·休斯頓擊敗並俘虜。1846年墨西哥戰爭爆發後，美國總統詹姆斯·諾克斯·波爾克派船送他回國執行和平使命，但他回國後反而領導墨西哥軍隊反對美國，直到1855年被擊敗而流亡國外。馬克西米連被扶植登上墨西哥皇位時，他表示願意為其效勞但同時也表示願與其反對者合作，均遭拒絕。最後1874年返回墨西哥在貧困中死去。\n</p>",
+     "normalizedtitle": "安东尼奥·洛佩斯·德·圣安纳"
+    },
+    {
+     "type": "standard",
+     "title": "德克萨斯共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德克萨斯共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q170588",
+     "titles": {
+      "canonical": "德克萨斯共和国",
+      "normalized": "德克萨斯共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德克萨斯共和国</span></span>"
+     },
+     "pageid": 150174,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Flag_of_Texas_%281839%E2%80%931879%29.svg/langzh-330px-Flag_of_Texas_%281839%E2%80%931879%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Flag_of_Texas_%281839%E2%80%931879%29.svg/langzh-1280px-Flag_of_Texas_%281839%E2%80%931879%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1080,
+      "height": 720
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94598941",
+     "tid": "1371f490-f747-11f1-82c0-104812388f17",
+     "timestamp": "2026-09-27T03:55:34Z",
+     "description": "一個存在於1836年3月2日至1846年2月19日的北美獨立主權國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E5%85%8B%E8%90%A8%E6%96%AF%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "德克萨斯共和国，又译得克萨斯共和国或德萨斯共和国，清徐繼畬於1844年所著《瀛寰志略》中譯作得撒，亦称孤星共和國，是一個於1836年自墨西哥獨立出來的國家，九年後（1845年）經公投決議併入美國，成為其一州。\n",
+     "extract_html": "<p><b>德克萨斯共和国</b>，又译<b>得克萨斯共和国</b>或<b>德萨斯共和国</b>，清徐繼畬於1844年所著《瀛寰志略》中譯作<b>得撒</b>，亦称<b>孤星共和國</b>，是一個於1836年自墨西哥獨立出來的國家，九年後（1845年）經公投決議併入美國，成為其一州。\n</p>",
+     "normalizedtitle": "德克萨斯共和国"
+    },
+    {
+     "type": "standard",
+     "title": "阿拉摩之戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉摩之戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q235344",
+     "titles": {
+      "canonical": "阿拉摩之戰",
+      "normalized": "阿拉摩之戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉摩之戰</span></span>"
+     },
+     "pageid": 1740060,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Mission_San_Antonio_aka_Alamo.jpg/330px-Mission_San_Antonio_aka_Alamo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/38/Mission_San_Antonio_aka_Alamo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2160,
+      "height": 1440
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94316253",
+     "tid": "56f261e0-f919-11f1-864b-cb52d0d9678f",
+     "timestamp": "2026-09-12T12:10:15Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E6%91%A9%E4%B9%8B%E6%88%B0"
+      }
+     },
+     "extract": "阿拉摩之戰（1836年2月23日－1836年3月6日）是德克萨斯脱离墨西哥独立中的一个关键事件。\n",
+     "extract_html": "<p><b>阿拉摩之戰</b>（1836年2月23日－1836年3月6日）是德克萨斯脱离墨西哥独立中的一个关键事件。\n</p>",
+     "normalizedtitle": "阿拉摩之戰"
+    }
+   ],
+   "year": 1836
+  },
+  {
+   "text": "東羅馬帝國皇帝查士丁尼一世下令在君士坦丁堡興建第三代教堂。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "532年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">532年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q30393",
+     "titles": {
+      "canonical": "532年",
+      "normalized": "532年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">532年</span></span>"
+     },
+     "pageid": 13960,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92683726",
+     "tid": "83331610-f7c4-11f1-8c8e-cbff097c03e9",
+     "timestamp": "2026-05-16T23:46:33Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/532%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/532%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/532%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:532%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/532%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/532%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/532%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:532%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "532年"
+    },
+    {
+     "type": "standard",
+     "title": "東羅馬帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東羅馬帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12544",
+     "titles": {
+      "canonical": "東羅馬帝國",
+      "normalized": "東羅馬帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東羅馬帝國</span></span>"
+     },
+     "pageid": 16037,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Byzantine_imperial_flag%2C_14th_century.svg/langzh-330px-Byzantine_imperial_flag%2C_14th_century.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 238
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Byzantine_imperial_flag%2C_14th_century.svg/langzh-960px-Byzantine_imperial_flag%2C_14th_century.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 648
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927084",
+     "tid": "5ad62560-f911-11f1-9f97-d070bcda96a3",
+     "timestamp": "2026-11-30T15:00:31Z",
+     "description": "古代後期和中世紀的帝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "東羅馬帝國，後世又稱拜占庭帝国，正式名稱為罗马帝国，中國古代隋、唐時期則稱拂菻（lǐn），是羅馬帝國於公元286年實行東西分治後，於原帝國東部（相對於西部的西羅馬帝國）分離出的政權。東羅馬帝國主要領土位于欧洲东南部，疆域曾包括歐亞非三大洲的亚洲西部和非洲北部，是古典時代和中世纪欧洲历史上最悠久的君主制国家。\n",
+     "extract_html": "<p><b>東羅馬帝國</b>，後世又稱<b>拜占庭帝国</b>，正式名稱為<b>罗马帝国</b>，中國古代隋、唐時期則稱<b>拂菻（lǐn）</b>，是羅馬帝國於公元286年實行東西分治後，於原帝國東部（相對於西部的西羅馬帝國）分離出的政權。東羅馬帝國主要領土位于欧洲东南部，疆域曾包括歐亞非三大洲的亚洲西部和非洲北部，是古典時代和中世纪欧洲历史上最悠久的君主制国家。\n</p>",
+     "normalizedtitle": "東羅馬帝國"
+    },
+    {
+     "type": "standard",
+     "title": "查士丁尼一世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查士丁尼一世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q41866",
+     "titles": {
+      "canonical": "查士丁尼一世",
+      "normalized": "查士丁尼一世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查士丁尼一世</span></span>"
+     },
+     "pageid": 93375,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/330px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 439
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1500,
+      "height": 1997
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96032714",
+     "tid": "ebd15610-f9f3-11f1-a77d-2c33d9e7a545",
+     "timestamp": "2026-12-09T00:15:56Z",
+     "description": "東羅馬帝國皇帝（拜占庭帝國皇帝）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96"
+      }
+     },
+     "extract": "查士丁尼一世 是527年至565年在位的東羅馬皇帝。他推动了罗马帝国复兴，标志着他雄心勃勃的执政风格，但执政内容仅有部分实现。他編纂了對現代大陸及普通法系影響深遠的《民法大全》。他被后世尊稱为查士丁尼大帝。\n",
+     "extract_html": "<p><b>查士丁尼一世</b> 是527年至565年在位的東羅馬皇帝。他推动了罗马帝国复兴，标志着他雄心勃勃的执政风格，但执政内容仅有部分实现。他編纂了對現代大陸及普通法系影響深遠的《民法大全》。他被后世尊稱为<b>查士丁尼大帝</b>。\n</p>",
+     "normalizedtitle": "查士丁尼一世"
+    },
+    {
+     "type": "standard",
+     "title": "君士坦丁堡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁堡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q16869",
+     "titles": {
+      "canonical": "君士坦丁堡",
+      "normalized": "君士坦丁堡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁堡</span></span>"
+     },
+     "pageid": 23190,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Byzantine_Constantinople-en.png/330px-Byzantine_Constantinople-en.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 298
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Byzantine_Constantinople-en.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3200,
+      "height": 2888
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96121192",
+     "tid": "277ecb40-f9d4-11f1-bfc6-c171fb25caf5",
+     "timestamp": "2026-12-16T11:41:39Z",
+     "coordinates": {
+      "lat": 41.0125,
+      "lon": 28.98
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1"
+      }
+     },
+     "extract": "君士坦丁堡，又譯康斯坦丁堡，是土耳其最大城市伊斯坦堡的舊名，現在則指伊斯坦堡金角湾與马尔马拉海之間的地區。它曾经是羅馬帝国、東羅馬帝國（拜占庭帝国）、拉丁帝国和奥斯曼帝国的首都，並在歷史上多次成為世界第一大城市。\n",
+     "extract_html": "<p><b>君士坦丁堡</b>，又譯<b>康斯坦丁堡</b>，是土耳其最大城市伊斯坦堡的舊名，現在則指伊斯坦堡金角湾與马尔马拉海之間的地區。它曾经是羅馬帝国、東羅馬帝國（拜占庭帝国）、拉丁帝国和奥斯曼帝国的首都，並在歷史上多次成為<span class=\"ilh-all ilh-blue\"><span class=\"ilh-page\">世界第一大城市</span></span>。\n</p>",
+     "normalizedtitle": "君士坦丁堡"
+    },
+    {
+     "type": "standard",
+     "title": "阿亚索菲亚",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿亚索菲亚</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12506",
+     "titles": {
+      "canonical": "阿亚索菲亚",
+      "normalized": "阿亚索菲亚",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿亚索菲亚</span></span>"
+     },
+     "pageid": 85207,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/330px-Hagia_Sophia_Mars_2013.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/3840px-Hagia_Sophia_Mars_2013.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5514,
+      "height": 3681
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93739175",
+     "tid": "5ce4b400-f535-11f1-b62c-15ce74e0a548",
+     "timestamp": "2026-08-02T08:14:13Z",
+     "description": "土耳其伊斯坦布尔宗教建筑",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A"
+      }
+     },
+     "extract": "阿亚索菲亚 是位于君士坦丁堡、即现今土耳其伊斯坦布尔的宗教建筑，因原始用途為基督教（東正教會）教堂而又譯為聖索菲亞大教堂，現今則作為伊斯蘭教清真寺而稱為聖索菲亞大清真寺。最初在公元360年落成、並成為君士坦丁堡的主教座堂，415年建成第二代建築，至537年建成今日所見之第三代建築；其以巨大的圓頂而闻名于世，是一幢「改變了建築史」的拜占庭式建築典範。1453年鄂圖曼帝國征服君士坦丁堡後，其從教堂改為清真寺；土耳其建立共和後的1935年改為博物館，至2020年又恢復成為清真寺至今。\n",
+     "extract_html": "<p><b>阿亚索菲亚</b> 是位于君士坦丁堡、即现今土耳其伊斯坦布尔的宗教建筑，因原始用途為基督教（東正教會）教堂而又譯為<b>聖索菲亞大教堂</b>，現今則作為伊斯蘭教清真寺而稱為<b>聖索菲亞大清真寺</b>。最初在公元360年落成、並成為君士坦丁堡的主教座堂，415年建成第二代建築，至537年建成今日所見之第三代建築；其以巨大的圓頂而闻名于世，是一幢「改變了建築史」的拜占庭式建築典範。1453年鄂圖曼帝國征服君士坦丁堡後，其從教堂改為清真寺；土耳其建立共和後的1935年改為博物館，至2020年又恢復成為清真寺至今。\n</p>",
+     "normalizedtitle": "阿亚索菲亚"
+    }
+   ],
+   "year": 532
+  }
+ ]
+}

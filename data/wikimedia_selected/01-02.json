@@ -1,0 +1,962 @@
+{
+ "selected": [
+  {
+   "text": "美國星塵號飛越維爾特二號彗星收集彗髮塵埃，並攜帶樣品返回地球。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2004年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2004年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2014",
+     "titles": {
+      "canonical": "2004年",
+      "normalized": "2004年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2004年</span></span>"
+     },
+     "pageid": 5159,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728421",
+     "tid": "d4c767a0-f9b9-11f1-ba43-f335d4b21c58",
+     "timestamp": "2026-11-20T22:53:54Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2004%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2004%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2004%E5%B9%B4"
+      }
+     },
+     "extract": "2004年是一個閏年，第一天是星期四。\n",
+     "extract_html": "<p><b>2004年</b>是一個閏年，第一天是星期四。\n</p>",
+     "normalizedtitle": "2004年"
+    },
+    {
+     "type": "standard",
+     "title": "星尘号",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">星尘号</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q205747",
+     "titles": {
+      "canonical": "星尘号",
+      "normalized": "星尘号",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">星尘号</span></span>"
+     },
+     "pageid": 212399,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Stardust20110323-full.jpg/330px-Stardust20110323-full.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 214
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Stardust20110323-full.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1022,
+      "height": 662
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93434310",
+     "tid": "6456d760-f4ca-11f1-b668-07c18af0614b",
+     "timestamp": "2026-07-12T13:09:48Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%9F%E5%B0%98%E5%8F%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%98%9F%E5%B0%98%E5%8F%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%9F%E5%B0%98%E5%8F%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%9F%E5%B0%98%E5%8F%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%9F%E5%B0%98%E5%8F%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%98%9F%E5%B0%98%E5%8F%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%9F%E5%B0%98%E5%8F%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%9F%E5%B0%98%E5%8F%B7"
+      }
+     },
+     "extract": "星尘号 是美国发射的行星际宇宙飞船，主要目的是探测维尔特二号彗星。首次完成从彗星采样返回任务，采集的样本质量约1毫克。\n",
+     "extract_html": "<p><b>星尘号</b> 是美国发射的行星际宇宙飞船，主要目的是探测维尔特二号彗星。首次完成从彗星采样返回任务，采集的样本质量约1毫克。\n</p>",
+     "normalizedtitle": "星尘号"
+    },
+    {
+     "type": "standard",
+     "title": "彗髮",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">彗髮</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q259854",
+     "titles": {
+      "canonical": "彗髮",
+      "normalized": "彗髮",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">彗髮</span></span>"
+     },
+     "pageid": 556515,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Infrared_Structure_of_Comet_Holmes.jpg/330px-Infrared_Structure_of_Comet_Holmes.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 264
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Infrared_Structure_of_Comet_Holmes.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3000,
+      "height": 2400
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88066078",
+     "tid": "acbb90e0-f858-11f1-9fcb-42ea8e16ca69",
+     "timestamp": "2025-07-03T20:41:14Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BD%97%E9%AB%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BD%97%E9%AB%AE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BD%97%E9%AB%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BD%97%E9%AB%AE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BD%97%E9%AB%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BD%97%E9%AB%AE",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BD%97%E9%AB%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BD%97%E9%AB%AE"
+      }
+     },
+     "extract": "彗髮，是環繞在彗核周圍的雲狀物。彗星在繞太陽的軌道上運轉，當接近太陽時，太陽的熱力會使彗核物質熔解並昇華為氣體，就形成了彗髮；但要注意的是，彗髮並不包括彗尾（下段另述）。\n",
+     "extract_html": "<p><b>彗髮</b>，是環繞在彗核周圍的雲狀物。彗星在繞太陽的軌道上運轉，當接近太陽時，太陽的熱力會使彗核物質熔解並昇華為氣體，就形成了彗髮；但要注意的是，彗髮並不包括彗尾（下段另述）。\n</p>",
+     "normalizedtitle": "彗髮"
+    },
+    {
+     "type": "standard",
+     "title": "地球",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">地球</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2",
+     "titles": {
+      "canonical": "地球",
+      "normalized": "地球",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">地球</span></span>"
+     },
+     "pageid": 5414300,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Earth_in_True_Color_from_Himawari_9.png/330px-Earth_in_True_Color_from_Himawari_9.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Earth_in_True_Color_from_Himawari_9.png/3840px-Earth_in_True_Color_from_Himawari_9.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 11000,
+      "height": 11000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95770539",
+     "tid": "31bc1c30-f91f-11f1-b01e-9c287b3feea9",
+     "timestamp": "2026-11-23T03:45:41Z",
+     "description": "太陽系中距離太陽第三近的行星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%B0%E7%90%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%B0%E7%90%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%B0%E7%90%83"
+      }
+     },
+     "extract": "地球是太阳系中由內向外的第三顆行星，与太阳平均距离149,597,870公里（1天文單位），位于太阳系宜居带正中位置。地球质量约为5.972×1024公斤，平均半径约6,371公里，平均密度5.52g/cm3，是太阳系最大的一个岩石行星，也是太阳系所有天体中密度最高的。地球同时进行自转和公转运动，每自转一次为一太阳日（即一昼夜），每公转一周为一太阳年；地球自转的轨道面称为赤道面，公转轨道面称为黄道面，两者之间因转轴倾角产生的夹角称为黄赤交角，由此造成太阳直射点的纬度变化产生了四季的变化更替。作为标准行星，地球已完全独占邻近的轨道，在整个地球轨道上只在L4拉格朗日点的位置留有两个同轨道共振的地球特洛伊（2010 TK7和2020 XL5），但仍有大量近地天体可能会受地球引力影响而靠近甚至穿越地球轨道。地球仅有一顆真正意义上的天然卫星——月球，在其形成后不久就已被潮汐锁定；另外还有七个已知的越地小行星因公转周期与地球相近而被视作准卫星。\n",
+     "extract_html": "<p><b>地球</b>是太阳系中由內向外的第三顆行星，与太阳平均距离149,597,870公里（1天文單位），位于太阳系宜居带正中位置。地球质量约为5.972×10<sup>24</sup>公斤，平均半径约6,371公里，平均密度5.52<span>g/cm<sup>3</sup></span>，是太阳系最大的一个岩石行星，也是太阳系所有天体中密度最高的。地球同时进行自转和公转运动，每自转一次为一太阳日（即一昼夜），每公转一周为一太阳年；地球自转的轨道面称为赤道面，公转轨道面称为黄道面，两者之间因转轴倾角产生的夹角称为黄赤交角，由此造成太阳直射点的纬度变化产生了四季的变化更替。作为标准行星，地球已完全独占邻近的轨道，在整个地球轨道上只在<span>L<sub>4</sub>拉格朗日点</span>的位置留有两个同轨道共振的地球特洛伊（<span>2010 TK<sub>7</sub></span>和2020 XL5），但仍有大量近地天体可能会受地球引力影响而靠近甚至穿越地球轨道。地球仅有一顆真正意义上的天然卫星——月球，在其形成后不久就已被潮汐锁定；另外还有七个已知的越地小行星因公转周期与地球相近而被视作准卫星。\n</p>",
+     "normalizedtitle": "地球"
+    }
+   ],
+   "year": 2004
+  },
+  {
+   "text": "蘇聯在發射第一個星際探測器月球1號，並掠過月球上空。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1959年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1959年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5302",
+     "titles": {
+      "canonical": "1959年",
+      "normalized": "1959年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1959年</span></span>"
+     },
+     "pageid": 11453,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95358207",
+     "tid": "6a98f500-f82a-11f1-9dcf-f4beffc2febf",
+     "timestamp": "2026-11-01T03:53:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1959%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1959%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1959%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1959%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1959%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1959%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1959%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1959%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1959年"
+    },
+    {
+     "type": "standard",
+     "title": "苏联",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏联</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q15180",
+     "titles": {
+      "canonical": "苏联",
+      "normalized": "苏联",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏联</span></span>"
+     },
+     "pageid": 2283,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/langzh-330px-Flag_of_the_Soviet_Union.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/langzh-1280px-Flag_of_the_Soviet_Union.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96028669",
+     "tid": "c4f446a0-f6b6-11f1-901a-268d1283d066",
+     "timestamp": "2026-12-08T14:31:11Z",
+     "description": "前東歐及北亞國家（1922–1991）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E8%81%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E8%81%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E8%81%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%8F%E8%81%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E8%81%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%8F%E8%81%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E8%81%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%8F%E8%81%94"
+      }
+     },
+     "extract": "苏维埃社会主义共和国联盟，縮寫：СССР），簡稱蘇聯，又稱蘇維埃社會主義共和國聯邦，是1922年至1991年間存在於歐洲及亞洲的联邦制社會主義國家，其領土涵盖东欧大部分區域，以及幾乎整個中亞和北亞；最大疆域面积超过2,240萬平方公里，跨越11个时区，是當時世界上領土面積最大的國家。蘇聯依據《蘇聯憲法》規定實行聯邦制，由15個在憲法上地位平等的苏维埃社會主義共和國組成。不過，蘇聯中央政府權力高度集中，其聯邦性質並不显著。蘇聯由苏联共产党一党执政，是世界上第一個以社会主义為官方意識形態、並全面推行計劃經濟的國家。\n",
+     "extract_html": "<p><b>苏维埃社会主义共和国联盟</b>，縮寫：СССР），簡稱<b>蘇聯</b>，又稱<b>蘇維埃社會主義共和國聯邦</b>，是1922年至1991年間存在於歐洲及亞洲的联邦制社會主義國家，其領土涵盖东欧大部分區域，以及幾乎整個中亞和北亞；最大疆域面积超过2,240萬平方公里，跨越11个时区，是當時世界上領土面積最大的國家。蘇聯依據《蘇聯憲法》規定實行聯邦制，由15個在憲法上地位平等的苏维埃社會主義共和國組成。不過，蘇聯中央政府權力高度集中，其聯邦性質並不显著。蘇聯由苏联共产党一党执政，是世界上第一個以社会主义為官方意識形態、並全面推行計劃經濟的國家。\n</p>",
+     "normalizedtitle": "苏联"
+    },
+    {
+     "type": "standard",
+     "title": "拜科努尔航天发射场",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拜科努尔航天发射场</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q177477",
+     "titles": {
+      "canonical": "拜科努尔航天发射场",
+      "normalized": "拜科努尔航天发射场",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拜科努尔航天发射场</span></span>"
+     },
+     "pageid": 204060,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Soyuz_TMA-10M_spacecraft_at_the_Baikonur_Cosmodrome_launch_pad_%283%29.jpg/330px-Soyuz_TMA-10M_spacecraft_at_the_Baikonur_Cosmodrome_launch_pad_%283%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Soyuz_TMA-10M_spacecraft_at_the_Baikonur_Cosmodrome_launch_pad_%283%29.jpg/3840px-Soyuz_TMA-10M_spacecraft_at_the_Baikonur_Cosmodrome_launch_pad_%283%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4853,
+      "height": 3230
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95667228",
+     "tid": "34f4f7d0-f7a5-11f1-8c89-8aa4cd0461e1",
+     "timestamp": "2026-11-18T01:30:25Z",
+     "description": "位於哈薩克、由俄羅斯管理的太空發射中心",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA"
+      }
+     },
+     "extract": "拜科努尔航天发射场，又譯貝科奴太空發射場，是位於哈萨克斯坦西南部克孜勒奥尔达州的航天发射中心，為世界第一座、也是規模最大的太空發射中心。啟用於1955年6月2日，最初是前苏联的航天器发射场和导弹试验基地，蘇聯解體後同時由俄羅斯航太（Roscosmos）與俄羅斯航空太空軍使用。其名「拜科努爾」原是卡拉干達州境內的礦業城鎮，蘇聯政府為對外人誤導該基地的正確位置，因而使用此名，而原来的拜科努尔村同样也建有仿制的航天发射中心，直到1970年代拆除。場內擁有13个发射台，可以发射载人航天器、大型运载火箭、航天飞机及多种导弹。拜科努爾航天發射場在建成後即成為蘇聯太空計畫的主要作業基地，世界第一顆人造衛星史普尼克1號、承擔史上首次載人太空任務的東方一號太空船、以及美國停止太空梭計畫後為國際太空站服務的載人太空船，均是從此發射的；此外，俄羅斯從蘇聯時期至今的所有載人太空船，也都是從此發射的。現在發射場土地由俄羅斯向哈薩克斯坦租借使用，雙方合約由1994年簽至2050年。俄羅斯也計劃將此部分的太空載具發射工作轉移至位於俄羅斯境內的东方航天发射场。\n",
+     "extract_html": "<p><b>拜科努尔航天发射场</b>，又譯<b>貝科奴太空發射場</b>，是位於哈萨克斯坦西南部克孜勒奥尔达州的航天发射中心，為世界第一座、也是規模最大的太空發射中心。啟用於1955年6月2日，最初是前苏联的航天器发射场和导弹试验基地，蘇聯解體後同時由俄羅斯航太（Roscosmos）與俄羅斯航空太空軍使用。其名「拜科努爾」原是卡拉干達州境內的礦業城鎮，蘇聯政府為對外人誤導該基地的正確位置，因而使用此名，而原来的拜科努尔村同样也建有仿制的航天发射中心，直到1970年代拆除。場內擁有13个发射台，可以发射载人航天器、大型运载火箭、航天飞机及多种导弹。拜科努爾航天發射場在建成後即成為蘇聯太空計畫的主要作業基地，世界第一顆人造衛星史普尼克1號、承擔史上首次載人太空任務的東方一號太空船、以及美國停止太空梭計畫後為國際太空站服務的載人太空船，均是從此發射的；此外，俄羅斯從蘇聯時期至今的所有載人太空船，也都是從此發射的。現在發射場土地由俄羅斯向哈薩克斯坦租借使用，雙方合約由1994年簽至2050年。俄羅斯也計劃將此部分的太空載具發射工作轉移至位於俄羅斯境內的东方航天发射场。\n</p>",
+     "normalizedtitle": "拜科努尔航天发射场"
+    },
+    {
+     "type": "standard",
+     "title": "月球",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">月球</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q405",
+     "titles": {
+      "canonical": "月球",
+      "normalized": "月球",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">月球</span></span>"
+     },
+     "pageid": 3376,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Full_Moon_Luc_Viatour.jpg/330px-Full_Moon_Luc_Viatour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 333
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Full_Moon_Luc_Viatour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1411,
+      "height": 1424
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997785",
+     "tid": "f7d18fe0-f942-11f1-93e7-18772f5667c2",
+     "timestamp": "2026-12-06T04:38:33Z",
+     "description": "地球唯一的天然衛星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%88%E7%90%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%88%E7%90%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%88%E7%90%83"
+      }
+     },
+     "extract": "月球，俗称月亮，是地球唯一的天然衛星，直徑約等于地球的1/4，質量约为地球的1/81，相对于所环绕的行星，是体积和质量最大的卫星，并且是太陽系中第五大的衛星，也是太阳系内密度第二高的卫星，仅次于木卫一。\n",
+     "extract_html": "<p><b>月球</b>，俗称<b>月亮</b>，是地球唯一的天然衛星，直徑約等于地球的1/4，質量约为地球的1/81，相对于所环绕的行星，是体积和质量最大的卫星，并且是太陽系中第五大的衛星，也是太阳系内密度第二高的卫星，仅次于木卫一。\n</p>",
+     "normalizedtitle": "月球"
+    }
+   ],
+   "year": 1959
+  },
+  {
+   "text": "在杜魯諾佐約起義結束後，馬打蘭蘇丹阿莽古拉特二世和朝臣處決杜魯諾佐約。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1680年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1680年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7642",
+     "titles": {
+      "canonical": "1680年",
+      "normalized": "1680年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1680年</span></span>"
+     },
+     "pageid": 15203,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856874",
+     "tid": "26764ce0-f8cc-11f1-8486-39a82defdfa8",
+     "timestamp": "2026-05-30T15:22:35Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1680%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1680%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1680%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1680%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1680%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1680%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1680%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1680%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1680年"
+    },
+    {
+     "type": "standard",
+     "title": "阿莽古拉特二世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿莽古拉特二世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q47173",
+     "titles": {
+      "canonical": "阿莽古拉特二世",
+      "normalized": "阿莽古拉特二世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿莽古拉特二世</span></span>"
+     },
+     "pageid": 8569889,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Detail_painting_of_Amangkurat_II_executed_Trunajaya.jpeg/330px-Detail_painting_of_Amangkurat_II_executed_Trunajaya.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 382
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Detail_painting_of_Amangkurat_II_executed_Trunajaya.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1101,
+      "height": 1273
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95117560",
+     "tid": "96bee680-f94c-11f1-8cd3-1cf9fc77ac01",
+     "timestamp": "2026-10-17T12:22:10Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%BD%E5%8F%A4%E6%8B%89%E7%89%B9%E4%BA%8C%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%BD%E5%8F%A4%E6%8B%89%E7%89%B9%E4%BA%8C%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%BD%E5%8F%A4%E6%8B%89%E7%89%B9%E4%BA%8C%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E8%8E%BD%E5%8F%A4%E6%8B%89%E7%89%B9%E4%BA%8C%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%BD%E5%8F%A4%E6%8B%89%E7%89%B9%E4%BA%8C%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E8%8E%BD%E5%8F%A4%E6%8B%89%E7%89%B9%E4%BA%8C%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%8E%BD%E5%8F%A4%E6%8B%89%E7%89%B9%E4%BA%8C%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E8%8E%BD%E5%8F%A4%E6%8B%89%E7%89%B9%E4%BA%8C%E4%B8%96"
+      }
+     },
+     "extract": "阿莽古拉特二世 是馬打蘭蘇丹國蘇南王，在位時間為1677年至1703年。在其父親阿莽古拉特一世於權力鬥爭中逝世後，作為儲君的阿莽古拉特二世繼位，且不得不依靠荷蘭東印度公司勢力來掌控國家。1680年，他在卡爾塔蘇拉建立首都。他還是第一位穿著歐洲服裝的爪哇島君主。\n",
+     "extract_html": "<p><b>阿莽古拉特二世</b> 是馬打蘭蘇丹國<span class=\"ilh-all\"><span class=\"ilh-page\">蘇南王</span></span>，在位時間為1677年至1703年。在其父親<span class=\"ilh-all\"><span class=\"ilh-page\">阿莽古拉特一世</span></span>於權力鬥爭中逝世後，作為儲君的阿莽古拉特二世繼位，且不得不依靠荷蘭東印度公司勢力來掌控國家。1680年，他在<span class=\"ilh-all\"><span class=\"ilh-page\">卡爾塔蘇拉</span></span>建立首都。他還是第一位穿著歐洲服裝的爪哇島君主。\n</p>",
+     "normalizedtitle": "阿莽古拉特二世"
+    },
+    {
+     "type": "standard",
+     "title": "杜魯諾佐約",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">杜魯諾佐約</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12522411",
+     "titles": {
+      "canonical": "杜魯諾佐約",
+      "normalized": "杜魯諾佐約",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">杜魯諾佐約</span></span>"
+     },
+     "pageid": 8569891,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89932121",
+     "tid": "966a02e0-f853-11f1-9ea1-bc80cc38c0fb",
+     "timestamp": "2025-11-11T19:58:58Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E9%AD%AF%E8%AB%BE%E4%BD%90%E7%B4%84",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E9%AD%AF%E8%AB%BE%E4%BD%90%E7%B4%84?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E9%AD%AF%E8%AB%BE%E4%BD%90%E7%B4%84?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%9C%E9%AD%AF%E8%AB%BE%E4%BD%90%E7%B4%84"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E9%AD%AF%E8%AB%BE%E4%BD%90%E7%B4%84",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%9C%E9%AD%AF%E8%AB%BE%E4%BD%90%E7%B4%84",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%9C%E9%AD%AF%E8%AB%BE%E4%BD%90%E7%B4%84?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%9C%E9%AD%AF%E8%AB%BE%E4%BD%90%E7%B4%84"
+      }
+     },
+     "extract": "杜魯諾佐約 是馬都拉島邦卡蘭的王子和軍閥，並對爪哇島上的馬打蘭蘇丹國發動杜魯諾佐約起義（1674—1679年）。\n",
+     "extract_html": "<p><b>杜魯諾佐約</b> 是馬都拉島邦卡蘭的王子和軍閥，並對爪哇島上的馬打蘭蘇丹國發動杜魯諾佐約起義（1674—1679年）。\n</p>",
+     "normalizedtitle": "杜魯諾佐約"
+    }
+   ],
+   "year": 1680
+  },
+  {
+   "text": "和軍隊攻陷酋長國，（圖）結束。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1492年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1492年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6679",
+     "titles": {
+      "canonical": "1492年",
+      "normalized": "1492年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1492年</span></span>"
+     },
+     "pageid": 15017,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855379",
+     "tid": "f33d0e30-f511-11f1-8401-9b729d817373",
+     "timestamp": "2026-05-30T13:03:27Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1492%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1492%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1492%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1492%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1492%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1492%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1492%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1492%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1492年"
+    },
+    {
+     "type": "standard",
+     "title": "卡斯蒂利亚王国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡斯蒂利亚王国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q179293",
+     "titles": {
+      "canonical": "卡斯蒂利亚王国",
+      "normalized": "卡斯蒂利亚王国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡斯蒂利亚王国</span></span>"
+     },
+     "pageid": 586767,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Espa%C3%B1a1150.svg/langzh-330px-Espa%C3%B1a1150.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 267
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Espa%C3%B1a1150.svg/langzh-1920px-Espa%C3%B1a1150.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1703,
+      "height": 1378
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94696317",
+     "tid": "12518270-f7e1-11f1-b175-a3807c8c350d",
+     "timestamp": "2026-10-01T22:10:52Z",
+     "description": "曾經存在的國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD"
+      }
+     },
+     "extract": "卡斯蒂利亚王國，明代《东西洋考》称干丝腊，《明史》称干系腊，《海岛逸志》称干丝蚋，是欧洲伊比利亚半岛历史上的一個君主制國家。与萊昂王國聯合后形成卡斯提亞聯合王國，其後再與亞拉岡聯合王國合併，成為稱霸歐洲的西班牙帝國。\n",
+     "extract_html": "<p><b>卡斯蒂利亚王國</b>，明代《东西洋考》称<b>干丝腊</b>，《明史》称<b>干系腊</b>，《海岛逸志》称<b>干丝蚋</b>，是欧洲伊比利亚半岛历史上的一個君主制國家。与萊昂王國聯合后形成卡斯提亞聯合王國，其後再與亞拉岡聯合王國合併，成為稱霸歐洲的西班牙帝國。\n</p>",
+     "normalizedtitle": "卡斯蒂利亚王国"
+    },
+    {
+     "type": "standard",
+     "title": "阿拉贡王国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉贡王国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q199442",
+     "titles": {
+      "canonical": "阿拉贡王国",
+      "normalized": "阿拉贡王国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉贡王国</span></span>"
+     },
+     "pageid": 89429,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Kingdom_of_Aragon_1190.svg/langzh-330px-Kingdom_of_Aragon_1190.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 225
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Kingdom_of_Aragon_1190.svg/langzh-960px-Kingdom_of_Aragon_1190.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 550,
+      "height": 375
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94517784",
+     "tid": "3c304200-f761-11f1-923f-6cf9fd328856",
+     "timestamp": "2026-09-23T12:08:50Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD"
+      }
+     },
+     "extract": "阿拉贡王国 是1035年至1707年間位于欧洲伊比利亚半岛东北部的君主制国家。阿拉贡王国因阿拉贡河而得名。與卡斯蒂利亚王国合併後，形成今日的西班牙。\n",
+     "extract_html": "<p><b>阿拉贡王国</b> 是1035年至1707年間位于欧洲伊比利亚半岛东北部的君主制国家。阿拉贡王国因阿拉贡河而得名。與卡斯蒂利亚王国合併後，形成今日的西班牙。\n</p>",
+     "normalizedtitle": "阿拉贡王国"
+    },
+    {
+     "type": "standard",
+     "title": "格拉納達酋長國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">格拉納達酋長國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q238445",
+     "titles": {
+      "canonical": "格拉納達酋長國",
+      "normalized": "格拉納達酋長國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">格拉納達酋長國</span></span>"
+     },
+     "pageid": 4672186,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Reino_de_Granada.svg/langzh-330px-Reino_de_Granada.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 197
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Reino_de_Granada.svg/langzh-960px-Reino_de_Granada.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 846,
+      "height": 505
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93427920",
+     "tid": "1491ca70-f91e-11f1-a26b-ce0eee4e5af5",
+     "timestamp": "2026-07-12T03:39:37Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E7%B4%8D%E9%81%94%E9%85%8B%E9%95%B7%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E7%B4%8D%E9%81%94%E9%85%8B%E9%95%B7%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E7%B4%8D%E9%81%94%E9%85%8B%E9%95%B7%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A0%BC%E6%8B%89%E7%B4%8D%E9%81%94%E9%85%8B%E9%95%B7%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E7%B4%8D%E9%81%94%E9%85%8B%E9%95%B7%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%A0%BC%E6%8B%89%E7%B4%8D%E9%81%94%E9%85%8B%E9%95%B7%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E7%B4%8D%E9%81%94%E9%85%8B%E9%95%B7%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A0%BC%E6%8B%89%E7%B4%8D%E9%81%94%E9%85%8B%E9%95%B7%E5%9C%8B"
+      }
+     },
+     "extract": "格拉納達酋长國，又称格拉纳达奈斯尔王国 或格瑞那達王國，是西班牙歷史上的一個以格拉納達為首都的酋长国，也是泰法諸國之一。格拉納達酋长國建立於1013年，在11世紀曾被穆拉比特王朝征服，12世紀又被穆瓦希德王朝征服。1238年（一说1230年），格拉納達酋长國復國。格拉納達酋长國是伊比利亞半島最後的伊斯蘭王朝，存在了約250年。1492年1月2日，格拉納達酋长國被卡斯提爾王国和亞拉岡王國滅亡。\n",
+     "extract_html": "<p><b>格拉納達酋长國</b>，又称<b>格拉纳达奈斯尔王国</b> 或<b>格瑞那達王國</b>，是西班牙歷史上的一個以格拉納達為首都的酋长国，也是泰法諸國之一。格拉納達酋长國建立於1013年，在11世紀曾被穆拉比特王朝征服，12世紀又被穆瓦希德王朝征服。1238年（一说1230年），格拉納達酋长國復國。格拉納達酋长國是伊比利亞半島最後的伊斯蘭王朝，存在了約250年。1492年1月2日，格拉納達酋长國被卡斯提爾王国和亞拉岡王國滅亡。\n</p>",
+     "normalizedtitle": "格拉納達酋長國"
+    },
+    {
+     "type": "standard",
+     "title": "收復失地運動",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">收復失地運動</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q79791",
+     "titles": {
+      "canonical": "收復失地運動",
+      "normalized": "收復失地運動",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">收復失地運動</span></span>"
+     },
+     "pageid": 478368,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cantigas_battle.jpg/330px-Cantigas_battle.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 320
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cantigas_battle.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 481,
+      "height": 466
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93004993",
+     "tid": "e174ac80-f917-11f1-8470-4d321d360488",
+     "timestamp": "2026-06-09T11:31:32Z",
+     "description": "伊比利亚半岛上天主教政权代替穆斯林政权的时期",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%94%B6%E5%BE%A9%E5%A4%B1%E5%9C%B0%E9%81%8B%E5%8B%95",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%94%B6%E5%BE%A9%E5%A4%B1%E5%9C%B0%E9%81%8B%E5%8B%95?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%94%B6%E5%BE%A9%E5%A4%B1%E5%9C%B0%E9%81%8B%E5%8B%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%94%B6%E5%BE%A9%E5%A4%B1%E5%9C%B0%E9%81%8B%E5%8B%95"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%94%B6%E5%BE%A9%E5%A4%B1%E5%9C%B0%E9%81%8B%E5%8B%95",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%94%B6%E5%BE%A9%E5%A4%B1%E5%9C%B0%E9%81%8B%E5%8B%95",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%94%B6%E5%BE%A9%E5%A4%B1%E5%9C%B0%E9%81%8B%E5%8B%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%94%B6%E5%BE%A9%E5%A4%B1%E5%9C%B0%E9%81%8B%E5%8B%95"
+      }
+     },
+     "extract": "再征服運動，亦稱為八百年复国运动、復地運動，是718至1492年間（安达卢斯或阿拉伯殖民西班牙的时期），位於西歐伊比利亚半岛北部的天主教各國逐渐战胜南部穆斯林摩尔人政权的運動。史學家以718年，倭馬亞阿拉伯征服西哥特王國，以及阿斯圖里亞斯王國建國為收复失地运动的開端，以1492年西班牙攻陷格拉纳达為終。\n",
+     "extract_html": "<p><b>再征服運動</b>，亦稱為<b>八百年复国运动</b>、<b>復地運動</b>，是718至1492年間（安达卢斯或阿拉伯殖民西班牙的时期），位於西歐伊比利亚半岛北部的天主教各國逐渐战胜南部穆斯林摩尔人政权的運動。史學家以718年，倭馬亞阿拉伯征服西哥特王國，以及阿斯圖里亞斯王國建國為收复失地运动的開端，以1492年西班牙攻陷格拉纳达為終。\n</p>",
+     "normalizedtitle": "收復失地運動"
+    }
+   ],
+   "year": 1492
+  },
+  {
+   "text": "天主教會神父墨丘利當選成為教宗若望二世，是第一位使用名號即位的教宗。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "533年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">533年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q30482",
+     "titles": {
+      "canonical": "533年",
+      "normalized": "533年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">533年</span></span>"
+     },
+     "pageid": 13961,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94337706",
+     "tid": "1a7c9360-f767-11f1-b73d-26a48c16c8cc",
+     "timestamp": "2026-09-13T12:23:54Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/533%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/533%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/533%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:533%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/533%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/533%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/533%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:533%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "533年"
+    },
+    {
+     "type": "standard",
+     "title": "天主教",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天主教</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1841",
+     "titles": {
+      "canonical": "天主教",
+      "normalized": "天主教",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天主教</span></span>"
+     },
+     "pageid": 654050,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg/330px-Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg/3840px-Saint_Peter%27s_Basilica_facade%2C_Rome%2C_Italy.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4470,
+      "height": 2975
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95942836",
+     "tid": "f8c851e0-f753-11f1-a860-1b90be91066b",
+     "timestamp": "2026-12-01T17:19:45Z",
+     "description": "最大的基督教教派",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E4%B8%BB%E6%95%99"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A9%E4%B8%BB%E6%95%99",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E4%B8%BB%E6%95%99"
+      }
+     },
+     "extract": "天主教會的正式名稱為公教會，宗派称为公教，通称天主教，是基督教信仰人數最多的宗派或教會，與東正教、新教並列為基督教三大分支。该教会以羅馬主教——教宗為領袖，故又称羅馬天主教（會） 、羅馬公教（會）。\n",
+     "extract_html": "<p><b>天主教會</b>的正式名稱為<b>公教會</b>，宗派称为<b>公教</b>，通称<b>天主教</b>，是基督教<span class=\"ilh-all\"><span class=\"ilh-page\">信仰人數</span></span>最多的宗派或教會，與東正教、新教並列為基督教三大分支。该教会以羅馬主教——教宗為領袖，故又称<b>羅馬天主教（會）</b> 、<b>羅馬公教（會）</b>。\n</p>",
+     "normalizedtitle": "天主教"
+    },
+    {
+     "type": "standard",
+     "title": "若望二世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">若望二世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q168736",
+     "titles": {
+      "canonical": "若望二世",
+      "normalized": "若望二世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">若望二世</span></span>"
+     },
+     "pageid": 184320,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/56-John_II.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/56-John_II.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95588692",
+     "tid": "0a1e1db0-f756-11f1-8d8f-22d4ae705610",
+     "timestamp": "2026-11-14T09:39:02Z",
+     "description": "天主教會第56任教宗",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%A5%E6%9C%9B%E4%BA%8C%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%A5%E6%9C%9B%E4%BA%8C%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%A5%E6%9C%9B%E4%BA%8C%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%A5%E6%9C%9B%E4%BA%8C%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%A5%E6%9C%9B%E4%BA%8C%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%A5%E6%9C%9B%E4%BA%8C%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%A5%E6%9C%9B%E4%BA%8C%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%A5%E6%9C%9B%E4%BA%8C%E4%B8%96"
+      }
+     },
+     "extract": "教宗若望二世，本名墨丘略，533年1月2日－535年5月8日在位。他是第一位使用名號的教宗。\n",
+     "extract_html": "<p>教宗<b>若望二世</b>，本名<b>墨丘略</b>，533年1月2日－535年5月8日在位。他是第一位使用名號的教宗。\n</p>",
+     "normalizedtitle": "若望二世"
+    },
+    {
+     "type": "standard",
+     "title": "教宗",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">教宗</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19546",
+     "titles": {
+      "canonical": "教宗",
+      "normalized": "教宗",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">教宗</span></span>"
+     },
+     "pageid": 5836,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Emblem_of_the_Holy_See_usual.svg/langzh-330px-Emblem_of_the_Holy_See_usual.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 449
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Emblem_of_the_Holy_See_usual.svg/langzh-960px-Emblem_of_the_Holy_See_usual.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 675,
+      "height": 918
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95704268",
+     "tid": "32199d10-f9f1-11f1-a79b-7f456c0a66e8",
+     "timestamp": "2026-11-19T17:47:24Z",
+     "description": "全世界天主教會的領袖",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%99%E5%AE%97"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%95%99%E5%AE%97",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%99%E5%AE%97"
+      }
+     },
+     "extract": "教宗，又称教皇，是羅馬主教，為普世天主教會的最高領袖、以及梵蒂岡城國國家元首，在天主教會傳統上認為是耶穌十二宗徒之長聖伯多祿权柄的继承人，被天主教会视为“基督在世之代表”。根據現行宗座宪章，教宗由符合資格的樞機透過秘密會議选举產生，通常终身任职。其主教座，即聖座，為普世天主教會的最高领导机构，在國際社會擁有特別的主權地位。現任（第267任）教宗是良十四世，於2025年5月8日當選。\n",
+     "extract_html": "<p><b>教宗</b>，又称<b>教皇</b>，是羅馬主教，為普世天主教會的最高領袖、以及梵蒂岡城國國家元首，在天主教會傳統上認為是耶穌十二宗徒之長聖伯多祿权柄的继承人，被天主教会视为“<span class=\"ilh-all\"><span class=\"ilh-page\">基督在世之代表</span></span>”。根據現行宗座宪章，教宗由符合資格的樞機透過秘密會議选举產生，通常终身任职。其主教座，即聖座，為普世天主教會的最高领导机构，在國際社會擁有特別的主權地位。現任（第267任）教宗是良十四世，於2025年5月8日當選。\n</p>",
+     "normalizedtitle": "教宗"
+    }
+   ],
+   "year": 533
+  }
+ ]
+}

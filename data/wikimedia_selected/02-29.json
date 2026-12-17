@@ -1,0 +1,862 @@
+{
+ "selected": [
+  {
+   "text": "隨著海地叛軍發動政變，海地總統讓-貝特朗·宣布辭去總統職務。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2004年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2004年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2014",
+     "titles": {
+      "canonical": "2004年",
+      "normalized": "2004年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2004年</span></span>"
+     },
+     "pageid": 5159,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728421",
+     "tid": "d4c767a0-f9b9-11f1-ba43-f335d4b21c58",
+     "timestamp": "2026-11-20T22:53:54Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2004%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2004%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2004%E5%B9%B4"
+      }
+     },
+     "extract": "2004年是一個閏年，第一天是星期四。\n",
+     "extract_html": "<p><b>2004年</b>是一個閏年，第一天是星期四。\n</p>",
+     "normalizedtitle": "2004年"
+    },
+    {
+     "type": "standard",
+     "title": "2004年海地政變",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2004年海地政變</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2883469",
+     "titles": {
+      "canonical": "2004年海地政變",
+      "normalized": "2004年海地政變",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2004年海地政變</span></span>"
+     },
+     "pageid": 8024648,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Coat_of_arms_of_Haiti.svg/langzh-330px-Coat_of_arms_of_Haiti.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 263
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Coat_of_arms_of_Haiti.svg/langzh-960px-Coat_of_arms_of_Haiti.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 716
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93367324",
+     "tid": "a8e6c5b0-f859-11f1-ad43-56290bd3a14a",
+     "timestamp": "2026-07-08T11:25:42Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4%E6%B5%B7%E5%9C%B0%E6%94%BF%E8%AE%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4%E6%B5%B7%E5%9C%B0%E6%94%BF%E8%AE%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4%E6%B5%B7%E5%9C%B0%E6%94%BF%E8%AE%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2004%E5%B9%B4%E6%B5%B7%E5%9C%B0%E6%94%BF%E8%AE%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4%E6%B5%B7%E5%9C%B0%E6%94%BF%E8%AE%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2004%E5%B9%B4%E6%B5%B7%E5%9C%B0%E6%94%BF%E8%AE%8A",
+       "edit": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4%E6%B5%B7%E5%9C%B0%E6%94%BF%E8%AE%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2004%E5%B9%B4%E6%B5%B7%E5%9C%B0%E6%94%BF%E8%AE%8A"
+      }
+     },
+     "extract": "2004年2月29日海地爆發政變，導致時任海地總統讓-貝特朗·阿里斯蒂德下台。2004年2月5日，一個名為海地解放和重建民族革命陣線的反叛組織控制了海地第四大城市戈納伊夫。2月22日，叛軍佔領了海地第二大城市海地角，並在 2 月底圍攻了首都太子港。 2月29日上午，阿里斯蒂德宣佈辭職，並在美國軍事人員的護送下離開海地。 他被直接飛往中非共和國，最終在南非流亡。 \n",
+     "extract_html": "<p>2004年2月29日海地爆發政變，導致時任海地總統讓-貝特朗·阿里斯蒂德下台。2004年2月5日，一個名為海地解放和重建民族革命陣線的反叛組織控制了海地第四大城市戈納伊夫。2月22日，叛軍佔領了海地第二大城市海地角，並在 2 月底圍攻了首都太子港。 2月29日上午，阿里斯蒂德宣佈辭職，並在美國軍事人員的護送下離開海地。 他被直接飛往中非共和國，最終在南非流亡。 \n</p>",
+     "normalizedtitle": "2004年海地政變"
+    },
+    {
+     "type": "standard",
+     "title": "让-贝特朗·阿里斯蒂德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">让-贝特朗·阿里斯蒂德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q209617",
+     "titles": {
+      "canonical": "让-贝特朗·阿里斯蒂德",
+      "normalized": "让-贝特朗·阿里斯蒂德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">让-贝特朗·阿里斯蒂德</span></span>"
+     },
+     "pageid": 258709,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/32/Jean_Bertrand_Aristide_2010.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 270,
+      "height": 332
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/32/Jean_Bertrand_Aristide_2010.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 270,
+      "height": 332
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90415632",
+     "tid": "087ea1d0-f843-11f1-a6d7-d63eb84558d9",
+     "timestamp": "2025-12-01T20:40:27Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E8%B4%9D%E7%89%B9%E6%9C%97%C2%B7%E9%98%BF%E9%87%8C%E6%96%AF%E8%92%82%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E8%B4%9D%E7%89%B9%E6%9C%97%C2%B7%E9%98%BF%E9%87%8C%E6%96%AF%E8%92%82%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E8%B4%9D%E7%89%B9%E6%9C%97%C2%B7%E9%98%BF%E9%87%8C%E6%96%AF%E8%92%82%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AE%A9-%E8%B4%9D%E7%89%B9%E6%9C%97%C2%B7%E9%98%BF%E9%87%8C%E6%96%AF%E8%92%82%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E8%B4%9D%E7%89%B9%E6%9C%97%C2%B7%E9%98%BF%E9%87%8C%E6%96%AF%E8%92%82%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%AE%A9-%E8%B4%9D%E7%89%B9%E6%9C%97%C2%B7%E9%98%BF%E9%87%8C%E6%96%AF%E8%92%82%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E8%B4%9D%E7%89%B9%E6%9C%97%C2%B7%E9%98%BF%E9%87%8C%E6%96%AF%E8%92%82%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AE%A9-%E8%B4%9D%E7%89%B9%E6%9C%97%C2%B7%E9%98%BF%E9%87%8C%E6%96%AF%E8%92%82%E5%BE%B7"
+      }
+     },
+     "extract": "让-贝特朗·阿里斯蒂德，海地政治家，曾四度任总统（1991年、1993年－1994年、1994年－1996年、2001年－2004年）。\n",
+     "extract_html": "<p><b>让-贝特朗·阿里斯蒂德</b>，海地政治家，曾四度任总统（1991年、1993年－1994年、1994年－1996年、2001年－2004年）。\n</p>",
+     "normalizedtitle": "让-贝特朗·阿里斯蒂德"
+    }
+   ],
+   "year": 2004
+  },
+  {
+   "text": "摩洛哥蘇斯-馬塞大區首府阿加迪爾發生MW 5.8地震，造成至少1.2萬人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1960年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1960年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3754",
+     "titles": {
+      "canonical": "1960年",
+      "normalized": "1960年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1960年</span></span>"
+     },
+     "pageid": 1380,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96071082",
+     "tid": "04c025b0-f8b0-11f1-bfac-2773234d4667",
+     "timestamp": "2026-12-12T07:08:13Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1960%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1960%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1960%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1960年"
+    },
+    {
+     "type": "standard",
+     "title": "蘇斯-馬塞大區",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蘇斯-馬塞大區</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q20652586",
+     "titles": {
+      "canonical": "蘇斯-馬塞大區",
+      "normalized": "蘇斯-馬塞大區",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蘇斯-馬塞大區</span></span>"
+     },
+     "pageid": 6254920,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Souss-Massa_region_locator_map.svg/langzh-330px-Souss-Massa_region_locator_map.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 335
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Souss-Massa_region_locator_map.svg/langzh-3840px-Souss-Massa_region_locator_map.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 7887,
+      "height": 7999
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89841760",
+     "tid": "0e2af070-f924-11f1-b48b-8ea81717a8db",
+     "timestamp": "2025-11-07T04:06:10Z",
+     "coordinates": {
+      "lat": 30.08,
+      "lon": -8.48
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%96%AF-%E9%A6%AC%E5%A1%9E%E5%A4%A7%E5%8D%80",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%96%AF-%E9%A6%AC%E5%A1%9E%E5%A4%A7%E5%8D%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%96%AF-%E9%A6%AC%E5%A1%9E%E5%A4%A7%E5%8D%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%98%87%E6%96%AF-%E9%A6%AC%E5%A1%9E%E5%A4%A7%E5%8D%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%96%AF-%E9%A6%AC%E5%A1%9E%E5%A4%A7%E5%8D%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%98%87%E6%96%AF-%E9%A6%AC%E5%A1%9E%E5%A4%A7%E5%8D%80",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%98%87%E6%96%AF-%E9%A6%AC%E5%A1%9E%E5%A4%A7%E5%8D%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%98%87%E6%96%AF-%E9%A6%AC%E5%A1%9E%E5%A4%A7%E5%8D%80"
+      }
+     },
+     "extract": "蘇斯-馬塞大區 是摩洛哥的一個大區，位於該國中北部，首府設於阿加迪爾，始建於2015年9月，面積51,642平方公里，2014年人口2,676,847，人口密度每平方公里52人。\n",
+     "extract_html": "<p><b>蘇斯-馬塞大區</b> 是摩洛哥的一個大區，位於該國中北部，首府設於阿加迪爾，始建於2015年9月，面積51,642平方公里，2014年人口2,676,847，人口密度每平方公里52人。\n</p>",
+     "normalizedtitle": "蘇斯-馬塞大區"
+    },
+    {
+     "type": "standard",
+     "title": "阿加迪尔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿加迪尔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q170525",
+     "titles": {
+      "canonical": "阿加迪尔",
+      "normalized": "阿加迪尔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿加迪尔</span></span>"
+     },
+     "pageid": 271031,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Agadir%2CMorocco.jpg/330px-Agadir%2CMorocco.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Agadir%2CMorocco.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1600,
+      "height": 1200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94564309",
+     "tid": "aa082400-f9f5-11f1-ab3d-4be3cbaf67dd",
+     "timestamp": "2026-09-25T17:53:54Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8A%A0%E8%BF%AA%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8A%A0%E8%BF%AA%E5%B0%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8A%A0%E8%BF%AA%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%8A%A0%E8%BF%AA%E5%B0%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8A%A0%E8%BF%AA%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E5%8A%A0%E8%BF%AA%E5%B0%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8A%A0%E8%BF%AA%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%8A%A0%E8%BF%AA%E5%B0%94"
+      }
+     },
+     "extract": "阿加迪尔 是位于摩洛哥西南、大西洋沿海的城市。2004年，有人口578,596人。阿加迪尔以沙滩、海鲜和冬季温暖而闻名，也因此成为北欧人冬季避寒的胜地。1960年一場規模5.8地震嚴重摧毀阿加迪爾，造成上萬人死亡。\n",
+     "extract_html": "<p><b>阿加迪尔</b> 是位于摩洛哥西南、大西洋沿海的城市。2004年，有人口578,596人。阿加迪尔以沙滩、海鲜和冬季温暖而闻名，也因此成为北欧人冬季避寒的胜地。1960年一場規模5.8地震嚴重摧毀阿加迪爾，造成上萬人死亡。\n</p>",
+     "normalizedtitle": "阿加迪尔"
+    },
+    {
+     "type": "standard",
+     "title": "矩震級",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">矩震級</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q201605",
+     "titles": {
+      "canonical": "矩震級",
+      "normalized": "矩震級",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">矩震級</span></span>"
+     },
+     "pageid": 381386,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91841463",
+     "tid": "65b6b8f0-f911-11f1-af3c-fa05b1c7d6a1",
+     "timestamp": "2026-03-11T06:35:15Z",
+     "description": "記錄地震強度的數值",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9F%A9%E9%9C%87%E7%B4%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%9F%A9%E9%9C%87%E7%B4%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9F%A9%E9%9C%87%E7%B4%9A"
+      }
+     },
+     "extract": "矩震级，台湾称地震矩规模，是記錄地震強度的標度。1977年由美國加州理工學院地震學家金森博雄教授制定。計算公式為：\n，其中為地震矩。",
+     "extract_html": "<p><b>矩震级</b>，台湾称<b>地震矩规模</b>，是記錄地震強度的標度。1977年由美國加州理工學院地震學家金森博雄教授制定。計算公式為：\n</p><dl><dd>，其中為地震矩。</dd></dl>",
+     "normalizedtitle": "矩震級"
+    },
+    {
+     "type": "standard",
+     "title": "1960年阿加迪爾地震",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1960年阿加迪爾地震</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q698056",
+     "titles": {
+      "canonical": "1960年阿加迪爾地震",
+      "normalized": "1960年阿加迪爾地震",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1960年阿加迪爾地震</span></span>"
+     },
+     "pageid": 8530428,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/AgadirEarthquakeBuilding1.jpg/330px-AgadirEarthquakeBuilding1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 262
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/37/AgadirEarthquakeBuilding1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2856,
+      "height": 2271
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "82244543",
+     "tid": "6faad000-f919-11f1-aacd-ede853bb5093",
+     "timestamp": "2024-04-12T11:11:33Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4%E9%98%BF%E5%8A%A0%E8%BF%AA%E7%88%BE%E5%9C%B0%E9%9C%87",
+       "revisions": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4%E9%98%BF%E5%8A%A0%E8%BF%AA%E7%88%BE%E5%9C%B0%E9%9C%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4%E9%98%BF%E5%8A%A0%E8%BF%AA%E7%88%BE%E5%9C%B0%E9%9C%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1960%E5%B9%B4%E9%98%BF%E5%8A%A0%E8%BF%AA%E7%88%BE%E5%9C%B0%E9%9C%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4%E9%98%BF%E5%8A%A0%E8%BF%AA%E7%88%BE%E5%9C%B0%E9%9C%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1960%E5%B9%B4%E9%98%BF%E5%8A%A0%E8%BF%AA%E7%88%BE%E5%9C%B0%E9%9C%87",
+       "edit": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4%E9%98%BF%E5%8A%A0%E8%BF%AA%E7%88%BE%E5%9C%B0%E9%9C%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1960%E5%B9%B4%E9%98%BF%E5%8A%A0%E8%BF%AA%E7%88%BE%E5%9C%B0%E9%9C%87"
+      }
+     },
+     "extract": "1960年阿加迪爾地震發生於1960年2月29日，摩洛哥蘇斯-馬塞大區首府阿加迪爾。地震矩震級5.8，震源深度15公里，震度達到10級。估計1萬2,000至1萬5,000人死於這場地震，使其成為1960年全球最致命的地震。\n",
+     "extract_html": "<p><b>1960年阿加迪爾地震</b>發生於1960年2月29日，摩洛哥蘇斯-馬塞大區首府阿加迪爾。地震矩震級5.8，震源深度15公里，震度達到10級。估計1萬2,000至1萬5,000人死於這場地震，使其成為1960年全球最致命的地震。\n</p>",
+     "normalizedtitle": "1960年阿加迪爾地震"
+    }
+   ],
+   "year": 1960
+  },
+  {
+   "text": "美國導演執導的《亂世佳人》獲得奧斯卡金像獎十項大獎。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1940年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1940年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18633",
+     "titles": {
+      "canonical": "1940年",
+      "normalized": "1940年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1940年</span></span>"
+     },
+     "pageid": 33530,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95362078",
+     "tid": "85abf4f0-f82a-11f1-8b61-c65362f51c89",
+     "timestamp": "2026-11-01T09:53:53Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1940%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1940%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1940%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1940年"
+    },
+    {
+     "type": "standard",
+     "title": "维克托·弗莱明",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">维克托·弗莱明</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q62503",
+     "titles": {
+      "canonical": "维克托·弗莱明",
+      "normalized": "维克托·弗莱明",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">维克托·弗莱明</span></span>"
+     },
+     "pageid": 536792,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Victor_Fleming_%281927_headshot%29.jpg/330px-Victor_Fleming_%281927_headshot%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Victor_Fleming_%281927_headshot%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1080,
+      "height": 1440
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89616143",
+     "tid": "d2ff2b00-f6a9-11f1-9a62-6faae7e9a2b9",
+     "timestamp": "2025-10-21T14:56:48Z",
+     "description": "美國電影導演，電影攝影師和製片人 (1889-1949)",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%85%8B%E6%89%98%C2%B7%E5%BC%97%E8%8E%B1%E6%98%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%85%8B%E6%89%98%C2%B7%E5%BC%97%E8%8E%B1%E6%98%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%85%8B%E6%89%98%C2%B7%E5%BC%97%E8%8E%B1%E6%98%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BB%B4%E5%85%8B%E6%89%98%C2%B7%E5%BC%97%E8%8E%B1%E6%98%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%85%8B%E6%89%98%C2%B7%E5%BC%97%E8%8E%B1%E6%98%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BB%B4%E5%85%8B%E6%89%98%C2%B7%E5%BC%97%E8%8E%B1%E6%98%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%85%8B%E6%89%98%C2%B7%E5%BC%97%E8%8E%B1%E6%98%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BB%B4%E5%85%8B%E6%89%98%C2%B7%E5%BC%97%E8%8E%B1%E6%98%8E"
+      }
+     },
+     "extract": "维克托·弗莱明，生于美国加州，是一名美国电影导演、摄影和制片人。弗莱明是《綠野仙蹤》和《乱世佳人》的导演，并凭借后者夺得奥斯卡最佳导演奖。\n",
+     "extract_html": "<p><b>维克托·弗莱明</b>，生于美国加州，是一名美国电影导演、摄影和制片人。弗莱明是《綠野仙蹤》和《乱世佳人》的导演，并凭借后者夺得奥斯卡最佳导演奖。\n</p>",
+     "normalizedtitle": "维克托·弗莱明"
+    },
+    {
+     "type": "standard",
+     "title": "乱世佳人",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乱世佳人</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2875",
+     "titles": {
+      "canonical": "乱世佳人",
+      "normalized": "乱世佳人",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乱世佳人</span></span>"
+     },
+     "pageid": 23015,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Poster_-_Gone_With_the_Wind_01.jpg/330px-Poster_-_Gone_With_the_Wind_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 508
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/27/Poster_-_Gone_With_the_Wind_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1299,
+      "height": 2000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95551054",
+     "tid": "87c54760-f55e-11f1-9741-6d273a4a5b05",
+     "timestamp": "2026-11-12T13:06:13Z",
+     "description": "1939年电影",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%B1%E4%B8%96%E4%BD%B3%E4%BA%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B9%B1%E4%B8%96%E4%BD%B3%E4%BA%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%B1%E4%B8%96%E4%BD%B3%E4%BA%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%B1%E4%B8%96%E4%BD%B3%E4%BA%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%B1%E4%B8%96%E4%BD%B3%E4%BA%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B9%B1%E4%B8%96%E4%BD%B3%E4%BA%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%B1%E4%B8%96%E4%BD%B3%E4%BA%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%B1%E4%B8%96%E4%BD%B3%E4%BA%BA"
+      }
+     },
+     "extract": "《乱世佳人》，是一部根据小说家玛格丽特·米切尔的同名小說《飘》改编的美国电影。男女主角分别由克拉克·盖博和费雯·丽飾演。\n",
+     "extract_html": "<p>《<b>乱世佳人</b>》，是一部根据小说家玛格丽特·米切尔的同名小說《飘》改编的美国电影。男女主角分别由克拉克·盖博和费雯·丽飾演。\n</p>",
+     "normalizedtitle": "乱世佳人"
+    }
+   ],
+   "year": 1940
+  },
+  {
+   "text": "瑞典女王烏爾麗卡·埃莉諾拉（圖）宣布放棄王位，由丈夫一世繼任國王。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1720年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1720年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6908",
+     "titles": {
+      "canonical": "1720年",
+      "normalized": "1720年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1720年</span></span>"
+     },
+     "pageid": 15241,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92859840",
+     "tid": "93835cd0-f6d6-11f1-9646-258a387564b1",
+     "timestamp": "2026-05-30T23:48:20Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1720%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1720%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1720%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1720%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1720%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1720%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1720%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1720%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1720年"
+    },
+    {
+     "type": "standard",
+     "title": "瑞典的乌尔丽卡·埃莱奥诺拉",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">瑞典的乌尔丽卡·埃莱奥诺拉</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q52933",
+     "titles": {
+      "canonical": "瑞典的乌尔丽卡·埃莱奥诺拉",
+      "normalized": "瑞典的乌尔丽卡·埃莱奥诺拉",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">瑞典的乌尔丽卡·埃莱奥诺拉</span></span>"
+     },
+     "pageid": 206928,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ulrika_Eleonora_d.y.%2C_1688-1741%2C_drottning_av_Sverige_%28Georg_Engelhard_Schr%C3%B6der%29_-_Nationalmuseum_-_16028.png/330px-Ulrika_Eleonora_d.y.%2C_1688-1741%2C_drottning_av_Sverige_%28Georg_Engelhard_Schr%C3%B6der%29_-_Nationalmuseum_-_16028.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 516
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ulrika_Eleonora_d.y.%2C_1688-1741%2C_drottning_av_Sverige_%28Georg_Engelhard_Schr%C3%B6der%29_-_Nationalmuseum_-_16028.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3792,
+      "height": 5928
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92348530",
+     "tid": "033dabe0-f4b4-11f1-baa4-94ad0c8e667e",
+     "timestamp": "2026-04-20T06:35:51Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%B8%E7%9A%84%E4%B9%8C%E5%B0%94%E4%B8%BD%E5%8D%A1%C2%B7%E5%9F%83%E8%8E%B1%E5%A5%A5%E8%AF%BA%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%B8%E7%9A%84%E4%B9%8C%E5%B0%94%E4%B8%BD%E5%8D%A1%C2%B7%E5%9F%83%E8%8E%B1%E5%A5%A5%E8%AF%BA%E6%8B%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%B8%E7%9A%84%E4%B9%8C%E5%B0%94%E4%B8%BD%E5%8D%A1%C2%B7%E5%9F%83%E8%8E%B1%E5%A5%A5%E8%AF%BA%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%91%9E%E5%85%B8%E7%9A%84%E4%B9%8C%E5%B0%94%E4%B8%BD%E5%8D%A1%C2%B7%E5%9F%83%E8%8E%B1%E5%A5%A5%E8%AF%BA%E6%8B%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%B8%E7%9A%84%E4%B9%8C%E5%B0%94%E4%B8%BD%E5%8D%A1%C2%B7%E5%9F%83%E8%8E%B1%E5%A5%A5%E8%AF%BA%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%91%9E%E5%85%B8%E7%9A%84%E4%B9%8C%E5%B0%94%E4%B8%BD%E5%8D%A1%C2%B7%E5%9F%83%E8%8E%B1%E5%A5%A5%E8%AF%BA%E6%8B%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%85%B8%E7%9A%84%E4%B9%8C%E5%B0%94%E4%B8%BD%E5%8D%A1%C2%B7%E5%9F%83%E8%8E%B1%E5%A5%A5%E8%AF%BA%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%91%9E%E5%85%B8%E7%9A%84%E4%B9%8C%E5%B0%94%E4%B8%BD%E5%8D%A1%C2%B7%E5%9F%83%E8%8E%B1%E5%A5%A5%E8%AF%BA%E6%8B%89"
+      }
+     },
+     "extract": "乌尔丽卡·埃莱奥诺拉，瑞典女王（1718年－1720年）和瑞典王后（1720年－1741年）。\n",
+     "extract_html": "<p><b>乌尔丽卡·埃莱奥诺拉</b>，瑞典女王（1718年－1720年）和瑞典王后（1720年－1741年）。\n</p>",
+     "normalizedtitle": "瑞典的乌尔丽卡·埃莱奥诺拉"
+    },
+    {
+     "type": "standard",
+     "title": "弗雷德里克一世_(瑞典)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">弗雷德里克一世 (瑞典)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q52932",
+     "titles": {
+      "canonical": "弗雷德里克一世_(瑞典)",
+      "normalized": "弗雷德里克一世 (瑞典)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">弗雷德里克一世 (瑞典)</span></span>"
+     },
+     "pageid": 437454,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Georg_Engelhardt_Schr%C3%B6der_-_Fredrik_I%2C_King_of_Sweden_1720-1751_-_Google_Art_Project.jpg/330px-Georg_Engelhardt_Schr%C3%B6der_-_Fredrik_I%2C_King_of_Sweden_1720-1751_-_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 495
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Georg_Engelhardt_Schr%C3%B6der_-_Fredrik_I%2C_King_of_Sweden_1720-1751_-_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3329,
+      "height": 4993
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93645828",
+     "tid": "6fd7ac60-f919-11f1-83cf-7ebaf07d51df",
+     "timestamp": "2026-07-25T16:37:56Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BC%97%E9%9B%B7%E5%BE%B7%E9%87%8C%E5%85%8B%E4%B8%80%E4%B8%96_(%E7%91%9E%E5%85%B8)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BC%97%E9%9B%B7%E5%BE%B7%E9%87%8C%E5%85%8B%E4%B8%80%E4%B8%96_(%E7%91%9E%E5%85%B8)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BC%97%E9%9B%B7%E5%BE%B7%E9%87%8C%E5%85%8B%E4%B8%80%E4%B8%96_(%E7%91%9E%E5%85%B8)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BC%97%E9%9B%B7%E5%BE%B7%E9%87%8C%E5%85%8B%E4%B8%80%E4%B8%96_(%E7%91%9E%E5%85%B8)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BC%97%E9%9B%B7%E5%BE%B7%E9%87%8C%E5%85%8B%E4%B8%80%E4%B8%96_(%E7%91%9E%E5%85%B8)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BC%97%E9%9B%B7%E5%BE%B7%E9%87%8C%E5%85%8B%E4%B8%80%E4%B8%96_(%E7%91%9E%E5%85%B8)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BC%97%E9%9B%B7%E5%BE%B7%E9%87%8C%E5%85%8B%E4%B8%80%E4%B8%96_(%E7%91%9E%E5%85%B8)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BC%97%E9%9B%B7%E5%BE%B7%E9%87%8C%E5%85%8B%E4%B8%80%E4%B8%96_(%E7%91%9E%E5%85%B8)"
+      }
+     },
+     "extract": "弗雷德里克一世，瑞典國王（1720年—1751年在位）。1730年起继位为黑森-卡塞尔領地伯爵，称黑森–卡塞尔的弗里德里希一世。\n",
+     "extract_html": "<p><b>弗雷德里克一世</b>，瑞典國王（1720年—1751年在位）。1730年起继位为黑森-卡塞尔領地伯爵，称<b>黑森–卡塞尔的弗里德里希一世</b>。\n</p>",
+     "normalizedtitle": "弗雷德里克一世 (瑞典)"
+    }
+   ],
+   "year": 1720
+  },
+  {
+   "text": "西班牙探險家·哥倫布在牙買加觀測到月食，並以此恐嚇當地原住民。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1504年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1504年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6148",
+     "titles": {
+      "canonical": "1504年",
+      "normalized": "1504年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1504年</span></span>"
+     },
+     "pageid": 15029,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855317",
+     "tid": "7c02d690-f793-11f1-ac9f-6c6a11c70be7",
+     "timestamp": "2026-05-30T12:59:26Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1504%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1504%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1504%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1504%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1504%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1504%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1504%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1504%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1504年"
+    },
+    {
+     "type": "standard",
+     "title": "克里斯托弗·哥伦布",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克里斯托弗·哥伦布</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7322",
+     "titles": {
+      "canonical": "克里斯托弗·哥伦布",
+      "normalized": "克里斯托弗·哥伦布",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克里斯托弗·哥伦布</span></span>"
+     },
+     "pageid": 7486,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Ridolfo_del_Ghirlandaio_-_Ritratto_di_Cristoforo_Colombo_%281520%29.jpg/330px-Ridolfo_del_Ghirlandaio_-_Ritratto_di_Cristoforo_Colombo_%281520%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 388
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ridolfo_del_Ghirlandaio_-_Ritratto_di_Cristoforo_Colombo_%281520%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 915,
+      "height": 1077
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95378467",
+     "tid": "6863ec10-f6f7-11f1-9bb7-b273711ff24f",
+     "timestamp": "2026-11-02T12:35:48Z",
+     "description": "探險家、航海家和殖民者",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%87%8C%E6%96%AF%E6%89%98%E5%BC%97%C2%B7%E5%93%A5%E4%BC%A6%E5%B8%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%87%8C%E6%96%AF%E6%89%98%E5%BC%97%C2%B7%E5%93%A5%E4%BC%A6%E5%B8%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%87%8C%E6%96%AF%E6%89%98%E5%BC%97%C2%B7%E5%93%A5%E4%BC%A6%E5%B8%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E9%87%8C%E6%96%AF%E6%89%98%E5%BC%97%C2%B7%E5%93%A5%E4%BC%A6%E5%B8%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%87%8C%E6%96%AF%E6%89%98%E5%BC%97%C2%B7%E5%93%A5%E4%BC%A6%E5%B8%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%8B%E9%87%8C%E6%96%AF%E6%89%98%E5%BC%97%C2%B7%E5%93%A5%E4%BC%A6%E5%B8%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%87%8C%E6%96%AF%E6%89%98%E5%BC%97%C2%B7%E5%93%A5%E4%BC%A6%E5%B8%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E9%87%8C%E6%96%AF%E6%89%98%E5%BC%97%C2%B7%E5%93%A5%E4%BC%A6%E5%B8%83"
+      }
+     },
+     "extract": "克里斯托弗·哥倫布，欧洲著名航海家、探險家、殖民者，生于熱內亞共和國（今意大利西北部）。他在共治卡斯蒂利亞聯合王國（西班牙帝國前身）的伊莎贝拉女王及费尔南多国王的赞助下，于1492年到1502年間四次出海橫渡大西洋，尋找前往亞洲的海路，但最終抵達美洲大陆。他的一系列航行以及建立永久居民点使得美洲與歐洲文明接觸，亦奠定歐洲各國日後在美洲的拓殖。此后，西班牙开始殖民美洲，成为一系列欧洲国家殖民此地的先驱。哥倫布發現及開拓美洲的成就，使西班牙及美國等國家把他發現美洲大陸的日子賦予重要意義，其日期被定為法定假日，亦即哥伦布日。\n",
+     "extract_html": "<p><b>克里斯托弗·哥倫布</b>，欧洲著名航海家、探險家、殖民者，生于熱內亞共和國（今意大利西北部）。他在共治卡斯蒂利亞聯合王國（西班牙帝國前身）的伊莎贝拉女王及费尔南多国王的赞助下，于1492年到1502年間四次出海橫渡大西洋，尋找前往亞洲的海路，但最終抵達美洲大陆。他的一系列航行以及建立永久居民点使得美洲與歐洲文明接觸，亦奠定歐洲各國日後在美洲的拓殖。此后，西班牙开始殖民美洲，成为一系列欧洲国家殖民此地的先驱。哥倫布發現及開拓美洲的成就，使西班牙及美國等國家把他發現美洲大陸的日子賦予重要意義，其日期被定為法定假日，亦即哥伦布日。\n</p>",
+     "normalizedtitle": "克里斯托弗·哥伦布"
+    },
+    {
+     "type": "standard",
+     "title": "1504年3月1日月食",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1504年3月1日月食</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6756695",
+     "titles": {
+      "canonical": "1504年3月1日月食",
+      "normalized": "1504年3月1日月食",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1504年3月1日月食</span></span>"
+     },
+     "pageid": 4443443,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Eclipse_Christophe_Colomb.jpg/330px-Eclipse_Christophe_Colomb.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 268
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Eclipse_Christophe_Colomb.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1602,
+      "height": 1302
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88512764",
+     "tid": "0ed80a20-f844-11f1-bfff-3150a61ad160",
+     "timestamp": "2025-07-31T03:03:25Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1504%E5%B9%B43%E6%9C%881%E6%97%A5%E6%9C%88%E9%A3%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/1504%E5%B9%B43%E6%9C%881%E6%97%A5%E6%9C%88%E9%A3%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1504%E5%B9%B43%E6%9C%881%E6%97%A5%E6%9C%88%E9%A3%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1504%E5%B9%B43%E6%9C%881%E6%97%A5%E6%9C%88%E9%A3%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1504%E5%B9%B43%E6%9C%881%E6%97%A5%E6%9C%88%E9%A3%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1504%E5%B9%B43%E6%9C%881%E6%97%A5%E6%9C%88%E9%A3%9F",
+       "edit": "https://zh.wikipedia.org/wiki/1504%E5%B9%B43%E6%9C%881%E6%97%A5%E6%9C%88%E9%A3%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1504%E5%B9%B43%E6%9C%881%E6%97%A5%E6%9C%88%E9%A3%9F"
+      }
+     },
+     "extract": "1504年3月1日發生了一次月食（從美洲觀察到是發生於2月29日夜晚），為月全食。\n",
+     "extract_html": "<p>1504年3月1日發生了一次月食（從美洲觀察到是發生於2月29日夜晚），為月全食。\n</p>",
+     "normalizedtitle": "1504年3月1日月食"
+    },
+    {
+     "type": "standard",
+     "title": "美洲原住民",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美洲原住民</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q36747",
+     "titles": {
+      "canonical": "美洲原住民",
+      "normalized": "美洲原住民",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美洲原住民</span></span>"
+     },
+     "pageid": 93283,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Distribution_of_Indigenous_Peoples_in_the_Americas.svg/langzh-330px-Distribution_of_Indigenous_Peoples_in_the_Americas.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Distribution_of_Indigenous_Peoples_in_the_Americas.svg/langzh-3840px-Distribution_of_Indigenous_Peoples_in_the_Americas.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 3200,
+      "height": 3200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96021646",
+     "tid": "47c7f820-f9f4-11f1-a294-c0eb51c58dc9",
+     "timestamp": "2026-12-08T02:53:04Z",
+     "description": "對地理大發現之前美洲原住民及其後裔的泛稱",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91"
+      }
+     },
+     "extract": "美洲原住民，亦稱美洲土著民族，泛指歐洲殖民時期前便定居於美洲大陸及其周邊島嶼的各族群及其後裔。這些族群在前哥倫布時期已形成複雜的社會體系，其分佈範圍涵蓋北美洲、中美洲、南美洲及加勒比地區。根據世界概況數據，當代原住民在格陵蘭佔總人口89%，在玻利維亞與危地馬拉則分別佔41%與43.8%，接近半數。\n",
+     "extract_html": "<p><b>美洲原住民</b>，亦稱<b>美洲土著民族</b>，泛指歐洲殖民時期前便定居於美洲大陸及其周邊島嶼的各族群及其後裔。這些族群在前哥倫布時期已形成複雜的社會體系，其分佈範圍涵蓋北美洲、中美洲、南美洲及加勒比地區。根據世界概況數據，當代原住民在格陵蘭佔總人口89%，在玻利維亞與危地馬拉則分別佔41%與43.8%，接近半數。\n</p>",
+     "normalizedtitle": "美洲原住民"
+    }
+   ],
+   "year": 1504
+  }
+ ]
+}

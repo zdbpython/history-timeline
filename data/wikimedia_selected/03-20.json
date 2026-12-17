@@ -1,0 +1,826 @@
+{
+ "selected": [
+  {
+   "text": "以美國為首的多國部隊開始進攻薩達姆·統治的伊拉克，伊拉克戰爭爆發。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2003年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2003年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1986",
+     "titles": {
+      "canonical": "2003年",
+      "normalized": "2003年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2003年</span></span>"
+     },
+     "pageid": 4178,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728420",
+     "tid": "c3336e30-f7f2-11f1-a47c-da3712d15120",
+     "timestamp": "2026-11-20T22:53:54Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2003%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2003%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2003%E5%B9%B4"
+      }
+     },
+     "extract": "2003年是一個平年，第一天是星期三。\n",
+     "extract_html": "<p><b>2003年</b>是一個平年，第一天是星期三。\n</p>",
+     "normalizedtitle": "2003年"
+    },
+    {
+     "type": "standard",
+     "title": "萨达姆·侯赛因",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">萨达姆·侯赛因</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1316",
+     "titles": {
+      "canonical": "萨达姆·侯赛因",
+      "normalized": "萨达姆·侯赛因",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">萨达姆·侯赛因</span></span>"
+     },
+     "pageid": 2136,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Saddam_Hussein_in_1998.png/330px-Saddam_Hussein_in_1998.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 436
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Saddam_Hussein_in_1998.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 900,
+      "height": 1188
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95780492",
+     "tid": "0cc51270-f540-11f1-b873-271e341e4d5a",
+     "timestamp": "2026-11-23T14:47:13Z",
+     "description": "伊拉克政治人物（1937—2006），1979至2003年担任伊拉克总统",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%90%A8%E8%BE%BE%E5%A7%86%C2%B7%E4%BE%AF%E8%B5%9B%E5%9B%A0"
+      }
+     },
+     "extract": "萨达姆·侯赛因·阿卜杜勒-马吉德·提克里提，伊拉克政治家、军人，在1979年至2003年间任伊拉克总统、伊拉克总理、阿拉伯复兴社会党总书记、伊拉克革命指挥委员会主席与最高军事将领等职位。\n",
+     "extract_html": "<p><b>萨达姆·侯赛因·阿卜杜勒-马吉德·提克里提</b>，伊拉克政治家、军人，在1979年至2003年间任伊拉克总统、伊拉克总理、阿拉伯复兴社会党总书记、伊拉克革命指挥委员会主席与最高军事将领等职位。\n</p>",
+     "normalizedtitle": "萨达姆·侯赛因"
+    },
+    {
+     "type": "standard",
+     "title": "伊拉克战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊拉克战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q545449",
+     "titles": {
+      "canonical": "伊拉克战争",
+      "normalized": "伊拉克战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊拉克战争</span></span>"
+     },
+     "pageid": 624,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/07/Iraq_header_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 278
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/07/Iraq_header_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 278
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95608695",
+     "tid": "c28c4e90-f83b-11f1-9e73-dab85f3df190",
+     "timestamp": "2026-11-15T09:02:59Z",
+     "description": "2003年至2011年的战争",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%8B%89%E5%85%8B%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%8B%89%E5%85%8B%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%8B%89%E5%85%8B%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E6%8B%89%E5%85%8B%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%8B%89%E5%85%8B%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%8A%E6%8B%89%E5%85%8B%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%8B%89%E5%85%8B%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E6%8B%89%E5%85%8B%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "伊拉克战争又稱第二次波斯灣戰爭，是2003年到2011年的一場在伊拉克曠日持久的武裝衝突。戰爭始於以美国為首並由英国、澳大利亚和波兰等国参与的多國聯軍入侵伊拉克，聯軍雖然成功推翻了萨达姆·海珊二十多年的專制，但入侵行為直接導致了伊拉克在接下來十年的大部分時間裡出現各種激進武裝分子，有些是為反抗聯軍的入侵，有一些則是借機割據的叛亂勢力。其中美國入侵伊拉克的理由是聲稱伊拉克擁有大規模殺傷性武器，並對美國及其盟友構成威脅。此外，一些美國官員聲稱薩達姆包庇和支持基地组织，組織針對美國的911事件。然而，眾多證據及調查表明薩達姆政權與阿蓋達組織之間沒有任何關係，與襲擊事件之間沒有聯繫，在聯軍入侵後雖在伊拉克發現部分化學武器，但無活躍的大規模殺傷性武器計劃。2016年，英國發表齊爾考特調查報告，結論是當時並非所有和平替代方案都得到了審查，英國和美國的行為破壞了聯合國安理會及国际法的正當性，確定戰爭的法律依據“遠非令人滿意”，戰爭是不必要的，大規模殺傷性武器也並不存在。\n",
+     "extract_html": "<p><b>伊拉克战争</b>又稱<b>第二次波斯灣戰爭</b>，是2003年到2011年的一場在伊拉克曠日持久的武裝衝突。戰爭始於以美国為首並由英国、澳大利亚和波兰等国参与的多國聯軍入侵伊拉克，聯軍雖然成功推翻了萨达姆·海珊二十多年的專制，但入侵行為直接導致了伊拉克在接下來十年的大部分時間裡出現各種激進武裝分子，有些是為反抗聯軍的入侵，有一些則是借機割據的叛亂勢力。其中美國入侵伊拉克的理由是聲稱伊拉克擁有大規模殺傷性武器，並對美國及其盟友構成威脅。此外，一些美國官員聲稱薩達姆包庇和支持基地组织，組織針對美國的911事件。然而，眾多證據及調查表明薩達姆政權與阿蓋達組織之間沒有任何關係，與襲擊事件之間沒有聯繫，在聯軍入侵後雖在伊拉克發現部分化學武器，但無活躍的大規模殺傷性武器計劃。2016年，英國發表齊爾考特調查報告，結論是當時並非所有和平替代方案都得到了審查，英國和美國的行為破壞了聯合國安理會及国际法的正當性，確定戰爭的法律依據“遠非令人滿意”，戰爭是不必要的，大規模殺傷性武器也並不存在。\n</p>",
+     "normalizedtitle": "伊拉克战争"
+    }
+   ],
+   "year": 2003
+  },
+  {
+   "text": "英国首次承认狂牛症恐慌，惊动全球。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1996年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1996年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2070",
+     "titles": {
+      "canonical": "1996年",
+      "normalized": "1996年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1996年</span></span>"
+     },
+     "pageid": 5142,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94634970",
+     "tid": "b45c0b00-f910-11f1-9f82-ac184587fd18",
+     "timestamp": "2026-09-29T02:57:35Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1996%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1996%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1996%E5%B9%B4"
+      }
+     },
+     "extract": "1996年是一個閏年，第一天是星期一。\n",
+     "extract_html": "<p><b>1996年</b>是一個閏年，第一天是星期一。\n</p>",
+     "normalizedtitle": "1996年"
+    },
+    {
+     "type": "standard",
+     "title": "英国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q145",
+     "titles": {
+      "canonical": "英国",
+      "normalized": "英国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英国</span></span>"
+     },
+     "pageid": 39793,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/langzh-330px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/langzh-1280px-Flag_of_the_United_Kingdom_%281-2%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96112626",
+     "tid": "8f349ae0-f9f1-11f1-aa1b-50c56b706ccb",
+     "timestamp": "2026-12-15T15:43:21Z",
+     "description": "歐洲西部的島國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9B%BD"
+      }
+     },
+     "extract": "大不列颠及北爱尔兰联合王国，簡稱联合王国 或不列颠，通稱英国，是位於西歐的國家，地理範圍包括大不列颠岛、北爱尔兰及一系列小岛屿。英国由大西洋所环抱，东面北海，南與歐洲大陸隔英吉利海峽相望，西南偏南为凱爾特海，大不列顛本土西側與爱尔兰島隔愛爾蘭海。英国本土唯一與他国的陆上國界位于爱尔兰岛东北，此處其構成國之一北爱尔兰接壤爱尔兰共和国。该国总面积达244,376平方公里（94,354平方英里），为世界第80大国及欧洲面积第11大；截至2025年10月，英国人口约为6968万，世界排名第22位。\n",
+     "extract_html": "<p><b>大不列颠及北爱尔兰联合王国</b>，簡稱<b>联合王国</b> 或<b>不列颠</b>，通稱<b>英国</b>，是位於西歐的國家，地理範圍包括大不列颠岛、北爱尔兰及一系列小岛屿。英国由大西洋所环抱，东面北海，南與歐洲大陸隔英吉利海峽相望，西南偏南为凱爾特海，大不列顛本土西側與爱尔兰島隔愛爾蘭海。英国本土唯一與他国的陆上國界位于爱尔兰岛东北，此處其構成國之一北爱尔兰接壤爱尔兰共和国。该国总面积达244,376平方公里（94,354平方英里），为世界第80大国及欧洲面积第11大；截至2025年10月，英国人口约为6968万，世界排名第22位。\n</p>",
+     "normalizedtitle": "英国"
+    },
+    {
+     "type": "standard",
+     "title": "牛腦海綿狀病變",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">牛腦海綿狀病變</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q154666",
+     "titles": {
+      "canonical": "牛腦海綿狀病變",
+      "normalized": "牛腦海綿狀病變",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">牛腦海綿狀病變</span></span>"
+     },
+     "pageid": 6812,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Aphis.usda.gov_BSE_3.jpg/330px-Aphis.usda.gov_BSE_3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 264
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/95/Aphis.usda.gov_BSE_3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2100,
+      "height": 1680
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94782572",
+     "tid": "988ea970-f3e6-11f1-8ef1-1bb69a4ca3b9",
+     "timestamp": "2026-10-06T01:06:16Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%89%9B%E8%85%A6%E6%B5%B7%E7%B6%BF%E7%8B%80%E7%97%85%E8%AE%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%89%9B%E8%85%A6%E6%B5%B7%E7%B6%BF%E7%8B%80%E7%97%85%E8%AE%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%89%9B%E8%85%A6%E6%B5%B7%E7%B6%BF%E7%8B%80%E7%97%85%E8%AE%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%89%9B%E8%85%A6%E6%B5%B7%E7%B6%BF%E7%8B%80%E7%97%85%E8%AE%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%89%9B%E8%85%A6%E6%B5%B7%E7%B6%BF%E7%8B%80%E7%97%85%E8%AE%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%89%9B%E8%85%A6%E6%B5%B7%E7%B6%BF%E7%8B%80%E7%97%85%E8%AE%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%89%9B%E8%85%A6%E6%B5%B7%E7%B6%BF%E7%8B%80%E7%97%85%E8%AE%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%89%9B%E8%85%A6%E6%B5%B7%E7%B6%BF%E7%8B%80%E7%97%85%E8%AE%8A"
+      }
+     },
+     "extract": "牛海绵状脑病，俗稱瘋牛症、疯牛病或狂牛症，是由传染因子引起，屬於牛的一种进行性神经系统的传染性疾病，此疾病是一種傳染性海綿狀腦病。该病的主要特征是牛脑发生海绵状病变，并伴随大脑功能退化，临床表现为神经错乱、运动失调、痴呆和死亡。\n",
+     "extract_html": "<p><b>牛海绵状脑病</b>，俗稱<b>瘋牛症</b>、<b>疯牛病</b>或<b>狂牛症</b>，是由传染因子引起，屬於牛的一种进行性神经系统的传染性疾病，此疾病是一種傳染性海綿狀腦病。该病的主要特征是牛脑发生海绵状病变，并伴随大脑功能退化，临床表现为神经错乱、运动失调、痴呆和死亡。\n</p>",
+     "normalizedtitle": "牛腦海綿狀病變"
+    }
+   ],
+   "year": 1996
+  },
+  {
+   "text": "经光绪帝批准，大清邮政开业，是为中国邮政事业之始。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1896年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1896年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7846",
+     "titles": {
+      "canonical": "1896年",
+      "normalized": "1896年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1896年</span></span>"
+     },
+     "pageid": 9484,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95973130",
+     "tid": "cd55cbc0-f7fb-11f1-b3ef-17c819f4b704",
+     "timestamp": "2026-12-04T05:57:17Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1896%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1896%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1896%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1896%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1896%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1896%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1896%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1896%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1896年"
+    },
+    {
+     "type": "standard",
+     "title": "光绪帝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">光绪帝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q299710",
+     "titles": {
+      "canonical": "光绪帝",
+      "normalized": "光绪帝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">光绪帝</span></span>"
+     },
+     "pageid": 3114,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Emperor_Guangxu.jpg/330px-Emperor_Guangxu.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 416
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Emperor_Guangxu.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1878,
+      "height": 2365
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95864755",
+     "tid": "ed76e270-f974-11f1-b0e8-ca30d040b210",
+     "timestamp": "2026-11-27T16:39:55Z",
+     "description": "中国清朝皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%89%E7%BB%AA%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%89%E7%BB%AA%E5%B8%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%89%E7%BB%AA%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%89%E7%BB%AA%E5%B8%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%89%E7%BB%AA%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%89%E7%BB%AA%E5%B8%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%89%E7%BB%AA%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%89%E7%BB%AA%E5%B8%9D"
+      }
+     },
+     "extract": "光绪帝（1871年8月14日—1908年11月14日），名载湉（tián），爱新觉罗氏，中国清朝皇帝，于公元1875年至1908年在位，年号“光绪”，庙号德宗，谥号景皇帝。通称光緒皇帝、景皇帝，是中国最后一位获正式谥号及庙号的皇帝。\n",
+     "extract_html": "<p><b>光绪帝</b>（1871年8月14日—1908年11月14日），名<b>载湉（tián）</b>，爱新觉罗氏，中国清朝皇帝，于公元1875年至1908年在位，年号“光绪”，庙号<b>德宗</b>，谥号<b>景皇帝</b>。通称光緒皇帝、景皇帝，是中国最后一位获正式谥号及庙号的皇帝。\n</p>",
+     "normalizedtitle": "光绪帝"
+    },
+    {
+     "type": "standard",
+     "title": "中國郵政史",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中國郵政史</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q713065",
+     "titles": {
+      "canonical": "中國郵政史",
+      "normalized": "中國郵政史",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中國郵政史</span></span>"
+     },
+     "pageid": 847532,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Big_Dragon_stamps.jpg/330px-Big_Dragon_stamps.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 119
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Big_Dragon_stamps.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 737,
+      "height": 265
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "78223741",
+     "tid": "15d4f8e0-f85a-11f1-83d5-9826fdfe218f",
+     "timestamp": "2023-07-25T02:12:39Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E9%83%B5%E6%94%BF%E5%8F%B2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E9%83%B5%E6%94%BF%E5%8F%B2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E9%83%B5%E6%94%BF%E5%8F%B2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9C%8B%E9%83%B5%E6%94%BF%E5%8F%B2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E9%83%B5%E6%94%BF%E5%8F%B2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9C%8B%E9%83%B5%E6%94%BF%E5%8F%B2",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E9%83%B5%E6%94%BF%E5%8F%B2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9C%8B%E9%83%B5%E6%94%BF%E5%8F%B2"
+      }
+     },
+     "extract": "中國郵政史是複雜的。其间包括皇朝的衰亡、多年的內戰，以及日本在1930年代至1940年代的佔領。\n",
+     "extract_html": "<p><b>中國郵政史</b>是複雜的。其间包括皇朝的衰亡、多年的內戰，以及日本在1930年代至1940年代的佔領。\n</p>",
+     "normalizedtitle": "中國郵政史"
+    }
+   ],
+   "year": 1896
+  },
+  {
+   "text": "阿根廷門多薩省發生Ms 7.2地震（圖），造成至少6,000人死亡，該省首府的大部分建築被摧毀。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1861年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1861年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7693",
+     "titles": {
+      "canonical": "1861年",
+      "normalized": "1861年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1861年</span></span>"
+     },
+     "pageid": 15389,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860318",
+     "tid": "d12f6750-f90a-11f1-b93e-6c6a65ab6802",
+     "timestamp": "2026-05-31T01:01:29Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1861%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1861%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1861%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1861%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1861%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1861%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1861%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1861%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1861年"
+    },
+    {
+     "type": "standard",
+     "title": "门多萨省",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">门多萨省</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q44797",
+     "titles": {
+      "canonical": "门多萨省",
+      "normalized": "门多萨省",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">门多萨省</span></span>"
+     },
+     "pageid": 322479,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mendoza_in_Argentina.svg/langzh-330px-Mendoza_in_Argentina.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 561
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mendoza_in_Argentina.svg/langzh-1920px-Mendoza_in_Argentina.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1418,
+      "height": 2412
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94714048",
+     "tid": "3fffc8f0-f9c4-11f1-a60b-d601d8272594",
+     "timestamp": "2026-10-02T18:17:25Z",
+     "description": "阿根廷省份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%9A%E8%90%A8%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%9A%E8%90%A8%E7%9C%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%9A%E8%90%A8%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%97%A8%E5%A4%9A%E8%90%A8%E7%9C%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%9A%E8%90%A8%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%97%A8%E5%A4%9A%E8%90%A8%E7%9C%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%9A%E8%90%A8%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%97%A8%E5%A4%9A%E8%90%A8%E7%9C%81"
+      }
+     },
+     "extract": "门多萨省為南美國家阿根廷二十三省之一，它是组成该国的24个自治州或一级司法管辖区之一，也是24个国家立法选举区之一，首府為门多萨。位於新库约地区的西南部，阿根廷西部，北领圣胡安省，东南为拉潘帕省，南领内乌肯省，西邻智利瓦尔帕莱索，由安第斯山脉分隔两国。\n",
+     "extract_html": "<p><b>门多萨省</b>為南美國家阿根廷二十三省之一，它是组成该国的24个自治州或一级司法管辖区之一，也是24个国家立法选举区之一，首府為门多萨。位於<span class=\"ilh-all\"><span class=\"ilh-page\">新库约地区</span></span>的西南部，阿根廷西部，北领圣胡安省，东南为拉潘帕省，南领内乌肯省，西邻智利瓦尔帕莱索，由安第斯山脉分隔两国。\n</p>",
+     "normalizedtitle": "门多萨省"
+    },
+    {
+     "type": "standard",
+     "title": "矩震級",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">矩震級</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q201605",
+     "titles": {
+      "canonical": "矩震級",
+      "normalized": "矩震級",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">矩震級</span></span>"
+     },
+     "pageid": 381386,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91841463",
+     "tid": "65b6b8f0-f911-11f1-af3c-fa05b1c7d6a1",
+     "timestamp": "2026-03-11T06:35:15Z",
+     "description": "記錄地震強度的數值",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9F%A9%E9%9C%87%E7%B4%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%9F%A9%E9%9C%87%E7%B4%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9F%A9%E9%9C%87%E7%B4%9A"
+      }
+     },
+     "extract": "矩震级，台湾称地震矩规模，是記錄地震強度的標度。1977年由美國加州理工學院地震學家金森博雄教授制定。計算公式為：\n，其中為地震矩。",
+     "extract_html": "<p><b>矩震级</b>，台湾称<b>地震矩规模</b>，是記錄地震強度的標度。1977年由美國加州理工學院地震學家金森博雄教授制定。計算公式為：\n</p><dl><dd>，其中為地震矩。</dd></dl>",
+     "normalizedtitle": "矩震級"
+    },
+    {
+     "type": "standard",
+     "title": "1861年門多薩地震",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1861年門多薩地震</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q4555068",
+     "titles": {
+      "canonical": "1861年門多薩地震",
+      "normalized": "1861年門多薩地震",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1861年門多薩地震</span></span>"
+     },
+     "pageid": 8689129,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mendoza_-_Plaza_Pedro_del_Castillo_luego_del_terremoto_de_1861.JPG/330px-Mendoza_-_Plaza_Pedro_del_Castillo_luego_del_terremoto_de_1861.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Mendoza_-_Plaza_Pedro_del_Castillo_luego_del_terremoto_de_1861.JPG/3840px-Mendoza_-_Plaza_Pedro_del_Castillo_luego_del_terremoto_de_1861.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4664,
+      "height": 2912
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92848624",
+     "tid": "97a6b170-f92b-11f1-865d-841048a3304e",
+     "timestamp": "2026-05-30T02:54:30Z",
+     "coordinates": {
+      "lat": -32.54,
+      "lon": -68.54
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1861%E5%B9%B4%E9%96%80%E5%A4%9A%E8%96%A9%E5%9C%B0%E9%9C%87",
+       "revisions": "https://zh.wikipedia.org/wiki/1861%E5%B9%B4%E9%96%80%E5%A4%9A%E8%96%A9%E5%9C%B0%E9%9C%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1861%E5%B9%B4%E9%96%80%E5%A4%9A%E8%96%A9%E5%9C%B0%E9%9C%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1861%E5%B9%B4%E9%96%80%E5%A4%9A%E8%96%A9%E5%9C%B0%E9%9C%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1861%E5%B9%B4%E9%96%80%E5%A4%9A%E8%96%A9%E5%9C%B0%E9%9C%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1861%E5%B9%B4%E9%96%80%E5%A4%9A%E8%96%A9%E5%9C%B0%E9%9C%87",
+       "edit": "https://zh.wikipedia.org/wiki/1861%E5%B9%B4%E9%96%80%E5%A4%9A%E8%96%A9%E5%9C%B0%E9%9C%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1861%E5%B9%B4%E9%96%80%E5%A4%9A%E8%96%A9%E5%9C%B0%E9%9C%87"
+      }
+     },
+     "extract": "1861年門多薩地震於1861年3月20日23點30分發生在阿根廷門多薩省。這次地震的規模估計為Ms 7.2，震度為IX-X。地震的震源深度約為30公里。\n",
+     "extract_html": "<p><b>1861年門多薩地震</b>於1861年3月20日23點30分發生在阿根廷門多薩省。這次地震的規模估計為<span>M<sub>s</sub></span> 7.2，震度為IX-X。地震的震源深度約為30公里。\n</p>",
+     "normalizedtitle": "1861年門多薩地震"
+    },
+    {
+     "type": "standard",
+     "title": "门多萨",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">门多萨</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q44237",
+     "titles": {
+      "canonical": "门多萨",
+      "normalized": "门多萨",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">门多萨</span></span>"
+     },
+     "pageid": 527426,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mendoza_Ciudad.jpg/330px-Mendoza_Ciudad.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 435
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Mendoza_Ciudad.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 455,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94224039",
+     "tid": "d69d8050-f60d-11f1-ac67-2952e4846bc0",
+     "timestamp": "2026-09-07T00:40:24Z",
+     "description": "阿根廷城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -32.88333333,
+      "lon": -68.83333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%9A%E8%90%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%9A%E8%90%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%9A%E8%90%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%97%A8%E5%A4%9A%E8%90%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%9A%E8%90%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%97%A8%E5%A4%9A%E8%90%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%97%A8%E5%A4%9A%E8%90%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%97%A8%E5%A4%9A%E8%90%A8"
+      }
+     },
+     "extract": "门多萨 位于阿根廷中西部，在安第斯山东麓，是门多萨省的首府，人口110,993（2001年），多意大利人后代。\n",
+     "extract_html": "<p><b>门多萨</b> 位于阿根廷中西部，在安第斯山东麓，是门多萨省的首府，人口110,993（2001年），多意大利人后代。\n</p>",
+     "normalizedtitle": "门多萨"
+    }
+   ],
+   "year": 1861
+  },
+  {
+   "text": "荷蘭14家公司合併成立荷蘭東印度公司，為世界第一家跨國股份有限公司。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1602年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1602年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6727",
+     "titles": {
+      "canonical": "1602年",
+      "normalized": "1602年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1602年</span></span>"
+     },
+     "pageid": 15126,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856168",
+     "tid": "e80fac20-f8e0-11f1-8264-b2a4676a4c4c",
+     "timestamp": "2026-05-30T14:08:29Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1602%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1602%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1602%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1602%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1602%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1602%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1602%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1602%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1602年"
+    },
+    {
+     "type": "standard",
+     "title": "荷兰东印度公司",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷兰东印度公司</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q159766",
+     "titles": {
+      "canonical": "荷兰东印度公司",
+      "normalized": "荷兰东印度公司",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷兰东印度公司</span></span>"
+     },
+     "pageid": 111987,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/VOC.svg/langzh-330px-VOC.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 277
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/VOC.svg/langzh-960px-VOC.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 429
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94725656",
+     "tid": "4cb2af20-f46c-11f1-b7d3-0251ea6933d7",
+     "timestamp": "2026-10-03T07:41:24Z",
+     "description": "17世紀至18世紀的一個公司",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8"
+      }
+     },
+     "extract": "荷蘭東印度公司，正名為聯合東印度公司，是荷蘭歷史上為向亞洲發展而成立的特許公司，成立於1602年3月20日，1799年解散，是世界第一家跨國公司、股份有限公司（指公開而非特權股份），世界上第一間證券交易所也在阿姆斯特丹由荷蘭東印度公司創立。\n",
+     "extract_html": "<p><b>荷蘭東印度公司</b>，正名為<b>聯合東印度公司</b>，是荷蘭歷史上為向亞洲發展而成立的特許公司，成立於1602年3月20日，1799年解散，是世界第一家跨國公司、股份有限公司（指公開而非特權股份），世界上第一間證券交易所也在阿姆斯特丹由荷蘭東印度公司創立。\n</p>",
+     "normalizedtitle": "荷兰东印度公司"
+    },
+    {
+     "type": "standard",
+     "title": "股份有限公司",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">股份有限公司</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q134161",
+     "titles": {
+      "canonical": "股份有限公司",
+      "normalized": "股份有限公司",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">股份有限公司</span></span>"
+     },
+     "pageid": 248204,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Society.svg/langzh-330px-Society.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 131
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Society.svg/langzh-120px-Society.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 96,
+      "height": 38
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95700789",
+     "tid": "d7253870-f832-11f1-9466-a2f00571a8a1",
+     "timestamp": "2026-11-19T13:53:03Z",
+     "description": "股東擁有的組織企業",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8"
+      }
+     },
+     "extract": "股份公司 指由两个或以上个体持有公司股票份额的企业组织形式。在股份公司的形式下，股份是企业组织（公司、合伙制企业）的所有权凭证。股份公司通过公开、非公开的方式发行股票，通过经营、投资、财务融资等方式创造利润回报股东；而股东则可以出售手中股票，将代表自己对公司所有权的利益转让给其他人。\n",
+     "extract_html": "<p><b>股份公司</b> 指由两个或以上个体持有公司股票份额的企业组织形式。在股份公司的形式下，股份是企业组织（公司、合伙制企业）的所有权凭证。股份公司通过公开、非公开的方式发行股票，通过经营、投资、财务融资等方式创造利润回报股东；而股东则可以出售手中股票，将代表自己对公司所有权的利益转让给其他人。\n</p>",
+     "normalizedtitle": "股份有限公司"
+    }
+   ],
+   "year": 1602
+  }
+ ]
+}

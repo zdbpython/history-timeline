@@ -1,0 +1,832 @@
+{
+ "selected": [
+  {
+   "text": "中国历史上最大的辞书《汉语大字典》编纂完成。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1986年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1986年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2430",
+     "titles": {
+      "canonical": "1986年",
+      "normalized": "1986年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1986年</span></span>"
+     },
+     "pageid": 6027,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94268051",
+     "tid": "397aff10-f7fb-11f1-9998-a4e96a9ed5a9",
+     "timestamp": "2026-09-09T20:18:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1986%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1986%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1986%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1986%E5%B9%B4"
+      }
+     },
+     "extract": "1986年是一個平年，第一天是星期三。\n",
+     "extract_html": "<p><b>1986年</b>是一個平年，第一天是星期三。\n</p>",
+     "normalizedtitle": "1986年"
+    },
+    {
+     "type": "standard",
+     "title": "中国历史",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国历史</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q82972",
+     "titles": {
+      "canonical": "中国历史",
+      "normalized": "中国历史",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国历史</span></span>"
+     },
+     "pageid": 182,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/China_satellite.png/330px-China_satellite.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 247
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ea/China_satellite.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1278,
+      "height": 956
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96084757",
+     "tid": "1e015f50-f912-11f1-bf70-909d9528ddd0",
+     "timestamp": "2026-12-13T09:44:21Z",
+     "description": "地域專門史",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%8E%86%E5%8F%B2"
+      }
+     },
+     "extract": "中國歷史是今日泛称“中國”或“中华”地區内数千年文明与社会演进的历史，涵盖史前发展、政权分合、疆域变迁、族群互动、经济社会演變以及近现代国家建构。傳統史学多以黃河流域的中原王朝為叙事中心；近现代考古與史学研究则表明，中華文明並非單一起源，而是在黃河、長江、西遼河、江漢、海岱、巴蜀、嶺南等諸多区域文化长期交流、整合的过程中逐渐形成。\n",
+     "extract_html": "<p><b>中國歷史</b>是今日泛称“中國”或“中华”地區内数千年文明与社会演进的历史，涵盖史前发展、政权分合、疆域变迁、族群互动、经济社会演變以及近现代国家建构。傳統史学多以黃河流域的中原王朝為叙事中心；近现代考古與史学研究则表明，中華文明並非單一起源，而是在黃河、長江、西遼河、江漢、<span class=\"mw-disambig\">海岱</span>、巴蜀、嶺南等諸多区域文化长期交流、整合的过程中逐渐形成。\n</p>",
+     "normalizedtitle": "中国历史"
+    },
+    {
+     "type": "standard",
+     "title": "汉语大字典",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汉语大字典</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1442751",
+     "titles": {
+      "canonical": "汉语大字典",
+      "normalized": "汉语大字典",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汉语大字典</span></span>"
+     },
+     "pageid": 21586,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Hanyu_Dazidian_%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8_%282006_edition%29.jpg/330px-Hanyu_Dazidian_%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8_%282006_edition%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 319
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/Hanyu_Dazidian_%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8_%282006_edition%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 654,
+      "height": 632
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91712206",
+     "tid": "76d18550-f918-11f1-bb74-9f4d93d4af23",
+     "timestamp": "2026-02-28T18:10:51Z",
+     "description": "汉语字典",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%89%E8%AF%AD%E5%A4%A7%E5%AD%97%E5%85%B8"
+      }
+     },
+     "extract": "《汉语大字典》是由徐中舒主编、四川辞书出版社和湖北辞书出版社联合出版的一部汉语字典。第一版共8卷，收楷书单字54678个，由300多名参与者经过10年编纂完成，从1986年10月起陆续出版，至1990年全部出齐，并有八个不同版本，诸如缩印本、普及本等等，以供不同的读者选用。它是至1994年为止，世界上收集汉字单字最多的一部字典。第二版于2010年出版，收字总数为60370个，为9卷本。2018年1月15日，《汉语大字典》（第二版缩印本）新书发布在北京举行。缩印本由原九卷变为上下两卷，便于携带使用，并改正了原书中的上千处错误，内容更加完善。第三版修订工程于2022年启动，由四川大学承担，计划耗时十年（2022—2031年）。\n",
+     "extract_html": "<p><b>《汉语大字典》</b>是由徐中舒主编、四川辞书出版社和湖北辞书出版社联合出版的一部汉语字典。第一版共8卷，收楷书单字54678个，由300多名参与者经过10年编纂完成，从1986年10月起陆续出版，至1990年全部出齐，并有八个不同版本，诸如缩印本、普及本等等，以供不同的读者选用。它是至1994年为止，世界上收集汉字单字最多的一部字典。第二版于2010年出版，收字总数为60370个，为9卷本。2018年1月15日，《汉语大字典》（第二版缩印本）新书发布在北京举行。缩印本由原九卷变为上下两卷，便于携带使用，并改正了原书中的上千处错误，内容更加完善。第三版修订工程于2022年启动，由四川大学承担，计划耗时十年（2022—2031年）。\n</p>",
+     "normalizedtitle": "汉语大字典"
+    }
+   ],
+   "year": 1986
+  },
+  {
+   "text": "蘇聯軍隊在喬治亞提比里西鎮壓反對蘇聯領導人尼基塔·赫魯雪夫去史達林化政策的群眾示威。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1956年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1956年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5221",
+     "titles": {
+      "canonical": "1956年",
+      "normalized": "1956年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1956年</span></span>"
+     },
+     "pageid": 5214,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95362527",
+     "tid": "57948ef0-f911-11f1-b7f9-b6ab7622f87d",
+     "timestamp": "2026-11-01T10:36:30Z",
+     "description": "1950年代的第7个年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1956%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1956%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1956%E5%B9%B4"
+      }
+     },
+     "extract": "1956年是一個閏年，第一天是星期日。\n",
+     "extract_html": "<p><b>1956年</b>是一個閏年，第一天是星期日。\n</p>",
+     "normalizedtitle": "1956年"
+    },
+    {
+     "type": "standard",
+     "title": "尼基塔·赫魯曉夫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼基塔·赫魯曉夫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q35314",
+     "titles": {
+      "canonical": "尼基塔·赫魯曉夫",
+      "normalized": "尼基塔·赫魯曉夫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼基塔·赫魯曉夫</span></span>"
+     },
+     "pageid": 6757,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Bundesarchiv_Bild_183-B0628-0015-035%2C_Nikita_S._Chruschtschow.jpg/330px-Bundesarchiv_Bild_183-B0628-0015-035%2C_Nikita_S._Chruschtschow.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 443
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Bundesarchiv_Bild_183-B0628-0015-035%2C_Nikita_S._Chruschtschow.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 596,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96112398",
+     "tid": "21417240-f9da-11f1-bc77-e9e02c03a1e5",
+     "timestamp": "2026-12-15T15:19:35Z",
+     "description": "蘇聯共產黨中央委員會第一書記",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB"
+      }
+     },
+     "extract": "尼基塔·谢尔盖耶维奇·赫鲁晓夫，曾任苏联最高领导人、苏共最高领导人、苏联共产党中央委员会第一书记及苏联部长会议主席（政府首脑）等重要职务。\n",
+     "extract_html": "<p><b>尼基塔·谢尔盖耶维奇·赫鲁晓夫</b>，曾任苏联最高领导人、苏共最高领导人、苏联共产党中央委员会第一书记及苏联部长会议主席（政府首脑）等重要职务。\n</p>",
+     "normalizedtitle": "尼基塔·赫魯曉夫"
+    },
+    {
+     "type": "standard",
+     "title": "1956年格鲁吉亚示威",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1956年格鲁吉亚示威</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1185525",
+     "titles": {
+      "canonical": "1956年格鲁吉亚示威",
+      "normalized": "1956年格鲁吉亚示威",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1956年格鲁吉亚示威</span></span>"
+     },
+     "pageid": 1786890,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Tbilisirallymemorial.jpg/330px-Tbilisirallymemorial.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 424
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/Tbilisirallymemorial.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 400,
+      "height": 514
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95671737",
+     "tid": "dab585d0-f9cc-11f1-8916-4579f6a838e4",
+     "timestamp": "2026-11-18T06:34:45Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E7%A4%BA%E5%A8%81",
+       "revisions": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E7%A4%BA%E5%A8%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E7%A4%BA%E5%A8%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1956%E5%B9%B4%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E7%A4%BA%E5%A8%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E7%A4%BA%E5%A8%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1956%E5%B9%B4%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E7%A4%BA%E5%A8%81",
+       "edit": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E7%A4%BA%E5%A8%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1956%E5%B9%B4%E6%A0%BC%E9%B2%81%E5%90%89%E4%BA%9A%E7%A4%BA%E5%A8%81"
+      }
+     },
+     "extract": "1956年格鲁吉亚示威（或称“第比利斯骚乱”、“三九惨案”）是一次针对赫鲁晓夫的去斯大林化政策的大规模的抗议活动。由于一代格鲁吉亚青年人生长在斯大林主义年代，赫鲁晓夫的做法使他们震惊，并被认为伤害了民族感情（斯大林为格鲁吉亚人）。抗议的中心在格鲁吉亚的首府第比利斯，人们自发集会悼念斯大林逝世三周年，并抗议赫鲁晓夫对斯大林的谴责批评，随后迅速演变成为大规模的示威游行以至骚乱，最终导致城市瘫痪。不久后，诸如改变苏联中央政府驻地（莫斯科），并呼吁格鲁吉亚从苏联独立之类的政治诉求开始出现了。\n",
+     "extract_html": "<p><b>1956年格鲁吉亚示威</b>（或称“第比利斯骚乱”、“三九惨案”）是一次针对赫鲁晓夫的去斯大林化政策的大规模的抗议活动。由于一代格鲁吉亚青年人生长在斯大林主义年代，赫鲁晓夫的做法使他们震惊，并被认为伤害了民族感情（斯大林为格鲁吉亚人）。抗议的中心在格鲁吉亚的首府第比利斯，人们自发集会悼念斯大林逝世三周年，并抗议赫鲁晓夫对斯大林的谴责批评，随后迅速演变成为大规模的示威游行以至骚乱，最终导致城市瘫痪。不久后，诸如改变苏联中央政府驻地（莫斯科），并呼吁格鲁吉亚从苏联独立之类的政治诉求开始出现了。\n</p>",
+     "normalizedtitle": "1956年格鲁吉亚示威"
+    }
+   ],
+   "year": 1956
+  },
+  {
+   "text": "蘇格蘭經濟學家撰寫的古典經濟學專著《國富論》（圖）首版出版。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1776年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1776年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7703",
+     "titles": {
+      "canonical": "1776年",
+      "normalized": "1776年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1776年</span></span>"
+     },
+     "pageid": 15297,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860027",
+     "tid": "50719960-f9f2-11f1-baf0-b384c384ffc1",
+     "timestamp": "2026-05-31T00:13:32Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1776%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1776%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1776%E5%B9%B4"
+      }
+     },
+     "extract": "\n1776年是閏年；開始的第一天在格里曆是星期一；在儒略曆是星期五。截至1776年，格里曆比儒略曆提前11天，直到1923年。\n",
+     "extract_html": "<p><br />\n<b>1776年</b>是閏年；開始的第一天在格里曆是星期一；在儒略曆是星期五。截至1776年，格里曆比儒略曆提前11天，直到1923年。\n</p>",
+     "normalizedtitle": "1776年"
+    },
+    {
+     "type": "standard",
+     "title": "亚当·斯密",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚当·斯密</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9381",
+     "titles": {
+      "canonical": "亚当·斯密",
+      "normalized": "亚当·斯密",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚当·斯密</span></span>"
+     },
+     "pageid": 14186,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Adam_Smith_The_Muir_portrait_%28cropped_2%29.jpg/330px-Adam_Smith_The_Muir_portrait_%28cropped_2%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 412
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Adam_Smith_The_Muir_portrait_%28cropped_2%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1251,
+      "height": 1563
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96104601",
+     "tid": "ecb95910-f917-11f1-b28d-d077218d33aa",
+     "timestamp": "2026-12-15T01:26:56Z",
+     "description": "蘇格蘭哲學家、經濟學家（1723-1790）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%BD%93%C2%B7%E6%96%AF%E5%AF%86",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%BD%93%C2%B7%E6%96%AF%E5%AF%86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%BD%93%C2%B7%E6%96%AF%E5%AF%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E5%BD%93%C2%B7%E6%96%AF%E5%AF%86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%BD%93%C2%B7%E6%96%AF%E5%AF%86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%9A%E5%BD%93%C2%B7%E6%96%AF%E5%AF%86",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%BD%93%C2%B7%E6%96%AF%E5%AF%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E5%BD%93%C2%B7%E6%96%AF%E5%AF%86"
+      }
+     },
+     "extract": "亞當·斯密，18世紀苏格兰哲学家、经济学家，常被譽為「經濟學之父」或「資本主義之父」。他共有兩本經典著作：《道德情操論》和《國富論》，其中《國富論》試圖闡述欧洲產業和商業發展歷史，是第一本現代的系統化經濟學著作，被視爲經濟學思想發展的里程碑。這一著作提出了許多經典理論，包括自由市场经济、劳动分工、絕對利益和市场自发调节等觀念，奠定了古典自由市場經濟理論的基礎。\n",
+     "extract_html": "<p><b>亞當·斯密</b>，18世紀苏格兰哲学家、经济学家，常被譽為「經濟學之父」或「資本主義之父」。他共有兩本經典著作：《道德情操論》和《國富論》，其中《國富論》試圖闡述欧洲產業和商業發展歷史，是第一本現代的系統化經濟學著作，被視爲經濟學思想發展的里程碑。這一著作提出了許多經典理論，包括自由市场经济、劳动分工、絕對利益和市场自发调节等觀念，奠定了古典自由市場經濟理論的基礎。\n</p>",
+     "normalizedtitle": "亚当·斯密"
+    },
+    {
+     "type": "standard",
+     "title": "國富論",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國富論</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q233562",
+     "titles": {
+      "canonical": "國富論",
+      "normalized": "國富論",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國富論</span></span>"
+     },
+     "pageid": 48325,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Wealth_of_Nations.jpg/330px-Wealth_of_Nations.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 395
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Wealth_of_Nations.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 376,
+      "height": 450
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94639278",
+     "tid": "a5055f30-f93d-11f1-ba87-2100913585e8",
+     "timestamp": "2026-09-29T08:10:15Z",
+     "description": "亚当·斯密经济学著作",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AF%8C%E8%AB%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AF%8C%E8%AB%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AF%8C%E8%AB%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E5%AF%8C%E8%AB%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AF%8C%E8%AB%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%8B%E5%AF%8C%E8%AB%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E5%AF%8C%E8%AB%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E5%AF%8C%E8%AB%96"
+      }
+     },
+     "extract": "《国富论》 全名為《国民财富的性质和原因的研究》，是苏格兰经济学家暨哲学家亞當·史密斯的一本经济学专著，其首份中文译本是來自翻译家嚴復的《原富》。\n",
+     "extract_html": "<p>《<b>国富论</b>》 全名為《<b>国民财富的性质和原因的研究</b>》，是苏格兰经济学家暨哲学家亞當·史密斯的一本经济学专著，其首份中文译本是來自翻译家嚴復的《<b>原富</b>》。\n</p>",
+     "normalizedtitle": "國富論"
+    }
+   ],
+   "year": 1776
+  },
+  {
+   "text": "奥格斯堡成为神圣罗马帝国境内的帝国自由城市。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1276年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1276年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5530",
+     "titles": {
+      "canonical": "1276年",
+      "normalized": "1276年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1276年</span></span>"
+     },
+     "pageid": 14796,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93014666",
+     "tid": "190a3830-f676-11f1-9451-f83ece5cdfaa",
+     "timestamp": "2026-06-10T09:13:50Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1276%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1276%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1276%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1276%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1276%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1276%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1276%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1276%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1276年"
+    },
+    {
+     "type": "standard",
+     "title": "奥格斯堡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥格斯堡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2749",
+     "titles": {
+      "canonical": "奥格斯堡",
+      "normalized": "奥格斯堡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥格斯堡</span></span>"
+     },
+     "pageid": 204154,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Plaza_del_Ayuntamiento%2C_Augsburgo%2C_Alemania%2C_2021-06-04%2C_DD_32-34_HDR.jpg/330px-Plaza_del_Ayuntamiento%2C_Augsburgo%2C_Alemania%2C_2021-06-04%2C_DD_32-34_HDR.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 210
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Plaza_del_Ayuntamiento%2C_Augsburgo%2C_Alemania%2C_2021-06-04%2C_DD_32-34_HDR.jpg/3840px-Plaza_del_Ayuntamiento%2C_Augsburgo%2C_Alemania%2C_2021-06-04%2C_DD_32-34_HDR.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 7430,
+      "height": 4738
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94108454",
+     "tid": "a56f9d10-f919-11f1-bcb1-5f4b374eafcb",
+     "timestamp": "2026-08-30T14:38:08Z",
+     "description": "德国巴伐利亚州非县辖城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E6%A0%BC%E6%96%AF%E5%A0%A1"
+      }
+     },
+     "extract": "奥格斯堡 是一座位於德国南部、巴伐利亚西南的城市。在神聖羅馬帝國時代奧格斯堡就被劃定是一帝國自由城市，直屬於皇帝。今日的奧格斯堡除了是施瓦本行政区的地区政府所在地之外，也是奥格斯堡县的县府。\n",
+     "extract_html": "<p><b>奥格斯堡</b> 是一座位於德国南部、巴伐利亚西南的城市。在神聖羅馬帝國時代奧格斯堡就被劃定是一帝國自由城市，直屬於皇帝。今日的奧格斯堡除了是施瓦本行政区的地区政府所在地之外，也是奥格斯堡县的县府。\n</p>",
+     "normalizedtitle": "奥格斯堡"
+    },
+    {
+     "type": "standard",
+     "title": "神圣罗马帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神圣罗马帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12548",
+     "titles": {
+      "canonical": "神圣罗马帝国",
+      "normalized": "神圣罗马帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神圣罗马帝国</span></span>"
+     },
+     "pageid": 7980,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg/langzh-330px-Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg/langzh-960px-Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997612",
+     "tid": "2dc0b850-f9f3-11f1-8f9e-e608dc8784d3",
+     "timestamp": "2026-12-06T04:29:51Z",
+     "description": "歐洲歷史國家（962－1806），在公元800年查理大帝到羅馬被教宗良三世加冕後正式成立",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "神聖羅馬帝國 是位于欧洲中西部的一个政治實體，萌芽於800年或962年，直至1806年拿破崙戰爭期間解體。帝國起初在皇帝的宗主權下，由「德意志王國」（位於今德国、捷克及荷蘭部分地區）、「意大利王国」以及1032年併入的「勃艮第王國」組成。15世紀，皇帝對義大利與勃艮第的有效統治基本喪失，行政重心遂向阿尔卑斯山以北轉移。\n",
+     "extract_html": "<p><b>神聖羅馬帝國</b> 是位于欧洲中西部的一个政治實體，萌芽於800年或962年，直至1806年拿破崙戰爭期間解體。帝國起初在皇帝的宗主權下，由「德意志王國」（位於今德国、捷克及荷蘭部分地區）、「意大利王国」以及1032年併入的「勃艮第王國」組成。15世紀，皇帝對義大利與勃艮第的有效統治基本喪失，行政重心遂向阿尔卑斯山以北轉移。\n</p>",
+     "normalizedtitle": "神圣罗马帝国"
+    },
+    {
+     "type": "standard",
+     "title": "帝国自由城市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">帝国自由城市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q57318",
+     "titles": {
+      "canonical": "帝国自由城市",
+      "normalized": "帝国自由城市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">帝国自由城市</span></span>"
+     },
+     "pageid": 117378,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Holy_Roman_Empire_1648_Imperial_cities.png/330px-Holy_Roman_Empire_1648_Imperial_cities.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 288
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Holy_Roman_Empire_1648_Imperial_cities.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 681,
+      "height": 595
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94946989",
+     "tid": "c51f5020-f828-11f1-a24f-e79837767417",
+     "timestamp": "2026-10-11T14:48:17Z",
+     "description": "在神圣罗马帝国中，帝国自由城市的城市不被任何一个帝国贵族管辖",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%9D%E5%9B%BD%E8%87%AA%E7%94%B1%E5%9F%8E%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B8%9D%E5%9B%BD%E8%87%AA%E7%94%B1%E5%9F%8E%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%9D%E5%9B%BD%E8%87%AA%E7%94%B1%E5%9F%8E%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%9D%E5%9B%BD%E8%87%AA%E7%94%B1%E5%9F%8E%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%9D%E5%9B%BD%E8%87%AA%E7%94%B1%E5%9F%8E%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B8%9D%E5%9B%BD%E8%87%AA%E7%94%B1%E5%9F%8E%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%9D%E5%9B%BD%E8%87%AA%E7%94%B1%E5%9F%8E%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%9D%E5%9B%BD%E8%87%AA%E7%94%B1%E5%9F%8E%E5%B8%82"
+      }
+     },
+     "extract": "自由和帝国城市，簡稱自由帝國城市 是神圣罗马帝国中的一种特殊行政区划，帝国自由城市的城市不被任何一个帝国贵族管辖，其直辖于神圣罗马帝国皇帝。\n",
+     "extract_html": "<p><b>自由和帝国城市</b>，簡稱<b>自由帝國城市</b> 是神圣罗马帝国中的一种特殊行政区划，帝国自由城市的城市不被任何一个帝国贵族管辖，其直辖于神圣罗马帝国皇帝。\n</p>",
+     "normalizedtitle": "帝国自由城市"
+    }
+   ],
+   "year": 1276
+  },
+  {
+   "text": "在漢景帝因病逝世後，年僅16歲的皇太子漢武帝登基成為漢朝皇帝。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "前141年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">前141年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q44503",
+     "titles": {
+      "canonical": "前141年",
+      "normalized": "前141年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">前141年</span></span>"
+     },
+     "pageid": 48884,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92624196",
+     "tid": "0879d720-f854-11f1-9648-ff31d3fa3e12",
+     "timestamp": "2026-05-11T21:33:04Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%89%8D141%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%89%8D141%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%89%8D141%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%89%8D141%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%89%8D141%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%89%8D141%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%89%8D141%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%89%8D141%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "前141年"
+    },
+    {
+     "type": "standard",
+     "title": "汉景帝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汉景帝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7224",
+     "titles": {
+      "canonical": "汉景帝",
+      "normalized": "汉景帝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汉景帝</span></span>"
+     },
+     "pageid": 90408,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/SancaiJingdiHan.jpg/330px-SancaiJingdiHan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 503
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0b/SancaiJingdiHan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 500,
+      "height": 762
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96051129",
+     "tid": "264f50a0-f88f-11f1-b0bf-f16a74c189f4",
+     "timestamp": "2026-12-10T11:58:52Z",
+     "description": "中国汉朝（西汉）皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%99%AF%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%99%AF%E5%B8%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%99%AF%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%89%E6%99%AF%E5%B8%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%99%AF%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B1%89%E6%99%AF%E5%B8%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%99%AF%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%89%E6%99%AF%E5%B8%9D"
+      }
+     },
+     "extract": "汉景帝刘啓（前188年—前141年3月9日），为漢朝皇帝（前157年7月14日－前141年3月9日在位），在位16年，享年48岁，其正式諡號為「孝景皇帝」，後世省略「孝」字稱「漢景帝」，景帝後元三年正月甲子（前141年3月9日）崩于未央宮，二月癸酉（3月18日）葬于阳陵（今陕西高陵县西南）。为汉文帝刘恒長子，母竇皇后。他在位期间，主要是削诸侯封地，平定七国之乱，巩固中央集权，勤俭治国，发展生产，他和其父亲文帝的统治时期合称文景之治，為中國自大一统以来的首個太平盛世。東漢光武帝、蜀漢昭烈帝都是他的後裔。\n",
+     "extract_html": "<p><b>汉景帝刘啓</b>（前188年—前141年3月9日），为漢朝皇帝（前157年7月14日－前141年3月9日在位），在位16年，享年48岁，其正式諡號為「孝景皇帝」，後世省略「孝」字稱「漢景帝」，景帝後元三年正月甲子（前141年3月9日）崩于未央宮，二月癸酉（3月18日）葬于<b>阳陵</b>（今陕西高陵县西南）。为汉文帝刘恒長子，母竇皇后。他在位期间，主要是削诸侯封地，平定七国之乱，巩固中央集权，勤俭治国，发展生产，他和其父亲文帝的统治时期合称文景之治，為中國自大一统以来的首個太平盛世。東漢光武帝、蜀漢昭烈帝都是他的後裔。\n</p>",
+     "normalizedtitle": "汉景帝"
+    },
+    {
+     "type": "standard",
+     "title": "汉武帝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汉武帝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7225",
+     "titles": {
+      "canonical": "汉武帝",
+      "normalized": "汉武帝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汉武帝</span></span>"
+     },
+     "pageid": 9444,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/%E4%B8%89%E6%89%8D%E5%9C%96%E6%9C%83_%E6%BC%A2%E6%AD%A6%E5%B8%9D%E5%8A%89%E5%BE%B9%E7%9B%B8.jpg/330px-%E4%B8%89%E6%89%8D%E5%9C%96%E6%9C%83_%E6%BC%A2%E6%AD%A6%E5%B8%9D%E5%8A%89%E5%BE%B9%E7%9B%B8.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 508
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/48/%E4%B8%89%E6%89%8D%E5%9C%96%E6%9C%83_%E6%BC%A2%E6%AD%A6%E5%B8%9D%E5%8A%89%E5%BE%B9%E7%9B%B8.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 902,
+      "height": 1388
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95642587",
+     "tid": "1cd6eba0-f6fa-11f1-937c-0f80cafd6b93",
+     "timestamp": "2026-11-16T22:53:28Z",
+     "description": "中国汉朝（西汉）皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%AD%A6%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%AD%A6%E5%B8%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%AD%A6%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%89%E6%AD%A6%E5%B8%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%AD%A6%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B1%89%E6%AD%A6%E5%B8%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%AD%A6%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%89%E6%AD%A6%E5%B8%9D"
+      }
+     },
+     "extract": "汉武帝刘彻（前156年－前87年），中国汉朝（西汉）皇帝，于公元前141年至前87年在位，共在位54年。汉武帝为汉景帝刘启第十子，母孝景王皇后。其少时先被封为胶东王，七岁被立为太子，十六岁登基，其在位期间首次使用年号纪年。汉武帝是中国历史上最为著名和最富争议的帝王之一，其一生以强皇权、整饬吏治、削藩立制与对外扩张为主轴，既塑造了汉帝国空前的政治动员与疆域格局，也留下了沉重的战争成本与晚年政治灾变的复杂遗产。\n",
+     "extract_html": "<p><b>汉武帝刘彻</b>（前156年－前87年），中国汉朝（西汉）皇帝，于公元前141年至前87年在位，共在位54年。汉武帝为汉景帝刘启第十子，母孝景王皇后。其少时先被封为胶东王，七岁被立为太子，十六岁登基，其在位期间首次使用年号纪年。汉武帝是中国历史上最为著名和最富争议的帝王之一，其一生以强皇权、整饬吏治、削藩立制与对外扩张为主轴，既塑造了汉帝国空前的政治动员与疆域格局，也留下了沉重的战争成本与晚年政治灾变的复杂遗产。\n</p>",
+     "normalizedtitle": "汉武帝"
+    },
+    {
+     "type": "standard",
+     "title": "汉朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汉朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7209",
+     "titles": {
+      "canonical": "汉朝",
+      "normalized": "汉朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汉朝</span></span>"
+     },
+     "pageid": 1661,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/%E6%B1%89%E9%AB%98%E5%B8%9D%E5%8D%81%E4%BA%8C%E5%B9%B4%E9%83%A1%E5%9B%BD.png/330px-%E6%B1%89%E9%AB%98%E5%B8%9D%E5%8D%81%E4%BA%8C%E5%B9%B4%E9%83%A1%E5%9B%BD.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 375
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/%E6%B1%89%E9%AB%98%E5%B8%9D%E5%8D%81%E4%BA%8C%E5%B9%B4%E9%83%A1%E5%9B%BD.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1153,
+      "height": 1311
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96040483",
+     "tid": "ce26cff0-f651-11f1-8a33-b612e1d1b54f",
+     "timestamp": "2026-12-09T13:25:19Z",
+     "description": "前3世紀至3世紀的中國歷史時期",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%89%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B1%89%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%89%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%89%E6%9C%9D"
+      }
+     },
+     "extract": "汉朝 是中国历史上的第二个大一统帝制朝代，前接秦朝，后启三国时期。漢朝分为西汉（前202年—9年）與东汉（25年—220年）两个历史时期，两者合称两汉，中間被王莽篡位建立的新朝（9年—23年）與推翻王莽的更始政权（23年—25年）打断，因为发生了迁都因而分别以首都长安和洛阳的相对地理位置命名。西汉首位皇帝是高祖刘邦，最后一位是孺子刘婴，共15帝；东汉第一位皇帝是光武帝刘秀，最后一位是献帝刘协，共14帝。两汉合共29位皇帝，共歷國祚406年。\n",
+     "extract_html": "<p><b>汉朝</b> 是中国历史上的第二个大一统帝制朝代，前接秦朝，后启三国时期。漢朝分为西汉（前202年—9年）與东汉（25年—220年）两个历史时期，两者合称<b>两汉</b>，中間被王莽篡位建立的新朝（9年—23年）與推翻王莽的更始政权（23年—25年）打断，因为发生了迁都因而分别以首都长安和洛阳的相对地理位置命名。西汉首位皇帝是高祖刘邦，最后一位是孺子刘婴，共15帝；东汉第一位皇帝是光武帝刘秀，最后一位是献帝刘协，共14帝。两汉合共29位皇帝，共歷國祚406年。\n</p>",
+     "normalizedtitle": "汉朝"
+    }
+   ],
+   "year": -141
+  }
+ ]
+}
