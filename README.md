@@ -1,5 +1,8 @@
 # 历史大事件时间线数据库（公元前—2026-12-17）
 
+[![validate-timeline](https://github.com/zdbpython/history-timeline/actions/workflows/validate.yml/badge.svg)](https://github.com/zdbpython/history-timeline/actions/workflows/validate.yml)
+[![release](https://img.shields.io/github/v/release/zdbpython/history-timeline)](https://github.com/zdbpython/history-timeline/releases)
+
 > GitHub：https://github.com/zdbpython/history-timeline
 >
 > GitHub 版本只提交最终数据与可复现脚本，**不提交 `data/raw/` 的 156.1 MB 中间响应**；克隆后运行抓取脚本可重建。
