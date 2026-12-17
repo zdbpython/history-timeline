@@ -1,0 +1,113 @@
+{
+  "total_records": 86879,
+  "bc_records": 265,
+  "leap_day_records": 113,
+  "by_day_files": 366,
+  "flags": {
+    "year_from_text": 11,
+    "bc": 265,
+    "leap_day": 113,
+    "lunar_text": 6,
+    "cross_year_text": 4
+  },
+  "checks": [
+    {
+      "name": "时间线非空",
+      "ok": true,
+      "detail": "rows=86879"
+    },
+    {
+      "name": "时间线按年月日升序、同日按分数降序",
+      "ok": true,
+      "detail": "numeric year sort (BC first)"
+    },
+    {
+      "name": "CSV 与 JSON 行数一致",
+      "ok": true,
+      "detail": "csv=86879 json=86879"
+    },
+    {
+      "name": "日期字段合法且 date_full 一致",
+      "ok": true,
+      "detail": "bad=[] count=0"
+    },
+    {
+      "name": "包含公元前记录",
+      "ok": true,
+      "detail": "count=265 min_year=-4713"
+    },
+    {
+      "name": "公元前日期格式正确",
+      "ok": true,
+      "detail": "-0045-01-01"
+    },
+    {
+      "name": "包含 2 月 29 日记录与索引",
+      "ok": true,
+      "detail": "records=113 index=True"
+    },
+    {
+      "name": "by_day 覆盖 366 天",
+      "ok": true,
+      "detail": "files=366"
+    },
+    {
+      "name": "by_day 索引内容/排序一致",
+      "ok": true,
+      "detail": "bad=[] count=0"
+    },
+    {
+      "name": "by_day 计数汇总等于时间线",
+      "ok": true,
+      "detail": "sum=86879 json=86879"
+    },
+    {
+      "name": "验收 1969-07-20 排名第一",
+      "ok": true,
+      "detail": "top=155 美国阿波罗11号登月舱在月球静海着陆，尼尔·阿姆斯特朗随后成为首位踏上月球的人类。"
+    },
+    {
+      "name": "验收 1949-10-01 排名第一",
+      "ok": true,
+      "detail": "top=156 中华人民共和国开国大典在北京天安门广场举行，毛泽东宣告中华人民共和国中央人民政府成立。"
+    },
+    {
+      "name": "验收 1903-12-17 排名第一",
+      "ok": true,
+      "detail": "top=157 美国莱特兄弟的“莱特飞行器”在北卡罗来纳州完成人类首次有动力、可控、持续的重于空气飞行。"
+    },
+    {
+      "name": "验收 1945-08-15 排名第一",
+      "ok": true,
+      "detail": "top=158 日本昭和天皇通过广播宣读《终战诏书》，宣布接受《波茨坦公告》并无条件投降。"
+    },
+    {
+      "name": "同一月-日按分数降序",
+      "ok": true,
+      "detail": "bad=[]"
+    },
+    {
+      "name": "query.py 1969-07-20 命中",
+      "ok": true,
+      "detail": "count=4 top=美国阿波罗11号登月舱在月球静海着陆，尼尔·阿姆斯特朗随后成为首位踏上月球的人类。"
+    },
+    {
+      "name": "任意日期 2026-01-01 可在索引中过滤",
+      "ok": true,
+      "detail": "count=6"
+    },
+    {
+      "name": "无完全重复事件",
+      "ok": true,
+      "detail": "duplicate_groups=0"
+    }
+  ],
+  "passed": 18,
+  "failed": 0,
+  "acceptance": {
+    "1969-07-20": "美国阿波罗11号登月舱在月球静海着陆，尼尔·阿姆斯特朗随后成为首位踏上月球的人类。",
+    "1949-10-01": "中华人民共和国开国大典在北京天安门广场举行，毛泽东宣告中华人民共和国中央人民政府成立。",
+    "1903-12-17": "美国莱特兄弟的“莱特飞行器”在北卡罗来纳州完成人类首次有动力、可控、持续的重于空气飞行。",
+    "1945-08-15": "日本昭和天皇通过广播宣读《终战诏书》，宣布接受《波茨坦公告》并无条件投降。"
+  }
+}

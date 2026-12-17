@@ -1,0 +1,24 @@
+{
+  "keyword_groups": [
+    {"name": "首次/里程碑", "weight": 10, "terms": ["首次", "第一次", "首个", "第一人", "人类第一", "first", "for the first time"]},
+    {"name": "登月/深空", "weight": 10, "terms": ["登月", "月球", "moon landing", "apollo"]},
+    {"name": "投降/终战", "weight": 8, "terms": ["投降", "终战", "surrender", "capitulation"]},
+    {"name": "建国/成立", "weight": 6, "terms": ["成立", "建国", "建立", "founded", "establish", "proclaimed"]},
+    {"name": "独立/解放", "weight": 6, "terms": ["独立", "解放", "independence", "liberation"]},
+    {"name": "革命/政变", "weight": 6, "terms": ["革命", "政变", "revolution", "coup"]},
+    {"name": "战争/战役", "weight": 3, "terms": ["战争", "战役", "空袭", "war", "battle", "invasion"]},
+    {"name": "条约/协定", "weight": 4, "terms": ["条约", "协定", "协议", "treaty", "agreement", "armistice"]},
+    {"name": "发明/发现", "weight": 5, "terms": ["发明", "发现", "invention", "discovery", "patent"]},
+    {"name": "灾难/事故", "weight": 6, "terms": ["地震", "海啸", "核事故", "空难", "灾难", "earthquake", "tsunami", "disaster", "accident"]},
+    {"name": "航天/太空", "weight": 5, "terms": ["航天", "飞船", "卫星", "宇航员", "spacecraft", "satellite", "astronaut"]},
+    {"name": "奥运/大会", "weight": 5, "terms": ["奥运会", "奥林匹克", "olympic"]},
+    {"name": "王朝/帝国", "weight": 2, "terms": ["王朝", "帝国", "emperor", "dynasty", "empire"]},
+    {"name": "国家元首", "weight": 2, "terms": ["总统", "首相", "主席", "president", "prime minister"]}
+  ],
+  "type_base": {"event": 5, "birth": 0, "death": 0},
+  "family_bonus": 6,
+  "family_bonus_cap": 12,
+  "link_bonus_cap": 3,
+  "recommend_bonus": 3,
+  "keyword_cap": 40
+}

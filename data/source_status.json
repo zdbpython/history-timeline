@@ -1,0 +1,126 @@
+{
+  "tested_at": "2026-12-17T12:22:02+0800",
+  "via_proxy": true,
+  "sources": [
+    {
+      "name": "Wikimedia OnThisDay API",
+      "url": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/events/7/20",
+      "http_status": 200,
+      "bytes": 621373,
+      "latency_ms": 5068,
+      "kind": "json",
+      "has_year_field": true,
+      "available": true,
+      "via_proxy": true,
+      "note": "官方 API，无 key；需外网/代理。"
+    },
+    {
+      "name": "Muffinlabs History API",
+      "url": "https://history.muffinlabs.com/date/7/20",
+      "http_status": 200,
+      "bytes": 427629,
+      "latency_ms": 2049,
+      "kind": "json",
+      "has_year_field": true,
+      "available": true,
+      "via_proxy": true,
+      "note": "免费；Wikipedia 衍生；按天请求。"
+    },
+    {
+      "name": "Baidu Baike CMS",
+      "url": "https://baike.baidu.com/cms/home/eventsOnHistory/07.json",
+      "http_status": 200,
+      "bytes": 380708,
+      "latency_ms": 722,
+      "kind": "json",
+      "has_year_field": true,
+      "available": true,
+      "via_proxy": true,
+      "note": "中文；官方 CMS 静态 JSON；按月份请求。"
+    },
+    {
+      "name": "history-today-cn GitHub dataset",
+      "url": "https://gcore.jsdelivr.net/gh/coco23888/history-today-cn@main/data/merged.json",
+      "http_status": 200,
+      "bytes": 10210996,
+      "latency_ms": 4642,
+      "kind": "json",
+      "has_year_field": true,
+      "available": true,
+      "via_proxy": true,
+      "note": "中文开源数据集；62,927 条；CC BY-SA 4.0；已作为主源。"
+    },
+    {
+      "name": "Wikidata SPARQL",
+      "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fitem%20WHERE%20%7B%3Fitem%20wdt%3AP31%20wd%3AQ5%7D%20LIMIT%201",
+      "http_status": 200,
+      "bytes": 203,
+      "latency_ms": 1167,
+      "kind": "json",
+      "has_year_field": true,
+      "available": false,
+      "via_proxy": true,
+      "note": "结构化程度最高，但本机网络/代理均未能稳定连通；需放行 query.wikidata.org。"
+    },
+    {
+      "name": "API Ninjas Historical Events",
+      "url": "https://api.api-ninjas.com/v1/historicalevents?month=07&day=20",
+      "http_status": 0,
+      "bytes": 0,
+      "latency_ms": 1883,
+      "kind": "json",
+      "has_year_field": true,
+      "available": false,
+      "via_proxy": true,
+      "error": "GET failed: https://api.api-ninjas.com/v1/historicalevents?month=07&day=20 :: HTTP Error 400: Bad Request",
+      "note": "需 API Key，免费额度有限；未配置 key 时 400。"
+    },
+    {
+      "name": "OnThisDay.com",
+      "url": "https://www.onthisday.com/",
+      "http_status": 0,
+      "bytes": 0,
+      "latency_ms": 820,
+      "kind": "html",
+      "has_year_field": true,
+      "available": false,
+      "via_proxy": true,
+      "error": "GET failed: https://www.onthisday.com/ :: HTTP Error 403: Forbidden",
+      "note": "可爬网页，但本机直连超时，未采用。"
+    },
+    {
+      "name": "History.com This Day in History",
+      "url": "https://www.history.com/this-day-in-history",
+      "http_status": 200,
+      "bytes": 465834,
+      "latency_ms": 2319,
+      "kind": "html",
+      "has_year_field": true,
+      "available": true,
+      "via_proxy": true,
+      "note": "可爬网页，返回 406/403，未采用。"
+    }
+  ],
+  "quality": {
+    "Wikimedia OnThisDay API": {
+      "sample_items": 69,
+      "year_present": 69,
+      "sample_year": 2021
+    },
+    "Muffinlabs History API": {
+      "sample_items": 69,
+      "year_present": 69,
+      "sample_year": "70"
+    },
+    "Baidu Baike CMS": {
+      "sample_items": 397,
+      "year_present": 397,
+      "sample_year": "1849"
+    },
+    "history-today-cn GitHub dataset": {
+      "sample_items": 182,
+      "year_present": 173,
+      "sample_year": "70"
+    }
+  }
+}

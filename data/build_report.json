@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-12-17T12:26:08",
+  "as_of": "2026-12-17",
+  "total_records": 86879,
+  "parsed": {
+    "history_cn": 62399,
+    "baike": 4732,
+    "muffin": 20000
+  },
+  "dropped": {
+    "holiday_or_unknown_type": 1967,
+    "unknown_or_invalid_year": 529,
+    "too_short": 11
+  },
+  "merged_exact": 3,
+  "merged_near": 199,
+  "seed_matched": 37,
+  "seed_inserted": 2,
+  "year_min": -4713,
+  "year_max": 2026,
+  "bc_records": 265,
+  "leap_day_records": 113,
+  "types": {
+    "event": 36501,
+    "birth": 35440,
+    "death": 14938
+  },
+  "sources": {
+    "Wikipedia-ZH": 62396,
+    "MuffinLabs": 20000,
+    "BaiduBaike": 4732,
+    "Curated": 39
+  },
+  "dates_with_events": 366
+}
