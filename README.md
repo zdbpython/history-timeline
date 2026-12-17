@@ -275,6 +275,8 @@ python query.py 07-20
 
 仓库内置 GitHub Actions：`.github/workflows/validate.yml`，每次 push 自动跑 `validate.py` 并冒烟测试 `query.py`。
 
+`wikimedia-daily.yml` 每天 09:10（Asia/Shanghai）补抓 30 天 Wikimedia selected feed，按 8 秒/请求限速；进度文件提交到 `data/wikimedia_selected/`，可断点续跑。当前已 121/366 天。
+
 ### 网络受限时的两种走法
 
 ```bash
@@ -348,6 +350,7 @@ history-timeline/
 ├─ NOTICE.md
 ├─ query.py
 ├─ .github/workflows/validate.yml
+├─ .github/workflows/wikimedia-daily.yml
 ├─ config/
 │  ├─ curated_seeds.json       # 39 条重点种子
 │  ├─ china_modern_events.json # 512 条中国近现代专题
@@ -363,6 +366,7 @@ history-timeline/
 │  ├─ china_modern_coverage.json
 │  ├─ official_chronology.csv
 │  ├─ wikimedia_selected.csv
+│  ├─ wikimedia_selected/       # 已提交的 selected 进度（121 天）
 │  ├─ RAW_README.md             # 原始缓存说明（raw/ 不提交）
 │  ├─ build_report.json
 │  ├─ validation_report.json
