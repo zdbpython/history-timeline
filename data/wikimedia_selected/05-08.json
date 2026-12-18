@@ -1,0 +1,888 @@
+{
+ "selected": [
+  {
+   "text": "臺灣流行音樂歌手鄧麗君因氣喘發作於泰國清邁病逝。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1995年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1995年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2068",
+     "titles": {
+      "canonical": "1995年",
+      "normalized": "1995年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1995年</span></span>"
+     },
+     "pageid": 5143,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94790630",
+     "tid": "14815fc0-fa1b-11f1-a5c9-47b996a1c4a2",
+     "timestamp": "2026-10-06T07:53:09Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1995%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1995%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1995%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1995%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1995%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1995%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1995%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1995%E5%B9%B4"
+      }
+     },
+     "extract": "1995年是一個平年，第一天是星期日。\n",
+     "extract_html": "<p><b>1995年</b>是一個平年，第一天是星期日。\n</p>",
+     "normalizedtitle": "1995年"
+    },
+    {
+     "type": "standard",
+     "title": "鄧麗君",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">鄧麗君</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q463945",
+     "titles": {
+      "canonical": "鄧麗君",
+      "normalized": "鄧麗君",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">鄧麗君</span></span>"
+     },
+     "pageid": 333,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E5%8F%B0%E4%B8%AD%E7%B8%A3%E5%A5%BD%E4%BA%BA%E5%A5%BD%E4%BA%8B%E4%BB%A3%E8%A1%A8%E8%81%AF%E8%AA%BC%E6%9C%83_%E9%84%A7%E9%BA%97%E5%90%9B.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 306,
+      "height": 408
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/%E5%8F%B0%E4%B8%AD%E7%B8%A3%E5%A5%BD%E4%BA%BA%E5%A5%BD%E4%BA%8B%E4%BB%A3%E8%A1%A8%E8%81%AF%E8%AA%BC%E6%9C%83_%E9%84%A7%E9%BA%97%E5%90%9B.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 306,
+      "height": 408
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95861465",
+     "tid": "07310360-f918-11f1-9915-3e0d08695000",
+     "timestamp": "2026-11-27T12:42:10Z",
+     "description": "臺灣女歌手 (1953-1995)",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%84%A7%E9%BA%97%E5%90%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%84%A7%E9%BA%97%E5%90%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%84%A7%E9%BA%97%E5%90%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%84%A7%E9%BA%97%E5%90%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%84%A7%E9%BA%97%E5%90%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%84%A7%E9%BA%97%E5%90%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%84%A7%E9%BA%97%E5%90%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%84%A7%E9%BA%97%E5%90%9B"
+      }
+     },
+     "extract": "鄧麗君，本名邓丽筠。臺灣女歌手、演員及慈善家。她是20世紀後期華語流行音樂極具代表性的人物，也是當代華語音樂的先驅之一。時至今日，鄧麗君仍被視為全球華人地區流行文化的代表人物之一。\n",
+     "extract_html": "<p><b>鄧麗君</b>，本名邓丽筠。臺灣女歌手、演員及慈善家。她是20世紀後期華語流行音樂極具代表性的人物，也是當代華語音樂的先驅之一。時至今日，鄧麗君仍被視為全球華人地區流行文化的代表人物之一。\n</p>",
+     "normalizedtitle": "鄧麗君"
+    },
+    {
+     "type": "standard",
+     "title": "哮喘",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哮喘</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q35869",
+     "titles": {
+      "canonical": "哮喘",
+      "normalized": "哮喘",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哮喘</span></span>"
+     },
+     "pageid": 181635,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Two_Peak_Flow_Meters.jpg/330px-Two_Peak_Flow_Meters.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 313
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/67/Two_Peak_Flow_Meters.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1012,
+      "height": 960
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95971407",
+     "tid": "3a5ce720-f799-11f1-a9ae-842945e0dace",
+     "timestamp": "2026-12-04T02:47:14Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%AE%E5%96%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%93%AE%E5%96%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%AE%E5%96%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%AE%E5%96%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%AE%E5%96%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%93%AE%E5%96%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%AE%E5%96%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%AE%E5%96%98"
+      }
+     },
+     "extract": "哮喘 又稱气喘，是与气道高反应性相关的慢性非特异性炎症性疾病，属I型超敏反应性疾病。主要特征是出现广泛多变的可逆性气流受限，并引起反复发作性的喘息、胸闷、咳嗽等症状，常在夜间或清晨发作或加剧。多自行或经治疗缓解，但也可因支气管痉挛、收缩导致严重呼吸困难。\n",
+     "extract_html": "<p><b>哮喘</b> 又稱<b>气喘</b>，是与<span class=\"external text\">气道高反应性</span>相关的慢性非特异性炎症性疾病，属I型超敏反应性疾病。主要特征是出现广泛多变的可逆性气流受限，并引起反复发作性的喘息、胸闷、咳嗽等症状，常在夜间或清晨发作或加剧。多自行或经治疗缓解，但也可因支气管痉挛、收缩导致严重呼吸困难。\n</p>",
+     "normalizedtitle": "哮喘"
+    },
+    {
+     "type": "standard",
+     "title": "清邁",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">清邁</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q52028",
+     "titles": {
+      "canonical": "清邁",
+      "normalized": "清邁",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">清邁</span></span>"
+     },
+     "pageid": 114904,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Chiangmai_view.jpg/330px-Chiangmai_view.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Chiangmai_view.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2560,
+      "height": 1920
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93608704",
+     "tid": "0697f7b0-f918-11f1-a1b0-85cac20c1029",
+     "timestamp": "2026-07-22T15:23:24Z",
+     "description": "泰国城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 18.83722222,
+      "lon": 98.97055556
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%85%E9%82%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B8%85%E9%82%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%85%E9%82%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%85%E9%82%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%85%E9%82%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B8%85%E9%82%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%85%E9%82%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%85%E9%82%81"
+      }
+     },
+     "extract": "清迈市 是清迈府的首府清邁府治縣的一部分，也是泰国北部政治、经济、文化的中心。人口約120萬人，是泰國第二大城市。\n",
+     "extract_html": "<p><b>清迈市</b> 是清迈府的首府<span class=\"ilh-all\"><span class=\"ilh-page\">清邁府治縣</span></span>的一部分，也是泰国北部政治、经济、文化的中心。人口約120萬人，是泰國第二大城市。\n</p>",
+     "normalizedtitle": "清邁"
+    }
+   ],
+   "year": 1995
+  },
+  {
+   "text": "蘇聯、東德、波蘭等社會主義國家宣布不參加在美國洛杉磯舉行的夏季奧林匹克運動會。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1984年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1984年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2432",
+     "titles": {
+      "canonical": "1984年",
+      "normalized": "1984年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1984年</span></span>"
+     },
+     "pageid": 6029,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94821897",
+     "tid": "03d5ea80-f965-11f1-89ce-10298fbc6146",
+     "timestamp": "2026-10-07T11:54:23Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1984%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1984%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1984%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1984%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1984%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1984%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1984%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1984%E5%B9%B4"
+      }
+     },
+     "extract": "1984年是一個閏年，第一天是星期日。\n",
+     "extract_html": "<p><b>1984年</b>是一個閏年，第一天是星期日。\n</p>",
+     "normalizedtitle": "1984年"
+    },
+    {
+     "type": "standard",
+     "title": "洛杉矶",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">洛杉矶</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q65",
+     "titles": {
+      "canonical": "洛杉矶",
+      "normalized": "洛杉矶",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">洛杉矶</span></span>"
+     },
+     "pageid": 3134,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/330px-Hollywood_sign_%288485145044%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/3840px-Hollywood_sign_%288485145044%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 3888,
+      "height": 2592
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96121479",
+     "tid": "b3690bb0-fa11-11f1-91db-b806a58fbfaf",
+     "timestamp": "2026-12-16T12:08:17Z",
+     "description": "美国加利福尼亚州最大城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 34.054,
+      "lon": -118.245
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E6%9D%89%E7%9F%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E6%9D%89%E7%9F%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E6%9D%89%E7%9F%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B4%9B%E6%9D%89%E7%9F%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E6%9D%89%E7%9F%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B4%9B%E6%9D%89%E7%9F%B6",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E6%9D%89%E7%9F%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B4%9B%E6%9D%89%E7%9F%B6"
+      }
+     },
+     "extract": "洛杉磯 是位於美國加利福尼亚州南部的都市，也是洛杉磯郡的郡治，人口約397萬，為加州第一大城市，同時也是美國人口第二大都市，僅次於纽约，但不是加利福尼亞州的首府。全市面积为469.1平方英里（1214.9平方公里）。由洛杉矶、長灘、安那翰3市領頭的洛杉磯都會區擁有約1331萬的人口，涵蓋範圍更廣的大洛杉磯地區則達到1870萬，兩者在統計上均次於紐約都會區，為全美國第二大都會區。\n",
+     "extract_html": "<p><b>洛杉磯</b> 是位於美國加利福尼亚州南部的都市，也是洛杉磯郡的郡治，人口約397萬，為加州第一大城市，同時也是美國人口第二大都市，僅次於纽约，但不是加利福尼亞州的首府。全市面积为469.1平方英里（1214.9平方公里）。由洛杉矶、長灘、安那翰3市領頭的洛杉磯都會區擁有約1331萬的人口，涵蓋範圍更廣的大洛杉磯地區則達到1870萬，兩者在統計上均次於紐約都會區，為全美國第二大都會區。\n</p>",
+     "normalizedtitle": "洛杉矶"
+    },
+    {
+     "type": "standard",
+     "title": "1984年夏季奥林匹克运动会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1984年夏季奥林匹克运动会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8456",
+     "titles": {
+      "canonical": "1984年夏季奥林匹克运动会",
+      "normalized": "1984年夏季奥林匹克运动会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1984年夏季奥林匹克运动会</span></span>"
+     },
+     "pageid": 22683,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94470064",
+     "tid": "39d567a0-f799-11f1-9301-02357861fbcf",
+     "timestamp": "2026-09-21T00:30:31Z",
+     "description": "在美国加州洛杉矶举办的奥运会",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1984%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/1984%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1984%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1984%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1984%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1984%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/1984%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1984%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A"
+      }
+     },
+     "extract": "第二十三届夏季奥林匹克运动会，一般稱為1984洛杉磯奧運會，于1984年7月28日至8月12日在美国洛杉矶举行。\n",
+     "extract_html": "<p><b>第二十三届夏季奥林匹克运动会</b>，一般稱為<b>1984洛杉磯奧運會</b>，于1984年7月28日至8月12日在美国洛杉矶举行。\n</p>",
+     "normalizedtitle": "1984年夏季奥林匹克运动会"
+    }
+   ],
+   "year": 1984
+  },
+  {
+   "text": "法國海外屬地的培雷火山噴發並摧毀當時島上最大城鎮聖皮埃爾，造成約3萬人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1902年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1902年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2043",
+     "titles": {
+      "canonical": "1902年",
+      "normalized": "1902年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1902年</span></span>"
+     },
+     "pageid": 15462,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860458",
+     "tid": "305736b0-f7fb-11f1-982c-94fe2c8c62cf",
+     "timestamp": "2026-05-31T01:18:27Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1902%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1902%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1902%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1902%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1902%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1902%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1902%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1902%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1902年"
+    },
+    {
+     "type": "standard",
+     "title": "馬提尼克",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">馬提尼克</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17054",
+     "titles": {
+      "canonical": "馬提尼克",
+      "normalized": "馬提尼克",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">馬提尼克</span></span>"
+     },
+     "pageid": 143490,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag-of-Martinique.svg/langzh-330px-Flag-of-Martinique.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Flag-of-Martinique.svg/langzh-960px-Flag-of-Martinique.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93650095",
+     "tid": "053ea390-fa68-11f1-ab4a-399295b555c3",
+     "timestamp": "2026-07-26T04:19:57Z",
+     "description": "位于中美洲加勒比海的法国海外省",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 14.65,
+      "lon": -61.015
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%8F%90%E5%B0%BC%E5%85%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%8F%90%E5%B0%BC%E5%85%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%8F%90%E5%B0%BC%E5%85%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%AC%E6%8F%90%E5%B0%BC%E5%85%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%8F%90%E5%B0%BC%E5%85%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A6%AC%E6%8F%90%E5%B0%BC%E5%85%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%8F%90%E5%B0%BC%E5%85%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%AC%E6%8F%90%E5%B0%BC%E5%85%8B"
+      }
+     },
+     "extract": "馬提尼克 位于中美洲加勒比海，是法国的一个海外省与单一领土集体，首府法兰西堡。馬提尼克也是欧盟的一部分，是欧盟的外延地区（OMR）之一，但不属于申根区和欧盟关税同盟。\n",
+     "extract_html": "<p><b>馬提尼克</b> 位于中美洲加勒比海，是法国的一个海外省与单一领土集体，首府法兰西堡。馬提尼克也是欧盟的一部分，是欧盟的外延地区（OMR）之一，但不属于申根区和欧盟关税同盟。\n</p>",
+     "normalizedtitle": "馬提尼克"
+    },
+    {
+     "type": "standard",
+     "title": "培雷火山",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">培雷火山</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q76309",
+     "titles": {
+      "canonical": "培雷火山",
+      "normalized": "培雷火山",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">培雷火山</span></span>"
+     },
+     "pageid": 613764,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ville_de_Saint-Pierre.jpg/330px-Ville_de_Saint-Pierre.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ville_de_Saint-Pierre.jpg/3840px-Ville_de_Saint-Pierre.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 6000,
+      "height": 4000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "83922728",
+     "tid": "07b77170-f918-11f1-832a-31a5d2eb0b3a",
+     "timestamp": "2024-08-23T02:02:10Z",
+     "description": "小安的列斯群島的活火山",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%B9%E9%9B%B7%E7%81%AB%E5%B1%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9F%B9%E9%9B%B7%E7%81%AB%E5%B1%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%B9%E9%9B%B7%E7%81%AB%E5%B1%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%B9%E9%9B%B7%E7%81%AB%E5%B1%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%B9%E9%9B%B7%E7%81%AB%E5%B1%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9F%B9%E9%9B%B7%E7%81%AB%E5%B1%B1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%B9%E9%9B%B7%E7%81%AB%E5%B1%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%B9%E9%9B%B7%E7%81%AB%E5%B1%B1"
+      }
+     },
+     "extract": "培雷火山 是一座火山，位於法屬馬提尼克的北端，為活火山。培雷火山屬於層狀火山，火山錐由火山灰與火山岩漿所構成。培雷火山最著名的一次噴發發生在1902年，也是20世紀最嚴重的火山災害之一。這次噴發造成了約30,000人喪生，同時毀滅了當時馬提尼克島的最大城市圣皮埃尔。\n",
+     "extract_html": "<p><b>培雷火山</b> 是一座火山，位於法屬馬提尼克的北端，為活火山。培雷火山屬於層狀火山，火山錐由火山灰與火山岩漿所構成。培雷火山最著名的一次噴發發生在1902年，也是20世紀最嚴重的火山災害之一。這次噴發造成了約30,000人喪生，同時毀滅了當時馬提尼克島的最大城市圣皮埃尔。\n</p>",
+     "normalizedtitle": "培雷火山"
+    },
+    {
+     "type": "standard",
+     "title": "圣皮埃尔_(马提尼克)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">圣皮埃尔 (马提尼克)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q589980",
+     "titles": {
+      "canonical": "圣皮埃尔_(马提尼克)",
+      "normalized": "圣皮埃尔 (马提尼克)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">圣皮埃尔 (马提尼克)</span></span>"
+     },
+     "pageid": 753496,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/St._Pierre_and_Mt._Pelee.jpg/330px-St._Pierre_and_Mt._Pelee.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/St._Pierre_and_Mt._Pelee.jpg/3840px-St._Pierre_and_Mt._Pelee.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4785,
+      "height": 3589
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94676766",
+     "tid": "081262b0-f918-11f1-a19e-77d29716249a",
+     "timestamp": "2026-09-30T23:26:10Z",
+     "description": "法国海外省马提尼克的市镇",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E7%9A%AE%E5%9F%83%E5%B0%94_(%E9%A9%AC%E6%8F%90%E5%B0%BC%E5%85%8B)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E7%9A%AE%E5%9F%83%E5%B0%94_(%E9%A9%AC%E6%8F%90%E5%B0%BC%E5%85%8B)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E7%9A%AE%E5%9F%83%E5%B0%94_(%E9%A9%AC%E6%8F%90%E5%B0%BC%E5%85%8B)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%A3%E7%9A%AE%E5%9F%83%E5%B0%94_(%E9%A9%AC%E6%8F%90%E5%B0%BC%E5%85%8B)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E7%9A%AE%E5%9F%83%E5%B0%94_(%E9%A9%AC%E6%8F%90%E5%B0%BC%E5%85%8B)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%A3%E7%9A%AE%E5%9F%83%E5%B0%94_(%E9%A9%AC%E6%8F%90%E5%B0%BC%E5%85%8B)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E7%9A%AE%E5%9F%83%E5%B0%94_(%E9%A9%AC%E6%8F%90%E5%B0%BC%E5%85%8B)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%A3%E7%9A%AE%E5%9F%83%E5%B0%94_(%E9%A9%AC%E6%8F%90%E5%B0%BC%E5%85%8B)"
+      }
+     },
+     "extract": "圣皮埃尔，法国海外省马提尼克的一个市镇，同时也是该省的一个副省会，下辖圣皮埃尔区，其市镇面积为38.72平方公里，2023年1月1日时人口数量为3,961人，在法国城市中排名第2,714位。\n",
+     "extract_html": "<p><b>圣皮埃尔</b>，法国海外省马提尼克的一个市镇，同时也是该省的一个副省会，下辖圣皮埃尔区，其市镇面积为38.72平方公里，2023年1月1日时人口数量为3,961人，在法国城市中排名第2,714位。\n</p>",
+     "normalizedtitle": "圣皮埃尔 (马提尼克)"
+    }
+   ],
+   "year": 1902
+  },
+  {
+   "text": "在法國大革命期間，化學家因其稅務官的職務而被送上斷頭臺處死。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1794年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1794年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7811",
+     "titles": {
+      "canonical": "1794年",
+      "normalized": "1794年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1794年</span></span>"
+     },
+     "pageid": 15315,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860142",
+     "tid": "ba8fec10-f773-11f1-a32d-af17cb048d90",
+     "timestamp": "2026-05-31T00:32:56Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1794%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1794%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1794%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1794年"
+    },
+    {
+     "type": "standard",
+     "title": "法国大革命",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法国大革命</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6534",
+     "titles": {
+      "canonical": "法国大革命",
+      "normalized": "法国大革命",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法国大革命</span></span>"
+     },
+     "pageid": 12513,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Anonymous_-_Prise_de_la_Bastille.jpg/330px-Anonymous_-_Prise_de_la_Bastille.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 260
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Anonymous_-_Prise_de_la_Bastille.jpg/3840px-Anonymous_-_Prise_de_la_Bastille.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 8332,
+      "height": 6571
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997575",
+     "tid": "6a7a8150-f4d9-11f1-84ac-f4b1d3e1f8ed",
+     "timestamp": "2026-12-06T04:27:56Z",
+     "description": "1789年至1799年的一場革命",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%9B%BD%E5%A4%A7%E9%9D%A9%E5%91%BD"
+      }
+     },
+     "extract": "法国大革命 是法國歷史上的重大政治與社會變革，始於1789年召開三级会议，終於1799年拿破仑發動雾月政变。這場革命對法國以及全世界都留下了深远影响，其諸多構想被視為是「民主自由」的基石，至今仍在法國政治中舉足輕重。\n",
+     "extract_html": "<p><b>法国大革命</b> 是法國歷史上的重大政治與社會變革，始於1789年召開三级会议，終於1799年拿破仑發動雾月政变。這場革命對法國以及全世界都留下了深远影响，其諸多構想被視為是「民主自由」的基石，至今仍在法國政治中舉足輕重。\n</p>",
+     "normalizedtitle": "法国大革命"
+    },
+    {
+     "type": "standard",
+     "title": "安托万·拉瓦锡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">安托万·拉瓦锡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q39607",
+     "titles": {
+      "canonical": "安托万·拉瓦锡",
+      "normalized": "安托万·拉瓦锡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">安托万·拉瓦锡</span></span>"
+     },
+     "pageid": 118404,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/David_-_Portrait_of_Monsieur_Lavoisier_%28cropped%292.jpg/330px-David_-_Portrait_of_Monsieur_Lavoisier_%28cropped%292.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 437
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d8/David_-_Portrait_of_Monsieur_Lavoisier_%28cropped%292.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 860,
+      "height": 1140
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93434198",
+     "tid": "1dc15db0-f7e1-11f1-97e9-41e930b2eb8e",
+     "timestamp": "2026-07-12T13:01:35Z",
+     "description": "法国化学家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%89%98%E4%B8%87%C2%B7%E6%8B%89%E7%93%A6%E9%94%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%89%98%E4%B8%87%C2%B7%E6%8B%89%E7%93%A6%E9%94%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%89%98%E4%B8%87%C2%B7%E6%8B%89%E7%93%A6%E9%94%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%89%E6%89%98%E4%B8%87%C2%B7%E6%8B%89%E7%93%A6%E9%94%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%89%98%E4%B8%87%C2%B7%E6%8B%89%E7%93%A6%E9%94%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AE%89%E6%89%98%E4%B8%87%C2%B7%E6%8B%89%E7%93%A6%E9%94%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%89%98%E4%B8%87%C2%B7%E6%8B%89%E7%93%A6%E9%94%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%89%E6%89%98%E4%B8%87%C2%B7%E6%8B%89%E7%93%A6%E9%94%A1"
+      }
+     },
+     "extract": "安托万-洛朗·拉瓦锡，法国贵族，化学家、生物学家，被後世尊稱為“近代化學之父”。\n",
+     "extract_html": "<p><b>安托万-洛朗·拉瓦锡</b>，法国贵族，化学家、生物学家，被後世尊稱為“近代化學之父”。\n</p>",
+     "normalizedtitle": "安托万·拉瓦锡"
+    }
+   ],
+   "year": 1794
+  },
+  {
+   "text": "聖女貞德率領法國軍隊擊敗（圖）正在包圍奧爾良的英國軍隊，為百年戰爭重大轉折點。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1429年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1429年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6326",
+     "titles": {
+      "canonical": "1429年",
+      "normalized": "1429年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1429年</span></span>"
+     },
+     "pageid": 14949,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92854806",
+     "tid": "94e7e140-f807-11f1-9703-299eee194dc8",
+     "timestamp": "2026-05-30T12:10:01Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1429%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1429%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1429%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1429%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1429%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1429%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1429%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1429%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1429年"
+    },
+    {
+     "type": "standard",
+     "title": "聖女貞德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聖女貞德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7226",
+     "titles": {
+      "canonical": "聖女貞德",
+      "normalized": "聖女貞德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聖女貞德</span></span>"
+     },
+     "pageid": 42646,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ingres_coronation_charles_vii.jpg/330px-Ingres_coronation_charles_vii.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 445
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Ingres_coronation_charles_vii.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3840,
+      "height": 5176
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96119951",
+     "tid": "1b409320-fa3a-11f1-9da3-e1eef9313d8f",
+     "timestamp": "2026-12-16T09:23:59Z",
+     "description": "法國女將領，天主教聖人",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%A5%B3%E8%B2%9E%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%A5%B3%E8%B2%9E%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%A5%B3%E8%B2%9E%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%96%E5%A5%B3%E8%B2%9E%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%A5%B3%E8%B2%9E%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%96%E5%A5%B3%E8%B2%9E%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%A5%B3%E8%B2%9E%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%96%E5%A5%B3%E8%B2%9E%E5%BE%B7"
+      }
+     },
+     "extract": "貞德 是法国的主保聖人，於英法百年战争期間率領法軍抵抗英格蘭入侵，後世譽为法国的守護者及民族英雄。\n",
+     "extract_html": "<p><b>貞德</b> 是法国的主保聖人，於英法百年战争期間率領法軍抵抗英格蘭入侵，後世譽为法国的守護者及民族英雄。\n</p>",
+     "normalizedtitle": "聖女貞德"
+    },
+    {
+     "type": "standard",
+     "title": "奥尔良",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥尔良</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6548",
+     "titles": {
+      "canonical": "奥尔良",
+      "normalized": "奥尔良",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥尔良</span></span>"
+     },
+     "pageid": 76630,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rue_Jeanne_dArc_Tramway_Orleans.jpg/330px-Rue_Jeanne_dArc_Tramway_Orleans.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Rue_Jeanne_dArc_Tramway_Orleans.jpg/3840px-Rue_Jeanne_dArc_Tramway_Orleans.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5317,
+      "height": 3545
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95256871",
+     "tid": "8b26acb0-f891-11f1-a61b-1ef33231f272",
+     "timestamp": "2026-10-25T09:58:57Z",
+     "description": "法国卢瓦雷省市镇与省会，中央-卢瓦尔河谷大区首府",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 47.9025,
+      "lon": 1.90888889
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%B0%94%E8%89%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%B0%94%E8%89%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%B0%94%E8%89%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E5%B0%94%E8%89%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%B0%94%E8%89%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A5%E5%B0%94%E8%89%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%B0%94%E8%89%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E5%B0%94%E8%89%AF"
+      }
+     },
+     "extract": "奥尔良，法国中北部城市，中央-卢瓦尔河谷大区卢瓦雷省的一个市镇，同时也是该省的省会和该大区首府，其市镇面积为27.48平方公里，2023年1月1日时人口数量为116,357人，是该省人口最多的市镇，在法国城市中排名第34位。以奥尔良为核心的城市辐射区则有超过44万的人口，在法国排名第25位。\n",
+     "extract_html": "<p><b>奥尔良</b>，法国中北部城市，中央-卢瓦尔河谷大区卢瓦雷省的一个市镇，同时也是该省的省会和该大区首府，其市镇面积为27.48平方公里，2023年1月1日时人口数量为116,357人，是该省人口最多的市镇，在法国城市中排名第34位。以奥尔良为核心的城市辐射区则有超过44万的人口，在法国排名第25位。\n</p>",
+     "normalizedtitle": "奥尔良"
+    },
+    {
+     "type": "standard",
+     "title": "百年战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">百年战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12551",
+     "titles": {
+      "canonical": "百年战争",
+      "normalized": "百年战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">百年战争</span></span>"
+     },
+     "pageid": 49250,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Battle_poitiers.jpg/330px-Battle_poitiers.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 253
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Battle_poitiers.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1600,
+      "height": 1226
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94718309",
+     "tid": "e6e434b0-f520-11f1-b601-5c416d5ad908",
+     "timestamp": "2026-10-03T00:42:15Z",
+     "description": "英法戰爭",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%99%BE%E5%B9%B4%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%99%BE%E5%B9%B4%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%99%BE%E5%B9%B4%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%99%BE%E5%B9%B4%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%99%BE%E5%B9%B4%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%99%BE%E5%B9%B4%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%99%BE%E5%B9%B4%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%99%BE%E5%B9%B4%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "百年戰爭 是1337年至1453年間英格蘭王國與法蘭西王國發生的一系列軍事衝突，因身兼法國貴族的英格蘭王室金雀花家族與法國王室卡佩家族間的領土爭議而起。這場戰爭中雙方的盟友數量眾多且不斷更迭，戰火波及廣義的西欧諸國。法國最終戰勝英格蘭，佔領英格蘭控制的大陸領土。\n",
+     "extract_html": "<p><b>百年戰爭</b> 是1337年至1453年間英格蘭王國與法蘭西王國發生的一系列軍事衝突，因身兼法國貴族的英格蘭王室金雀花家族與法國王室卡佩家族間的領土爭議而起。這場戰爭中雙方的盟友數量眾多且不斷更迭，戰火波及廣義的西欧諸國。法國最終戰勝英格蘭，佔領英格蘭控制的大陸領土。\n</p>",
+     "normalizedtitle": "百年战争"
+    }
+   ],
+   "year": 1429
+  }
+ ]
+}

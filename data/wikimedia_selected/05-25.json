@@ -1,0 +1,980 @@
+{
+ "selected": [
+  {
+   "text": "非洲32個國家代表在衣索比亞阿迪斯阿貝巴簽署憲章，非洲統一組織正式成立。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1963年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1963年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2755",
+     "titles": {
+      "canonical": "1963年",
+      "normalized": "1963年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1963年</span></span>"
+     },
+     "pageid": 29870,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96076358",
+     "tid": "2f5a3840-f82b-11f1-9308-3369e09dc973",
+     "timestamp": "2026-12-12T15:46:00Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1963%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1963%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1963%E5%B9%B4"
+      }
+     },
+     "extract": "1963年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1963年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1963年"
+    },
+    {
+     "type": "standard",
+     "title": "亚的斯亚贝巴",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚的斯亚贝巴</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3624",
+     "titles": {
+      "canonical": "亚的斯亚贝巴",
+      "normalized": "亚的斯亚贝巴",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚的斯亚贝巴</span></span>"
+     },
+     "pageid": 113032,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Addis_abeba_meskele_square_%28cropped%29.jpg/330px-Addis_abeba_meskele_square_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 199
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Addis_abeba_meskele_square_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 768,
+      "height": 464
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95442676",
+     "tid": "073ac760-f918-11f1-9bf0-0bf966b77ebc",
+     "timestamp": "2026-11-07T13:39:38Z",
+     "description": "埃塞俄比亚首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 9.03,
+      "lon": 38.74
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%9A%84%E6%96%AF%E4%BA%9A%E8%B4%9D%E5%B7%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%9A%84%E6%96%AF%E4%BA%9A%E8%B4%9D%E5%B7%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%9A%84%E6%96%AF%E4%BA%9A%E8%B4%9D%E5%B7%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E7%9A%84%E6%96%AF%E4%BA%9A%E8%B4%9D%E5%B7%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%9A%84%E6%96%AF%E4%BA%9A%E8%B4%9D%E5%B7%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%9A%E7%9A%84%E6%96%AF%E4%BA%9A%E8%B4%9D%E5%B7%B4",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%9A%84%E6%96%AF%E4%BA%9A%E8%B4%9D%E5%B7%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E7%9A%84%E6%96%AF%E4%BA%9A%E8%B4%9D%E5%B7%B4"
+      }
+     },
+     "extract": "亚的斯亚贝巴 是东部非洲国家埃塞俄比亚的首都和最大城市，2025年估計人口達6,287,000人；其也是非洲联盟及其前身非洲统一组织总部所在地，位於海拔2400公尺的高原之上。\n",
+     "extract_html": "<p><b>亚的斯亚贝巴</b> 是东部非洲国家埃塞俄比亚的首都和最大城市，2025年估計人口達6,287,000人；其也是非洲联盟及其前身非洲统一组织总部所在地，位於海拔2400公尺的高原之上。\n</p>",
+     "normalizedtitle": "亚的斯亚贝巴"
+    },
+    {
+     "type": "standard",
+     "title": "非洲统一组织",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非洲统一组织</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q191703",
+     "titles": {
+      "canonical": "非洲统一组织",
+      "normalized": "非洲统一组织",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非洲统一组织</span></span>"
+     },
+     "pageid": 198576,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Organization_of_African_Unity_%281970%E2%80%932002%29%3B_Flag_of_the_African_Union_%282004%E2%80%932010%29.svg/langzh-330px-Flag_of_the_Organization_of_African_Unity_%281970%E2%80%932002%29%3B_Flag_of_the_African_Union_%282004%E2%80%932010%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Organization_of_African_Unity_%281970%E2%80%932002%29%3B_Flag_of_the_African_Union_%282004%E2%80%932010%29.svg/langzh-330px-Flag_of_the_Organization_of_African_Unity_%281970%E2%80%932002%29%3B_Flag_of_the_African_Union_%282004%E2%80%932010%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 300,
+      "height": 200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92155570",
+     "tid": "1ec81f50-f7e1-11f1-96ed-66b193abc5de",
+     "timestamp": "2026-04-04T02:39:41Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87"
+      }
+     },
+     "extract": "非洲统一组织 成立于1963年5月25日，总部位于埃塞俄比亚首都亚的斯亚贝巴。\n",
+     "extract_html": "<p><b>非洲统一组织</b> 成立于1963年5月25日，总部位于埃塞俄比亚首都亚的斯亚贝巴。\n</p>",
+     "normalizedtitle": "非洲统一组织"
+    }
+   ],
+   "year": 1963
+  },
+  {
+   "text": "美國總統約翰·甘迺迪在國會聯席會議上宣布支持太空人登陸月球的。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1961年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1961年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3696",
+     "titles": {
+      "canonical": "1961年",
+      "normalized": "1961年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1961年</span></span>"
+     },
+     "pageid": 9406,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95987060",
+     "tid": "4723a7f0-f82a-11f1-a676-460793b046f3",
+     "timestamp": "2026-12-05T05:07:59Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1961%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1961%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1961%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1961%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1961%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1961%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1961%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1961%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1961年"
+    },
+    {
+     "type": "standard",
+     "title": "约翰·肯尼迪",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">约翰·肯尼迪</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9696",
+     "titles": {
+      "canonical": "约翰·肯尼迪",
+      "normalized": "约翰·肯尼迪",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">约翰·肯尼迪</span></span>"
+     },
+     "pageid": 7702,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg/330px-John_F._Kennedy%2C_White_House_color_photo_portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 428
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1419,
+      "height": 1840
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96138118",
+     "tid": "f3053640-faac-11f1-a307-b269cdfddf02",
+     "timestamp": "2026-12-17T17:35:08Z",
+     "description": "1961年至1963年美國第35任總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA"
+      }
+     },
+     "extract": "约翰·菲茨杰拉德·肯尼迪，縮寫JFK，是第35任美国总统。1963年11月22日，肯尼迪總統在德州達拉斯遭人行刺身亡，成为第四位遇刺身亡的美国总统。肯尼迪之死改變了美国政壇的发展方向，被视为影响美国历史的關鍵轉捩點。\n",
+     "extract_html": "<p><b>约翰·菲茨杰拉德·肯尼迪</b>，縮寫<b>JFK</b>，是第35任美国总统。1963年11月22日，肯尼迪總統在德州達拉斯遭人行刺身亡，成为第四位遇刺身亡的美国总统。肯尼迪之死改變了美国政壇的发展方向，被视为影响美国历史的關鍵轉捩點。\n</p>",
+     "normalizedtitle": "约翰·肯尼迪"
+    },
+    {
+     "type": "standard",
+     "title": "美國國會聯席會議",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國國會聯席會議</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6269549",
+     "titles": {
+      "canonical": "美國國會聯席會議",
+      "normalized": "美國國會聯席會議",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國國會聯席會議</span></span>"
+     },
+     "pageid": 5324606,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/119th_United_States_Senate.svg/langzh-330px-119th_United_States_Senate.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/119th_United_States_Senate.svg/langzh-960px-119th_United_States_Senate.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 640,
+      "height": 320
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90315828",
+     "tid": "f3b6fa10-faac-11f1-bdc4-c3c94f983a06",
+     "timestamp": "2025-11-27T13:13:27Z",
+     "description": "參眾兩院的聯席會議",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E8%81%AF%E5%B8%AD%E6%9C%83%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E8%81%AF%E5%B8%AD%E6%9C%83%E8%AD%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E8%81%AF%E5%B8%AD%E6%9C%83%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E8%81%AF%E5%B8%AD%E6%9C%83%E8%AD%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E8%81%AF%E5%B8%AD%E6%9C%83%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E8%81%AF%E5%B8%AD%E6%9C%83%E8%AD%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E8%81%AF%E5%B8%AD%E6%9C%83%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%9C%83%E8%81%AF%E5%B8%AD%E6%9C%83%E8%AD%B0"
+      }
+     },
+     "extract": "美國國會聯席會議 是指美国国会兩院（參議院和眾議院）在特殊場合共同舉辦的聯合會議，常見的場合有国情咨文和美國總統選舉結果確認會議。在舉行聯席會議的情況當中，美國總統選舉結果確認會議依照憲法由兼任參議院議長的美國副總統主持，其餘如美國總統發表的國情咨文以及獲邀發表演說的來賓包括外國國家元首等，按照傳統通常是由眾議院議長負責主持並發出邀請函。\n",
+     "extract_html": "<p><b>美國國會聯席會議</b> 是指美国国会兩院（參議院和眾議院）在特殊場合共同舉辦的聯合會議，常見的場合有国情咨文和美國總統選舉結果確認會議。在舉行聯席會議的情況當中，美國總統選舉結果確認會議依照憲法由兼任參議院議長的美國副總統主持，其餘如美國總統發表的國情咨文以及獲邀發表演說的來賓包括外國國家元首等，按照傳統通常是由眾議院議長負責主持並發出邀請函。\n</p>",
+     "normalizedtitle": "美國國會聯席會議"
+    },
+    {
+     "type": "standard",
+     "title": "月球",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">月球</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q405",
+     "titles": {
+      "canonical": "月球",
+      "normalized": "月球",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">月球</span></span>"
+     },
+     "pageid": 3376,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Full_Moon_Luc_Viatour.jpg/330px-Full_Moon_Luc_Viatour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 333
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Full_Moon_Luc_Viatour.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1411,
+      "height": 1424
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997785",
+     "tid": "f7d18fe0-f942-11f1-93e7-18772f5667c2",
+     "timestamp": "2026-12-06T04:38:33Z",
+     "description": "地球唯一的天然衛星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%88%E7%90%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%88%E7%90%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%88%E7%90%83"
+      }
+     },
+     "extract": "月球，俗称月亮，是地球唯一的天然衛星，直徑約等于地球的1/4，質量约为地球的1/81，相对于所环绕的行星，是体积和质量最大的卫星，并且是太陽系中第五大的衛星，也是太阳系内密度第二高的卫星，仅次于木卫一。\n",
+     "extract_html": "<p><b>月球</b>，俗称<b>月亮</b>，是地球唯一的天然衛星，直徑約等于地球的1/4，質量约为地球的1/81，相对于所环绕的行星，是体积和质量最大的卫星，并且是太陽系中第五大的衛星，也是太阳系内密度第二高的卫星，仅次于木卫一。\n</p>",
+     "normalizedtitle": "月球"
+    },
+    {
+     "type": "standard",
+     "title": "阿波罗计划",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿波罗计划</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q46611",
+     "titles": {
+      "canonical": "阿波罗计划",
+      "normalized": "阿波罗计划",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿波罗计划</span></span>"
+     },
+     "pageid": 9795,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Apollo_program.svg/langzh-330px-Apollo_program.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Apollo_program.svg/langzh-960px-Apollo_program.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 619,
+      "height": 619
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95771101",
+     "tid": "0c2b4cb0-f920-11f1-9c3f-d191eeed378a",
+     "timestamp": "2026-11-23T04:23:35Z",
+     "description": "美國太空總署的一系列載人登月航天任務",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E7%BD%97%E8%AE%A1%E5%88%92",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E7%BD%97%E8%AE%A1%E5%88%92?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E7%BD%97%E8%AE%A1%E5%88%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%B3%A2%E7%BD%97%E8%AE%A1%E5%88%92"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E7%BD%97%E8%AE%A1%E5%88%92",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%B3%A2%E7%BD%97%E8%AE%A1%E5%88%92",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%B3%A2%E7%BD%97%E8%AE%A1%E5%88%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%B3%A2%E7%BD%97%E8%AE%A1%E5%88%92"
+      }
+     },
+     "extract": "阿波羅計畫 或作阿波罗工程，是美國太空總署从1961−1972年从事的一系列載人航天任务，於1960年代的10年中，主要致力于完成载人登陸月球和安全返回地球的目标。1969年，阿波罗11号宇宙飞船达成了上述目标，尼尔·阿姆斯特朗成为第一个踏足月球表面的人类。为了进一步执行在月球的科学探测，阿波羅計划一直延续到1970年代早期。总共耗资250亿美元（幣值相当于2018年時的1530亿美元），送了12人上月球。\n",
+     "extract_html": "<p><b>阿波羅計畫</b> 或作<b>阿波罗工程</b>，是美國太空總署从1961−1972年从事的一系列載人航天任务，於1960年代的10年中，主要致力于完成载人登陸月球和安全返回地球的目标。1969年，阿波罗11号宇宙飞船达成了上述目标，尼尔·阿姆斯特朗成为第一个踏足月球表面的人类。为了进一步执行在月球的科学探测，阿波羅計划一直延续到1970年代早期。总共耗资250亿美元（幣值相当于2018年時的1530亿美元），送了12人上月球。\n</p>",
+     "normalizedtitle": "阿波罗计划"
+    }
+   ],
+   "year": 1961
+  },
+  {
+   "text": "布宜諾斯艾利斯市民推翻西班牙總督統治並建立首個獨立政府，阿根廷獨立戰爭爆發。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1810年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1810年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6922",
+     "titles": {
+      "canonical": "1810年",
+      "normalized": "1810年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1810年</span></span>"
+     },
+     "pageid": 15331,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92425017",
+     "tid": "c4d8aa30-f828-11f1-b5e3-5129dc6b17db",
+     "timestamp": "2026-04-26T13:41:31Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1810%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1810%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1810%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1810%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1810%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1810%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1810%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1810%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1810年"
+    },
+    {
+     "type": "standard",
+     "title": "布宜諾斯艾利斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">布宜諾斯艾利斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1486",
+     "titles": {
+      "canonical": "布宜諾斯艾利斯",
+      "normalized": "布宜諾斯艾利斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">布宜諾斯艾利斯</span></span>"
+     },
+     "pageid": 73145,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Montaje_de_la_Ciudad_de_Buenos_Aires.png/330px-Montaje_de_la_Ciudad_de_Buenos_Aires.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 422
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Montaje_de_la_Ciudad_de_Buenos_Aires.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 1024
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95860548",
+     "tid": "074e2fb0-f915-11f1-9e92-3fb5c45a1f77",
+     "timestamp": "2026-11-27T11:53:58Z",
+     "description": "阿根廷首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -34.61,
+      "lon": -58.36999722
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%AE%9C%E8%AB%BE%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%AE%9C%E8%AB%BE%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%AE%9C%E8%AB%BE%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%83%E5%AE%9C%E8%AB%BE%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%AE%9C%E8%AB%BE%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B8%83%E5%AE%9C%E8%AB%BE%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%83%E5%AE%9C%E8%AB%BE%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%83%E5%AE%9C%E8%AB%BE%E6%96%AF%E8%89%BE%E5%88%A9%E6%96%AF"
+      }
+     },
+     "extract": "布宜諾斯艾利斯 是阿根廷的聯邦首都 和最大城市，位於南美洲东南的拉普拉塔河南岸、烏拉圭的對岸。布市是构成阿根廷的24个行政区之一。整座城市被分为15个大区（Comuna）及48个小区（Barrio）。\n",
+     "extract_html": "<p><b>布宜諾斯艾利斯</b> 是阿根廷的聯邦首都 和最大城市，位於南美洲东南的拉普拉塔河南岸、烏拉圭的對岸。布市是构成阿根廷的24个行政区之一。整座城市被分为15个大区（Comuna）及48个小区（Barrio）。\n</p>",
+     "normalizedtitle": "布宜諾斯艾利斯"
+    },
+    {
+     "type": "standard",
+     "title": "五月革命",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">五月革命</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q838980",
+     "titles": {
+      "canonical": "五月革命",
+      "normalized": "五月革命",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">五月革命</span></span>"
+     },
+     "pageid": 218176,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Cabildo_Abierto_-_Pedro_Subercaseaux.jpg/330px-Cabildo_Abierto_-_Pedro_Subercaseaux.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/80/Cabildo_Abierto_-_Pedro_Subercaseaux.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1200,
+      "height": 900
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95367033",
+     "tid": "f3e78e00-f94e-11f1-9b25-43d412fe6478",
+     "timestamp": "2026-11-01T18:46:05Z",
+     "description": "1810年5月發生的一系列革命事件",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E9%9D%A9%E5%91%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%94%E6%9C%88%E9%9D%A9%E5%91%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%94%E6%9C%88%E9%9D%A9%E5%91%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%9C%88%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%94%E6%9C%88%E9%9D%A9%E5%91%BD"
+      }
+     },
+     "extract": "五月革命 是一系列发生在西班牙帝国拉普拉塔总督区首府布宜诺斯艾利斯的革命事件，这起事件从1810年5月18日官方确认最高中央委员会的垮台，到5月25日推翻總督巴尔塔萨·伊达尔戈·德·西斯内罗斯并建立第一委员会，长达一周时间被称为“五月周”。\n",
+     "extract_html": "<p><b>五月革命</b> 是一系列发生在西班牙帝国拉普拉塔总督区首府布宜诺斯艾利斯的革命事件，这起事件从1810年5月18日官方确认<span class=\"ilh-all\"><span class=\"ilh-page\">最高中央委员会</span></span>的垮台，到5月25日推翻總督<span class=\"ilh-all\"><span class=\"ilh-page\">巴尔塔萨·伊达尔戈·德·西斯内罗斯</span></span>并建立<span class=\"ilh-all\"><span class=\"ilh-page\">第一委员会</span></span>，长达一周时间被称为“<b>五月周</b>”。\n</p>",
+     "normalizedtitle": "五月革命"
+    },
+    {
+     "type": "standard",
+     "title": "阿根廷独立战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿根廷独立战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q617409",
+     "titles": {
+      "canonical": "阿根廷独立战争",
+      "normalized": "阿根廷独立战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿根廷独立战争</span></span>"
+     },
+     "pageid": 2755239,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Guerra_de_la_Independencia_Argentina_%28Recopilaci%C3%B3n%29.png/330px-Guerra_de_la_Independencia_Argentina_%28Recopilaci%C3%B3n%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 520
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Guerra_de_la_Independencia_Argentina_%28Recopilaci%C3%B3n%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 642,
+      "height": 1011
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95936870",
+     "tid": "0da2ecf0-f77d-11f1-a804-20995c812120",
+     "timestamp": "2026-12-01T07:50:12Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%8B%AC%E7%AB%8B%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%8B%AC%E7%AB%8B%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%8B%AC%E7%AB%8B%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%8B%AC%E7%AB%8B%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%8B%AC%E7%AB%8B%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%8B%AC%E7%AB%8B%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%8B%AC%E7%AB%8B%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%8B%AC%E7%AB%8B%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "阿根廷独立战争 或称拉普拉塔联合省独立战争，指1810年至1818年间发生的阿根廷革命者反抗西班牙殖民统治的战争。1810年5月25日，在布宜诺斯艾利斯市首先爆发了市民起义。1816年7月9日，在圣米格尔-德图库曼市举行图库曼会议，宣布拉普拉塔联合省的独立。\n",
+     "extract_html": "<p><b>阿根廷独立战争</b> 或称<b>拉普拉塔联合省独立战争</b>，指1810年至1818年间发生的阿根廷革命者反抗西班牙殖民统治的战争。1810年5月25日，在布宜诺斯艾利斯市首先爆发了市民起义。1816年7月9日，在圣米格尔-德图库曼市举行图库曼会议，宣布拉普拉塔联合省的<span class=\"ilh-all\"><span class=\"ilh-page\">独立</span></span>。\n</p>",
+     "normalizedtitle": "阿根廷独立战争"
+    }
+   ],
+   "year": 1810
+  },
+  {
+   "text": "美國邦聯議會在費城召開修訂《邦聯條例》的會議，最終轉為起草《美國憲法》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1787年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1787年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7763",
+     "titles": {
+      "canonical": "1787年",
+      "normalized": "1787年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1787年</span></span>"
+     },
+     "pageid": 15308,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860082",
+     "tid": "e43a45f0-f837-11f1-8b3b-13f84d788de1",
+     "timestamp": "2026-05-31T00:22:30Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1787%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1787%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1787%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1787%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1787%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1787%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1787%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1787%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1787年"
+    },
+    {
+     "type": "standard",
+     "title": "邦聯議會_(美國)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">邦聯議會 (美國)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1195929",
+     "titles": {
+      "canonical": "邦聯議會_(美國)",
+      "normalized": "邦聯議會 (美國)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">邦聯議會 (美國)</span></span>"
+     },
+     "pageid": 7002832,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90598172",
+     "tid": "8f298b60-f851-11f1-abd0-b83c237fcb7a",
+     "timestamp": "2025-12-09T00:51:30Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%82%A6%E8%81%AF%E8%AD%B0%E6%9C%83_(%E7%BE%8E%E5%9C%8B)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%82%A6%E8%81%AF%E8%AD%B0%E6%9C%83_(%E7%BE%8E%E5%9C%8B)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%82%A6%E8%81%AF%E8%AD%B0%E6%9C%83_(%E7%BE%8E%E5%9C%8B)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%82%A6%E8%81%AF%E8%AD%B0%E6%9C%83_(%E7%BE%8E%E5%9C%8B)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%82%A6%E8%81%AF%E8%AD%B0%E6%9C%83_(%E7%BE%8E%E5%9C%8B)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%82%A6%E8%81%AF%E8%AD%B0%E6%9C%83_(%E7%BE%8E%E5%9C%8B)",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%82%A6%E8%81%AF%E8%AD%B0%E6%9C%83_(%E7%BE%8E%E5%9C%8B)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%82%A6%E8%81%AF%E8%AD%B0%E6%9C%83_(%E7%BE%8E%E5%9C%8B)"
+      }
+     },
+     "extract": "邦聯議會或邦联国会 是美利坚合众国于1781年3月1日至1789年3月4日间的统治机构，具有一院制立法和行政的功能，由各个州立法机构任命的代表组成，每个州有一个投票权，前身为第二届大陆会议，根据1781年的《邦联条例》设立。会议地点包括宾夕法尼亚州费城的独立厅、马里兰州议会大厦、纽约市华尔街联邦厅。根据《美国宪法》，邦聯議會於1789年由美国国会继承。\n",
+     "extract_html": "<p><b>邦聯議會</b>或<b>邦联国会</b> 是美利坚合众国于1781年3月1日至1789年3月4日间的统治机构，具有一院制立法和行政的功能，由各个州立法机构任命的代表组成，每个州有一个投票权，前身为第二届大陆会议，根据1781年的《邦联条例》设立。会议地点包括宾夕法尼亚州费城的独立厅、马里兰州议会大厦、纽约市华尔街联邦厅。根据《美国宪法》，邦聯議會於1789年由美国国会继承。\n</p>",
+     "normalizedtitle": "邦聯議會 (美國)"
+    },
+    {
+     "type": "standard",
+     "title": "費城",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">費城</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1345",
+     "titles": {
+      "canonical": "費城",
+      "normalized": "費城",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">費城</span></span>"
+     },
+     "pageid": 214014,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Philadelphia_skyline_20240528_%28cropped_2-1%29.jpg/330px-Philadelphia_skyline_20240528_%28cropped_2-1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Philadelphia_skyline_20240528_%28cropped_2-1%29.jpg/3840px-Philadelphia_skyline_20240528_%28cropped_2-1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4220,
+      "height": 2110
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94512860",
+     "tid": "de354050-f914-11f1-b178-f3c35b0ffed3",
+     "timestamp": "2026-09-23T07:23:43Z",
+     "description": "美国宾夕法尼亚州最大城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 39.95277778,
+      "lon": -75.16361111
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B2%BB%E5%9F%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B2%BB%E5%9F%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B2%BB%E5%9F%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B2%BB%E5%9F%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B2%BB%E5%9F%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B2%BB%E5%9F%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B2%BB%E5%9F%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B2%BB%E5%9F%8E"
+      }
+     },
+     "extract": "费拉德尔菲亚 也簡稱費城，是美国宾夕法尼亚州人口最多、面積最大的都市（但不是该州州府），以及美國第六大城，在19世纪之前曾是美国第一大城市。根据2020年人口普查数据，全市人口为1,603,797人，市中心的人口在全美國排名第六，僅次於纽约、洛杉矶、芝加哥、休斯敦和鳳凰城。以現在美國官方的定義而言，費城都會區的面積大小排名全美第四，共約624萬人居住其中，但若以其他定義來衡量，排名第七，次於舊金山灣區與華盛頓-巴爾的摩都會區。費城是德拉瓦河谷都會區的中心城市。\n",
+     "extract_html": "<p><b>费拉德尔菲亚</b> 也簡稱<b>費城</b>，是美国宾夕法尼亚州人口最多、面積最大的都市（但不是该州州府），以及美國第六大城，在19世纪之前曾是美国第一大城市。根据2020年人口普查数据，全市人口为1,603,797人，市中心的人口在全美國排名第六，僅次於纽约、洛杉矶、芝加哥、休斯敦和鳳凰城。以現在美國官方的定義而言，費城都會區的面積大小排名全美第四，共約624萬人居住其中，但若以其他定義來衡量，排名第七，次於舊金山灣區與華盛頓-巴爾的摩都會區。費城是德拉瓦河谷都會區的中心城市。\n</p>",
+     "normalizedtitle": "費城"
+    },
+    {
+     "type": "standard",
+     "title": "美国宪法",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国宪法</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11698",
+     "titles": {
+      "canonical": "美国宪法",
+      "normalized": "美国宪法",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国宪法</span></span>"
+     },
+     "pageid": 134197,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg/330px-Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 399
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg/3840px-Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 7258,
+      "height": 8785
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927158",
+     "tid": "86c933b0-f849-11f1-aba1-a9f67a137964",
+     "timestamp": "2026-11-30T15:04:15Z",
+     "description": "美國的根本大法",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95"
+      }
+     },
+     "extract": "《美利坚合众国宪法》，简称《美国宪法》或《合眾國憲法》，是美利坚合众国的最高法律，自1789年3月4日起生效，取代了之前的《邦联条例》。这部宪法由七篇正文构成，确立了联邦政府的基本框架，是当今世界上最早、持续运作时间最长的成文国家宪法，亦为日后许多国家成文宪法的制定提供了成功的典范。\n",
+     "extract_html": "<p><b>《美利坚合众国宪法》</b>，简称<b>《美国宪法》</b>或<b>《合眾國憲法》</b>，是美利坚合众国的最高法律，自1789年3月4日起生效，取代了之前的《邦联条例》。这部宪法由七篇正文构成，确立了联邦政府的基本框架，是当今世界上最早、持续运作时间最长的成文国家宪法，亦为日后许多国家成文宪法的制定提供了成功的典范。\n</p>",
+     "normalizedtitle": "美国宪法"
+    }
+   ],
+   "year": 1787
+  },
+  {
+   "text": "神聖羅馬皇帝查理五世召開沃爾姆斯議會（圖），宣佈馬丁·路德的《九十五條論綱》為異端。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1521年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1521年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6288",
+     "titles": {
+      "canonical": "1521年",
+      "normalized": "1521年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1521年</span></span>"
+     },
+     "pageid": 15045,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855512",
+     "tid": "afd44ed0-f9a6-11f1-84f6-51021e723cea",
+     "timestamp": "2026-05-30T13:14:47Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1521%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1521%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1521%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1521%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1521年"
+    },
+    {
+     "type": "standard",
+     "title": "神聖羅馬皇帝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神聖羅馬皇帝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q181765",
+     "titles": {
+      "canonical": "神聖羅馬皇帝",
+      "normalized": "神聖羅馬皇帝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神聖羅馬皇帝</span></span>"
+     },
+     "pageid": 68350,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/D%C3%BCrer_karl_der_grosse.jpg/330px-D%C3%BCrer_karl_der_grosse.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 616
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/32/D%C3%BCrer_karl_der_grosse.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 782,
+      "height": 1460
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95178942",
+     "tid": "9302ab50-fa1c-11f1-a6bf-b2c49d4a1c35",
+     "timestamp": "2026-10-20T02:33:37Z",
+     "description": "神聖羅馬帝國的皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D"
+      }
+     },
+     "extract": "神聖羅馬皇帝，中世紀時正式稱呼為羅馬人的皇帝，近世以來也被稱為德意志-羅馬皇帝，是神圣罗马帝国的統治者和國家元首。在中世纪和近世時期，該帝國被天主教會認為是羅馬帝國的唯一合法繼承者。\n",
+     "extract_html": "<p><b>神聖羅馬皇帝</b>，中世紀時正式稱呼為<b>羅馬人的皇帝</b>，近世以來也被稱為<b>德意志-羅馬皇帝</b>，是神圣罗马帝国的統治者和國家元首。在中世纪和近世時期，該帝國被天主教會認為是羅馬帝國的唯一合法繼承者。\n</p>",
+     "normalizedtitle": "神聖羅馬皇帝"
+    },
+    {
+     "type": "standard",
+     "title": "查理五世_(神圣罗马帝国)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查理五世 (神圣罗马帝国)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q32500",
+     "titles": {
+      "canonical": "查理五世_(神圣罗马帝国)",
+      "normalized": "查理五世 (神圣罗马帝国)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查理五世 (神圣罗马帝国)</span></span>"
+     },
+     "pageid": 70201,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Titiaan_%28ca.1487%E2%80%931576%29_Keizer_Karel_V_-_Alte_Pinakothek_25-01-2017_15-22-18.JPG/330px-Titiaan_%28ca.1487%E2%80%931576%29_Keizer_Karel_V_-_Alte_Pinakothek_25-01-2017_15-22-18.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 550
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Titiaan_%28ca.1487%E2%80%931576%29_Keizer_Karel_V_-_Alte_Pinakothek_25-01-2017_15-22-18.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2256,
+      "height": 3758
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92983401",
+     "tid": "fb66e960-f9f7-11f1-99d9-519e64a3276c",
+     "timestamp": "2026-06-07T17:09:08Z",
+     "description": "神圣罗马帝国皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      }
+     },
+     "extract": "查理五世，神聖羅馬皇帝查理五世（1519年－1556年在位），奧地利大公查理一世（1519年－1521年在位）、西班牙国王卡洛斯一世（1516年－1556年在位）、西西里国王卡洛二世（1516年－1556年在位）、那不勒斯国王卡洛四世（1516年－1556年在位）及尼德蘭領主等王銜。其治下的哈布斯堡君主國國力及幅員皆達巔峰，遍及中歐、東歐、美洲，奠定西班牙帝國於歐洲的霸權。\n",
+     "extract_html": "<p><b>查理五世</b>，神聖羅馬皇帝<b>查理五世</b>（1519年－1556年在位），奧地利大公<b>查理一世</b>（1519年－1521年在位）、西班牙国王<b>卡洛斯一世</b>（1516年－1556年在位）、西西里国王<b>卡洛二世</b>（1516年－1556年在位）、那不勒斯国王<b>卡洛四世</b>（1516年－1556年在位）及尼德蘭領主等王銜。其治下的哈布斯堡君主國國力及幅員皆達巔峰，遍及中歐、東歐、美洲，奠定西班牙帝國於歐洲的霸權。\n</p>",
+     "normalizedtitle": "查理五世 (神圣罗马帝国)"
+    },
+    {
+     "type": "standard",
+     "title": "馬丁·路德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">馬丁·路德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9554",
+     "titles": {
+      "canonical": "馬丁·路德",
+      "normalized": "馬丁·路德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">馬丁·路德</span></span>"
+     },
+     "pageid": 7348,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29_%28cropped%29.jpg/330px-Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 390
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Lucas_Cranach_d.%C3%84._-_Martin_Luther%2C_1528_%28Veste_Coburg%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1999,
+      "height": 2363
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95161104",
+     "tid": "32f209a0-fa1b-11f1-9c45-44c32cb5f306",
+     "timestamp": "2026-10-19T07:02:45Z",
+     "description": "神學家（1483—1546）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%AC%E4%B8%81%C2%B7%E8%B7%AF%E5%BE%B7"
+      }
+     },
+     "extract": "馬丁·路德 OSA，德意志神學家、哲學家，神圣罗马帝国教會司鐸兼神學教授。其於16世紀初發起德意志宗教改革，后来扩展为影響全歐洲的宗教改革，並促成新教的興起。路德強烈質疑贖罪券，反對聖座關於藉金錢換取上帝赦罪的教導。1517年，路德在維滕貝格諸聖堂門前貼出了《關於贖罪券效能的辯論》（即《九十五條論綱》），討論教會腐敗問題，并分別於1520年和1521年拒絕教宗良十世與神聖羅馬皇帝查理五世要求他撤回相關文件的命令。这導致路德最终被聖座判處破門律，同时被帝國定罪。\n",
+     "extract_html": "<p><b>馬丁·路德</b> OSA，德意志神學家、哲學家，神圣罗马帝国教會司鐸兼神學教授。其於16世紀初發起德意志宗教改革，后来扩展为影響全歐洲的宗教改革，並促成新教的興起。路德強烈質疑贖罪券，反對聖座關於藉金錢換取上帝赦罪的教導。1517年，路德在維滕貝格諸聖堂門前貼出了《關於贖罪券效能的辯論》（即《九十五條論綱》），討論教會腐敗問題，并分別於1520年和1521年拒絕教宗良十世與神聖羅馬皇帝查理五世要求他撤回相關文件的命令。这導致路德最终被聖座判處破門律，同时被帝國定罪。\n</p>",
+     "normalizedtitle": "馬丁·路德"
+    }
+   ],
+   "year": 1521
+  }
+ ]
+}

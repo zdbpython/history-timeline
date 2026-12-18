@@ -1,0 +1,998 @@
+{
+ "selected": [
+  {
+   "text": "俄羅斯車臣共和國首任總統艾哈邁德·卡德羅夫在格羅茲尼參加慶祝活動時遭到地雷炸死。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2004年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2004年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2014",
+     "titles": {
+      "canonical": "2004年",
+      "normalized": "2004年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2004年</span></span>"
+     },
+     "pageid": 5159,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728421",
+     "tid": "d4c767a0-f9b9-11f1-ba43-f335d4b21c58",
+     "timestamp": "2026-11-20T22:53:54Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2004%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2004%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2004%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2004%E5%B9%B4"
+      }
+     },
+     "extract": "2004年是一個閏年，第一天是星期四。\n",
+     "extract_html": "<p><b>2004年</b>是一個閏年，第一天是星期四。\n</p>",
+     "normalizedtitle": "2004年"
+    },
+    {
+     "type": "standard",
+     "title": "车臣共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">车臣共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5187",
+     "titles": {
+      "canonical": "车臣共和国",
+      "normalized": "车臣共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">车臣共和国</span></span>"
+     },
+     "pageid": 17314,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Map_of_Chechnya_in_Russia.svg/langzh-330px-Map_of_Chechnya_in_Russia.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 178
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Map_of_Chechnya_in_Russia.svg/langzh-1280px-Map_of_Chechnya_in_Russia.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1181,
+      "height": 637
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95149351",
+     "tid": "1df74470-f665-11f1-b7fd-bf2fd53071b1",
+     "timestamp": "2026-10-18T15:30:09Z",
+     "description": "俄罗斯联邦主体",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 43.4,
+      "lon": 45.71666667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%BD%A6%E8%87%A3%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%BD%A6%E8%87%A3%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%BD%A6%E8%87%A3%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%BD%A6%E8%87%A3%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%BD%A6%E8%87%A3%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%BD%A6%E8%87%A3%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%BD%A6%E8%87%A3%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%BD%A6%E8%87%A3%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "车臣共和国，或按車臣語名譯纳赫乔共和国，通称车臣尼亚，是俄羅斯联邦北高加索联邦管区下轄的一个自治共和国。车臣西接印古什共和国和北奥塞梯共和国，西北與斯塔夫羅波爾邊疆區接壤，东连达吉斯坦共和国，南部与格鲁吉亚接壤，首府為格羅茲尼。\n",
+     "extract_html": "<p><b>车臣共和国</b>，或按車臣語名譯<b>纳赫乔共和国</b>，通称<b>车臣尼亚</b>，是俄羅斯联邦北高加索联邦管区下轄的一个自治共和国。车臣西接印古什共和国和北奥塞梯共和国，西北與斯塔夫羅波爾邊疆區接壤，东连达吉斯坦共和国，南部与格鲁吉亚接壤，首府為格羅茲尼。\n</p>",
+     "normalizedtitle": "车臣共和国"
+    },
+    {
+     "type": "standard",
+     "title": "艾哈迈德·卡德罗夫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾哈迈德·卡德罗夫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q297006",
+     "titles": {
+      "canonical": "艾哈迈德·卡德罗夫",
+      "normalized": "艾哈迈德·卡德罗夫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾哈迈德·卡德罗夫</span></span>"
+     },
+     "pageid": 25433,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Akhmad_Kadyrov_%282002-11-10%29.jpg/330px-Akhmad_Kadyrov_%282002-11-10%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 242
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/11/Akhmad_Kadyrov_%282002-11-10%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2048,
+      "height": 1503
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95370728",
+     "tid": "1bf7ae20-fa3a-11f1-acc3-a80a9041eebe",
+     "timestamp": "2026-11-02T01:56:01Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E5%8D%A1%E5%BE%B7%E7%BD%97%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E5%8D%A1%E5%BE%B7%E7%BD%97%E5%A4%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E5%8D%A1%E5%BE%B7%E7%BD%97%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E5%8D%A1%E5%BE%B7%E7%BD%97%E5%A4%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E5%8D%A1%E5%BE%B7%E7%BD%97%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E5%8D%A1%E5%BE%B7%E7%BD%97%E5%A4%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E5%8D%A1%E5%BE%B7%E7%BD%97%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%BE%E5%93%88%E8%BF%88%E5%BE%B7%C2%B7%E5%8D%A1%E5%BE%B7%E7%BD%97%E5%A4%AB"
+      }
+     },
+     "extract": "艾哈迈德-哈吉·阿卜杜勒哈米多维奇·卡德罗夫 是俄罗斯车臣共和国首任总统，2004年5月9日在车臣共和国首府格罗兹尼的狄纳莫体育场内被车臣反政府武装份子以炮弹改造的地雷刺杀身亡。\n",
+     "extract_html": "<p><b>艾哈迈德-哈吉·阿卜杜勒哈米多维奇·卡德罗夫</b> 是俄罗斯车臣共和国首任总统，2004年5月9日在车臣共和国首府格罗兹尼的狄纳莫体育场内被车臣反政府武装份子以炮弹改造的地雷刺杀身亡。\n</p>",
+     "normalizedtitle": "艾哈迈德·卡德罗夫"
+    }
+   ],
+   "year": 2004
+  },
+  {
+   "text": "法國外交部部長羅貝爾·舒曼公布舒曼計劃，提議設立共同管理歐洲國家的歐洲煤鋼共同體。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1950年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1950年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18597",
+     "titles": {
+      "canonical": "1950年",
+      "normalized": "1950年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1950年</span></span>"
+     },
+     "pageid": 24170,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93150011",
+     "tid": "9f8e1600-f82a-11f1-8a98-08d88d6a7c68",
+     "timestamp": "2026-06-21T08:40:47Z",
+     "description": "1950年代的第1年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1950%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1950%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1950%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1950%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1950%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1950%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1950%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1950%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1950年"
+    },
+    {
+     "type": "standard",
+     "title": "法國外交部",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法國外交部</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q789848",
+     "titles": {
+      "canonical": "法國外交部",
+      "normalized": "法國外交部",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法國外交部</span></span>"
+     },
+     "pageid": 291484,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Minist%C3%A8re_de_l%27Europe_et_des_Affaires_%C3%89trang%C3%A8res.svg/langzh-330px-Minist%C3%A8re_de_l%27Europe_et_des_Affaires_%C3%89trang%C3%A8res.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 306
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Minist%C3%A8re_de_l%27Europe_et_des_Affaires_%C3%89trang%C3%A8res.svg/langzh-960px-Minist%C3%A8re_de_l%27Europe_et_des_Affaires_%C3%89trang%C3%A8res.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 475
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96006768",
+     "tid": "1bddbd80-fa3a-11f1-8f56-255cf9061226",
+     "timestamp": "2026-12-06T21:01:46Z",
+     "description": "法国政府部门",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.86222222,
+      "lon": 2.31611111
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E5%A4%96%E4%BA%A4%E9%83%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E5%A4%96%E4%BA%A4%E9%83%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E5%A4%96%E4%BA%A4%E9%83%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%9C%8B%E5%A4%96%E4%BA%A4%E9%83%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E5%A4%96%E4%BA%A4%E9%83%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E5%9C%8B%E5%A4%96%E4%BA%A4%E9%83%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E5%A4%96%E4%BA%A4%E9%83%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%9C%8B%E5%A4%96%E4%BA%A4%E9%83%A8"
+      }
+     },
+     "extract": "法國欧洲和外交事務部，通称法国欧洲和外交部、法国外交部，是法國政府部門之一，專門負責管理法國與外國的關係。外交部現在位於巴黎的奧塞碼頭，所以「奧塞碼頭」一詞成了外交部的代號。外交部的中央行政則位於南特。現任外交部長是讓-諾埃爾·巴羅。\n",
+     "extract_html": "<p><b>法國欧洲和外交事務部</b>，通称<b>法国欧洲和外交部</b>、<b>法国外交部</b>，是法國政府部門之一，專門負責管理法國與外國的關係。外交部現在位於巴黎的奧塞碼頭，所以「奧塞碼頭」一詞成了外交部的代號。外交部的中央行政則位於南特。現任外交部長是讓-諾埃爾·巴羅。\n</p>",
+     "normalizedtitle": "法國外交部"
+    },
+    {
+     "type": "standard",
+     "title": "舒曼计划",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">舒曼计划</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q160211",
+     "titles": {
+      "canonical": "舒曼计划",
+      "normalized": "舒曼计划",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">舒曼计划</span></span>"
+     },
+     "pageid": 651198,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Quai_d%27Orsay.jpg/330px-Quai_d%27Orsay.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/Quai_d%27Orsay.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2048,
+      "height": 1536
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94744541",
+     "tid": "3cbea4e0-f799-11f1-8256-dff353f4c462",
+     "timestamp": "2026-10-04T04:23:31Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%88%92%E6%9B%BC%E8%AE%A1%E5%88%92",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%88%92%E6%9B%BC%E8%AE%A1%E5%88%92?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%88%92%E6%9B%BC%E8%AE%A1%E5%88%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%88%92%E6%9B%BC%E8%AE%A1%E5%88%92"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%88%92%E6%9B%BC%E8%AE%A1%E5%88%92",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%88%92%E6%9B%BC%E8%AE%A1%E5%88%92",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%88%92%E6%9B%BC%E8%AE%A1%E5%88%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%88%92%E6%9B%BC%E8%AE%A1%E5%88%92"
+      }
+     },
+     "extract": "舒曼計劃，又稱舒曼宣言，是1950年5月9日法国外交部部长罗贝尔·舒曼在法国外交部驻地奥赛码头时钟沙龙 的记者招待会上公布的计划。在这个计划中他建议将德国与法国的煤和钢铁生产融合到一起：\n“法国政府建议设立一个共同的高级公署 来管理法国和德国的煤和钢铁的生产。其它欧洲国家也可以参加这个机构的组织。”",
+     "extract_html": "<p><b>舒曼計劃</b>，又稱<b>舒曼宣言</b>，是1950年5月9日法国外交部部长罗贝尔·舒曼在法国外交部驻地奥赛码头时钟沙龙 的记者招待会上公布的计划。在这个计划中他建议将德国与法国的煤和钢铁生产融合到一起：\n</p><dl><dd>“法国政府建议设立一个共同的高级公署 来管理法国和德国的煤和钢铁的生产。其它欧洲国家也可以参加这个机构的组织。”</dd></dl>",
+     "normalizedtitle": "舒曼计划"
+    }
+   ],
+   "year": 1950
+  },
+  {
+   "text": "意大利國王維托里奧·埃馬努埃萊三世（圖）在政體公投前宣布退位，其子翁貝托二世繼承王位。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1946年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18610",
+     "titles": {
+      "canonical": "1946年",
+      "normalized": "1946年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>"
+     },
+     "pageid": 24956,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860629",
+     "tid": "9572f550-f82a-11f1-82b4-ea84234b8af8",
+     "timestamp": "2026-05-31T01:35:28Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1946%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      }
+     },
+     "extract": "1946年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1946年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1946年"
+    },
+    {
+     "type": "standard",
+     "title": "意大利國王",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">意大利國王</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q271148",
+     "titles": {
+      "canonical": "意大利國王",
+      "normalized": "意大利國王",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">意大利國王</span></span>"
+     },
+     "pageid": 154016,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Iron_Crown.JPG/330px-Iron_Crown.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 201
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Iron_Crown.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1890,
+      "height": 1150
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92422276",
+     "tid": "a06e4ce0-f927-11f1-8233-5619ff5cd19f",
+     "timestamp": "2026-04-26T09:18:19Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%84%8F%E5%A4%A7%E5%88%A9%E5%9C%8B%E7%8E%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%84%8F%E5%A4%A7%E5%88%A9%E5%9C%8B%E7%8E%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%84%8F%E5%A4%A7%E5%88%A9%E5%9C%8B%E7%8E%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%84%8F%E5%A4%A7%E5%88%A9%E5%9C%8B%E7%8E%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%84%8F%E5%A4%A7%E5%88%A9%E5%9C%8B%E7%8E%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%84%8F%E5%A4%A7%E5%88%A9%E5%9C%8B%E7%8E%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%84%8F%E5%A4%A7%E5%88%A9%E5%9C%8B%E7%8E%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%84%8F%E5%A4%A7%E5%88%A9%E5%9C%8B%E7%8E%8B"
+      }
+     },
+     "extract": "意大利国王指任何拥有此头衔的君主。第一位得到此头衔的是5世纪晚期的蛮族军事将领奥多亚塞，随后在6世纪，东哥特王国国王延续了使用这一头衔。法兰克人于8世纪攻克意大利后，加洛林王朝重新使用了这一头衔，并在随后的整个中世纪中由神圣罗马帝国维持使用。最后一个使用此头衔的是16世纪的查理五世。在这些时期，头衔的持有者以鐵王冠加冕。\n",
+     "extract_html": "<p><b>意大利国王</b>指任何拥有此头衔的君主。第一位得到此头衔的是5世纪晚期的蛮族军事将领奥多亚塞，随后在6世纪，东哥特王国国王延续了使用这一头衔。法兰克人于8世纪攻克意大利后，加洛林王朝重新使用了这一头衔，并在随后的整个中世纪中由神圣罗马帝国维持使用。最后一个使用此头衔的是16世纪的查理五世。在这些时期，头衔的持有者以鐵王冠加冕。\n</p>",
+     "normalizedtitle": "意大利國王"
+    },
+    {
+     "type": "standard",
+     "title": "维托里奥·埃马努埃莱三世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">维托里奥·埃马努埃莱三世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q150642",
+     "titles": {
+      "canonical": "维托里奥·埃马努埃莱三世",
+      "normalized": "维托里奥·埃马努埃莱三世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">维托里奥·埃马努埃莱三世</span></span>"
+     },
+     "pageid": 129094,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Vitorio_Emanuel_III.jpg/330px-Vitorio_Emanuel_III.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 486
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/49/Vitorio_Emanuel_III.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 517,
+      "height": 762
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95839673",
+     "tid": "c69a5fd0-f756-11f1-8cd1-424cc97ceac2",
+     "timestamp": "2026-11-26T12:16:30Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E5%9F%83%E9%A9%AC%E5%8A%AA%E5%9F%83%E8%8E%B1%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E5%9F%83%E9%A9%AC%E5%8A%AA%E5%9F%83%E8%8E%B1%E4%B8%89%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E5%9F%83%E9%A9%AC%E5%8A%AA%E5%9F%83%E8%8E%B1%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E5%9F%83%E9%A9%AC%E5%8A%AA%E5%9F%83%E8%8E%B1%E4%B8%89%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E5%9F%83%E9%A9%AC%E5%8A%AA%E5%9F%83%E8%8E%B1%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E5%9F%83%E9%A9%AC%E5%8A%AA%E5%9F%83%E8%8E%B1%E4%B8%89%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E5%9F%83%E9%A9%AC%E5%8A%AA%E5%9F%83%E8%8E%B1%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BB%B4%E6%89%98%E9%87%8C%E5%A5%A5%C2%B7%E5%9F%83%E9%A9%AC%E5%8A%AA%E5%9F%83%E8%8E%B1%E4%B8%89%E4%B8%96"
+      }
+     },
+     "extract": "维托里奥·埃马努埃莱三世 是1900年—1946年在位的意大利國王。在他父親翁貝托一世被暗殺後開始的近46年的統治期間，意大利王国捲入了兩次世界大戰。他的統治也經歷了墨索里尼的法西斯意大利政權的誕生和垮台。\n",
+     "extract_html": "<p><b>维托里奥·埃马努埃莱三世</b> 是1900年—1946年在位的意大利國王。在他父親翁貝托一世被暗殺後開始的近46年的統治期間，意大利王国捲入了兩次世界大戰。他的統治也經歷了墨索里尼的法西斯意大利政權的誕生和垮台。\n</p>",
+     "normalizedtitle": "维托里奥·埃马努埃莱三世"
+    },
+    {
+     "type": "standard",
+     "title": "翁貝托二世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">翁貝托二世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q187149",
+     "titles": {
+      "canonical": "翁貝托二世",
+      "normalized": "翁貝托二世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">翁貝托二世</span></span>"
+     },
+     "pageid": 129096,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Umberto_II%2C_1944.jpg/330px-Umberto_II%2C_1944.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 390
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/Umberto_II%2C_1944.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 657,
+      "height": 777
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93679695",
+     "tid": "20e70630-f92a-11f1-ab08-055b153cc02d",
+     "timestamp": "2026-07-28T12:18:53Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BF%81%E8%B2%9D%E6%89%98%E4%BA%8C%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BF%81%E8%B2%9D%E6%89%98%E4%BA%8C%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BF%81%E8%B2%9D%E6%89%98%E4%BA%8C%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BF%81%E8%B2%9D%E6%89%98%E4%BA%8C%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BF%81%E8%B2%9D%E6%89%98%E4%BA%8C%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BF%81%E8%B2%9D%E6%89%98%E4%BA%8C%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BF%81%E8%B2%9D%E6%89%98%E4%BA%8C%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BF%81%E8%B2%9D%E6%89%98%E4%BA%8C%E4%B8%96"
+      }
+     },
+     "extract": "翁貝托二世，薩伏依親王，末任意大利國王。1946年意大利政体公投決定意大利废除君主制和意大利王国灭亡，使得翁貝托二世担任意大利国王僅一個半月就被迫退位。由於其短暫的統治期而被號為「五月國王 」。\n",
+     "extract_html": "<p><b>翁貝托二世</b>，薩伏依親王，末任意大利國王。1946年意大利政体公投決定意大利废除君主制和意大利王国灭亡，使得翁貝托二世担任意大利国王僅一個半月就被迫退位。由於其短暫的統治期而被號為「<b>五月國王</b> 」。\n</p>",
+     "normalizedtitle": "翁貝托二世"
+    }
+   ],
+   "year": 1946
+  },
+  {
+   "text": "墨爾本皇家展覽館召開第一屆，其後轉往的舊國會大廈和新國會大廈開議。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1901年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1901年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2035",
+     "titles": {
+      "canonical": "1901年",
+      "normalized": "1901年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1901年</span></span>"
+     },
+     "pageid": 12208,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860457",
+     "tid": "78df3420-f7ae-11f1-97c1-79c59bf5d1e6",
+     "timestamp": "2026-05-31T01:18:17Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1901%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1901%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1901%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1901%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1901%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1901%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1901%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1901%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1901年"
+    },
+    {
+     "type": "standard",
+     "title": "墨尔本",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">墨尔本</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3141",
+     "titles": {
+      "canonical": "墨尔本",
+      "normalized": "墨尔本",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">墨尔本</span></span>"
+     },
+     "pageid": 104699,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Melbourne_CBD_and_Ceremonial_Avenue_%28in_2024%29_as_seen_from_the_rooftop_of_Shrine_of_Remembrance.jpg/330px-Melbourne_CBD_and_Ceremonial_Avenue_%28in_2024%29_as_seen_from_the_rooftop_of_Shrine_of_Remembrance.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 186
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Melbourne_CBD_and_Ceremonial_Avenue_%28in_2024%29_as_seen_from_the_rooftop_of_Shrine_of_Remembrance.jpg/3840px-Melbourne_CBD_and_Ceremonial_Avenue_%28in_2024%29_as_seen_from_the_rooftop_of_Shrine_of_Remembrance.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4000,
+      "height": 2252
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95314902",
+     "tid": "63fb9d30-f729-11f1-a454-808f70eb1b13",
+     "timestamp": "2026-10-28T08:27:35Z",
+     "description": "澳大利亞維多利亞州首府",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -37.81361111,
+      "lon": 144.96305556
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A2%A8%E5%B0%94%E6%9C%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A2%A8%E5%B0%94%E6%9C%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A2%A8%E5%B0%94%E6%9C%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A2%A8%E5%B0%94%E6%9C%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A2%A8%E5%B0%94%E6%9C%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A2%A8%E5%B0%94%E6%9C%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A2%A8%E5%B0%94%E6%9C%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A2%A8%E5%B0%94%E6%9C%AC"
+      }
+     },
+     "extract": "墨尔本 是位于澳大利亚东岸南端的一个城市，是維多利亞州的首府，其都市圈规模为澳洲第二大（仅次于悉尼）。墨尔本坐落于菲利普港灣东北两面的沿岸平原，是澳大利亚最重要的港口城市和制造业中心。墨尔本的城市座右銘是“隨行聚力”。\n",
+     "extract_html": "<p><b>墨尔本</b> 是位于澳大利亚东岸南端的一个城市，是維多利亞州的首府，其都市圈规模为澳洲第二大（仅次于悉尼）。墨尔本坐落于菲利普港灣东北两面的沿岸平原，是澳大利亚最重要的港口城市和制造业中心。墨尔本的城市座右銘是“隨行聚力”。\n</p>",
+     "normalizedtitle": "墨尔本"
+    },
+    {
+     "type": "standard",
+     "title": "皇家展览馆",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">皇家展览馆</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q695935",
+     "titles": {
+      "canonical": "皇家展览馆",
+      "normalized": "皇家展览馆",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">皇家展览馆</span></span>"
+     },
+     "pageid": 590489,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Royal_exhibition_building_tulips_straight.jpg/330px-Royal_exhibition_building_tulips_straight.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 228
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/43/Royal_exhibition_building_tulips_straight.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1856,
+      "height": 1280
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95529757",
+     "tid": "1bd929a0-fa3a-11f1-bbd1-07ba242a3f75",
+     "timestamp": "2026-11-11T12:00:37Z",
+     "coordinates": {
+      "lat": -37.804728,
+      "lon": 144.971225
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%B1%95%E8%A7%88%E9%A6%86",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%B1%95%E8%A7%88%E9%A6%86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%B1%95%E8%A7%88%E9%A6%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9A%87%E5%AE%B6%E5%B1%95%E8%A7%88%E9%A6%86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%B1%95%E8%A7%88%E9%A6%86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%9A%87%E5%AE%B6%E5%B1%95%E8%A7%88%E9%A6%86",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%AE%B6%E5%B1%95%E8%A7%88%E9%A6%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9A%87%E5%AE%B6%E5%B1%95%E8%A7%88%E9%A6%86"
+      }
+     },
+     "extract": "皇家展览馆，建于1880年，位于墨尔本尼科尔森街9号，是澳大利亚的世界文化遗产之一，展览馆毗邻墨尔本的中央商务区。当时兴建该处展馆是为了举办1880-1881年度墨尔本国际展览会。1901年，这里又举行了第一届澳大利亚国会开幕式。在20世纪，建筑的一小部分和侧翼展馆因各种原因遭到拆除，或是被火焚毁。但其主要部分，也就是被称为大厅的部分得到了保留。 \n",
+     "extract_html": "<p><b>皇家展览馆</b>，建于1880年，位于墨尔本尼科尔森街9号，是澳大利亚的世界文化遗产之一，展览馆毗邻墨尔本的中央商务区。当时兴建该处展馆是为了举办1880-1881年度墨尔本国际展览会。1901年，这里又举行了第一届澳大利亚国会开幕式。在20世纪，建筑的一小部分和侧翼展馆因各种原因遭到拆除，或是被火焚毁。但其主要部分，也就是被称为大厅的部分得到了保留。 \n</p>",
+     "normalizedtitle": "皇家展览馆"
+    },
+    {
+     "type": "standard",
+     "title": "澳大利亚国会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">澳大利亚国会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q382118",
+     "titles": {
+      "canonical": "澳大利亚国会",
+      "normalized": "澳大利亚国会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">澳大利亚国会</span></span>"
+     },
+     "pageid": 1112436,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Coat_of_arms_of_the_Commonwealth_of_Australia.svg/langzh-330px-Coat_of_arms_of_the_Commonwealth_of_Australia.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 256
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Coat_of_arms_of_the_Commonwealth_of_Australia.svg/langzh-960px-Coat_of_arms_of_the_Commonwealth_of_Australia.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 397
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96052669",
+     "tid": "f671edb0-f772-11f1-984f-58c7bd1cda60",
+     "timestamp": "2026-12-10T14:25:20Z",
+     "description": "澳大利亞聯邦的最高立法機關",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%9B%BD%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%9B%BD%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%9B%BD%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%9B%BD%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%9B%BD%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%9B%BD%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%9B%BD%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%B3%E5%A4%A7%E5%88%A9%E4%BA%9A%E5%9B%BD%E4%BC%9A"
+      }
+     },
+     "extract": "联邦议会，通称澳大利亚议会，是澳大利亚联邦政府的两院制立法机构。澳大利亚议会的建制在很大程度上沿袭了英国西敏制，同时也部分受到了美国国会選舉制度的影响。根据《澳大利亚宪法》第一章，议会由三部分组成：澳大利亚君主、澳大利亚参议院和澳大利亚众议院。君主不在澳洲时，其任命的联邦总督代表君主实行君主的职能，包括君主作为议会一部分的立法职能。\n",
+     "extract_html": "<p><b>联邦议会</b>，通称<b>澳大利亚议会</b>，是澳大利亚联邦政府的两院制立法机构。澳大利亚议会的建制在很大程度上沿袭了英国西敏制，同时也部分受到了美国国会選舉制度的影响。根据《澳大利亚宪法》第一章，议会由三部分组成：澳大利亚君主、澳大利亚参议院和澳大利亚众议院。君主不在澳洲时，其任命的联邦总督代表君主实行君主的职能，包括君主作为议会一部分的立法职能。\n</p>",
+     "normalizedtitle": "澳大利亚国会"
+    },
+    {
+     "type": "standard",
+     "title": "堪培拉",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">堪培拉</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3114",
+     "titles": {
+      "canonical": "堪培拉",
+      "normalized": "堪培拉",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">堪培拉</span></span>"
+     },
+     "pageid": 65646,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Canberra_montage_2.jpg/330px-Canberra_montage_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 383
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Canberra_montage_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2031,
+      "height": 2360
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91575695",
+     "tid": "f071db80-f98b-11f1-b9d4-46749ca415ac",
+     "timestamp": "2026-02-18T09:17:48Z",
+     "description": "澳大利亞首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -35.29305556,
+      "lon": 149.12694444
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A0%AA%E5%9F%B9%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A0%AA%E5%9F%B9%E6%8B%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A0%AA%E5%9F%B9%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A0%AA%E5%9F%B9%E6%8B%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A0%AA%E5%9F%B9%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A0%AA%E5%9F%B9%E6%8B%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A0%AA%E5%9F%B9%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A0%AA%E5%9F%B9%E6%8B%89"
+      }
+     },
+     "extract": "坎培拉，或譯堪培拉，是澳洲首都，同时也是首都领地的首府。堪培拉是澳洲最大的內陸城市，人口46.6萬人（截至2023年6月），在澳洲所有城市裡排名第八。座落於澳大利亚首都领地北端，距離澳洲東岸兩大都會城市悉尼和墨爾本分別為280公里和660公里。\n",
+     "extract_html": "<p><b>坎培拉</b>，或譯<b>堪培拉</b>，是澳洲首都，同时也是首都领地的首府。堪培拉是澳洲最大的內陸城市，人口46.6萬人（截至2023年6月），在澳洲所有城市裡排名第八。座落於澳大利亚首都领地北端，距離澳洲東岸兩大都會城市悉尼和墨爾本分別為280公里和660公里。\n</p>",
+     "normalizedtitle": "堪培拉"
+    },
+    {
+     "type": "standard",
+     "title": "旧议会大厦_(堪培拉)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">旧议会大厦 (堪培拉)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1467835",
+     "titles": {
+      "canonical": "旧议会大厦_(堪培拉)",
+      "normalized": "旧议会大厦 (堪培拉)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">旧议会大厦 (堪培拉)</span></span>"
+     },
+     "pageid": 3627910,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Old_Parliament_House_Canberra_NS.jpg/330px-Old_Parliament_House_Canberra_NS.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 203
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/44/Old_Parliament_House_Canberra_NS.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1747,
+      "height": 1075
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88271181",
+     "tid": "5476e5e0-f4cc-11f1-af1f-cf4340a8d8b5",
+     "timestamp": "2025-07-14T18:59:04Z",
+     "description": "建筑",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -35.302097,
+      "lon": 149.12992
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A7%E8%AE%AE%E4%BC%9A%E5%A4%A7%E5%8E%A6_(%E5%A0%AA%E5%9F%B9%E6%8B%89)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%97%A7%E8%AE%AE%E4%BC%9A%E5%A4%A7%E5%8E%A6_(%E5%A0%AA%E5%9F%B9%E6%8B%89)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A7%E8%AE%AE%E4%BC%9A%E5%A4%A7%E5%8E%A6_(%E5%A0%AA%E5%9F%B9%E6%8B%89)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A7%E8%AE%AE%E4%BC%9A%E5%A4%A7%E5%8E%A6_(%E5%A0%AA%E5%9F%B9%E6%8B%89)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A7%E8%AE%AE%E4%BC%9A%E5%A4%A7%E5%8E%A6_(%E5%A0%AA%E5%9F%B9%E6%8B%89)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%97%A7%E8%AE%AE%E4%BC%9A%E5%A4%A7%E5%8E%A6_(%E5%A0%AA%E5%9F%B9%E6%8B%89)",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A7%E8%AE%AE%E4%BC%9A%E5%A4%A7%E5%8E%A6_(%E5%A0%AA%E5%9F%B9%E6%8B%89)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A7%E8%AE%AE%E4%BC%9A%E5%A4%A7%E5%8E%A6_(%E5%A0%AA%E5%9F%B9%E6%8B%89)"
+      }
+     },
+     "extract": "舊國會大廈，舊名臨時國會大廈，是1927年到1988年的澳洲國會驻地。这座位于澳大利亚首都领地坎培拉的历史建筑是作为國會的临时驻地设计的，按照规划國會从政府临时驻地墨尔本搬来坎培拉后在此暂驻50年，以待永久性國會大厦建成。1988年，新國會大廈建成后國會搬出临时國會大厦。现在旧國會大厦是澳大利亚民主博物馆，同时也用作短期展览、讲座和音乐会用途。原两院议事厅、总理办公室和其他具历史意义的房间都按原样保存成列。\n",
+     "extract_html": "<p><b>舊國會大廈</b>，舊名<b>臨時國會大廈</b>，是1927年到1988年的澳洲國會驻地。这座位于澳大利亚首都领地坎培拉的历史建筑是作为國會的临时驻地设计的，按照规划國會从政府临时驻地墨尔本搬来坎培拉后在此暂驻50年，以待永久性國會大厦建成。1988年，新國會大廈建成后國會搬出临时國會大厦。现在旧國會大厦是澳大利亚民主博物馆，同时也用作短期展览、讲座和音乐会用途。原两院议事厅、总理办公室和其他具历史意义的房间都按原样保存成列。\n</p>",
+     "normalizedtitle": "旧议会大厦 (堪培拉)"
+    },
+    {
+     "type": "standard",
+     "title": "澳洲國會大廈",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">澳洲國會大廈</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1858105",
+     "titles": {
+      "canonical": "澳洲國會大廈",
+      "normalized": "澳洲國會大廈",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">澳洲國會大廈</span></span>"
+     },
+     "pageid": 1570566,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Parliament_House_Canberra_Dusk_Panorama.jpg/330px-Parliament_House_Canberra_Dusk_Panorama.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 177
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/Parliament_House_Canberra_Dusk_Panorama.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3353,
+      "height": 1800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94610769",
+     "tid": "1bb12f40-fa3a-11f1-a41f-46389da45858",
+     "timestamp": "2026-09-27T17:19:36Z",
+     "description": "建筑",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -35.308,
+      "lon": 149.125
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E6%B4%B2%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E6%B4%B2%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E6%B4%B2%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%B3%E6%B4%B2%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E6%B4%B2%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%BE%B3%E6%B4%B2%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E6%B4%B2%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%B3%E6%B4%B2%E5%9C%8B%E6%9C%83%E5%A4%A7%E5%BB%88"
+      }
+     },
+     "extract": "國會大廈，又稱坎培拉國會大廈、澳洲聯邦國會大廈，是澳洲國會驻地，位于澳洲首都领地坎培拉。建筑由密彻尔/久尔格拉建筑师事务所设计，1988年5月9日由澳大利亚女王伊莉莎白二世剪綵啟用。在建造當時，它是南半球最昂貴的人造建築物，共花費約11亿澳元的預算。由於澳洲是實施聯邦制和內閣制的民主國家，因此這棟大廈也是澳洲的行政權和立法權之核心所在。\n",
+     "extract_html": "<p><b>國會大廈</b>，又稱<b>坎培拉國會大廈</b>、<b>澳洲聯邦國會大廈</b>，是澳洲國會驻地，位于澳洲首都领地坎培拉。建筑由密彻尔/久尔格拉建筑师事务所设计，1988年5月9日由澳大利亚女王伊莉莎白二世剪綵啟用。在建造當時，它是南半球最昂貴的人造建築物，共花費約11亿澳元的預算。由於澳洲是實施聯邦制和內閣制的民主國家，因此這棟大廈也是澳洲的行政權和立法權之核心所在。\n</p>",
+     "normalizedtitle": "澳洲國會大廈"
+    }
+   ],
+   "year": 1901
+  },
+  {
+   "text": "羅馬尼亞外交部部長米哈伊爾·科格爾尼恰努在議會宣布羅馬尼亞正式脫離獨立。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1877年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1877年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7773",
+     "titles": {
+      "canonical": "1877年",
+      "normalized": "1877年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1877年</span></span>"
+     },
+     "pageid": 15406,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93415857",
+     "tid": "cc853550-f7fb-11f1-aeec-c6007234a1c8",
+     "timestamp": "2026-07-11T10:28:48Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1877%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1877%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1877%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1877年"
+    },
+    {
+     "type": "standard",
+     "title": "罗马尼亚联合公国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">罗马尼亚联合公国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q958291",
+     "titles": {
+      "canonical": "罗马尼亚联合公国",
+      "normalized": "罗马尼亚联合公国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">罗马尼亚联合公国</span></span>"
+     },
+     "pageid": 3825095,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Flag_of_the_United_Principalities_of_Romania_%281862%E2%80%931866%29.svg/langzh-330px-Flag_of_the_United_Principalities_of_Romania_%281862%E2%80%931866%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Flag_of_the_United_Principalities_of_Romania_%281862%E2%80%931866%29.svg/langzh-1280px-Flag_of_the_United_Principalities_of_Romania_%281862%E2%80%931866%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95739716",
+     "tid": "a8ae3d90-f92a-11f1-b8b1-62a263d66e7e",
+     "timestamp": "2026-11-21T12:05:07Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%81%94%E5%90%88%E5%85%AC%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%81%94%E5%90%88%E5%85%AC%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%81%94%E5%90%88%E5%85%AC%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%81%94%E5%90%88%E5%85%AC%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%81%94%E5%90%88%E5%85%AC%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%81%94%E5%90%88%E5%85%AC%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%81%94%E5%90%88%E5%85%AC%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E8%81%94%E5%90%88%E5%85%AC%E5%9B%BD"
+      }
+     },
+     "extract": "罗马尼亚联合公国，又称摩尔达维亚和瓦拉几亚联合公国，位於東南歐的共主邦聯，成立於1859年，由多瑙河地區兩個公國合併而成。當時，亞歷山德魯·約安·庫扎同時獲選為摩爾多瓦和瓦拉幾亞之君主，「共主邦聯」制度正式成形。聯合公國本為鄂圖曼帝國之附庸國，直到1866年正式成為統一國家。1877至1878年俄土戰爭期間，聯合公國正式宣佈獨立，並於1878年獲得國際社會承認。直至1881年，卡羅爾一世被加冕為國王，正式成為「羅馬尼亞王國」。聯合公國領土涵蓋多個地區，包括：摩爾多瓦、蒙特尼亞、奧爾特尼亞，以及南比薩拉比亞（即卡古爾、博爾赫拉德和伊茲梅爾三個縣）。\n",
+     "extract_html": "<p><b>罗马尼亚联合公国</b>，又称<b>摩尔达维亚和瓦拉几亚联合公国</b>，位於東南歐的共主邦聯，成立於1859年，由多瑙河地區兩個公國合併而成。當時，亞歷山德魯·約安·庫扎同時獲選為摩爾多瓦和瓦拉幾亞之君主，「共主邦聯」制度正式成形。聯合公國本為鄂圖曼帝國之附庸國，直到1866年正式成為統一國家。1877至1878年俄土戰爭期間，聯合公國正式宣佈獨立，並於1878年獲得國際社會承認。直至1881年，卡羅爾一世被加冕為國王，正式成為「羅馬尼亞王國」。聯合公國領土涵蓋多個地區，包括：摩爾多瓦、蒙特尼亞、奧爾特尼亞，以及南比薩拉比亞（即卡古爾、博爾赫拉德和伊茲梅爾三個縣）。\n</p>",
+     "normalizedtitle": "罗马尼亚联合公国"
+    },
+    {
+     "type": "standard",
+     "title": "奥斯曼帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥斯曼帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12560",
+     "titles": {
+      "canonical": "奥斯曼帝国",
+      "normalized": "奥斯曼帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥斯曼帝国</span></span>"
+     },
+     "pageid": 1846,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg/langzh-330px-Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg/langzh-1280px-Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95678181",
+     "tid": "66d29cf0-f663-11f1-a86e-bb59616cda09",
+     "timestamp": "2026-11-18T12:43:15Z",
+     "description": "歷史國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "鄂圖曼帝國，西方又称土耳其帝国，是1299年至1923年間存在於近東地區的帝国，得名自開國君主奥斯曼一世。以伊斯兰教遜尼派为国教，其最大疆域跨越歐、亞、非三大洲，涵蓋東歐、西亞及北非的大部份區域，西接摩洛哥，東抵裏海及波斯灣，北及今奧地利和烏克蘭，南及今蘇丹與葉門，在文化上亦為東西薈萃。\n",
+     "extract_html": "<p><b>鄂圖曼帝國</b>，西方又称<b>土耳其帝国</b>，是1299年至1923年間存在於近東地區的帝国，得名自開國君主奥斯曼一世。以伊斯兰教遜尼派为国教，其最大疆域跨越歐、亞、非三大洲，涵蓋東歐、西亞及北非的大部份區域，西接摩洛哥，東抵裏海及波斯灣，北及今奧地利和烏克蘭，南及今蘇丹與葉門，在文化上亦為東西薈萃。\n</p>",
+     "normalizedtitle": "奥斯曼帝国"
+    }
+   ],
+   "year": 1877
+  }
+ ]
+}

@@ -1,0 +1,990 @@
+{
+ "selected": [
+  {
+   "text": "中國四川省阿壩藏族羌族自治州汶川縣發生MW 8.3強烈地震（圖），造成超過6.9萬人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2008年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2004",
+     "titles": {
+      "canonical": "2008年",
+      "normalized": "2008年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年</span></span>"
+     },
+     "pageid": 54055,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fissure.jpg/330px-Fissure.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 496
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Fissure.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 532,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728418",
+     "tid": "b30b67a0-f82a-11f1-b6c2-9073b0543c00",
+     "timestamp": "2026-11-20T22:53:53Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2008%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4"
+      }
+     },
+     "extract": "2008年是一個閏年，第一天是星期二。\n",
+     "extract_html": "<p><b>2008年</b>是一個閏年，第一天是星期二。\n</p>",
+     "normalizedtitle": "2008年"
+    },
+    {
+     "type": "standard",
+     "title": "四川省",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">四川省</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19770",
+     "titles": {
+      "canonical": "四川省",
+      "normalized": "四川省",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">四川省</span></span>"
+     },
+     "pageid": 447,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/1_jiuzhaigou_valley_sleeping_dragon_falls_2011.jpg/330px-1_jiuzhaigou_valley_sleeping_dragon_falls_2011.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/1_jiuzhaigou_valley_sleeping_dragon_falls_2011.jpg/3840px-1_jiuzhaigou_valley_sleeping_dragon_falls_2011.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4256,
+      "height": 2832
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96078647",
+     "tid": "4845f2e0-f911-11f1-88c3-c3987fd597ef",
+     "timestamp": "2026-12-12T21:51:48Z",
+     "description": "中華人民共和國省份",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 30.13333333,
+      "lon": 102.93333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B7%9D%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B7%9D%E7%9C%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B7%9D%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%9B%E5%B7%9D%E7%9C%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B7%9D%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9B%9B%E5%B7%9D%E7%9C%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B7%9D%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%9B%E5%B7%9D%E7%9C%81"
+      }
+     },
+     "extract": "四川省，简称川或蜀，是中华人民共和国西南地区一个省份，省会及最大城市是成都市。有“天府之国”之稱。位于长江上游，由四川盆地和川西高原山地两大部分组成，全省人口绝大部分都聚居在四川盆地。常住总人口8374万人，省人民政府駐成都市锦江区督院街30号。\n",
+     "extract_html": "<p><b>四川省</b>，简称<b>川</b>或<b>蜀</b>，是中华人民共和国西南地区一个省份，省会及最大城市是成都市。有“天府之国”之稱。位于长江上游，由四川盆地和川西高原山地两大部分组成，全省人口绝大部分都聚居在四川盆地。常住总人口8374万人，省人民政府駐成都市锦江区督院街30号。\n</p>",
+     "normalizedtitle": "四川省"
+    },
+    {
+     "type": "standard",
+     "title": "阿坝藏族羌族自治州",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿坝藏族羌族自治州</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1012450",
+     "titles": {
+      "canonical": "阿坝藏族羌族自治州",
+      "normalized": "阿坝藏族羌族自治州",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿坝藏族羌族自治州</span></span>"
+     },
+     "pageid": 33456,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Sichuan_subdivisions_-_Ngawa.svg/langzh-330px-Sichuan_subdivisions_-_Ngawa.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 302
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Sichuan_subdivisions_-_Ngawa.svg/langzh-1280px-Sichuan_subdivisions_-_Ngawa.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1107,
+      "height": 1012
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96078333",
+     "tid": "3979fae0-f6cd-11f1-8739-7cb0d596b762",
+     "timestamp": "2026-12-12T20:30:45Z",
+     "description": "中国四川省下辖的自治州",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 31.8994,
+      "lon": 102.2247
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%9D%9D%E8%97%8F%E6%97%8F%E7%BE%8C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%9D%9D%E8%97%8F%E6%97%8F%E7%BE%8C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%9D%9D%E8%97%8F%E6%97%8F%E7%BE%8C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%9D%9D%E8%97%8F%E6%97%8F%E7%BE%8C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%9D%9D%E8%97%8F%E6%97%8F%E7%BE%8C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E5%9D%9D%E8%97%8F%E6%97%8F%E7%BE%8C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%9D%9D%E8%97%8F%E6%97%8F%E7%BE%8C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%9D%9D%E8%97%8F%E6%97%8F%E7%BE%8C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E"
+      }
+     },
+     "extract": "阿坝藏族羌族自治州，简称阿坝州，是中华人民共和国四川省下辖的自治州，位于四川省西北部，川甘青三省交界处。州境东接德阳市、绵阳市和甘肃省陇南市，南界成都市、雅安市，西邻甘孜州和青海省果洛州，北达甘肃省甘南州。地处川西北高山峡谷区，青藏高原东南缘与横断山脉北端的结合部，东北部为龙门山、岷山，西北部为巴颜喀拉山分支，西南部为大雪山区，南部为邛崃山区。西北部为丘状高原，北部为沼泽地带，东南部为高山峡谷区。岷江发源于东北部松潘县，于州境东南流入成都平原，大渡河上游大金川纵贯西部，黄河流经西北部，为四川省仅有的黄河流域。全州总面积83,002平方公里，2020年常住人口82.26万，藏族和羌族人口比例分別约55%和18%，汉族人口比例约25%。州境大部分傳統上屬於安多地區，西部金川縣、小金縣屬於康區，自治州首府驻马尔康市。阿坝州为全省主要畜牧区，草原面积辽阔，自然生态和旅游资源丰富。有著名的黄龙、九寨沟、四姑娘山等国家级风景名胜区和世界自然遗产，并有卧龙国家级自然保护区，为大熊猫的重要保育基地。\n",
+     "extract_html": "<p><b>阿坝藏族羌族自治州</b>，简称<b>阿坝州</b>，是中华人民共和国四川省下辖的自治州，位于四川省西北部，川甘青三省交界处。州境东接德阳市、绵阳市和甘肃省陇南市，南界成都市、雅安市，西邻甘孜州和青海省果洛州，北达甘肃省甘南州。地处川西北高山峡谷区，青藏高原东南缘与横断山脉北端的结合部，东北部为龙门山、岷山，西北部为巴颜喀拉山分支，西南部为大雪山区，南部为邛崃山区。西北部为丘状高原，北部为沼泽地带，东南部为高山峡谷区。岷江发源于东北部松潘县，于州境东南流入成都平原，大渡河上游大金川纵贯西部，黄河流经西北部，为四川省仅有的黄河流域。全州总面积83,002平方公里，2020年常住人口82.26万，藏族和羌族人口比例分別约55%和18%，汉族人口比例约25%。州境大部分傳統上屬於安多地區，西部金川縣、小金縣屬於康區，自治州首府驻马尔康市。阿坝州为全省主要畜牧区，草原面积辽阔，自然生态和旅游资源丰富。有著名的黄龙、九寨沟、四姑娘山等国家级风景名胜区和世界自然遗产，并有卧龙国家级自然保护区，为大熊猫的重要保育基地。\n</p>",
+     "normalizedtitle": "阿坝藏族羌族自治州"
+    },
+    {
+     "type": "standard",
+     "title": "汶川县",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汶川县</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1015140",
+     "titles": {
+      "canonical": "汶川县",
+      "normalized": "汶川县",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汶川县</span></span>"
+     },
+     "pageid": 160397,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%E6%B1%B6%E5%B7%9D.jpg/330px-%E6%B1%B6%E5%B7%9D.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%E6%B1%B6%E5%B7%9D.jpg/3840px-%E6%B1%B6%E5%B7%9D.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95705532",
+     "tid": "fbe5e680-f80c-11f1-b032-b78f284d8c6a",
+     "timestamp": "2026-11-19T19:25:06Z",
+     "description": "中国四川省阿坝藏族羌族自治州下辖的县",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 31.48378889,
+      "lon": 103.58840278
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E5%B7%9D%E5%8E%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E5%B7%9D%E5%8E%BF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E5%B7%9D%E5%8E%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%B6%E5%B7%9D%E5%8E%BF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E5%B7%9D%E5%8E%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B1%B6%E5%B7%9D%E5%8E%BF",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E5%B7%9D%E5%8E%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%B6%E5%B7%9D%E5%8E%BF"
+      }
+     },
+     "extract": "汶川县 是中国四川省阿坝藏族羌族自治州辖县。县治威州镇，是中国四个羌族聚居县之一，汉朝时称绵虒。汶川县因汶水得名，主要民族为汉族、羌族、藏族。境内有卧龙自然保护区，为大熊猫的研究和主要繁殖地，四姑娘山为主要旅游景点。\n",
+     "extract_html": "<p><b>汶川县</b> 是中国四川省阿坝藏族羌族自治州辖县。县治威州镇，是中国四个羌族聚居县之一，汉朝时称<b>绵虒</b>。汶川县因汶水得名，主要民族为汉族、羌族、藏族。境内有卧龙自然保护区，为大熊猫的研究和主要繁殖地，四姑娘山为主要旅游景点。\n</p>",
+     "normalizedtitle": "汶川县"
+    },
+    {
+     "type": "standard",
+     "title": "矩震級",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">矩震級</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q201605",
+     "titles": {
+      "canonical": "矩震級",
+      "normalized": "矩震級",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">矩震級</span></span>"
+     },
+     "pageid": 381386,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91841463",
+     "tid": "65b6b8f0-f911-11f1-af3c-fa05b1c7d6a1",
+     "timestamp": "2026-03-11T06:35:15Z",
+     "description": "記錄地震強度的數值",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9F%A9%E9%9C%87%E7%B4%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%9F%A9%E9%9C%87%E7%B4%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9F%A9%E9%9C%87%E7%B4%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9F%A9%E9%9C%87%E7%B4%9A"
+      }
+     },
+     "extract": "矩震级，台湾称地震矩规模，是記錄地震強度的標度。1977年由美國加州理工學院地震學家金森博雄教授制定。計算公式為：\n，其中為地震矩。",
+     "extract_html": "<p><b>矩震级</b>，台湾称<b>地震矩规模</b>，是記錄地震強度的標度。1977年由美國加州理工學院地震學家金森博雄教授制定。計算公式為：\n</p><dl><dd>，其中為地震矩。</dd></dl>",
+     "normalizedtitle": "矩震級"
+    },
+    {
+     "type": "standard",
+     "title": "汶川大地震",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汶川大地震</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q152033",
+     "titles": {
+      "canonical": "汶川大地震",
+      "normalized": "汶川大地震",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">汶川大地震</span></span>"
+     },
+     "pageid": 754897,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/May12_2008_Sichuan%2C_China_earthquake_shake_map.jpg/330px-May12_2008_Sichuan%2C_China_earthquake_shake_map.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 389
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a1/May12_2008_Sichuan%2C_China_earthquake_shake_map.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 612,
+      "height": 721
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95611692",
+     "tid": "8cf7b810-fa92-11f1-82fc-3076e220a360",
+     "timestamp": "2026-11-15T12:04:37Z",
+     "description": "發生於中國四川省的地震",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 31.099,
+      "lon": 103.279
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E5%B7%9D%E5%A4%A7%E5%9C%B0%E9%9C%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E5%B7%9D%E5%A4%A7%E5%9C%B0%E9%9C%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E5%B7%9D%E5%A4%A7%E5%9C%B0%E9%9C%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%B6%E5%B7%9D%E5%A4%A7%E5%9C%B0%E9%9C%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E5%B7%9D%E5%A4%A7%E5%9C%B0%E9%9C%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B1%B6%E5%B7%9D%E5%A4%A7%E5%9C%B0%E9%9C%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%B6%E5%B7%9D%E5%A4%A7%E5%9C%B0%E9%9C%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%B6%E5%B7%9D%E5%A4%A7%E5%9C%B0%E9%9C%87"
+      }
+     },
+     "extract": "汶川大地震發生於北京時間2008年5月12日（星期一）14时28分04秒，震央位於中國四川省阿坝藏族羌族自治州汶川縣映秀镇附近、四川省会成都市西北偏西方向79千米处。根据中国地震局的数据，此次地震的面波震级达8.0级、矩震級達8.3级，破坏地区超过10万平方公里。地震烈度可能達到11度。地震的地震波围绕地球传播了6圈，地震烈度達8級的重災區由汶川縣往青川縣呈東北向近乎直線分布。\n",
+     "extract_html": "<p><b>汶川大地震</b>發生於北京時間2008年5月12日（星期一）14时28分04秒，震央位於中國四川省阿坝藏族羌族自治州汶川縣映秀镇附近、四川省会成都市西北偏西方向79千米处。根据中国地震局的数据，此次地震的面波震级达8.0级、矩震級達8.3级，破坏地区超过10万平方公里。地震烈度可能達到11度。地震的地震波围绕地球传播了6圈，地震烈度達8級的重災區由汶川縣往青川縣呈東北向近乎直線分布。\n</p>",
+     "normalizedtitle": "汶川大地震"
+    }
+   ],
+   "year": 2008
+  },
+  {
+   "text": "蘇聯宣布解除對英國、美國、法國三國佔領之西柏林的封鎖，柏林封鎖結束。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1949年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1949年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5188",
+     "titles": {
+      "canonical": "1949年",
+      "normalized": "1949年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1949年</span></span>"
+     },
+     "pageid": 1260,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96086488",
+     "tid": "7761f7a0-f82a-11f1-9374-46b4440825c0",
+     "timestamp": "2026-12-13T12:24:27Z",
+     "description": "20世纪40年代的第10年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1949%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1949%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1949%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1949%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1949%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1949%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1949%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1949%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1949年"
+    },
+    {
+     "type": "standard",
+     "title": "西柏林",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西柏林</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q56036",
+     "titles": {
+      "canonical": "西柏林",
+      "normalized": "西柏林",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西柏林</span></span>"
+     },
+     "pageid": 558974,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Flag_of_Berlin.svg/langzh-330px-Flag_of_Berlin.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Flag_of_Berlin.svg/langzh-1280px-Flag_of_Berlin.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94214430",
+     "tid": "0b98f160-f918-11f1-b2b1-9cb8676b4d47",
+     "timestamp": "2026-09-06T07:17:50Z",
+     "description": "1949到1990年間柏林西部的自由市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%9F%8F%E6%9E%97",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%9F%8F%E6%9E%97?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%9F%8F%E6%9E%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E6%9F%8F%E6%9E%97"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%9F%8F%E6%9E%97",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E6%9F%8F%E6%9E%97",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%9F%8F%E6%9E%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E6%9F%8F%E6%9E%97"
+      }
+     },
+     "extract": "西柏林 是对1949年至1990年间柏林西部地区的称呼。西柏林是自1945年二战结束后建立的英美法共同占领区，此地区在其存在期間行政上很大程度是西德（德意志聯邦共和國）邦份，但是在法律上并非属于西德的一部分。相對於西柏林，城市東部的苏联占领区稱為东柏林，並是東德（德意志民主共和國）所定的首都；但西方國家认为柏林在法律上仍为四国联合占领区，因此不承认东柏林的首都地位。\n",
+     "extract_html": "<p><b>西柏林</b> 是对1949年至1990年间柏林西部地区的称呼。西柏林是自1945年二战结束后建立的英美法共同占领区，此地区在其存在期間行政上很大程度是西德（德意志聯邦共和國）邦份，但是在法律上并非属于西德的一部分。相對於西柏林，城市東部的苏联占领区稱為东柏林，並是東德（德意志民主共和國）所定的首都；但西方國家认为柏林在法律上仍为四国联合占领区，因此不承认东柏林的首都地位。\n</p>",
+     "normalizedtitle": "西柏林"
+    },
+    {
+     "type": "standard",
+     "title": "柏林封鎖",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">柏林封鎖</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q151349",
+     "titles": {
+      "canonical": "柏林封鎖",
+      "normalized": "柏林封鎖",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">柏林封鎖</span></span>"
+     },
+     "pageid": 307385,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/C-54_landing_at_Tempelhof.jpg/330px-C-54_landing_at_Tempelhof.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 314
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/92/C-54_landing_at_Tempelhof.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 766,
+      "height": 729
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95985157",
+     "tid": "9f885d00-fa14-11f1-bf62-95fea4c8f658",
+     "timestamp": "2026-12-05T01:25:33Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%B0%81%E9%8E%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%B0%81%E9%8E%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%B0%81%E9%8E%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%8F%E6%9E%97%E5%B0%81%E9%8E%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%B0%81%E9%8E%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9F%8F%E6%9E%97%E5%B0%81%E9%8E%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%B0%81%E9%8E%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%8F%E6%9E%97%E5%B0%81%E9%8E%96"
+      }
+     },
+     "extract": "柏林封锁 是冷战时期的第一次重大国际危机。第二次世界大戰后处于盟軍佔領時期下的德国，由于冷戰令蘇聯和西方國家關係持续惡化，导致苏联封锁了西方盟国通向在其管制下的柏林地区的道路和铁路，意欲迫使西方力量同意让苏联與其佔領区向整个柏林供应食物和燃料，从而使苏联在实际上控制整个城市。\n",
+     "extract_html": "<p><b>柏林封锁</b> 是冷战时期的第一次重大国际危机。第二次世界大戰后处于盟軍佔領時期下的德国，由于冷戰令蘇聯和西方國家關係持续惡化，导致苏联封锁了西方盟国通向在其管制下的柏林地区的道路和铁路，意欲迫使西方力量同意让苏联與其佔領区向整个柏林供应食物和燃料，从而使苏联在实际上控制整个城市。\n</p>",
+     "normalizedtitle": "柏林封鎖"
+    }
+   ],
+   "year": 1949
+  },
+  {
+   "text": "法德雙方在阿尼爆發激烈戰鬥，此戰是當時戰爭史上最大規模的坦克會戰。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1940年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1940年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18633",
+     "titles": {
+      "canonical": "1940年",
+      "normalized": "1940年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1940年</span></span>"
+     },
+     "pageid": 33530,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95362078",
+     "tid": "85abf4f0-f82a-11f1-8b61-c65362f51c89",
+     "timestamp": "2026-11-01T09:53:53Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1940%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1940%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1940%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1940年"
+    },
+    {
+     "type": "standard",
+     "title": "阿尼戰役_(1940年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿尼戰役 (1940年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2032618",
+     "titles": {
+      "canonical": "阿尼戰役_(1940年)",
+      "normalized": "阿尼戰役 (1940年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿尼戰役 (1940年)</span></span>"
+     },
+     "pageid": 7890850,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "87661688",
+     "tid": "978593c0-f84d-11f1-af7a-87fceceee0ec",
+     "timestamp": "2025-06-09T01:34:12Z",
+     "coordinates": {
+      "lat": 50.6667,
+      "lon": 5.0833
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%BC%E6%88%B0%E5%BD%B9_(1940%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%BC%E6%88%B0%E5%BD%B9_(1940%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%BC%E6%88%B0%E5%BD%B9_(1940%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%B0%BC%E6%88%B0%E5%BD%B9_(1940%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%BC%E6%88%B0%E5%BD%B9_(1940%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E5%B0%BC%E6%88%B0%E5%BD%B9_(1940%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%BC%E6%88%B0%E5%BD%B9_(1940%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%B0%BC%E6%88%B0%E5%BD%B9_(1940%E5%B9%B4)"
+      }
+     },
+     "extract": "阿尼戰役發生於1940年5月12日至14日，是第二次世界大戰西線的比利時戰役中的一場戰役，發生在比利时的阿尼。這場戰役是当时装甲战争史上最大规模的坦克會戰。\n",
+     "extract_html": "<p><b>阿尼戰役</b>發生於1940年5月12日至14日，是第二次世界大戰西線的比利時戰役中的一場戰役，發生在比利时的阿尼。這場戰役是当时装甲战争史上最大规模的坦克會戰。\n</p>",
+     "normalizedtitle": "阿尼戰役 (1940年)"
+    }
+   ],
+   "year": 1940
+  },
+  {
+   "text": "日本藉口八瑤灣事件出兵攻打臺灣南部原住民部落，為日本明治維新後首次對外用兵。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1874年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1874年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7761",
+     "titles": {
+      "canonical": "1874年",
+      "normalized": "1874年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1874年</span></span>"
+     },
+     "pageid": 15403,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860398",
+     "tid": "8569bbd0-f82a-11f1-b212-8ad2d6433e48",
+     "timestamp": "2026-05-31T01:11:01Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1874%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1874%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1874%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1874%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1874%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1874%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1874%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1874%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1874年"
+    },
+    {
+     "type": "standard",
+     "title": "八瑤灣事件",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">八瑤灣事件</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q710356",
+     "titles": {
+      "canonical": "八瑤灣事件",
+      "normalized": "八瑤灣事件",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">八瑤灣事件</span></span>"
+     },
+     "pageid": 1498287,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/NAHA_City_Okinawa_Prefecture_Japan_5th_September_2023_12.jpg/330px-NAHA_City_Okinawa_Prefecture_Japan_5th_September_2023_12.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/cd/NAHA_City_Okinawa_Prefecture_Japan_5th_September_2023_12.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1536,
+      "height": 2048
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94083073",
+     "tid": "97708520-f84d-11f1-b12d-ac936f9b226f",
+     "timestamp": "2026-08-28T16:13:13Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%AB%E7%91%A4%E7%81%A3%E4%BA%8B%E4%BB%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%AB%E7%91%A4%E7%81%A3%E4%BA%8B%E4%BB%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%AB%E7%91%A4%E7%81%A3%E4%BA%8B%E4%BB%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%AB%E7%91%A4%E7%81%A3%E4%BA%8B%E4%BB%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%AB%E7%91%A4%E7%81%A3%E4%BA%8B%E4%BB%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%AB%E7%91%A4%E7%81%A3%E4%BA%8B%E4%BB%B6",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%AB%E7%91%A4%E7%81%A3%E4%BA%8B%E4%BB%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%AB%E7%91%A4%E7%81%A3%E4%BA%8B%E4%BB%B6"
+      }
+     },
+     "extract": "八瑤灣事件，或稱八瑤灣琉球人事件、琉球漂民事件、宮古島民臺灣遇害等，发生于公元1871年，是琉球國第二尚氏王朝末期，琉球的船隊繳完年貢从首里回到宮古島途中，遇颱風上岸，在臺灣東南部高士佛社 、牡丹社 、竹社 之交界處被部落聯盟視為入侵者而處決的事件。船上69人當中3人溺死，54人因故被臺灣排灣族馘首，僅12人生還回國。事件引起日本帝國出兵攻打臺灣南部原住民部落，即牡丹社事件，也是清朝與日本在近代史上第一次的重要外交事件。在日本被称作宮古島島民遭難事件、琉球漂流民殺害事件等。又，八瑤灣在《恆春縣志》、《台東州采訪冊》等方志，皆寫做八磘灣。\n",
+     "extract_html": "<p><b>八瑤灣事件</b>，或稱<b>八瑤灣琉球人事件</b>、<b>琉球漂民事件</b>、<b>宮古島民臺灣遇害</b>等，发生于公元1871年，是琉球國第二尚氏王朝末期，琉球的船隊繳完年貢从首里回到宮古島途中，遇颱風上岸，在臺灣東南部高士佛社 、牡丹社 、竹社 之交界處被部落聯盟視為入侵者而處決的事件。船上69人當中3人溺死，54人因故被臺灣排灣族馘首，僅12人生還回國。事件引起日本帝國出兵攻打臺灣南部原住民部落，即牡丹社事件，也是清朝與日本在近代史上第一次的重要外交事件。在日本被称作<b>宮古島島民遭難事件</b>、<b>琉球漂流民殺害事件</b>等。又，八瑤灣在《恆春縣志》、《台東州采訪冊》等方志，皆寫做<b>八磘灣</b>。\n</p>",
+     "normalizedtitle": "八瑤灣事件"
+    },
+    {
+     "type": "standard",
+     "title": "牡丹社事件",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">牡丹社事件</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q703942",
+     "titles": {
+      "canonical": "牡丹社事件",
+      "normalized": "牡丹社事件",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">牡丹社事件</span></span>"
+     },
+     "pageid": 214120,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/TaiwanShuppei.jpg/330px-TaiwanShuppei.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 168
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/TaiwanShuppei.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1709,
+      "height": 872
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95431251",
+     "tid": "3c385430-f915-11f1-be13-cc020519dab4",
+     "timestamp": "2026-11-06T15:27:54Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%89%A1%E4%B8%B9%E7%A4%BE%E4%BA%8B%E4%BB%B6"
+      }
+     },
+     "extract": "牡丹社事件是發生於1874年，日本以1871年八瑤灣事件殺害琉球國的琉球族為由，出兵攻打台灣南部原住民各部落的軍事行動，以及隨後大清政府和日本國兩方的外交折衝。在日本，这次事件被稱為「台灣出兵」、「征台之役」或「台灣事件」。這也是日本自從明治維新以來首次對外用兵。\n",
+     "extract_html": "<p><b>牡丹社事件</b>是發生於1874年，日本以1871年八瑤灣事件殺害琉球國的琉球族為由，出兵攻打台灣南部原住民各部落的軍事行動，以及隨後大清政府和日本國兩方的外交折衝。在日本，这次事件被稱為「<b>台灣出兵</b>」、「<b>征台之役</b>」或「<b>台灣事件</b>」。這也是日本自從明治維新以來首次對外用兵。\n</p>",
+     "normalizedtitle": "牡丹社事件"
+    },
+    {
+     "type": "standard",
+     "title": "瑯嶠十八社",
+     "displaytitle": "瑯嶠十八社",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q97351967",
+     "titles": {
+      "canonical": "瑯嶠十八社",
+      "normalized": "瑯嶠十八社",
+      "display": "瑯嶠十八社"
+     },
+     "pageid": 6641374,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Formosa_Island_and_the_Pescadores_Le_Gendre_Bootang_1870.jpg/330px-Formosa_Island_and_the_Pescadores_Le_Gendre_Bootang_1870.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 325
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/05/Formosa_Island_and_the_Pescadores_Le_Gendre_Bootang_1870.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1080,
+      "height": 1064
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94936286",
+     "tid": "b1c30210-f93b-11f1-ae65-58d1536ead7f",
+     "timestamp": "2026-10-11T07:08:16Z",
+     "description": "曾經存在於台灣恆春半島的政治實體",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%91%AF%E5%B6%A0%E5%8D%81%E5%85%AB%E7%A4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%91%AF%E5%B6%A0%E5%8D%81%E5%85%AB%E7%A4%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%91%AF%E5%B6%A0%E5%8D%81%E5%85%AB%E7%A4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%91%AF%E5%B6%A0%E5%8D%81%E5%85%AB%E7%A4%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%91%AF%E5%B6%A0%E5%8D%81%E5%85%AB%E7%A4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%91%AF%E5%B6%A0%E5%8D%81%E5%85%AB%E7%A4%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%91%AF%E5%B6%A0%E5%8D%81%E5%85%AB%E7%A4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%91%AF%E5%B6%A0%E5%8D%81%E5%85%AB%E7%A4%BE"
+      }
+     },
+     "extract": "\n瑯（láng）𤩝（qiáo）十八社（另稱斯卡羅酋邦）是一個曾經存在於臺灣恆春半島的酋邦或部落聯盟，由斯卡羅人所建立。他們本為卑南族知本社的其中一支，其後南遷恆春半島以強大武力及巫術先後統合瑯嶠其他族群如排灣族、阿美族、平埔馬卡道族，建立一個跨部族的貴族制政治實體，亦因當地排灣族人口最多而大致排灣化；其統治領域最盛大致屬恆春半島的臺東太麻里、金崙、大鳥及屏東恆春、滿州、車城一帶。\n",
+     "extract_html": "<p>\n<b>瑯（láng）𤩝（qiáo）十八社</b>（另稱<b>斯卡羅酋邦</b>）是一個曾經存在於臺灣恆春半島的酋邦或部落聯盟，由斯卡羅人所建立。他們本為卑南族知本社的其中一支，其後南遷恆春半島以強大武力及巫術先後統合瑯嶠其他族群如排灣族、阿美族、平埔馬卡道族，建立一個跨部族的貴族制政治實體，亦因當地排灣族人口最多而大致排灣化；其統治領域最盛大致屬恆春半島的臺東太麻里、金崙、大鳥及屏東恆春、滿州、車城一帶。\n</p>",
+     "normalizedtitle": "瑯嶠十八社"
+    }
+   ],
+   "year": 1874
+  },
+  {
+   "text": "神聖羅馬帝國皇帝查理五世在祕魯利馬成立聖馬爾科斯大學，為美洲最古老的大學。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1551年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1551年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6560",
+     "titles": {
+      "canonical": "1551年",
+      "normalized": "1551年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1551年</span></span>"
+     },
+     "pageid": 15076,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855851",
+     "tid": "ac7d7910-fa5e-11f1-b7bd-e7420985bca0",
+     "timestamp": "2026-05-30T13:39:55Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1551%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1551%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1551%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1551%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1551%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1551%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1551%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1551%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1551年"
+    },
+    {
+     "type": "standard",
+     "title": "神圣罗马帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神圣罗马帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12548",
+     "titles": {
+      "canonical": "神圣罗马帝国",
+      "normalized": "神圣罗马帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神圣罗马帝国</span></span>"
+     },
+     "pageid": 7980,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg/langzh-330px-Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg/langzh-960px-Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997612",
+     "tid": "284e1110-f511-11f1-bd4b-7bb2ce2d2197",
+     "timestamp": "2026-12-06T04:29:51Z",
+     "description": "歐洲歷史國家（962－1806），在公元800年查理大帝到羅馬被教宗良三世加冕後正式成立",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "神聖羅馬帝國 是位于欧洲中西部的一个政治實體，萌芽於800年或962年，直至1806年拿破崙戰爭期間解體。帝國起初在皇帝的宗主權下，由「德意志王國」（位於今德国、捷克及荷蘭部分地區）、「意大利王国」以及1032年併入的「勃艮第王國」組成。15世紀，皇帝對義大利與勃艮第的有效統治基本喪失，行政重心遂向阿尔卑斯山以北轉移。\n",
+     "extract_html": "<p><b>神聖羅馬帝國</b> 是位于欧洲中西部的一个政治實體，萌芽於800年或962年，直至1806年拿破崙戰爭期間解體。帝國起初在皇帝的宗主權下，由「德意志王國」（位於今德国、捷克及荷蘭部分地區）、「意大利王国」以及1032年併入的「勃艮第王國」組成。15世紀，皇帝對義大利與勃艮第的有效統治基本喪失，行政重心遂向阿尔卑斯山以北轉移。\n</p>",
+     "normalizedtitle": "神圣罗马帝国"
+    },
+    {
+     "type": "standard",
+     "title": "查理五世_(神圣罗马帝国)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查理五世 (神圣罗马帝国)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q32500",
+     "titles": {
+      "canonical": "查理五世_(神圣罗马帝国)",
+      "normalized": "查理五世 (神圣罗马帝国)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查理五世 (神圣罗马帝国)</span></span>"
+     },
+     "pageid": 70201,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Titiaan_%28ca.1487%E2%80%931576%29_Keizer_Karel_V_-_Alte_Pinakothek_25-01-2017_15-22-18.JPG/330px-Titiaan_%28ca.1487%E2%80%931576%29_Keizer_Karel_V_-_Alte_Pinakothek_25-01-2017_15-22-18.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 550
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Titiaan_%28ca.1487%E2%80%931576%29_Keizer_Karel_V_-_Alte_Pinakothek_25-01-2017_15-22-18.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2256,
+      "height": 3758
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92983401",
+     "tid": "fb66e960-f9f7-11f1-99d9-519e64a3276c",
+     "timestamp": "2026-06-07T17:09:08Z",
+     "description": "神圣罗马帝国皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E7%90%86%E4%BA%94%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      }
+     },
+     "extract": "查理五世，神聖羅馬皇帝查理五世（1519年－1556年在位），奧地利大公查理一世（1519年－1521年在位）、西班牙国王卡洛斯一世（1516年－1556年在位）、西西里国王卡洛二世（1516年－1556年在位）、那不勒斯国王卡洛四世（1516年－1556年在位）及尼德蘭領主等王銜。其治下的哈布斯堡君主國國力及幅員皆達巔峰，遍及中歐、東歐、美洲，奠定西班牙帝國於歐洲的霸權。\n",
+     "extract_html": "<p><b>查理五世</b>，神聖羅馬皇帝<b>查理五世</b>（1519年－1556年在位），奧地利大公<b>查理一世</b>（1519年－1521年在位）、西班牙国王<b>卡洛斯一世</b>（1516年－1556年在位）、西西里国王<b>卡洛二世</b>（1516年－1556年在位）、那不勒斯国王<b>卡洛四世</b>（1516年－1556年在位）及尼德蘭領主等王銜。其治下的哈布斯堡君主國國力及幅員皆達巔峰，遍及中歐、東歐、美洲，奠定西班牙帝國於歐洲的霸權。\n</p>",
+     "normalizedtitle": "查理五世 (神圣罗马帝国)"
+    },
+    {
+     "type": "standard",
+     "title": "利馬",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">利馬</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2868",
+     "titles": {
+      "canonical": "利馬",
+      "normalized": "利馬",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">利馬</span></span>"
+     },
+     "pageid": 58845,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg/330px-Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 223
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3439,
+      "height": 2323
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94200637",
+     "tid": "0b2b3b70-f918-11f1-b7c4-63ff92a7d56b",
+     "timestamp": "2026-09-05T07:20:22Z",
+     "description": "秘魯首都",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%A9%E9%A6%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%88%A9%E9%A6%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%A9%E9%A6%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%A9%E9%A6%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%A9%E9%A6%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%88%A9%E9%A6%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%A9%E9%A6%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%A9%E9%A6%AC"
+      }
+     },
+     "extract": "利馬 是南美洲國家秘魯的首都，位於秘魯西海岸線的中央，西臨太平洋，與海港卡亞俄組成利馬都會區，是南美洲最大的都市之一，全國約有三分之一的人口居住在此地區。\n",
+     "extract_html": "<p><b>利馬</b> 是南美洲國家秘魯的首都，位於秘魯西海岸線的中央，西臨太平洋，與海港卡亞俄組成利馬都會區，是南美洲最大的都市之一，全國約有三分之一的人口居住在此地區。\n</p>",
+     "normalizedtitle": "利馬"
+    },
+    {
+     "type": "standard",
+     "title": "国立圣马尔科斯大学",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">国立圣马尔科斯大学</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q270145",
+     "titles": {
+      "canonical": "国立圣马尔科斯大学",
+      "normalized": "国立圣马尔科斯大学",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">国立圣马尔科斯大学</span></span>"
+     },
+     "pageid": 1173632,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/UNMSM_escudo_XVI-XXI_transparente_siglas_nombre_vertical.svg/langzh-330px-UNMSM_escudo_XVI-XXI_transparente_siglas_nombre_vertical.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 496
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/UNMSM_escudo_XVI-XXI_transparente_siglas_nombre_vertical.svg/langzh-1280px-UNMSM_escudo_XVI-XXI_transparente_siglas_nombre_vertical.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1110,
+      "height": 1668
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94721384",
+     "tid": "b22bd600-f93b-11f1-b51c-e3b377f51284",
+     "timestamp": "2026-10-03T03:47:19Z",
+     "description": "秘鲁大学",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -12.05833333,
+      "lon": -77.08333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%9C%A3%E9%A9%AC%E5%B0%94%E7%A7%91%E6%96%AF%E5%A4%A7%E5%AD%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%9C%A3%E9%A9%AC%E5%B0%94%E7%A7%91%E6%96%AF%E5%A4%A7%E5%AD%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%9C%A3%E9%A9%AC%E5%B0%94%E7%A7%91%E6%96%AF%E5%A4%A7%E5%AD%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%BD%E7%AB%8B%E5%9C%A3%E9%A9%AC%E5%B0%94%E7%A7%91%E6%96%AF%E5%A4%A7%E5%AD%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%9C%A3%E9%A9%AC%E5%B0%94%E7%A7%91%E6%96%AF%E5%A4%A7%E5%AD%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9B%BD%E7%AB%8B%E5%9C%A3%E9%A9%AC%E5%B0%94%E7%A7%91%E6%96%AF%E5%A4%A7%E5%AD%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E7%AB%8B%E5%9C%A3%E9%A9%AC%E5%B0%94%E7%A7%91%E6%96%AF%E5%A4%A7%E5%AD%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%BD%E7%AB%8B%E5%9C%A3%E9%A9%AC%E5%B0%94%E7%A7%91%E6%96%AF%E5%A4%A7%E5%AD%A6"
+      }
+     },
+     "extract": "国立圣马尔科斯大学 是秘鲁最重要的公立大学。其主校区“大学城”位于秘鲁首都利馬。该校由神圣罗马帝国皇帝查理五世签署王室法令（行政命令）于1551年5月12日成立，这使得它成为在美洲正式成立的最古老的大学，同时也是世界上最古老的大学之一。学术上，圣马科斯大学在秘鲁国内数一数二。\n",
+     "extract_html": "<p><b>国立圣马尔科斯大学</b> 是秘鲁最重要的公立大学。其主校区“大学城”位于秘鲁首都利馬。该校由神圣罗马帝国皇帝查理五世签署王室法令（行政命令）于1551年5月12日成立，这使得它成为在美洲正式成立的最古老的大学，同时也是世界上最古老的大学之一。学术上，圣马科斯大学在秘鲁国内数一数二。\n</p>",
+     "normalizedtitle": "国立圣马尔科斯大学"
+    }
+   ],
+   "year": 1551
+  }
+ ]
+}

@@ -1,0 +1,904 @@
+{
+ "selected": [
+  {
+   "text": "英國和間的歐洲冠軍盃決賽引發騷亂，造成39人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1985年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1985年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2431",
+     "titles": {
+      "canonical": "1985年",
+      "normalized": "1985年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1985年</span></span>"
+     },
+     "pageid": 6028,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96022833",
+     "tid": "57182180-f899-11f1-80e4-6b59cf193ed7",
+     "timestamp": "2026-12-08T05:08:24Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1985%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1985%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1985%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1985%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1985%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1985%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1985%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1985%E5%B9%B4"
+      }
+     },
+     "extract": "1985年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1985年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1985年"
+    },
+    {
+     "type": "standard",
+     "title": "利物浦足球俱乐部",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">利物浦足球俱乐部</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1130849",
+     "titles": {
+      "canonical": "利物浦足球俱乐部",
+      "normalized": "利物浦足球俱乐部",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">利物浦足球俱乐部</span></span>"
+     },
+     "pageid": 113079,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/0/0c/Liverpool_FC.svg/langzh-330px-Liverpool_FC.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 450
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/0/0c/Liverpool_FC.svg/langzh-250px-Liverpool_FC.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 244,
+      "height": 333
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95832704",
+     "tid": "e75a4130-f6a3-11f1-bbc8-ccfa560dd921",
+     "timestamp": "2026-11-26T04:54:12Z",
+     "description": "足球俱樂部",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%A9%E7%89%A9%E6%B5%A6%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%88%A9%E7%89%A9%E6%B5%A6%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%A9%E7%89%A9%E6%B5%A6%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%A9%E7%89%A9%E6%B5%A6%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%A9%E7%89%A9%E6%B5%A6%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%88%A9%E7%89%A9%E6%B5%A6%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%A9%E7%89%A9%E6%B5%A6%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%A9%E7%89%A9%E6%B5%A6%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8"
+      }
+     },
+     "extract": "利物浦足球俱樂部 是一家位於英國英格蘭西北部默西賽德郡港口城市利物浦的英格蘭職業足球俱樂部，目前參賽級別為英格蘭足球超級聯賽。俱樂部成立於1892年6月3日，次年加入英格蘭足球聯賽，俱樂部自成立以來一直以安菲爾德球場作為主場。利物浦是世界上最有價值和最廣受支持的足球俱樂部之一，其市值與收入及全球球迷數量均位於歐洲足球俱樂部前列。\n",
+     "extract_html": "<p><b>利物浦足球俱樂部</b> 是一家位於英國英格蘭西北部默西賽德郡港口城市利物浦的英格蘭職業足球俱樂部，目前參賽級別為英格蘭足球超級聯賽。俱樂部成立於1892年6月3日，次年加入英格蘭足球聯賽，俱樂部自成立以來一直以安菲爾德球場作為主場。利物浦是世界上最有價值和最廣受支持的足球俱樂部之一，其市值與收入及全球球迷數量均位於歐洲足球俱樂部前列。\n</p>",
+     "normalizedtitle": "利物浦足球俱乐部"
+    },
+    {
+     "type": "standard",
+     "title": "尤文图斯足球俱乐部",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尤文图斯足球俱乐部</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1422",
+     "titles": {
+      "canonical": "尤文图斯足球俱乐部",
+      "normalized": "尤文图斯足球俱乐部",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尤文图斯足球俱乐部</span></span>"
+     },
+     "pageid": 106938,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95792181",
+     "tid": "3363ec20-f898-11f1-b82e-ac168ae1dc33",
+     "timestamp": "2026-11-24T06:36:17Z",
+     "description": "意大利足球俱乐部",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E6%96%87%E5%9B%BE%E6%96%AF%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E6%96%87%E5%9B%BE%E6%96%AF%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E6%96%87%E5%9B%BE%E6%96%AF%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%A4%E6%96%87%E5%9B%BE%E6%96%AF%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E6%96%87%E5%9B%BE%E6%96%AF%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%A4%E6%96%87%E5%9B%BE%E6%96%AF%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E6%96%87%E5%9B%BE%E6%96%AF%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%A4%E6%96%87%E5%9B%BE%E6%96%AF%E8%B6%B3%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8"
+      }
+     },
+     "extract": "祖雲達斯足球會 簡称尤文（Juve），是一家位於意大利皮埃蒙特大區都靈市的足球俱乐部，成立於1897年11月1日，為意大利歷史最悠久的足球會之一。球會名稱\"Juventus\"源自拉丁語，意為「青春」，最初由都靈一群學生創立為田徑會。\n",
+     "extract_html": "<p><b>祖雲達斯足球會</b> 簡称<b>尤文</b>（Juve），是一家位於意大利皮埃蒙特大區都靈市的足球俱乐部，成立於1897年11月1日，為意大利歷史最悠久的足球會之一。球會名稱\"Juventus\"源自拉丁語，意為「青春」，最初由都靈一群學生創立為田徑會。\n</p>",
+     "normalizedtitle": "尤文图斯足球俱乐部"
+    },
+    {
+     "type": "standard",
+     "title": "希素球場慘劇",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">希素球場慘劇</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q323888",
+     "titles": {
+      "canonical": "希素球場慘劇",
+      "normalized": "希素球場慘劇",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">希素球場慘劇</span></span>"
+     },
+     "pageid": 255073,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95844743",
+     "tid": "62267850-f9f8-11f1-8e72-d4ea0ff1f95d",
+     "timestamp": "2026-11-26T18:21:48Z",
+     "description": "灾难",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%B4%A0%E7%90%83%E5%A0%B4%E6%85%98%E5%8A%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%B4%A0%E7%90%83%E5%A0%B4%E6%85%98%E5%8A%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%B4%A0%E7%90%83%E5%A0%B4%E6%85%98%E5%8A%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%8C%E7%B4%A0%E7%90%83%E5%A0%B4%E6%85%98%E5%8A%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%B4%A0%E7%90%83%E5%A0%B4%E6%85%98%E5%8A%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B8%8C%E7%B4%A0%E7%90%83%E5%A0%B4%E6%85%98%E5%8A%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%B4%A0%E7%90%83%E5%A0%B4%E6%85%98%E5%8A%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%8C%E7%B4%A0%E7%90%83%E5%A0%B4%E6%85%98%E5%8A%87"
+      }
+     },
+     "extract": "希素球場慘劇 是指發生於1985年5月29日欧洲冠军联赛足球決賽中的球場慘劇。該場決賽在比利時布魯塞爾的希素球場進行，對賽雙方為英格蘭利物浦和意大利祖雲達斯。事件造成39人死亡，當中主要為尤文图斯球迷。\n",
+     "extract_html": "<p><b>希素球場慘劇</b> 是指發生於1985年5月29日欧洲冠军联赛足球決賽中的球場慘劇。該場決賽在比利時布魯塞爾的希素球場進行，對賽雙方為英格蘭利物浦和意大利祖雲達斯。事件造成39人死亡，當中主要為尤文图斯球迷。\n</p>",
+     "normalizedtitle": "希素球場慘劇"
+    }
+   ],
+   "year": 1985
+  },
+  {
+   "text": "登山家艾德蒙·希拉里和尼泊爾登山家丹增諾蓋成為首批登上峰頂的團隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1953年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1953年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18585",
+     "titles": {
+      "canonical": "1953年",
+      "normalized": "1953年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1953年</span></span>"
+     },
+     "pageid": 31218,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96131425",
+     "tid": "134d2580-fa1b-11f1-86b4-3e2589e00571",
+     "timestamp": "2026-12-17T09:06:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1953%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1953%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1953%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1953年"
+    },
+    {
+     "type": "standard",
+     "title": "艾德蒙·希拉里",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾德蒙·希拉里</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q33817",
+     "titles": {
+      "canonical": "艾德蒙·希拉里",
+      "normalized": "艾德蒙·希拉里",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾德蒙·希拉里</span></span>"
+     },
+     "pageid": 164956,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg/330px-Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 419
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg/3840px-Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4300,
+      "height": 5458
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95443236",
+     "tid": "d50fee70-fa1e-11f1-ae4c-f7cffb3ce909",
+     "timestamp": "2026-11-07T14:10:45Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%BE%B7%E8%92%99%C2%B7%E5%B8%8C%E6%8B%89%E9%87%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%BE%B7%E8%92%99%C2%B7%E5%B8%8C%E6%8B%89%E9%87%8C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%BE%B7%E8%92%99%C2%B7%E5%B8%8C%E6%8B%89%E9%87%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%BE%E5%BE%B7%E8%92%99%C2%B7%E5%B8%8C%E6%8B%89%E9%87%8C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%BE%B7%E8%92%99%C2%B7%E5%B8%8C%E6%8B%89%E9%87%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%89%BE%E5%BE%B7%E8%92%99%C2%B7%E5%B8%8C%E6%8B%89%E9%87%8C",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%BE%E5%BE%B7%E8%92%99%C2%B7%E5%B8%8C%E6%8B%89%E9%87%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%BE%E5%BE%B7%E8%92%99%C2%B7%E5%B8%8C%E6%8B%89%E9%87%8C"
+      }
+     },
+     "extract": "艾德蒙·珀西瓦尔·希拉里爵士，KG，ONZ，KBE，是紐西蘭登山家和探險家，在和雪巴人嚮導丹增·诺盖的合作之下，他和丹增·诺盖成了可證明的記錄中最早成功攀登珠穆朗瑪峰峰頂的人。\n",
+     "extract_html": "<p><b>艾德蒙·珀西瓦尔·希拉里</b>爵士，KG，ONZ，KBE，是紐西蘭登山家和探險家，在和雪巴人嚮導丹增·诺盖的合作之下，他和丹增·诺盖成了可證明的記錄中最早成功攀登珠穆朗瑪峰峰頂的人。\n</p>",
+     "normalizedtitle": "艾德蒙·希拉里"
+    },
+    {
+     "type": "standard",
+     "title": "珠穆朗瑪峰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">珠穆朗瑪峰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q513",
+     "titles": {
+      "canonical": "珠穆朗瑪峰",
+      "normalized": "珠穆朗瑪峰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">珠穆朗瑪峰</span></span>"
+     },
+     "pageid": 15492,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg/330px-Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2000,
+      "height": 1333
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95833096",
+     "tid": "be942ed0-f5c9-11f1-a989-fcaa8a08a4cc",
+     "timestamp": "2026-11-26T05:15:12Z",
+     "description": "地球上最高的山峰",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 27.98833333,
+      "lon": 86.92527778
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0"
+      }
+     },
+     "extract": "珠穆朗玛峰，尼泊尔称萨加玛塔峰，西方称埃佛勒斯峰，是喜马拉雅山脉的主峰，是世界第一高峰，海拔8848.86米。\n",
+     "extract_html": "<p><b>珠穆朗玛峰</b>，尼泊尔称<b>萨加玛塔峰</b>，西方称<b>埃佛勒斯峰</b>，是喜马拉雅山脉的主峰，是世界第一高峰，海拔8848.86米。\n</p>",
+     "normalizedtitle": "珠穆朗瑪峰"
+    }
+   ],
+   "year": 1953
+  },
+  {
+   "text": "日本北白川宮能久親王親率近衛師團自澳底登陸臺灣本島，展開接收臺灣的軍事行動（圖）。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1895年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1895年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7844",
+     "titles": {
+      "canonical": "1895年",
+      "normalized": "1895年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1895年</span></span>"
+     },
+     "pageid": 15421,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860444",
+     "tid": "39267a40-fa1b-11f1-84cf-54a1fc9c7e67",
+     "timestamp": "2026-05-31T01:17:08Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1895%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1895%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1895%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1895%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1895%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1895%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1895%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1895%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1895年"
+    },
+    {
+     "type": "standard",
+     "title": "北白川宮能久親王",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北白川宮能久親王</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3197569",
+     "titles": {
+      "canonical": "北白川宮能久親王",
+      "normalized": "北白川宮能久親王",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北白川宮能久親王</span></span>"
+     },
+     "pageid": 51737,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Yoshihisa_Kitasirakawanomiya.jpg/330px-Yoshihisa_Kitasirakawanomiya.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 423
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/73/Yoshihisa_Kitasirakawanomiya.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 823,
+      "height": 1056
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94756617",
+     "tid": "92a65e70-f843-11f1-b008-a5f62c12238d",
+     "timestamp": "2026-10-04T16:36:25Z",
+     "description": "大日本帝國陸軍大將、曾被擁為東武天皇",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%99%BD%E5%B7%9D%E5%AE%AE%E8%83%BD%E4%B9%85%E8%A6%AA%E7%8E%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%99%BD%E5%B7%9D%E5%AE%AE%E8%83%BD%E4%B9%85%E8%A6%AA%E7%8E%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%99%BD%E5%B7%9D%E5%AE%AE%E8%83%BD%E4%B9%85%E8%A6%AA%E7%8E%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E7%99%BD%E5%B7%9D%E5%AE%AE%E8%83%BD%E4%B9%85%E8%A6%AA%E7%8E%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%99%BD%E5%B7%9D%E5%AE%AE%E8%83%BD%E4%B9%85%E8%A6%AA%E7%8E%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8C%97%E7%99%BD%E5%B7%9D%E5%AE%AE%E8%83%BD%E4%B9%85%E8%A6%AA%E7%8E%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%99%BD%E5%B7%9D%E5%AE%AE%E8%83%BD%E4%B9%85%E8%A6%AA%E7%8E%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E7%99%BD%E5%B7%9D%E5%AE%AE%E8%83%BD%E4%B9%85%E8%A6%AA%E7%8E%8B"
+      }
+     },
+     "extract": "北白川宮能久親王，日本幕末時期至明治時代的皇族、陸軍軍官。他是伏見宮邦家親王第9子，生母是堀内信子，幼名滿宮（みつのみや），後承繼北白川宮，一般稱之為北白川宮能久親王、能久親王。曾赴普魯士戰爭學院深造，在日本任中將近衛師團長，後於乙未戰爭攻臺期間病逝，追贈大將。\n",
+     "extract_html": "<p><b>北白川宮能久親王</b>，日本幕末時期至明治時代的皇族、陸軍軍官。他是伏見宮邦家親王第9子，生母是堀内信子，幼名滿宮（みつのみや），後承繼北白川宮，一般稱之為<b>北白川宮能久親王</b>、<b>能久親王</b>。曾赴普魯士戰爭學院深造，在日本任中將近衛師團長，後於乙未戰爭攻臺期間病逝，追贈大將。\n</p>",
+     "normalizedtitle": "北白川宮能久親王"
+    },
+    {
+     "type": "standard",
+     "title": "近衛師團",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">近衛師團</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q707181",
+     "titles": {
+      "canonical": "近衛師團",
+      "normalized": "近衛師團",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">近衛師團</span></span>"
+     },
+     "pageid": 51481,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Battle_of_Shaho.jpg/330px-Battle_of_Shaho.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 167
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Battle_of_Shaho.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1286,
+      "height": 650
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93108032",
+     "tid": "d4116a30-fa1e-11f1-a113-c35ace5ae178",
+     "timestamp": "2026-06-17T22:48:19Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%BF%91%E8%A1%9B%E5%B8%AB%E5%9C%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%BF%91%E8%A1%9B%E5%B8%AB%E5%9C%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%BF%91%E8%A1%9B%E5%B8%AB%E5%9C%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%BF%91%E8%A1%9B%E5%B8%AB%E5%9C%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%BF%91%E8%A1%9B%E5%B8%AB%E5%9C%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%BF%91%E8%A1%9B%E5%B8%AB%E5%9C%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%BF%91%E8%A1%9B%E5%B8%AB%E5%9C%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%BF%91%E8%A1%9B%E5%B8%AB%E5%9C%98"
+      }
+     },
+     "extract": "近卫师团，原为日本天皇的近卫军，有衛戍帝都之職分，是日本在二次大战前的17个常备主力师团之一，歷任师团长最著名的一位为北白川宫能久亲王。\n",
+     "extract_html": "<p><b>近卫师团</b>，原为日本天皇的近卫军，有衛戍帝都之職分，是日本在二次大战前的17个常备主力师团之一，歷任师团长最著名的一位为北白川宫能久亲王。\n</p>",
+     "normalizedtitle": "近衛師團"
+    },
+    {
+     "type": "standard",
+     "title": "澳底",
+     "displaytitle": "澳底",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q16011517",
+     "titles": {
+      "canonical": "澳底",
+      "normalized": "澳底",
+      "display": "澳底"
+     },
+     "pageid": 228555,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91516220",
+     "tid": "99b5b600-f854-11f1-963e-5671bd6378d9",
+     "timestamp": "2026-02-13T17:13:08Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%BA%95",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%BA%95?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%BA%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%B3%E5%BA%95"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%BA%95",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%BE%B3%E5%BA%95",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%B3%E5%BA%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%B3%E5%BA%95"
+      }
+     },
+     "extract": "澳底，是台灣新北市貢寮區的一個地名，位於三貂角與鼻頭角中間，境內有澳底漁港。相較於今日行政區，其範圍大致包括真理里不含西南端、仁里里東北端。\n",
+     "extract_html": "<p><b>澳底</b>，是台灣新北市貢寮區的一個地名，位於三貂角與鼻頭角中間，境內有澳底漁港。相較於今日行政區，其範圍大致包括真理里不含西南端、仁里里東北端。\n</p>",
+     "normalizedtitle": "澳底"
+    },
+    {
+     "type": "standard",
+     "title": "乙未戰爭",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乙未戰爭</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q717373",
+     "titles": {
+      "canonical": "乙未戰爭",
+      "normalized": "乙未戰爭",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乙未戰爭</span></span>"
+     },
+     "pageid": 212357,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Migita_Toshihide_-_The_Imperial_Guard_Defeats_the_Enemy_in_Hard_Fighting_at_Jilong_on_the_Island_of_Taiwan_-_Google_Art_Project.jpg/330px-Migita_Toshihide_-_The_Imperial_Guard_Defeats_the_Enemy_in_Hard_Fighting_at_Jilong_on_the_Island_of_Taiwan_-_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 167
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Migita_Toshihide_-_The_Imperial_Guard_Defeats_the_Enemy_in_Hard_Fighting_at_Jilong_on_the_Island_of_Taiwan_-_Google_Art_Project.jpg/3840px-Migita_Toshihide_-_The_Imperial_Guard_Defeats_the_Enemy_in_Hard_Fighting_at_Jilong_on_the_Island_of_Taiwan_-_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5299,
+      "height": 2677
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96061301",
+     "tid": "69e27ff0-f91f-11f1-a5cc-35fc10cc53d5",
+     "timestamp": "2026-12-11T09:29:05Z",
+     "description": "1895年代臺灣人民為抵抗日本接收而發起的戰爭",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%99%E6%9C%AA%E6%88%B0%E7%88%AD"
+      }
+     },
+     "extract": "乙未戰爭 是臺灣因《馬關條約》被清政府割讓予日本後臺灣各地人民為抵抗日本接收統治而發起的戰爭。\n",
+     "extract_html": "<p><b>乙未戰爭</b> 是臺灣因《馬關條約》被清政府割讓予日本後臺灣各地人民為抵抗日本接收統治而發起的戰爭。\n</p>",
+     "normalizedtitle": "乙未戰爭"
+    }
+   ],
+   "year": 1895
+  },
+  {
+   "text": "英國國王二世返回倫敦並宣告，英國由短暫的共和制恢復為君主制。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1660年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1660年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7001",
+     "titles": {
+      "canonical": "1660年",
+      "normalized": "1660年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1660年</span></span>"
+     },
+     "pageid": 15184,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856788",
+     "tid": "94a2abc0-f8d4-11f1-a40a-941ffd407158",
+     "timestamp": "2026-05-30T15:14:15Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1660%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1660%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1660%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1660%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1660%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1660%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1660%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1660%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1660年"
+    },
+    {
+     "type": "standard",
+     "title": "伦敦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦敦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q84",
+     "titles": {
+      "canonical": "伦敦",
+      "normalized": "伦敦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦敦</span></span>"
+     },
+     "pageid": 3443,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/London_from_a_hot_air_balloon.jpg/330px-London_from_a_hot_air_balloon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 224
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/London_from_a_hot_air_balloon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3816,
+      "height": 2592
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93999849",
+     "tid": "768d99a0-fa38-11f1-8cb5-4ffd78d90917",
+     "timestamp": "2026-08-22T15:30:48Z",
+     "description": "英國的首都與最大城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%A6%E6%95%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%A6%E6%95%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%A6%E6%95%A6"
+      }
+     },
+     "extract": "伦敦 是英国首都，也是英國最大都市以及其構成國英格蘭的首府，總人口約8,866,180人。位于泰晤士河流域，于公元50年由罗马人建立，当名为「伦蒂尼恩」，在此后两个世纪内为这一地区最重要的定居点之一。伦敦的历史核心区——倫敦市一直维持其中世纪的界限，面积606.95平方英里（1,572.0平方公里）；自19世纪起，“伦敦”一称亦用于指稱围绕这一核心区发展的周围地带。这一城区集合自1965年起构成大倫敦行政区，由32個倫敦自治市鎮加上倫敦市組成，由倫敦市長（大倫敦市長）及伦敦议会管辖，為英格蘭的大區之一；其中僅有倫敦市、西敏市等2個市鎮擁有法定的城市地位。\n",
+     "extract_html": "<p><b>伦敦</b> 是英国首都，也是英國最大都市以及其構成國英格蘭的首府，總人口約8,866,180人。位于泰晤士河流域，于公元50年由罗马人建立，当名为「伦蒂尼恩」，在此后两个世纪内为这一地区最重要的定居点之一。伦敦的历史核心区——倫敦市一直维持其中世纪的界限，面积606.95平方英里（1,572.0平方公里）；自19世纪起，“伦敦”一称亦用于指稱围绕这一核心区发展的周围地带。这一城区集合自1965年起构成大倫敦行政区，由32個倫敦自治市鎮加上倫敦市組成，由倫敦市長（大倫敦市長）及伦敦议会管辖，為英格蘭的大區之一；其中僅有倫敦市、西敏市等2個市鎮擁有法定的城市地位。\n</p>",
+     "normalizedtitle": "伦敦"
+    }
+   ],
+   "year": 1660
+  },
+  {
+   "text": "蘇丹穆罕默德二世率領的軍隊攻陷君士坦丁堡，東羅馬帝國宣告滅亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1453年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1453年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6469",
+     "titles": {
+      "canonical": "1453年",
+      "normalized": "1453年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1453年</span></span>"
+     },
+     "pageid": 4370,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92424877",
+     "tid": "776c1960-f730-11f1-a3a2-7ade3a95cf13",
+     "timestamp": "2026-04-26T13:29:22Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1453%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1453%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1453%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1453%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1453%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1453%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1453%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1453%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1453年"
+    },
+    {
+     "type": "standard",
+     "title": "奥斯曼帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥斯曼帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12560",
+     "titles": {
+      "canonical": "奥斯曼帝国",
+      "normalized": "奥斯曼帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥斯曼帝国</span></span>"
+     },
+     "pageid": 1846,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg/langzh-330px-Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg/langzh-1280px-Flag_of_the_Ottoman_Empire_%281844%E2%80%931922%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95678181",
+     "tid": "66d29cf0-f663-11f1-a86e-bb59616cda09",
+     "timestamp": "2026-11-18T12:43:15Z",
+     "description": "歷史國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E6%96%AF%E6%9B%BC%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "鄂圖曼帝國，西方又称土耳其帝国，是1299年至1923年間存在於近東地區的帝国，得名自開國君主奥斯曼一世。以伊斯兰教遜尼派为国教，其最大疆域跨越歐、亞、非三大洲，涵蓋東歐、西亞及北非的大部份區域，西接摩洛哥，東抵裏海及波斯灣，北及今奧地利和烏克蘭，南及今蘇丹與葉門，在文化上亦為東西薈萃。\n",
+     "extract_html": "<p><b>鄂圖曼帝國</b>，西方又称<b>土耳其帝国</b>，是1299年至1923年間存在於近東地區的帝国，得名自開國君主奥斯曼一世。以伊斯兰教遜尼派为国教，其最大疆域跨越歐、亞、非三大洲，涵蓋東歐、西亞及北非的大部份區域，西接摩洛哥，東抵裏海及波斯灣，北及今奧地利和烏克蘭，南及今蘇丹與葉門，在文化上亦為東西薈萃。\n</p>",
+     "normalizedtitle": "奥斯曼帝国"
+    },
+    {
+     "type": "standard",
+     "title": "君士坦丁堡陷落",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁堡陷落</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q160077",
+     "titles": {
+      "canonical": "君士坦丁堡陷落",
+      "normalized": "君士坦丁堡陷落",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁堡陷落</span></span>"
+     },
+     "pageid": 328233,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg/330px-Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 488
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1210,
+      "height": 1788
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96119319",
+     "tid": "577ce2a0-f99d-11f1-a24a-c08cbc45184f",
+     "timestamp": "2026-12-16T08:18:46Z",
+     "description": "1453年5月29日奥斯曼帝国攻陷东罗马帝国首都君士坦丁堡",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1%E9%99%B7%E8%90%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1%E9%99%B7%E8%90%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1%E9%99%B7%E8%90%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1%E9%99%B7%E8%90%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1%E9%99%B7%E8%90%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1%E9%99%B7%E8%90%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1%E9%99%B7%E8%90%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1%E9%99%B7%E8%90%BD"
+      }
+     },
+     "extract": "君士坦丁堡的陷落是奥斯曼帝国在蘇丹穆罕默德二世領導之下於1453年5月29日星期二攻陷東羅馬帝國首都君士坦丁堡。東羅馬皇帝君士坦丁十一世也在當天戰死。這一事件代表著東羅馬帝國的滅亡，亦代表奥斯曼成功統治地中海東部及巴尔干半岛。之后該城仍一直使用君士坦丁堡之名，直到1930年，土耳其共和國官方將該城改名為伊斯坦堡。\n",
+     "extract_html": "<p><b>君士坦丁堡的陷落</b>是奥斯曼帝国在蘇丹穆罕默德二世領導之下於1453年5月29日星期二攻陷東羅馬帝國首都君士坦丁堡。東羅馬皇帝君士坦丁十一世也在當天戰死。這一事件代表著東羅馬帝國的滅亡，亦代表奥斯曼成功統治地中海東部及巴尔干半岛。之后該城仍一直使用君士坦丁堡之名，直到1930年，土耳其共和國官方將該城改名為伊斯坦堡。\n</p>",
+     "normalizedtitle": "君士坦丁堡陷落"
+    },
+    {
+     "type": "standard",
+     "title": "君士坦丁堡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁堡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q16869",
+     "titles": {
+      "canonical": "君士坦丁堡",
+      "normalized": "君士坦丁堡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁堡</span></span>"
+     },
+     "pageid": 23190,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Byzantine_Constantinople-en.png/330px-Byzantine_Constantinople-en.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 298
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Byzantine_Constantinople-en.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3200,
+      "height": 2888
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96121192",
+     "tid": "277ecb40-f9d4-11f1-bfc6-c171fb25caf5",
+     "timestamp": "2026-12-16T11:41:39Z",
+     "coordinates": {
+      "lat": 41.0125,
+      "lon": 28.98
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1"
+      }
+     },
+     "extract": "君士坦丁堡，又譯康斯坦丁堡，是土耳其最大城市伊斯坦堡的舊名，現在則指伊斯坦堡金角湾與马尔马拉海之間的地區。它曾经是羅馬帝国、東羅馬帝國（拜占庭帝国）、拉丁帝国和奥斯曼帝国的首都，並在歷史上多次成為世界第一大城市。\n",
+     "extract_html": "<p><b>君士坦丁堡</b>，又譯<b>康斯坦丁堡</b>，是土耳其最大城市伊斯坦堡的舊名，現在則指伊斯坦堡金角湾與马尔马拉海之間的地區。它曾经是羅馬帝国、東羅馬帝國（拜占庭帝国）、拉丁帝国和奥斯曼帝国的首都，並在歷史上多次成為<span class=\"ilh-all ilh-blue\"><span class=\"ilh-page\">世界第一大城市</span></span>。\n</p>",
+     "normalizedtitle": "君士坦丁堡"
+    },
+    {
+     "type": "standard",
+     "title": "東羅馬帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東羅馬帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12544",
+     "titles": {
+      "canonical": "東羅馬帝國",
+      "normalized": "東羅馬帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東羅馬帝國</span></span>"
+     },
+     "pageid": 16037,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Byzantine_imperial_flag%2C_14th_century.svg/langzh-330px-Byzantine_imperial_flag%2C_14th_century.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 238
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Byzantine_imperial_flag%2C_14th_century.svg/langzh-960px-Byzantine_imperial_flag%2C_14th_century.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 648
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927084",
+     "tid": "5ad62560-f911-11f1-9f97-d070bcda96a3",
+     "timestamp": "2026-11-30T15:00:31Z",
+     "description": "古代後期和中世紀的帝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "東羅馬帝國，後世又稱拜占庭帝国，正式名稱為罗马帝国，中國古代隋、唐時期則稱拂菻（lǐn），是羅馬帝國於公元286年實行東西分治後，於原帝國東部（相對於西部的西羅馬帝國）分離出的政權。東羅馬帝國主要領土位于欧洲东南部，疆域曾包括歐亞非三大洲的亚洲西部和非洲北部，是古典時代和中世纪欧洲历史上最悠久的君主制国家。\n",
+     "extract_html": "<p><b>東羅馬帝國</b>，後世又稱<b>拜占庭帝国</b>，正式名稱為<b>罗马帝国</b>，中國古代隋、唐時期則稱<b>拂菻（lǐn）</b>，是羅馬帝國於公元286年實行東西分治後，於原帝國東部（相對於西部的西羅馬帝國）分離出的政權。東羅馬帝國主要領土位于欧洲东南部，疆域曾包括歐亞非三大洲的亚洲西部和非洲北部，是古典時代和中世纪欧洲历史上最悠久的君主制国家。\n</p>",
+     "normalizedtitle": "東羅馬帝國"
+    }
+   ],
+   "year": 1453
+  }
+ ]
+}

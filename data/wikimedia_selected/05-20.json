@@ -1,0 +1,1104 @@
+{
+ "selected": [
+  {
+   "text": "法國病毒學家呂克·蒙塔尼耶的團隊發現，但仍未知悉其與的關聯。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1983年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1983年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2434",
+     "titles": {
+      "canonical": "1983年",
+      "normalized": "1983年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1983年</span></span>"
+     },
+     "pageid": 1585,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95345171",
+     "tid": "d4e780a0-faa7-11f1-a95e-ebd8173979a6",
+     "timestamp": "2026-10-31T01:56:45Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1983%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1983%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1983%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1983年"
+    },
+    {
+     "type": "standard",
+     "title": "人類免疫缺陷病毒",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">人類免疫缺陷病毒</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q15787",
+     "titles": {
+      "canonical": "人類免疫缺陷病毒",
+      "normalized": "人類免疫缺陷病毒",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">人類免疫缺陷病毒</span></span>"
+     },
+     "pageid": 1058,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/HIV-budding-Color.jpg/330px-HIV-budding-Color.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1a/HIV-budding-Color.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2967,
+      "height": 1971
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94699836",
+     "tid": "45028d70-f6fd-11f1-9b8a-ccac960b36c8",
+     "timestamp": "2026-10-02T03:00:59Z",
+     "description": "艾滋病的病因",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E5%85%8D%E7%96%AB%E7%BC%BA%E9%99%B7%E7%97%85%E6%AF%92",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E5%85%8D%E7%96%AB%E7%BC%BA%E9%99%B7%E7%97%85%E6%AF%92?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E5%85%8D%E7%96%AB%E7%BC%BA%E9%99%B7%E7%97%85%E6%AF%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%BA%E9%A1%9E%E5%85%8D%E7%96%AB%E7%BC%BA%E9%99%B7%E7%97%85%E6%AF%92"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E5%85%8D%E7%96%AB%E7%BC%BA%E9%99%B7%E7%97%85%E6%AF%92",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%BA%E9%A1%9E%E5%85%8D%E7%96%AB%E7%BC%BA%E9%99%B7%E7%97%85%E6%AF%92",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%A1%9E%E5%85%8D%E7%96%AB%E7%BC%BA%E9%99%B7%E7%97%85%E6%AF%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%BA%E9%A1%9E%E5%85%8D%E7%96%AB%E7%BC%BA%E9%99%B7%E7%97%85%E6%AF%92"
+      }
+     },
+     "extract": "人類免疫缺乏病毒 是一種感染人類免疫系統細胞的慢病毒，屬反轉錄病毒的一種。普遍認為，人類免疫缺乏病毒的感染導致艾滋病，艾滋病是後天性細胞免疫功能出現缺陷而導致嚴重隨機感染或是繼發腫瘤並致命的一種疾病。愛滋病毒起源於1920年代的非洲金沙萨，自1981年在美國被发现並發展為全球大流行疾病。\n",
+     "extract_html": "<p><b>人類免疫缺乏病毒</b> 是一種感染人類免疫系統細胞的慢病毒，屬反轉錄病毒的一種。普遍認為，人類免疫缺乏病毒的感染導致艾滋病，艾滋病是後天性細胞免疫功能出現缺陷而導致嚴重隨機感染或是繼發腫瘤並致命的一種疾病。愛滋病毒起源於1920年代的非洲金沙萨，自1981年在美國被发现並發展為全球大流行疾病。\n</p>",
+     "normalizedtitle": "人類免疫缺陷病毒"
+    },
+    {
+     "type": "standard",
+     "title": "艾滋病",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾滋病</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12199",
+     "titles": {
+      "canonical": "艾滋病",
+      "normalized": "艾滋病",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾滋病</span></span>"
+     },
+     "pageid": 1056,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Red_Ribbon.svg/langzh-330px-Red_Ribbon.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 493
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Red_Ribbon.svg/langzh-960px-Red_Ribbon.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 744,
+      "height": 1112
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95341483",
+     "tid": "d6e1b540-f60d-11f1-8abc-f10d235fe1d0",
+     "timestamp": "2026-10-30T15:04:01Z",
+     "description": "艾滋病毒感染引起的人類疾病",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%BE%E6%BB%8B%E7%97%85",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%89%BE%E6%BB%8B%E7%97%85?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%BE%E6%BB%8B%E7%97%85?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%BE%E6%BB%8B%E7%97%85"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%BE%E6%BB%8B%E7%97%85",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%89%BE%E6%BB%8B%E7%97%85",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%BE%E6%BB%8B%E7%97%85?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%BE%E6%BB%8B%E7%97%85"
+      }
+     },
+     "extract": "获得性免疫缺陷综合征，通称艾滋病（AIDS），ICD-11称人类免疫缺陷病毒病，是一种由人類免疫缺乏病毒（HIV）感染造成的疾病。目前，该病尚无有效的治疗方法，人们一旦感染艾滋病毒，就会终生携带，但通过妥善治疗，艾滋病毒可得到控制。\n",
+     "extract_html": "<p><b>获得性免疫缺陷综合征</b>，通称<b>艾滋病</b>（AIDS），ICD-11称<b>人类免疫缺陷病毒病</b>，是一种由人類免疫缺乏病毒（HIV）感染造成的疾病。目前，该病尚无有效的治疗方法，人们一旦感染艾滋病毒，就会终生携带，但通过妥善治疗，艾滋病毒可得到控制。\n</p>",
+     "normalizedtitle": "艾滋病"
+    }
+   ],
+   "year": 1983
+  },
+  {
+   "text": "美國總統亞伯拉罕·林肯正式簽署《》生效，西部墾殖者可以獲得160英畝土地。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1862年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1862年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7698",
+     "titles": {
+      "canonical": "1862年",
+      "normalized": "1862年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1862年</span></span>"
+     },
+     "pageid": 15390,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860320",
+     "tid": "fd1bce60-f65f-11f1-8e8f-dae9ecf17241",
+     "timestamp": "2026-05-31T01:01:32Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1862%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1862%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1862%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1862%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1862%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1862%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1862%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1862%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1862年"
+    },
+    {
+     "type": "standard",
+     "title": "美国总统",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国总统</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11696",
+     "titles": {
+      "canonical": "美国总统",
+      "normalized": "美国总统",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国总统</span></span>"
+     },
+     "pageid": 1594,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Flag_of_the_President_of_the_United_States.svg/langzh-330px-Flag_of_the_President_of_the_United_States.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 228
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Flag_of_the_President_of_the_United_States.svg/langzh-960px-Flag_of_the_President_of_the_United_States.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 942,
+      "height": 651
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95724729",
+     "tid": "1b5aac50-f8f1-11f1-ae2d-56364b55f530",
+     "timestamp": "2026-11-20T18:14:18Z",
+     "description": "美利堅合眾國的國家元首、政府首腦兼三軍統帥",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F"
+      }
+     },
+     "extract": "美利坚合众国总统 是美国的国家元首、政府首脑和三軍統帥。根据1787年通过的《美国宪法》而设立，行使宪法赋予的行政权。首任总统乔治·华盛顿于1789年4月30日就职，之后至1933年的历任总统均为3月4日就职，而其後則於1月20日就職。1951年开始生效的《美国宪法第二十二修正案》规定总统每届任期4年，连选连任不得多于2次，也不能担任总统或执行总统职责超过2年后再當选为总统多于1次。其作为公认当今世界唯一超级大国的国家元首与政府首脑，并号称“自由世界的領導者”及“世界上最有權力的人”。现任（第47任）美国总统是唐納·川普，于2025年1月20日上任。\n",
+     "extract_html": "<p><b>美利坚合众国总统</b> 是美国的国家元首、政府首脑和三軍統帥。根据1787年通过的《美国宪法》而设立，行使宪法赋予的行政权。首任总统乔治·华盛顿于1789年4月30日就职，之后至1933年的历任总统均为3月4日就职，而其後則於1月20日就職。1951年开始生效的《美国宪法第二十二修正案》规定总统每届任期4年，连选连任不得多于2次，也不能担任总统或执行总统职责超过2年后再當选为总统多于1次。其作为公认当今世界唯一超级大国的国家元首与政府首脑，并号称“自由世界的領導者”及“世界上最有權力的人”。现任（第47任）美国总统是唐納·川普，于2025年1月20日上任。\n</p>",
+     "normalizedtitle": "美国总统"
+    },
+    {
+     "type": "standard",
+     "title": "亚伯拉罕·林肯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚伯拉罕·林肯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q91",
+     "titles": {
+      "canonical": "亚伯拉罕·林肯",
+      "normalized": "亚伯拉罕·林肯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚伯拉罕·林肯</span></span>"
+     },
+     "pageid": 17200,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/330px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 425
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2200,
+      "height": 2835
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93657724",
+     "tid": "da67ac50-f7fd-11f1-8806-a4694b118680",
+     "timestamp": "2026-07-26T15:30:21Z",
+     "description": "第16任美國總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E6%9E%97%E8%82%AF"
+      }
+     },
+     "extract": "亚伯拉罕·林肯，美国政治人物、军事家、律师，是第16任美国总统（1861—1865年）。作为总统，林肯领导了美国经历南北战争。經由此戰，林肯维护了联邦的完整，废除奴隶制解放所有奴隸，增强联邦政府的权力，并推动经济的现代化。\n",
+     "extract_html": "<p><b>亚伯拉罕·林肯</b>，美国政治人物、军事家、律师，是第16任美国总统（1861—1865年）。作为总统，林肯领导了美国经历南北战争。經由此戰，林肯维护了联邦的完整，废除奴隶制解放所有奴隸，增强联邦政府的权力，并推动经济的现代化。\n</p>",
+     "normalizedtitle": "亚伯拉罕·林肯"
+    },
+    {
+     "type": "standard",
+     "title": "宅地法",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">宅地法</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q974556",
+     "titles": {
+      "canonical": "宅地法",
+      "normalized": "宅地法",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">宅地法</span></span>"
+     },
+     "pageid": 136824,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Act_of_May_20%2C_1862_%28Homestead_Act%29%2C_Public_Law_37-64_%2812_STAT_392%29_-_1_of_4.jpg/330px-Act_of_May_20%2C_1862_%28Homestead_Act%29%2C_Public_Law_37-64_%2812_STAT_392%29_-_1_of_4.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 450
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/29/Act_of_May_20%2C_1862_%28Homestead_Act%29%2C_Public_Law_37-64_%2812_STAT_392%29_-_1_of_4.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2534,
+      "height": 3458
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95567475",
+     "tid": "1d9459d0-f85b-11f1-9750-724f4eaa14cd",
+     "timestamp": "2026-11-13T08:04:48Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%85%E5%9C%B0%E6%B3%95",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AE%85%E5%9C%B0%E6%B3%95?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%85%E5%9C%B0%E6%B3%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%85%E5%9C%B0%E6%B3%95"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%85%E5%9C%B0%E6%B3%95",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AE%85%E5%9C%B0%E6%B3%95",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%85%E5%9C%B0%E6%B3%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%85%E5%9C%B0%E6%B3%95"
+      }
+     },
+     "extract": "《宅地法》，又译《份地法》、《移居法》，是1862年美国联邦政府颁布的针对农业发展，以很低的价格转让或无偿分配国有土地給開墾荒地者的一系列法案。仅这一系列法案中的第一部，1862年宅地法，就开拓了数百万英亩土地。宅地法案的终止时间是1976年，阿拉斯加州是唯一特例，1986年终止。\n",
+     "extract_html": "<p>《<b>宅地法</b>》，又译《份地法》、《移居法》，是1862年美国联邦政府颁布的针对农业发展，以很低的价格转让或无偿分配国有土地給開墾荒地者的一系列法案。仅这一系列法案中的第一部，1862年宅地法，就开拓了数百万英亩土地。宅地法案的终止时间是1976年，阿拉斯加州是唯一特例，1986年终止。\n</p>",
+     "normalizedtitle": "宅地法"
+    },
+    {
+     "type": "standard",
+     "title": "美國舊西部",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國舊西部</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q14947899",
+     "titles": {
+      "canonical": "美國舊西部",
+      "normalized": "美國舊西部",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國舊西部</span></span>"
+     },
+     "pageid": 1449313,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Grabill_-_The_Cow_Boy-edit.jpg/330px-Grabill_-_The_Cow_Boy-edit.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 420
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Grabill_-_The_Cow_Boy-edit.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2533,
+      "height": 3223
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94448579",
+     "tid": "9e901d60-f92f-11f1-96e3-4f52d4ee2191",
+     "timestamp": "2026-09-19T21:53:34Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E8%88%8A%E8%A5%BF%E9%83%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E8%88%8A%E8%A5%BF%E9%83%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E8%88%8A%E8%A5%BF%E9%83%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E8%88%8A%E8%A5%BF%E9%83%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E8%88%8A%E8%A5%BF%E9%83%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9C%8B%E8%88%8A%E8%A5%BF%E9%83%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E8%88%8A%E8%A5%BF%E9%83%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E8%88%8A%E8%A5%BF%E9%83%A8"
+      }
+     },
+     "extract": "美國西部拓荒时代 、美国旧西部 或狂野西部 是指美國領土擴張時期，美國西部的歷史、地理、居民、文化等多元內涵的呈現。這段時間從17世纪初的英國美洲殖民地時期到1912年建立最後一個美國本土的州亚利桑那州為止。\n",
+     "extract_html": "<p><b>美國西部拓荒时代</b> 、<b>美国旧西部</b> 或<b>狂野西部</b> 是指美國領土擴張時期，美國西部的歷史、地理、居民、文化等多元內涵的呈現。這段時間從17世纪初的英國美洲殖民地時期到1912年建立最後一個美國本土的州亚利桑那州為止。\n</p>",
+     "normalizedtitle": "美國舊西部"
+    },
+    {
+     "type": "standard",
+     "title": "昭昭天命",
+     "displaytitle": "天定命运",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q474184",
+     "titles": {
+      "canonical": "昭昭天命",
+      "normalized": "昭昭天命",
+      "display": "天定命运"
+     },
+     "pageid": 207871,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/American_Progress_%28John_Gast_painting%29.jpg/330px-American_Progress_%28John_Gast_painting%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 246
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/American_Progress_%28John_Gast_painting%29.jpg/3840px-American_Progress_%28John_Gast_painting%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4815,
+      "height": 3584
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92428172",
+     "tid": "d8986160-faac-11f1-881e-c507b553fe55",
+     "timestamp": "2026-04-26T19:47:23Z",
+     "description": "思想",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%AD%E6%98%AD%E5%A4%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%98%AD%E6%98%AD%E5%A4%A9%E5%91%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%AD%E6%98%AD%E5%A4%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%AD%E6%98%AD%E5%A4%A9%E5%91%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%AD%E6%98%AD%E5%A4%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%98%AD%E6%98%AD%E5%A4%A9%E5%91%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%AD%E6%98%AD%E5%A4%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%AD%E6%98%AD%E5%A4%A9%E5%91%BD"
+      }
+     },
+     "extract": "昭昭天命，又譯天命昭彰、显明天命，是一個美國的慣用措詞，最初為19世纪時的政治標語，後來成為標準的歷史名詞。指的是19世紀美国定居者所持有的一種信念，他們認為美國被上帝賦予了向西擴張至橫跨北美洲大陸的天命，通常等於美國領土擴張橫貫北美洲，直達太平洋。\n",
+     "extract_html": "<p><b>昭昭天命</b>，又譯<b>天命昭彰</b>、<b>显明天命</b>，是一個美國的慣用措詞，最初為19世纪時的政治標語，後來成為標準的歷史名詞。指的是19世紀美国定居者所持有的一種信念，他們認為美國被上帝賦予了向西擴張至橫跨北美洲大陸的天命，通常等於美國領土擴張橫貫北美洲，直達太平洋。\n</p>",
+     "normalizedtitle": "昭昭天命"
+    }
+   ],
+   "year": 1862
+  },
+  {
+   "text": "由亞伯拉罕·奧特柳斯編纂的《寰宇全圖》正式發行，被認為是史上第一部現代地圖集。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1570年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1570年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6659",
+     "titles": {
+      "canonical": "1570年",
+      "normalized": "1570年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1570年</span></span>"
+     },
+     "pageid": 15094,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855956",
+     "tid": "d3a147d0-fa61-11f1-a33c-17a7421293b2",
+     "timestamp": "2026-05-30T13:49:34Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1570%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1570%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1570%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1570%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1570%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1570%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1570%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1570%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1570年"
+    },
+    {
+     "type": "standard",
+     "title": "亚伯拉罕·奥特柳斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚伯拉罕·奥特柳斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q232916",
+     "titles": {
+      "canonical": "亚伯拉罕·奥特柳斯",
+      "normalized": "亚伯拉罕·奥特柳斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚伯拉罕·奥特柳斯</span></span>"
+     },
+     "pageid": 1100092,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Abraham_Ortelius_by_Peter_Paul_Rubens.jpg/330px-Abraham_Ortelius_by_Peter_Paul_Rubens.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 460
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/16/Abraham_Ortelius_by_Peter_Paul_Rubens.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2667,
+      "height": 3717
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92951860",
+     "tid": "08e281b0-f9cd-11f1-b551-e3692e8a349d",
+     "timestamp": "2026-06-05T01:02:30Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E5%A5%A5%E7%89%B9%E6%9F%B3%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E5%A5%A5%E7%89%B9%E6%9F%B3%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E5%A5%A5%E7%89%B9%E6%9F%B3%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E5%A5%A5%E7%89%B9%E6%9F%B3%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E5%A5%A5%E7%89%B9%E6%9F%B3%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E5%A5%A5%E7%89%B9%E6%9F%B3%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E5%A5%A5%E7%89%B9%E6%9F%B3%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E4%BC%AF%E6%8B%89%E7%BD%95%C2%B7%E5%A5%A5%E7%89%B9%E6%9F%B3%E6%96%AF"
+      }
+     },
+     "extract": "亚伯拉罕·奥特柳斯 出生在安特衛普，初期是地圖雕刻師，後來受麥卡托影響，成為地圖出版商、地理學家，1570年出版《寰宇全圖》，被譽爲是第一部近代地圖集。與同樣出身低地國度的麥卡托與洪第烏斯成為佛蘭德學派的要角，以市場化方式推出最新世界地圖集，終結航海圖被少數國家列為機密的局面。在1596年提出大陸漂移學說的最早構思，此一理論被魏格納 在20世紀初完整論證。\n",
+     "extract_html": "<p><b>亚伯拉罕·奥特柳斯</b> 出生在安特衛普，初期是地圖雕刻師，後來受麥卡托影響，成為地圖出版商、地理學家，1570年出版《寰宇全圖》，被譽爲是第一部近代地圖集。與同樣出身低地國度的麥卡托與洪第烏斯成為佛蘭德學派的要角，以市場化方式推出最新世界地圖集，終結航海圖被少數國家列為機密的局面。在1596年提出大陸漂移學說的最早構思，此一理論被魏格納 在20世紀初完整論證。\n</p>",
+     "normalizedtitle": "亚伯拉罕·奥特柳斯"
+    },
+    {
+     "type": "standard",
+     "title": "寰宇全圖",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">寰宇全圖</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1368633",
+     "titles": {
+      "canonical": "寰宇全圖",
+      "normalized": "寰宇全圖",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">寰宇全圖</span></span>"
+     },
+     "pageid": 7757049,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/OrteliusWorldMap1570.jpg/330px-OrteliusWorldMap1570.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 225
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/OrteliusWorldMap1570.jpg/3840px-OrteliusWorldMap1570.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5816,
+      "height": 3961
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94487554",
+     "tid": "1ce29600-f85b-11f1-bb8d-bb810f9321eb",
+     "timestamp": "2026-09-22T00:27:53Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AF%B0%E5%AE%87%E5%85%A8%E5%9C%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AF%B0%E5%AE%87%E5%85%A8%E5%9C%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AF%B0%E5%AE%87%E5%85%A8%E5%9C%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AF%B0%E5%AE%87%E5%85%A8%E5%9C%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AF%B0%E5%AE%87%E5%85%A8%E5%9C%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AF%B0%E5%AE%87%E5%85%A8%E5%9C%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AF%B0%E5%AE%87%E5%85%A8%E5%9C%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AF%B0%E5%AE%87%E5%85%A8%E5%9C%96"
+      }
+     },
+     "extract": "《寰宇全圖》，原文直譯為《世界土地劇場》，也可譯作《世界舞台》、《地球大觀》，被認為是第一份真正的現代地圖集。此書是亞伯拉罕·奥特柳斯在吉利斯·霍夫特曼極力鼓勵下撰寫而成。 最初於1570年5月20日在安特衛普付印，由一組制式地圖和解說文本裝訂成冊，以特製銅版印刷。奧特里烏斯世界地圖有時被稱為16世紀地圖學的總結。寰宇全圖的出版通常被認為正式開啟了荷蘭地圖學的黃金時代。",
+     "extract_html": "<p>《<b>寰宇全圖</b>》，原文直譯為《<b>世界土地劇場</b>》，也可譯作《<b>世界舞台</b>》、《<b>地球大觀</b>》，被認為是第一份真正的現代地圖集。此書是亞伯拉罕·奥特柳斯在吉利斯·霍夫特曼極力鼓勵下撰寫而成。 最初於1570年5月20日在安特衛普付印，由一組制式地圖和解說文本裝訂成冊，以特製銅版印刷。奧特里烏斯世界地圖有時被稱為16世紀地圖學的總結。寰宇全圖的出版通常被認為正式開啟了<span class=\"ilh-all\"><span class=\"ilh-page\">荷蘭地圖學的黃金時代</span></span>。</p>",
+     "normalizedtitle": "寰宇全圖"
+    },
+    {
+     "type": "standard",
+     "title": "地圖集",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">地圖集</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q162827",
+     "titles": {
+      "canonical": "地圖集",
+      "normalized": "地圖集",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">地圖集</span></span>"
+     },
+     "pageid": 788422,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "83503672",
+     "tid": "9ed081c0-f92f-11f1-8c26-a975a4e204f9",
+     "timestamp": "2024-07-21T23:22:07Z",
+     "description": "具有统一设计原则和编制体例，围绕特定的主题与要求，在内容上相互协调的多幅地图的汇编",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%9C%96%E9%9B%86",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%9C%96%E9%9B%86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%9C%96%E9%9B%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%B0%E5%9C%96%E9%9B%86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%9C%96%E9%9B%86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%B0%E5%9C%96%E9%9B%86",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E5%9C%96%E9%9B%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%B0%E5%9C%96%E9%9B%86"
+      }
+     },
+     "extract": "地圖集指的是在一本書內收錄多幅地圖的出版物。\n",
+     "extract_html": "<p><b>地圖集</b>指的是在一本書內收錄多幅地圖的出版物。\n</p>",
+     "normalizedtitle": "地圖集"
+    }
+   ],
+   "year": 1570
+  },
+  {
+   "text": "葡萄牙探險家抵達科澤科德（圖），開闢直接與遠東展開貿易的航道。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1498年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1498年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6705",
+     "titles": {
+      "canonical": "1498年",
+      "normalized": "1498年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1498年</span></span>"
+     },
+     "pageid": 15023,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855396",
+     "tid": "c888fae0-f7ce-11f1-879b-6fbc3cd3ebb1",
+     "timestamp": "2026-05-30T13:04:40Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1498%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1498%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1498%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1498%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1498%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1498%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1498%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1498%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1498年"
+    },
+    {
+     "type": "standard",
+     "title": "瓦斯科·達伽馬",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">瓦斯科·達伽馬</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7328",
+     "titles": {
+      "canonical": "瓦斯科·達伽馬",
+      "normalized": "瓦斯科·達伽馬",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">瓦斯科·達伽馬</span></span>"
+     },
+     "pageid": 102345,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ignoto_portoghese%2C_ritratto_di_un_cavaliere_dell%27ordine_di_cristo%2C_1525-50_ca._02.jpg/330px-Ignoto_portoghese%2C_ritratto_di_un_cavaliere_dell%27ordine_di_cristo%2C_1525-50_ca._02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 448
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ignoto_portoghese%2C_ritratto_di_un_cavaliere_dell%27ordine_di_cristo%2C_1525-50_ca._02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1920,
+      "height": 2609
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94259807",
+     "tid": "ee8bbe80-fa1c-11f1-9873-e75f01e51833",
+     "timestamp": "2026-09-09T09:10:40Z",
+     "description": "葡萄牙探险家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%93%A6%E6%96%AF%E7%A7%91%C2%B7%E9%81%94%E4%BC%BD%E9%A6%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%93%A6%E6%96%AF%E7%A7%91%C2%B7%E9%81%94%E4%BC%BD%E9%A6%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%93%A6%E6%96%AF%E7%A7%91%C2%B7%E9%81%94%E4%BC%BD%E9%A6%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%93%A6%E6%96%AF%E7%A7%91%C2%B7%E9%81%94%E4%BC%BD%E9%A6%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%93%A6%E6%96%AF%E7%A7%91%C2%B7%E9%81%94%E4%BC%BD%E9%A6%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%93%A6%E6%96%AF%E7%A7%91%C2%B7%E9%81%94%E4%BC%BD%E9%A6%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%93%A6%E6%96%AF%E7%A7%91%C2%B7%E9%81%94%E4%BC%BD%E9%A6%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%93%A6%E6%96%AF%E7%A7%91%C2%B7%E9%81%94%E4%BC%BD%E9%A6%AC"
+      }
+     },
+     "extract": "瓦斯科·達伽馬，維迪格拉伯爵一世，葡萄牙航海探險家，亦是人類歷史上第一位從歐洲遠航到印度之人。他的海上之行始於1497年，該航路繞過由奧斯曼帝國及阿拉伯商人控制的傳統地中海與阿拉伯半島陸路貿易路線，直接連通大西洋與印度洋，乃當時全程最長的航程（來回的總航程比沿著赤道繞地球一圈的距離更長），為日後葡萄牙對外的殖民擴張鋪平道路。\n",
+     "extract_html": "<p><b>瓦斯科·達伽馬</b>，<span class=\"ilh-all\"><span class=\"ilh-page\">維迪格拉伯爵一世</span></span>，葡萄牙航海探險家，亦是人類歷史上第一位從歐洲遠航到印度之人。他的海上之行始於1497年，該航路繞過由奧斯曼帝國及阿拉伯商人控制的傳統地中海與阿拉伯半島陸路貿易路線，直接連通大西洋與印度洋，乃當時全程最長的航程（來回的總航程比沿著赤道繞地球一圈的距離更長），為日後葡萄牙對外的殖民擴張鋪平道路。\n</p>",
+     "normalizedtitle": "瓦斯科·達伽馬"
+    },
+    {
+     "type": "standard",
+     "title": "莫卧儿帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">莫卧儿帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q33296",
+     "titles": {
+      "canonical": "莫卧儿帝国",
+      "normalized": "莫卧儿帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">莫卧儿帝国</span></span>"
+     },
+     "pageid": 64982,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Alam_of_the_Mughal_Empire.svg/langzh-330px-Alam_of_the_Mughal_Empire.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 211
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Alam_of_the_Mughal_Empire.svg/langzh-1280px-Alam_of_the_Mughal_Empire.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 640
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95761110",
+     "tid": "2a0918d0-fa46-11f1-9b50-f9aa14e4dc6a",
+     "timestamp": "2026-11-22T15:33:16Z",
+     "description": "印度伊斯蘭帝國，國土延伸到印度次大陸的大部分地區 (1526–1857)",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E5%8D%A7%E5%84%BF%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E5%8D%A7%E5%84%BF%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E5%8D%A7%E5%84%BF%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8E%AB%E5%8D%A7%E5%84%BF%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E5%8D%A7%E5%84%BF%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8E%AB%E5%8D%A7%E5%84%BF%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E5%8D%A7%E5%84%BF%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8E%AB%E5%8D%A7%E5%84%BF%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "莫卧儿帝国，或稱古爾卡尼帝國，是1526年至1857年间位于南亚的君主制国家。蒙兀兒皇室來自蒙古-突厥血统、波斯化的帖木儿王朝，帝國全盛时期领土几乎囊括整个南亚，人口超過1.5億。\n",
+     "extract_html": "<p><b>莫卧儿帝国</b>，或稱<b>古爾卡尼帝國</b>，是1526年至1857年间位于南亚的君主制国家。蒙兀兒皇室來自蒙古-突厥血统、波斯化的帖木儿王朝，帝國全盛时期领土几乎囊括整个南亚，人口超過1.5億。\n</p>",
+     "normalizedtitle": "莫卧儿帝国"
+    },
+    {
+     "type": "standard",
+     "title": "科泽科德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">科泽科德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q28729",
+     "titles": {
+      "canonical": "科泽科德",
+      "normalized": "科泽科德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">科泽科德</span></span>"
+     },
+     "pageid": 108774,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/HiLITE_City_-_Mixed_Use_Development_Project_in_Calicut.jpg/330px-HiLITE_City_-_Mixed_Use_Development_Project_in_Calicut.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3b/HiLITE_City_-_Mixed_Use_Development_Project_in_Calicut.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2362,
+      "height": 1575
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93415003",
+     "tid": "c2574520-f899-11f1-977b-e5afd609149f",
+     "timestamp": "2026-07-11T10:02:25Z",
+     "description": "印度克拉拉邦城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%B3%BD%E7%A7%91%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%B3%BD%E7%A7%91%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%B3%BD%E7%A7%91%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A7%91%E6%B3%BD%E7%A7%91%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%B3%BD%E7%A7%91%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A7%91%E6%B3%BD%E7%A7%91%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%B3%BD%E7%A7%91%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A7%91%E6%B3%BD%E7%A7%91%E5%BE%B7"
+      }
+     },
+     "extract": "科泽科德，旧称卡利卡特、卡利庫特，在中国古籍《诸番志》称为古里，是印度南部喀拉拉邦第三大城市（1991年之人口為801,190人），為昔日的马拉巴尔地区的一部分。\n",
+     "extract_html": "<p><b>科泽科德</b>，旧称<b>卡利卡特</b>、<b>卡利庫特</b>，在中国古籍《诸番志》称为<b>古里</b>，是印度南部喀拉拉邦第三大城市（1991年之人口為801,190人），為昔日的马拉巴尔地区的一部分。\n</p>",
+     "normalizedtitle": "科泽科德"
+    }
+   ],
+   "year": 1498
+  },
+  {
+   "text": "君士坦丁大帝在尼西亞召開第一次尼西亞公會議，確立《尼西亞信經》並譴責。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "325年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">325年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q32577",
+     "titles": {
+      "canonical": "325年",
+      "normalized": "325年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">325年</span></span>"
+     },
+     "pageid": 13211,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92671783",
+     "tid": "434b0860-f87c-11f1-bd7d-2922349b7839",
+     "timestamp": "2026-05-15T23:13:58Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/325%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/325%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/325%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:325%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/325%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/325%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/325%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:325%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "325年"
+    },
+    {
+     "type": "standard",
+     "title": "君士坦丁大帝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁大帝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8413",
+     "titles": {
+      "canonical": "君士坦丁大帝",
+      "normalized": "君士坦丁大帝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁大帝</span></span>"
+     },
+     "pageid": 70596,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Marble_portrait_head_of_the_Emperor_Constantine_I_MET_DP138715.jpg/330px-Marble_portrait_head_of_the_Emperor_Constantine_I_MET_DP138715.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/Marble_portrait_head_of_the_Emperor_Constantine_I_MET_DP138715.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2882,
+      "height": 3842
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94657345",
+     "tid": "c778a350-f9f2-11f1-a3b8-544d4dca2c07",
+     "timestamp": "2026-09-30T03:07:07Z",
+     "description": "第一位信仰基督宗教的羅馬皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A4%A7%E5%B8%9D"
+      }
+     },
+     "extract": "君士坦丁一世，又稱君士坦丁大帝，基督教尊稱為伊利里亞的聖君士坦丁，306年至337年在位的羅馬皇帝。他是第一位信仰基督教的皇帝，在313年与李锡尼共同頒佈《米蘭敕令》，承認在帝国轄境有信仰基督教的自由。\n",
+     "extract_html": "<p><b>君士坦丁一世</b>，又稱<b>君士坦丁大帝</b>，基督教尊稱為<b>伊利里亞的聖君士坦丁</b>，306年至337年在位的羅馬皇帝。他是第一位信仰基督教的皇帝，在313年与李锡尼共同頒佈《米蘭敕令》，承認在帝国轄境有信仰基督教的自由。\n</p>",
+     "normalizedtitle": "君士坦丁大帝"
+    },
+    {
+     "type": "standard",
+     "title": "尼西亞_(古代城市)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼西亞 (古代城市)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q739037",
+     "titles": {
+      "canonical": "尼西亞_(古代城市)",
+      "normalized": "尼西亞 (古代城市)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼西亞 (古代城市)</span></span>"
+     },
+     "pageid": 7517371,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Nicaea_theatre_990.jpg/330px-Nicaea_theatre_990.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/58/Nicaea_theatre_990.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2560,
+      "height": 1920
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94828995",
+     "tid": "9e845d90-f92f-11f1-a689-8fb7bcd58541",
+     "timestamp": "2026-10-07T16:43:16Z",
+     "coordinates": {
+      "lat": 40.429,
+      "lon": 29.7195
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E_(%E5%8F%A4%E4%BB%A3%E5%9F%8E%E5%B8%82)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E_(%E5%8F%A4%E4%BB%A3%E5%9F%8E%E5%B8%82)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E_(%E5%8F%A4%E4%BB%A3%E5%9F%8E%E5%B8%82)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E8%A5%BF%E4%BA%9E_(%E5%8F%A4%E4%BB%A3%E5%9F%8E%E5%B8%82)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E_(%E5%8F%A4%E4%BB%A3%E5%9F%8E%E5%B8%82)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%BC%E8%A5%BF%E4%BA%9E_(%E5%8F%A4%E4%BB%A3%E5%9F%8E%E5%B8%82)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E_(%E5%8F%A4%E4%BB%A3%E5%9F%8E%E5%B8%82)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E8%A5%BF%E4%BA%9E_(%E5%8F%A4%E4%BB%A3%E5%9F%8E%E5%B8%82)"
+      }
+     },
+     "extract": "尼西亞，是位於安納托利亞西北部的一座古希臘城市，該城為第一次與第二次尼西亞公會議召開的地點（早期基督教会歷史中的第一和第七次大公會議），著名的尼西亞信經即是在第一次尼西亞公會議結束後，對基督教信仰有歧異之處所作出的議決。除此之外，在1204 年拜占庭帝國遭第四次十字軍攻陷後，尼西亞成為狄奧多爾一世所創建的尼西亚帝国首都，直到拜占庭人在1261 年重新奪回君士坦丁堡為止。\n",
+     "extract_html": "<p><b>尼西亞</b>，是位於安納托利亞西北部的一座古希臘城市，該城為第一次與第二次尼西亞公會議召開的地點（早期基督教会歷史中的第一和第七次大公會議），著名的尼西亞信經即是在第一次尼西亞公會議結束後，對基督教信仰有歧異之處所作出的議決。除此之外，在1204 年拜占庭帝國遭第四次十字軍攻陷後，尼西亞成為狄奧多爾一世所創建的尼西亚帝国首都，直到拜占庭人在1261 年重新奪回君士坦丁堡為止。\n</p>",
+     "normalizedtitle": "尼西亞 (古代城市)"
+    },
+    {
+     "type": "standard",
+     "title": "尼西亞第一屆大公會議",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼西亞第一屆大公會議</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q133331",
+     "titles": {
+      "canonical": "尼西亞第一屆大公會議",
+      "normalized": "尼西亞第一屆大公會議",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼西亞第一屆大公會議</span></span>"
+     },
+     "pageid": 100897,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nicaea_icon.jpg/330px-Nicaea_icon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 447
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/31/Nicaea_icon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 1388
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96017009",
+     "tid": "408aa7c0-f7eb-11f1-9fbf-02b88adda968",
+     "timestamp": "2026-12-07T15:10:41Z",
+     "description": "於325年在尼西亞召開會議的基督教主教委員會",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E7%AC%AC%E4%B8%80%E5%B1%86%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E7%AC%AC%E4%B8%80%E5%B1%86%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E7%AC%AC%E4%B8%80%E5%B1%86%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E8%A5%BF%E4%BA%9E%E7%AC%AC%E4%B8%80%E5%B1%86%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E7%AC%AC%E4%B8%80%E5%B1%86%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E7%AC%AC%E4%B8%80%E5%B1%86%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E7%AC%AC%E4%B8%80%E5%B1%86%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E8%A5%BF%E4%BA%9E%E7%AC%AC%E4%B8%80%E5%B1%86%E5%A4%A7%E5%85%AC%E6%9C%83%E8%AD%B0"
+      }
+     },
+     "extract": "尼西亞第一屆大公會議（或稱第一尼西亞會議、尼西亞公會議）是公元325年，君士坦丁大帝號召在拜占庭尼西亞（今土耳其布爾薩省伊茲尼克）召開的基督教大公會議。此會議乃基督教歷史第一次的歐洲世界性主教會議，確立了一些影響深遠的宗教法規和現今基督教會普遍接納的傳統教義。在羅馬帝國基督教Christianity as the Roman state religion過程中，會議亦為關鍵之一。然而君士坦丁一世在會議之後卻轉向亞流派，打壓支持尼西亞會議決議的派系。\n",
+     "extract_html": "<p><b>尼西亞第一屆大公會議</b>（或稱<b>第一尼西亞會議</b>、<b>尼西亞公會議</b>）是公元325年，君士坦丁大帝號召在拜占庭尼西亞（今土耳其布爾薩省伊茲尼克）召開的基督教大公會議。此會議乃基督教歷史第一次的歐洲世界性主教會議，確立了一些影響深遠的宗教法規和現今基督教會普遍接納的傳統教義。在羅馬帝國基督教<span class=\"ilh-all\"><span class=\"ilh-page\">Christianity as the Roman state religion</span></span>過程中，會議亦為關鍵之一。然而君士坦丁一世在會議之後卻轉向亞流派，打壓支持尼西亞會議決議的派系。\n</p>",
+     "normalizedtitle": "尼西亞第一屆大公會議"
+    },
+    {
+     "type": "standard",
+     "title": "尼西亞信經",
+     "displaytitle": "尼西亞信經",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q207937",
+     "titles": {
+      "canonical": "尼西亞信經",
+      "normalized": "尼西亞信經",
+      "display": "尼西亞信經"
+     },
+     "pageid": 33562,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Nicaea_icon.jpg/330px-Nicaea_icon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 447
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/31/Nicaea_icon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 1388
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94299368",
+     "tid": "9e8bfeb0-f92f-11f1-847a-ec33d418c8b0",
+     "timestamp": "2026-09-11T13:29:14Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E4%BF%A1%E7%B6%93",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E4%BF%A1%E7%B6%93?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E4%BF%A1%E7%B6%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E8%A5%BF%E4%BA%9E%E4%BF%A1%E7%B6%93"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E4%BF%A1%E7%B6%93",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E4%BF%A1%E7%B6%93",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E8%A5%BF%E4%BA%9E%E4%BF%A1%E7%B6%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E8%A5%BF%E4%BA%9E%E4%BF%A1%E7%B6%93"
+      }
+     },
+     "extract": "《尼西亞—君士坦丁堡信經》，又稱尼吉亞信經、奈西亞信經，是西方基督教三大信經之一、東方基督教唯一的信經，也是基督教最古老的祈禱文之一。《尼西亚信经》是第一和第二次大公會議关于基督教信仰的一項基本議決，主張圣子和聖靈出於真神而為真神，受生和發出而非受造；确定了神乃三位一體的理论，正所谓「聖父、聖子和圣灵，三位的神本质为一而并无分裂」。接受並且信奉此信經的有天主教會、東正教會、东方正统教会以及其他新教主要教派（包括浸信会、长老会、神召会、弟兄会、福音派、归正宗、圣公会和信义宗等）。\n",
+     "extract_html": "<p>《<b>尼西亞—君士坦丁堡信經</b>》，又稱<b>尼吉亞信經</b>、<b>奈西亞信經</b>，是西方基督教三大信經之一、東方基督教唯一的信經，也是基督教最古老的祈禱文之一。《尼西亚信经》是第一和第二次大公會議关于基督教信仰的一項基本議決，主張圣子和聖靈出於真神而為真神，受生和發出而非受造；确定了神乃三位一體的理论，正所谓「聖父、聖子和圣灵，三位的神本质为一而并无分裂」。接受並且信奉此信經的有天主教會、東正教會、东方正统教会以及其他新教主要教派（包括浸信会、长老会、神召会、弟兄会、福音派、归正宗、圣公会和信义宗等）。\n</p>",
+     "normalizedtitle": "尼西亞信經"
+    },
+    {
+     "type": "standard",
+     "title": "阿里烏教派",
+     "displaytitle": "阿里烏教派",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q83922",
+     "titles": {
+      "canonical": "阿里烏教派",
+      "normalized": "阿里烏教派",
+      "display": "阿里烏教派"
+     },
+     "pageid": 139904,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95197867",
+     "tid": "43294f90-f87c-11f1-9a67-33247f9b482b",
+     "timestamp": "2026-10-21T02:19:26Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%E7%83%8F%E6%95%99%E6%B4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%E7%83%8F%E6%95%99%E6%B4%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%E7%83%8F%E6%95%99%E6%B4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%87%8C%E7%83%8F%E6%95%99%E6%B4%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%E7%83%8F%E6%95%99%E6%B4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E9%87%8C%E7%83%8F%E6%95%99%E6%B4%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%E7%83%8F%E6%95%99%E6%B4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%87%8C%E7%83%8F%E6%95%99%E6%B4%BE"
+      }
+     },
+     "extract": "阿里烏教派，又譯亞流派，即阿里烏主義，是4世紀亞歷山大正教會的包加里教區長老阿里烏及其支持者的基督徒派別，故稱阿里烏派。認為《聖經》說明耶穌基督次於天父，基督是介於上帝與人之間的神。阿里烏派拒絶使用「本體相同」這個詞語去描述基督（子神）與父神的關係，而是採用「本体相异」來描述。其教導在不同的大公會議中都斥之為異端。另外亞流也反對教會佔有大量財產。\n",
+     "extract_html": "<p><b>阿里烏教派</b>，又譯<b>亞流派</b>，即<b>阿里烏主義</b>，是4世紀亞歷山大正教會的包加里教區長老阿里烏及其支持者的基督徒派別，故稱阿里烏派。認為《聖經》說明耶穌基督次於天父，基督是介於上帝與人之間的神。阿里烏派拒絶使用「本體相同」這個詞語去描述基督（子神）與父神的關係，而是採用「本体相异」來描述。其教導在不同的大公會議中都斥之為異端。另外亞流也反對教會佔有大量財產。\n</p>",
+     "normalizedtitle": "阿里烏教派"
+    }
+   ],
+   "year": 325
+  }
+ ]
+}

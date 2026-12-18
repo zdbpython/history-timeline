@@ -1,0 +1,768 @@
+{
+ "selected": [
+  {
+   "text": "日本登山家田部井淳子擔任女子登山隊副隊長，成為首位登上的女性。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1975年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1975年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2479",
+     "titles": {
+      "canonical": "1975年",
+      "normalized": "1975年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1975年</span></span>"
+     },
+     "pageid": 26285,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Banqiao_Dam_Failure.svg/langzh-330px-Banqiao_Dam_Failure.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 258
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Banqiao_Dam_Failure.svg/langzh-500px-Banqiao_Dam_Failure.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 338,
+      "height": 264
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94821903",
+     "tid": "98171340-f82a-11f1-8790-0419e1f2fbb4",
+     "timestamp": "2026-10-07T11:54:26Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1975%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1975%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1975%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1975%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1975%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1975%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1975%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1975%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1975年"
+    },
+    {
+     "type": "standard",
+     "title": "田部井淳子",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">田部井淳子</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q234491",
+     "titles": {
+      "canonical": "田部井淳子",
+      "normalized": "田部井淳子",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">田部井淳子</span></span>"
+     },
+     "pageid": 3943357,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Junko_Tabei.jpg/330px-Junko_Tabei.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 439
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/71/Junko_Tabei.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1202,
+      "height": 1600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94776656",
+     "tid": "f432cf00-f926-11f1-aae2-e67de7b9bc62",
+     "timestamp": "2026-10-05T16:50:46Z",
+     "description": "日本女性登山家（1939–2016）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%94%B0%E9%83%A8%E4%BA%95%E6%B7%B3%E5%AD%90",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%94%B0%E9%83%A8%E4%BA%95%E6%B7%B3%E5%AD%90?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%94%B0%E9%83%A8%E4%BA%95%E6%B7%B3%E5%AD%90?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%94%B0%E9%83%A8%E4%BA%95%E6%B7%B3%E5%AD%90"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%94%B0%E9%83%A8%E4%BA%95%E6%B7%B3%E5%AD%90",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%94%B0%E9%83%A8%E4%BA%95%E6%B7%B3%E5%AD%90",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%94%B0%E9%83%A8%E4%BA%95%E6%B7%B3%E5%AD%90?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%94%B0%E9%83%A8%E4%BA%95%E6%B7%B3%E5%AD%90"
+      }
+     },
+     "extract": "田部井淳子，出生名石橋淳子，日本登山家，出生於福島縣田村郡三春町，定居於埼玉縣川越市。\n",
+     "extract_html": "<p><b>田部井淳子</b>，出生名<b>石橋淳子</b>，日本登山家，出生於福島縣田村郡三春町，定居於埼玉縣川越市。\n</p>",
+     "normalizedtitle": "田部井淳子"
+    },
+    {
+     "type": "standard",
+     "title": "珠穆朗瑪峰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">珠穆朗瑪峰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q513",
+     "titles": {
+      "canonical": "珠穆朗瑪峰",
+      "normalized": "珠穆朗瑪峰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">珠穆朗瑪峰</span></span>"
+     },
+     "pageid": 15492,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg/330px-Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2000,
+      "height": 1333
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95833096",
+     "tid": "be942ed0-f5c9-11f1-a989-fcaa8a08a4cc",
+     "timestamp": "2026-11-26T05:15:12Z",
+     "description": "地球上最高的山峰",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 27.98833333,
+      "lon": 86.92527778
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%8F%A0%E7%A9%86%E6%9C%97%E7%91%AA%E5%B3%B0"
+      }
+     },
+     "extract": "珠穆朗玛峰，尼泊尔称萨加玛塔峰，西方称埃佛勒斯峰，是喜马拉雅山脉的主峰，是世界第一高峰，海拔8848.86米。\n",
+     "extract_html": "<p><b>珠穆朗玛峰</b>，尼泊尔称<b>萨加玛塔峰</b>，西方称<b>埃佛勒斯峰</b>，是喜马拉雅山脉的主峰，是世界第一高峰，海拔8848.86米。\n</p>",
+     "normalizedtitle": "珠穆朗瑪峰"
+    }
+   ],
+   "year": 1975
+  },
+  {
+   "text": "中國共產黨中央政治局擴大會議通過並發表《五一六通知》，文化大革命開始。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1966年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1966年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2649",
+     "titles": {
+      "canonical": "1966年",
+      "normalized": "1966年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1966年</span></span>"
+     },
+     "pageid": 2696,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/1966-07_1966%E5%B9%B4%E6%B2%B3%E5%8C%97%E5%9C%B0%E9%9C%87%E8%B5%88%E7%81%BE.jpg/330px-1966-07_1966%E5%B9%B4%E6%B2%B3%E5%8C%97%E5%9C%B0%E9%9C%87%E8%B5%88%E7%81%BE.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 246
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e0/1966-07_1966%E5%B9%B4%E6%B2%B3%E5%8C%97%E5%9C%B0%E9%9C%87%E8%B5%88%E7%81%BE.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 752,
+      "height": 561
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96129806",
+     "tid": "aef1ff20-f9e8-11f1-b748-c95b6420c7fc",
+     "timestamp": "2026-12-17T07:08:37Z",
+     "description": "1960年代的第7个年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1966%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1966%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1966%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1966%E5%B9%B4"
+      }
+     },
+     "extract": "1966年是一个平年，第一天从星期六开始。\n",
+     "extract_html": "<p><b>1966年</b>是一个平年，第一天从星期六开始。\n</p>",
+     "normalizedtitle": "1966年"
+    },
+    {
+     "type": "standard",
+     "title": "五一六通知",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">五一六通知</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7260612",
+     "titles": {
+      "canonical": "五一六通知",
+      "normalized": "五一六通知",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">五一六通知</span></span>"
+     },
+     "pageid": 108931,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5516.jpg/330px-%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5516.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 312
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5516.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 812,
+      "height": 768
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92393343",
+     "tid": "054dfa40-f912-11f1-b5e8-9948eb629327",
+     "timestamp": "2026-04-24T00:15:58Z",
+     "description": "历史文件",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%80%E5%85%AD%E9%80%9A%E7%9F%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%80%E5%85%AD%E9%80%9A%E7%9F%A5?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%80%E5%85%AD%E9%80%9A%E7%9F%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%94%E4%B8%80%E5%85%AD%E9%80%9A%E7%9F%A5"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%80%E5%85%AD%E9%80%9A%E7%9F%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%94%E4%B8%80%E5%85%AD%E9%80%9A%E7%9F%A5",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%94%E4%B8%80%E5%85%AD%E9%80%9A%E7%9F%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%94%E4%B8%80%E5%85%AD%E9%80%9A%E7%9F%A5"
+      }
+     },
+     "extract": "1966年5月16日，中共中央政治局擴大會議通过一項《通知》，史稱《五一六通知》，后經“两报一刊”（《人民日报》、《解放军报》、《红旗》杂志）公开发表。《五一六通知》日後成為文化大革命發起的標誌。\n",
+     "extract_html": "<p>1966年5月16日，中共中央政治局擴大會議通过一項《通知》，史稱《<b>五一六通知</b>》，后經“两报一刊”（《人民日报》、《解放军报》、《红旗》杂志）公开发表。《五一六通知》日後成為文化大革命發起的標誌。\n</p>",
+     "normalizedtitle": "五一六通知"
+    },
+    {
+     "type": "standard",
+     "title": "文化大革命",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">文化大革命</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8690",
+     "titles": {
+      "canonical": "文化大革命",
+      "normalized": "文化大革命",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">文化大革命</span></span>"
+     },
+     "pageid": 2140,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/Political_slogan_by_Red_Guards_on_the_campus_of_Fudan_University_1976.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 323,
+      "height": 203
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/Political_slogan_by_Red_Guards_on_the_campus_of_Fudan_University_1976.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 323,
+      "height": 203
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96089444",
+     "tid": "184e4640-fa1b-11f1-a4c2-179007d64017",
+     "timestamp": "2026-12-13T18:27:31Z",
+     "description": "中国1966年至1976年间由中国共产党主席毛泽东发动的重大政治运动",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%96%87%E5%8C%96%E5%A4%A7%E9%9D%A9%E5%91%BD"
+      }
+     },
+     "extract": "文化大革命，简称文革，全称无产阶级文化大革命，是中华人民共和国历史上一场由时任中国共产党中央委员会主席毛泽东发动和领导的全国性政治运动，于1966年5月16日至1976年10月发生在中国大陆境内。各方对文革发动的目的存在不同看法，但一般认为其正式开始于1966年5月16日出台的《五一六通知》，普遍认为文革长达十年之久，对中国社会产生了巨大而深远的影响，并受到邓小平等人及其后中央领导层的全面否定，被后世负面评价为“十年内乱”、“十年动乱”、“十年浩劫”。\n",
+     "extract_html": "<p><b>文化大革命</b>，简称<b>文革</b>，全称<b>无产阶级文化大革命</b>，是中华人民共和国历史上一场由时任中国共产党中央委员会主席毛泽东发动和领导的全国性政治运动，于1966年5月16日至1976年10月发生在中国大陆境内。各方对文革发动的目的存在不同看法，但一般认为其正式开始于1966年5月16日出台的《五一六通知》，普遍认为文革长达十年之久，对中国社会产生了巨大而深远的影响，并受到邓小平等人及其后中央领导层的全面否定，被后世负面评价为“十年内乱”、“十年动乱”、“十年浩劫”。\n</p>",
+     "normalizedtitle": "文化大革命"
+    }
+   ],
+   "year": 1966
+  },
+  {
+   "text": "美國電影藝術與科學學院在加利福尼亞州舉行第一屆奧斯卡金像獎的頒獎典禮。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1929年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1929年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18792",
+     "titles": {
+      "canonical": "1929年",
+      "normalized": "1929年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1929年</span></span>"
+     },
+     "pageid": 26497,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96121444",
+     "tid": "d0f625b0-f948-11f1-b191-c7bc4537b746",
+     "timestamp": "2026-12-16T12:04:08Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1929%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1929%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1929%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1929%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1929%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1929%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1929%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1929%E5%B9%B4"
+      }
+     },
+     "extract": "1929年是一個平年，第一天從星期二開始。\n",
+     "extract_html": "<p><b>1929年</b>是一個平年，第一天從星期二開始。\n</p>",
+     "normalizedtitle": "1929年"
+    },
+    {
+     "type": "standard",
+     "title": "加利福尼亚州",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">加利福尼亚州</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q99",
+     "titles": {
+      "canonical": "加利福尼亚州",
+      "normalized": "加利福尼亚州",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">加利福尼亚州</span></span>"
+     },
+     "pageid": 13383,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_California.svg/langzh-330px-Flag_of_California.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_California.svg/langzh-960px-Flag_of_California.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95400370",
+     "tid": "9dda4510-f8e6-11f1-965e-e3d7be1d6a58",
+     "timestamp": "2026-11-04T09:02:59Z",
+     "description": "美國州份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A%E5%B7%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A%E5%B7%9E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A%E5%B7%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A%E5%B7%9E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A%E5%B7%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A%E5%B7%9E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A%E5%B7%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8A%A0%E5%88%A9%E7%A6%8F%E5%B0%BC%E4%BA%9A%E5%B7%9E"
+      }
+     },
+     "extract": "加利福尼亚州，簡稱加州，是美国西部太平洋沿岸的一个州。面積列美國第三；人口為3,918萬，列美國各州第一。州首府是萨克拉门托。在地理、地貌、物產、人口構成方面都具有多样化的特點。加州有一别名叫做“金州”，邮政缩写是CA，此外尚有英文昵称为Cali。州內的大洛杉矶地区及舊金山灣區分別為美國第二及第五大都會區，人口分別為1,870萬及880萬人。洛杉矶為全州最大城市，且為美國第二大城市，僅次於纽约。洛杉矶县是美國人口最多的縣；聖貝納迪諾縣為美國面積最大的縣。\n",
+     "extract_html": "<p><b>加利福尼亚州</b>，簡稱<b>加州</b>，是美国西部太平洋沿岸的一个州。面積列美國第三；人口為3,918萬，列美國各州第一。州首府是萨克拉门托。在地理、地貌、物產、人口構成方面都具有多样化的特點。加州有一别名叫做“<b>金州</b>”，邮政缩写是<b>CA</b>，此外尚有英文昵称为<b>Cali</b>。州內的大洛杉矶地区及舊金山灣區分別為美國第二及第五大都會區，人口分別為1,870萬及880萬人。洛杉矶為全州<span class=\"ilh-all\"><span class=\"ilh-page\">最大城市</span></span>，且為美國第二大城市，僅次於纽约。洛杉矶县是美國人口最多的縣；聖貝納迪諾縣為美國面積最大的縣。\n</p>",
+     "normalizedtitle": "加利福尼亚州"
+    },
+    {
+     "type": "standard",
+     "title": "好莱坞",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">好莱坞</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q34006",
+     "titles": {
+      "canonical": "好莱坞",
+      "normalized": "好莱坞",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">好莱坞</span></span>"
+     },
+     "pageid": 41983,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/HollywoodSign.jpg/330px-HollywoodSign.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/HollywoodSign.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3456,
+      "height": 2304
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96085696",
+     "tid": "47c139b0-f8e9-11f1-beeb-1afe09ed535d",
+     "timestamp": "2026-12-13T11:06:47Z",
+     "description": "美國加州洛杉磯地區",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 34.10166667,
+      "lon": -118.32666667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E8%8E%B1%E5%9D%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E8%8E%B1%E5%9D%9E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E8%8E%B1%E5%9D%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%BD%E8%8E%B1%E5%9D%9E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E8%8E%B1%E5%9D%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%BD%E8%8E%B1%E5%9D%9E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E8%8E%B1%E5%9D%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%BD%E8%8E%B1%E5%9D%9E"
+      }
+     },
+     "extract": "好莱坞 是美國加州洛杉磯中部地區的一個社區，現今已成為美國電影業及其相關人員的象徵和通稱。區內有許多工作室，如哥倫比亞影業、迪士尼、派拉蒙影業、華納兄弟和環球影業都在區內陸續成立，至今派拉蒙影業仍在該地設有工作室。\n",
+     "extract_html": "<p><b>好莱坞</b> 是美國加州洛杉磯中部地區的一個社區，現今已成為美國電影業及其相關人員的象徵和通稱。區內有許多工作室，如哥倫比亞影業、迪士尼、派拉蒙影業、華納兄弟和環球影業都在區內陸續成立，至今派拉蒙影業仍在該地設有工作室。\n</p>",
+     "normalizedtitle": "好莱坞"
+    },
+    {
+     "type": "standard",
+     "title": "奥斯卡金像奖",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥斯卡金像奖</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19020",
+     "titles": {
+      "canonical": "奥斯卡金像奖",
+      "normalized": "奥斯卡金像奖",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥斯卡金像奖</span></span>"
+     },
+     "pageid": 7639,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/d/dc/Academy_Award_trophy.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 219,
+      "height": 397
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/d/dc/Academy_Award_trophy.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 219,
+      "height": 397
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94566003",
+     "tid": "d921e9f0-f70d-11f1-a240-696e06b46834",
+     "timestamp": "2026-09-25T19:37:32Z",
+     "description": "年度頒發的電影成就獎項",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E5%8D%A1%E9%87%91%E5%83%8F%E5%A5%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E5%8D%A1%E9%87%91%E5%83%8F%E5%A5%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E5%8D%A1%E9%87%91%E5%83%8F%E5%A5%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E6%96%AF%E5%8D%A1%E9%87%91%E5%83%8F%E5%A5%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E5%8D%A1%E9%87%91%E5%83%8F%E5%A5%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A5%E6%96%AF%E5%8D%A1%E9%87%91%E5%83%8F%E5%A5%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E6%96%AF%E5%8D%A1%E9%87%91%E5%83%8F%E5%A5%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E6%96%AF%E5%8D%A1%E9%87%91%E5%83%8F%E5%A5%96"
+      }
+     },
+     "extract": "学院奖，全名學院功績獎，通稱奧斯卡金像獎、金獎、奥斯卡奖、奧斯卡，是每年由美國影藝學院組織與頒發，旨在鼓励過去一年間优秀电影创作、发展獎勵活動，不仅是美国电影業界年度最重要活動，亦是目前最受世界矚目的電影獎之一。目前設有20多个不同奖项，囊括了各种电影类型。身為世界历史最悠久演藝獎勵活動，其在美國演藝業界地位与针对流行音乐的格莱美奖、针对电视的艾美奖、针对舞台劇的托尼獎相当，而这些奖也都是以奧斯卡金像獎为榜样而創建的。\n",
+     "extract_html": "<p><b>学院奖</b>，全名<b>學院功績獎</b>，通稱<b>奧斯卡金像獎</b>、<b>金獎</b>、<b>奥斯卡奖</b>、<b>奧斯卡</b>，是每年由美國影藝學院組織與頒發，旨在鼓励過去一年間优秀电影创作、发展獎勵活動，不仅是美国电影業界年度最重要活動，亦是目前最受世界矚目的電影獎之一。目前設有20多个不同奖项，囊括了各种电影类型。身為世界历史最悠久演藝獎勵活動，其在美國演藝業界地位与针对流行音乐的格莱美奖、针对电视的艾美奖、针对舞台劇的托尼獎相当，而这些奖也都是以奧斯卡金像獎为榜样而創建的。\n</p>",
+     "normalizedtitle": "奥斯卡金像奖"
+    }
+   ],
+   "year": 1929
+  },
+  {
+   "text": "法國總統帕特里斯·麥克馬洪（圖）罷免支持共和制的總理朱爾·西蒙內閣，引發政治危機。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1877年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1877年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7773",
+     "titles": {
+      "canonical": "1877年",
+      "normalized": "1877年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1877年</span></span>"
+     },
+     "pageid": 15406,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93415857",
+     "tid": "cc853550-f7fb-11f1-aeec-c6007234a1c8",
+     "timestamp": "2026-07-11T10:28:48Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1877%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1877%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1877%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1877年"
+    },
+    {
+     "type": "standard",
+     "title": "法兰西第三共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法兰西第三共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q70802",
+     "titles": {
+      "canonical": "法兰西第三共和国",
+      "normalized": "法兰西第三共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法兰西第三共和国</span></span>"
+     },
+     "pageid": 129022,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-330px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-960px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95234450",
+     "tid": "01d03520-fa86-11f1-befe-d6a1c4bcdbcd",
+     "timestamp": "2026-10-24T10:13:21Z",
+     "description": "1870年至1940年法国",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.81666667,
+      "lon": 2.48333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "法兰西第三共和国 是近代法國於1870年法兰西第二帝国崩潰至1940年7月10日维希法国成立間的政體，為議會共和國。該國是世界第二大殖民帝国，長期在農業、工業、软实力及軍事上位列全球前列，但在適齡人口數量與政治穩定上則遠不及其他強國，最終在第二次世界大戰中崩潰。\n",
+     "extract_html": "<p><b>法兰西第三共和国</b> 是近代法國於1870年法兰西第二帝国崩潰至1940年7月10日维希法国成立間的政體，為議會共和國。該國是世界第二大殖民帝国，長期在農業、工業、软实力及軍事上位列全球前列，但在適齡人口數量與政治穩定上則遠不及其他強國，最終在第二次世界大戰中崩潰。\n</p>",
+     "normalizedtitle": "法兰西第三共和国"
+    }
+   ],
+   "year": 1877
+  },
+  {
+   "text": "在第四次十字軍東征成功佔領君士坦丁堡後，鮑德溫一世加冕成為首位拉丁帝國皇帝。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1204年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1204年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5228",
+     "titles": {
+      "canonical": "1204年",
+      "normalized": "1204年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1204年</span></span>"
+     },
+     "pageid": 14725,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92806271",
+     "tid": "e847e400-f4cb-11f1-a283-06eb5284bc32",
+     "timestamp": "2026-05-26T15:11:43Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1204%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1204%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1204%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1204%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1204%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1204%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1204%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1204%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1204年"
+    },
+    {
+     "type": "standard",
+     "title": "第四次十字军东征",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第四次十字军东征</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q51656",
+     "titles": {
+      "canonical": "第四次十字军东征",
+      "normalized": "第四次十字军东征",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第四次十字军东征</span></span>"
+     },
+     "pageid": 107530,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/ConquestOfConstantinopleByTheCrusadersIn1204.jpg/330px-ConquestOfConstantinopleByTheCrusadersIn1204.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 205
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/ConquestOfConstantinopleByTheCrusadersIn1204.jpg/3840px-ConquestOfConstantinopleByTheCrusadersIn1204.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4254,
+      "height": 2649
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93133315",
+     "tid": "e58cf4b0-f8e7-11f1-aa5e-5f3349a0f02d",
+     "timestamp": "2026-06-19T20:34:11Z",
+     "description": "古代西方天主教世界的一次軍事行動",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E5%9B%9B%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81"
+      }
+     },
+     "extract": "第四次十字軍東征（1202-1204年）是由教宗依诺增爵三世发起的一次西方天主教世界军事行動，目的本來是要进攻阿尤布王朝所在的埃及，收復被穆斯林控制的圣城耶路撒冷。然而一系列經濟和政治事件最終導致十字軍軍隊攻陷君士坦丁堡，這座被东方基督徒所控制的東羅馬帝國首都。\n",
+     "extract_html": "<p><b>第四次十字軍東征</b>（1202-1204年）是由教宗依诺增爵三世发起的一次西方天主教世界军事行動，目的本來是要进攻阿尤布王朝所在的埃及，收復被穆斯林控制的圣城耶路撒冷。然而一系列經濟和政治事件最終導致十字軍軍隊攻陷君士坦丁堡，這座被东方基督徒所控制的東羅馬帝國首都。\n</p>",
+     "normalizedtitle": "第四次十字军东征"
+    },
+    {
+     "type": "standard",
+     "title": "君士坦丁堡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁堡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q16869",
+     "titles": {
+      "canonical": "君士坦丁堡",
+      "normalized": "君士坦丁堡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁堡</span></span>"
+     },
+     "pageid": 23190,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Byzantine_Constantinople-en.png/330px-Byzantine_Constantinople-en.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 298
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Byzantine_Constantinople-en.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3200,
+      "height": 2888
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96121192",
+     "tid": "277ecb40-f9d4-11f1-bfc6-c171fb25caf5",
+     "timestamp": "2026-12-16T11:41:39Z",
+     "coordinates": {
+      "lat": 41.0125,
+      "lon": 28.98
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1"
+      }
+     },
+     "extract": "君士坦丁堡，又譯康斯坦丁堡，是土耳其最大城市伊斯坦堡的舊名，現在則指伊斯坦堡金角湾與马尔马拉海之間的地區。它曾经是羅馬帝国、東羅馬帝國（拜占庭帝国）、拉丁帝国和奥斯曼帝国的首都，並在歷史上多次成為世界第一大城市。\n",
+     "extract_html": "<p><b>君士坦丁堡</b>，又譯<b>康斯坦丁堡</b>，是土耳其最大城市伊斯坦堡的舊名，現在則指伊斯坦堡金角湾與马尔马拉海之間的地區。它曾经是羅馬帝国、東羅馬帝國（拜占庭帝国）、拉丁帝国和奥斯曼帝国的首都，並在歷史上多次成為<span class=\"ilh-all ilh-blue\"><span class=\"ilh-page\">世界第一大城市</span></span>。\n</p>",
+     "normalizedtitle": "君士坦丁堡"
+    }
+   ],
+   "year": 1204
+  }
+ ]
+}

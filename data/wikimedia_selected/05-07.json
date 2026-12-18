@@ -1,0 +1,988 @@
+{
+ "selected": [
+  {
+   "text": "越南獨立同盟會領導的越南人民軍攻下法國軍隊駐守的奠邊府市，奠邊府戰役結束。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1954年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1954年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18581",
+     "titles": {
+      "canonical": "1954年",
+      "normalized": "1954年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1954年</span></span>"
+     },
+     "pageid": 31366,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93810567",
+     "tid": "62744aa0-f97e-11f1-95d9-4dfc6cfe8428",
+     "timestamp": "2026-08-08T06:06:52Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1954%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1954%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1954%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1954%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1954%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1954%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1954%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1954%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1954年"
+    },
+    {
+     "type": "standard",
+     "title": "越南獨立同盟會",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">越南獨立同盟會</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q190949",
+     "titles": {
+      "canonical": "越南獨立同盟會",
+      "normalized": "越南獨立同盟會",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">越南獨立同盟會</span></span>"
+     },
+     "pageid": 266024,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Flag_of_North_Vietnam_%281945%E2%80%931955%29.svg/langzh-330px-Flag_of_North_Vietnam_%281945%E2%80%931955%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Flag_of_North_Vietnam_%281945%E2%80%931955%29.svg/langzh-960px-Flag_of_North_Vietnam_%281945%E2%80%931955%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94765825",
+     "tid": "e8118bd0-f92b-11f1-ad28-762d4200bebb",
+     "timestamp": "2026-10-05T05:04:59Z",
+     "description": "组织",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E7%8D%A8%E7%AB%8B%E5%90%8C%E7%9B%9F%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E7%8D%A8%E7%AB%8B%E5%90%8C%E7%9B%9F%E6%9C%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E7%8D%A8%E7%AB%8B%E5%90%8C%E7%9B%9F%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B6%8A%E5%8D%97%E7%8D%A8%E7%AB%8B%E5%90%8C%E7%9B%9F%E6%9C%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E7%8D%A8%E7%AB%8B%E5%90%8C%E7%9B%9F%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B6%8A%E5%8D%97%E7%8D%A8%E7%AB%8B%E5%90%8C%E7%9B%9F%E6%9C%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E7%8D%A8%E7%AB%8B%E5%90%8C%E7%9B%9F%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B6%8A%E5%8D%97%E7%8D%A8%E7%AB%8B%E5%90%8C%E7%9B%9F%E6%9C%83"
+      }
+     },
+     "extract": "越南獨立同盟會，簡稱越盟，於1941年成立。\n",
+     "extract_html": "<p><b>越南獨立同盟會</b>，簡稱<b>越盟</b>，於1941年成立。\n</p>",
+     "normalizedtitle": "越南獨立同盟會"
+    },
+    {
+     "type": "standard",
+     "title": "越南人民军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">越南人民军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3936506",
+     "titles": {
+      "canonical": "越南人民军",
+      "normalized": "越南人民军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">越南人民军</span></span>"
+     },
+     "pageid": 1093215,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Emblem_VPA.svg/langzh-330px-Emblem_VPA.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Emblem_VPA.svg/langzh-960px-Emblem_VPA.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 593,
+      "height": 593
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95813649",
+     "tid": "a86831c0-f5e6-11f1-bbb9-c076b68d040d",
+     "timestamp": "2026-11-25T05:50:05Z",
+     "description": "越南社会主义共和国的武装力量",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%B0%91%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%B0%91%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%B0%91%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%B0%91%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%B0%91%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%B0%91%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%B0%91%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B6%8A%E5%8D%97%E4%BA%BA%E6%B0%91%E5%86%9B"
+      }
+     },
+     "extract": "\n越南人民军，越南官方亦称作越南人民军队，是越南社会主义共和国的武装力量。其组成包括陆军、海军、空军、边防部队、网络空间作战司令部以及胡志明陵墓保卫司令部。\n",
+     "extract_html": "<p><br />\n<b>越南人民军</b>，越南官方亦称作<b>越南人民军队</b>，是越南社会主义共和国的武装力量。其组成包括陆军、海军、空军、边防部队、网络空间作战司令部以及胡志明陵墓保卫司令部。\n</p>",
+     "normalizedtitle": "越南人民军"
+    },
+    {
+     "type": "standard",
+     "title": "奠邊府市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奠邊府市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q36027",
+     "titles": {
+      "canonical": "奠邊府市",
+      "normalized": "奠邊府市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奠邊府市</span></span>"
+     },
+     "pageid": 177746,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/A_route_in_Dien_Bien_Phu.jpg/330px-A_route_in_Dien_Bien_Phu.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/18/A_route_in_Dien_Bien_Phu.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2048,
+      "height": 1536
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94983410",
+     "tid": "8c043600-f942-11f1-8532-ef13c42ad857",
+     "timestamp": "2026-10-12T21:06:28Z",
+     "description": "越南城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A0%E9%82%8A%E5%BA%9C%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A0%E9%82%8A%E5%BA%9C%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A0%E9%82%8A%E5%BA%9C%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A0%E9%82%8A%E5%BA%9C%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A0%E9%82%8A%E5%BA%9C%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A0%E9%82%8A%E5%BA%9C%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A0%E9%82%8A%E5%BA%9C%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A0%E9%82%8A%E5%BA%9C%E5%B8%82"
+      }
+     },
+     "extract": "奠邊府市 是越南西北部奠邊省省莅，市区位於芒青谷地，緊臨上寮，南北長約18公里，東西寬約6公里。\n",
+     "extract_html": "<p><b>奠邊府市</b> 是越南西北部奠邊省省莅，市区位於芒青谷地，緊臨上寮，南北長約18公里，東西寬約6公里。\n</p>",
+     "normalizedtitle": "奠邊府市"
+    },
+    {
+     "type": "standard",
+     "title": "奠邊府戰役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奠邊府戰役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q604897",
+     "titles": {
+      "canonical": "奠邊府戰役",
+      "normalized": "奠邊府戰役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奠邊府戰役</span></span>"
+     },
+     "pageid": 103632,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Dien_bien_phu_castor_or_siege_deinterlaced.png/330px-Dien_bien_phu_castor_or_siege_deinterlaced.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/05/Dien_bien_phu_castor_or_siege_deinterlaced.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 640,
+      "height": 480
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95252537",
+     "tid": "19d4ce20-fa3a-11f1-a471-aa7b74f4e08e",
+     "timestamp": "2026-10-25T05:55:17Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A0%E9%82%8A%E5%BA%9C%E6%88%B0%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A0%E9%82%8A%E5%BA%9C%E6%88%B0%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A0%E9%82%8A%E5%BA%9C%E6%88%B0%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A0%E9%82%8A%E5%BA%9C%E6%88%B0%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A0%E9%82%8A%E5%BA%9C%E6%88%B0%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A0%E9%82%8A%E5%BA%9C%E6%88%B0%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A0%E9%82%8A%E5%BA%9C%E6%88%B0%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A0%E9%82%8A%E5%BA%9C%E6%88%B0%E5%BD%B9"
+      }
+     },
+     "extract": "奠边府战役 是第一次印度支那戰爭中法國與越南民主共和國間的最後一場主要戰鬥，發生於1954年。作战一方為武元甲手下的越盟军队，另一方為法國的遠東遠征軍空降兵與殖民軍，战役发生於越南北部足以扭轉戰局的戰略重地奠边府村附近。\n",
+     "extract_html": "<p><b>奠边府战役</b> 是第一次印度支那戰爭中法國與越南民主共和國間的最後一場主要戰鬥，發生於1954年。作战一方為武元甲手下的越盟军队，另一方為法國的遠東遠征軍空降兵與殖民軍，战役发生於越南北部足以扭轉戰局的戰略重地奠边府村附近。\n</p>",
+     "normalizedtitle": "奠邊府戰役"
+    }
+   ],
+   "year": 1954
+  },
+  {
+   "text": "英國盧西塔尼亞號郵輪在愛爾蘭外海遭到德國U-20號潛艦擊沉，造成1,198人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1915年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1915年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2084",
+     "titles": {
+      "canonical": "1915年",
+      "normalized": "1915年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1915年</span></span>"
+     },
+     "pageid": 19533,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95849428",
+     "tid": "ee360ab0-f82a-11f1-9156-1b42779f9b27",
+     "timestamp": "2026-11-27T01:05:29Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1915%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1915%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1915%E5%B9%B4"
+      }
+     },
+     "extract": "1915年是一個平年，第一天從星期五開始。\n",
+     "extract_html": "<p><b>1915年</b>是一個平年，第一天從星期五開始。\n</p>",
+     "normalizedtitle": "1915年"
+    },
+    {
+     "type": "standard",
+     "title": "U-20号潜艇_(1912年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">U-20号潜艇 (1912年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q698755",
+     "titles": {
+      "canonical": "U-20号潜艇_(1912年)",
+      "normalized": "U-20号潜艇 (1912年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">U-20号潜艇 (1912年)</span></span>"
+     },
+     "pageid": 7505346,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/U-Boote_Kiel_1914.jpg/330px-U-Boote_Kiel_1914.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/U-Boote_Kiel_1914.jpg/3840px-U-Boote_Kiel_1914.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5117,
+      "height": 3417
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93364926",
+     "tid": "ced7c010-f928-11f1-b967-d951c6a5122d",
+     "timestamp": "2026-07-08T07:43:17Z",
+     "coordinates": {
+      "lat": 56.58333333,
+      "lon": 8.13055556
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/U-20%E5%8F%B7%E6%BD%9C%E8%89%87_(1912%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/U-20%E5%8F%B7%E6%BD%9C%E8%89%87_(1912%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/U-20%E5%8F%B7%E6%BD%9C%E8%89%87_(1912%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:U-20%E5%8F%B7%E6%BD%9C%E8%89%87_(1912%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/U-20%E5%8F%B7%E6%BD%9C%E8%89%87_(1912%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/U-20%E5%8F%B7%E6%BD%9C%E8%89%87_(1912%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/U-20%E5%8F%B7%E6%BD%9C%E8%89%87_(1912%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:U-20%E5%8F%B7%E6%BD%9C%E8%89%87_(1912%E5%B9%B4)"
+      }
+     },
+     "extract": "陛下之20号潜艇 是德意志帝国海军建造的一艘潜艇或称U艇。它由但泽的帝国船厂承建，于1912年12月18日下水，至1913年8月5日交付使用。U-20号是在第一次世界大战海战期间服役的329艘德国潜艇之一，并参加了不列颠群岛周边的作战行动。1915年5月7日，该艇因击沉英国远洋客轮卢西塔尼亚号而声名狼藉，此举也戏剧性地改变了第一次世界大战的进程。\n",
+     "extract_html": "<p><b>陛下之20号潜艇</b> 是德意志帝国海军建造的一艘潜艇或称U艇。它由但泽的帝国船厂承建，于1912年12月18日下水，至1913年8月5日<span class=\"ilh-all\"><span class=\"ilh-page\">交付使用</span></span>。U-20号是在第一次世界大战海战期间服役的329艘德国潜艇之一，并参加了不列颠群岛周边的作战行动。1915年5月7日，该艇因击沉英国远洋客轮卢西塔尼亚号而声名狼藉，此举也戏剧性地改变了第一次世界大战的进程。\n</p>",
+     "normalizedtitle": "U-20号潜艇 (1912年)"
+    },
+    {
+     "type": "standard",
+     "title": "無限制潛艇戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">無限制潛艇戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1119089",
+     "titles": {
+      "canonical": "無限制潛艇戰",
+      "normalized": "無限制潛艇戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">無限制潛艇戰</span></span>"
+     },
+     "pageid": 193389,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Gari-Melchers-War-Highsmith.jpeg/330px-Gari-Melchers-War-Highsmith.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 113
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Gari-Melchers-War-Highsmith.jpeg/3840px-Gari-Melchers-War-Highsmith.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5436,
+      "height": 1865
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93928923",
+     "tid": "fe098e00-f805-11f1-a0d0-22e7e6cdde97",
+     "timestamp": "2026-08-17T14:51:37Z",
+     "description": "使用潜艇对民用或军用目标进行不加限制的打击",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%84%A1%E9%99%90%E5%88%B6%E6%BD%9B%E8%89%87%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%84%A1%E9%99%90%E5%88%B6%E6%BD%9B%E8%89%87%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%84%A1%E9%99%90%E5%88%B6%E6%BD%9B%E8%89%87%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%84%A1%E9%99%90%E5%88%B6%E6%BD%9B%E8%89%87%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%84%A1%E9%99%90%E5%88%B6%E6%BD%9B%E8%89%87%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%84%A1%E9%99%90%E5%88%B6%E6%BD%9B%E8%89%87%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%84%A1%E9%99%90%E5%88%B6%E6%BD%9B%E8%89%87%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%84%A1%E9%99%90%E5%88%B6%E6%BD%9B%E8%89%87%E6%88%B0"
+      }
+     },
+     "extract": "無限制潛艇戰 是不予以警告就攻击商船的海战。这种做法跟传统上的海上抢劫不同，海上抢劫会给予警告，让商船有机会抛弃货物把命留下。\n",
+     "extract_html": "<p><b>無限制潛艇戰</b> 是不予以警告就攻击商船的海战。这种做法跟传统上的海上抢劫不同，海上抢劫会给予警告，让商船有机会抛弃货物把命留下。\n</p>",
+     "normalizedtitle": "無限制潛艇戰"
+    }
+   ],
+   "year": 1915
+  },
+  {
+   "text": "德國作曲家路德維希·范·貝多芬創作的作品《第9號交響曲》在維也納劇院首次演出。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1824年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1824年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6994",
+     "titles": {
+      "canonical": "1824年",
+      "normalized": "1824年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1824年</span></span>"
+     },
+     "pageid": 15348,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860203",
+     "tid": "fc7fd920-f636-11f1-87bc-4f880d2cd44e",
+     "timestamp": "2026-05-31T00:42:15Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1824%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1824%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1824%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1824%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1824%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1824%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1824%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1824%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1824年"
+    },
+    {
+     "type": "standard",
+     "title": "路德维希·范·贝多芬",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">路德维希·范·贝多芬</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q255",
+     "titles": {
+      "canonical": "路德维希·范·贝多芬",
+      "normalized": "路德维希·范·贝多芬",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">路德维希·范·贝多芬</span></span>"
+     },
+     "pageid": 2247,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/BeethovenFXD.jpg/330px-BeethovenFXD.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 397
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/BeethovenFXD.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3812,
+      "height": 4583
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96011047",
+     "tid": "f1f8f8c0-f5fe-11f1-ba7d-6170a3fd3926",
+     "timestamp": "2026-12-07T06:24:11Z",
+     "description": "古典至浪漫主义时期的德意志作曲家和钢琴家（1770－1827）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%C2%B7%E8%8C%83%C2%B7%E8%B4%9D%E5%A4%9A%E8%8A%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%C2%B7%E8%8C%83%C2%B7%E8%B4%9D%E5%A4%9A%E8%8A%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%C2%B7%E8%8C%83%C2%B7%E8%B4%9D%E5%A4%9A%E8%8A%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%C2%B7%E8%8C%83%C2%B7%E8%B4%9D%E5%A4%9A%E8%8A%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%C2%B7%E8%8C%83%C2%B7%E8%B4%9D%E5%A4%9A%E8%8A%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%C2%B7%E8%8C%83%C2%B7%E8%B4%9D%E5%A4%9A%E8%8A%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%C2%B7%E8%8C%83%C2%B7%E8%B4%9D%E5%A4%9A%E8%8A%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B7%AF%E5%BE%B7%E7%BB%B4%E5%B8%8C%C2%B7%E8%8C%83%C2%B7%E8%B4%9D%E5%A4%9A%E8%8A%AC"
+      }
+     },
+     "extract": "路德維希·范·貝多芬，德国作曲家、鋼琴演奏家。貝多芬上承古典樂派傳統，下啟浪漫樂派之風格與精神，因而在音樂史上佔有重要的地位。贝多芬虽然经历听力下降，仍一直创作音乐，他一生創作了9部交響曲、36首鋼琴奏鳴曲 、10部小提琴奏鳴曲、16首弦樂四重奏、1部歌劇及2部彌撒曲等等。這些作品無論是在曲式、和聲以及織體上都有重大創新，影響了音樂發展史，其中32首钢琴奏鸣曲，第三、第五、第六、第九交响曲和《庄严弥撒》是其代表作，尤其聞名。1827年贝多芬因病逝世。在漢字文化圈，貝多芬有「樂聖」之尊稱。\n",
+     "extract_html": "<p><b>路德維希·范·貝多芬</b>，德国作曲家、鋼琴演奏家。貝多芬上承古典樂派傳統，下啟浪漫樂派之風格與精神，因而在音樂史上佔有重要的地位。贝多芬虽然经历听力下降，仍一直创作音乐，他一生創作了9部交響曲、36首鋼琴奏鳴曲 、10部小提琴奏鳴曲、16首弦樂四重奏、1部歌劇及2部彌撒曲等等。這些作品無論是在曲式、和聲以及織體上都有重大創新，影響了音樂發展史，其中32首钢琴奏鸣曲，第三、第五、第六、第九交响曲和《庄严弥撒》是其代表作，尤其聞名。1827年贝多芬因病逝世。在漢字文化圈，貝多芬有「<b>樂聖</b>」之尊稱。\n</p>",
+     "normalizedtitle": "路德维希·范·贝多芬"
+    },
+    {
+     "type": "standard",
+     "title": "第9號交響曲_(貝多芬)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第9號交響曲 (貝多芬)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11989",
+     "titles": {
+      "canonical": "第9號交響曲_(貝多芬)",
+      "normalized": "第9號交響曲 (貝多芬)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第9號交響曲 (貝多芬)</span></span>"
+     },
+     "pageid": 6410,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ninth_Symphony_original.png/330px-Ninth_Symphony_original.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 260
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ninth_Symphony_original.png/3840px-Ninth_Symphony_original.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4096,
+      "height": 3233
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95653946",
+     "tid": "ce2c8bf0-f928-11f1-b822-6f3f7ac1923b",
+     "timestamp": "2026-11-17T10:05:12Z",
+     "description": "贝多芬所作带合唱的交响曲",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC9%E8%99%9F%E4%BA%A4%E9%9F%BF%E6%9B%B2_(%E8%B2%9D%E5%A4%9A%E8%8A%AC)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AC%AC9%E8%99%9F%E4%BA%A4%E9%9F%BF%E6%9B%B2_(%E8%B2%9D%E5%A4%9A%E8%8A%AC)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC9%E8%99%9F%E4%BA%A4%E9%9F%BF%E6%9B%B2_(%E8%B2%9D%E5%A4%9A%E8%8A%AC)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC9%E8%99%9F%E4%BA%A4%E9%9F%BF%E6%9B%B2_(%E8%B2%9D%E5%A4%9A%E8%8A%AC)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC9%E8%99%9F%E4%BA%A4%E9%9F%BF%E6%9B%B2_(%E8%B2%9D%E5%A4%9A%E8%8A%AC)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AC%AC9%E8%99%9F%E4%BA%A4%E9%9F%BF%E6%9B%B2_(%E8%B2%9D%E5%A4%9A%E8%8A%AC)",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC9%E8%99%9F%E4%BA%A4%E9%9F%BF%E6%9B%B2_(%E8%B2%9D%E5%A4%9A%E8%8A%AC)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC9%E8%99%9F%E4%BA%A4%E9%9F%BF%E6%9B%B2_(%E8%B2%9D%E5%A4%9A%E8%8A%AC)"
+      }
+     },
+     "extract": "d小調《第九交響曲》，第一百二十五作品，是貝多芬於1818年至1824年間創作的四樂章交響曲，也是他完成的最後一部交響曲。該作品是古典音樂中最為人所熟知的作品之一。該作品篇幅宏大，演奏全曲需約一小時。\n",
+     "extract_html": "<p><b>d小調<span class=\"zhwiki-template-nowork\">《第九交響曲》</span></b>，第一百二十五作品，是貝多芬於1818年至1824年間創作的四樂章交響曲，也是他完成的最後一部交響曲。該作品是古典音樂中最為人所熟知的作品之一。該作品篇幅宏大，演奏全曲需約一小時。\n</p>",
+     "normalizedtitle": "第9號交響曲 (貝多芬)"
+    },
+    {
+     "type": "standard",
+     "title": "維也納",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">維也納</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1741",
+     "titles": {
+      "canonical": "維也納",
+      "normalized": "維也納",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">維也納</span></span>"
+     },
+     "pageid": 50446,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Montage_of_Vienna.jpg/330px-Montage_of_Vienna.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 328
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Montage_of_Vienna.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3200,
+      "height": 3184
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96069480",
+     "tid": "3028bde0-f912-11f1-bc18-f33abdb22aa3",
+     "timestamp": "2026-12-12T03:37:02Z",
+     "description": "奧地利首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.2,
+      "lon": 16.38333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E4%B9%9F%E7%B4%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E4%B9%9F%E7%B4%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E4%B9%9F%E7%B4%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B6%AD%E4%B9%9F%E7%B4%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E4%B9%9F%E7%B4%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%B6%AD%E4%B9%9F%E7%B4%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E4%B9%9F%E7%B4%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B6%AD%E4%B9%9F%E7%B4%8D"
+      }
+     },
+     "extract": "維也納邦 德語音譯維恩，是奥地利的首都，也是該國最大城市，同時是奧地利九個州之一。維也納是奧地利的首要型都市，有著188.9萬人口，作為奧地利政治、經濟、文化之中心，維也納的人口數在歐盟城市中名列第六。\n",
+     "extract_html": "<p><b>維也納邦</b> 德語音譯<b>維恩</b>，是奥地利的首都，也是該國最大城市，同時是奧地利九個州之一。維也納是奧地利的首要型都市，有著188.9萬人口，作為奧地利政治、經濟、文化之中心，維也納的人口數在歐盟城市中名列第六。\n</p>",
+     "normalizedtitle": "維也納"
+    }
+   ],
+   "year": 1824
+  },
+  {
+   "text": "要求國民公會確立最高主宰崇拜",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1794年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1794年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7811",
+     "titles": {
+      "canonical": "1794年",
+      "normalized": "1794年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1794年</span></span>"
+     },
+     "pageid": 15315,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860142",
+     "tid": "ba8fec10-f773-11f1-a32d-af17cb048d90",
+     "timestamp": "2026-05-31T00:32:56Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1794%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1794%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1794%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1794%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1794年"
+    },
+    {
+     "type": "standard",
+     "title": "馬克西米連·羅伯斯比爾",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">馬克西米連·羅伯斯比爾</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q44197",
+     "titles": {
+      "canonical": "馬克西米連·羅伯斯比爾",
+      "normalized": "馬克西米連·羅伯斯比爾",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">馬克西米連·羅伯斯比爾</span></span>"
+     },
+     "pageid": 47154,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Robespierre_crop.jpg/330px-Robespierre_crop.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 415
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/75/Robespierre_crop.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 815,
+      "height": 1024
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94083139",
+     "tid": "13a88690-f797-11f1-a440-67cfb1f3383c",
+     "timestamp": "2026-08-28T16:18:40Z",
+     "description": "法国革命政治家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E5%85%8B%E8%A5%BF%E7%B1%B3%E9%80%A3%C2%B7%E7%BE%85%E4%BC%AF%E6%96%AF%E6%AF%94%E7%88%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E5%85%8B%E8%A5%BF%E7%B1%B3%E9%80%A3%C2%B7%E7%BE%85%E4%BC%AF%E6%96%AF%E6%AF%94%E7%88%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E5%85%8B%E8%A5%BF%E7%B1%B3%E9%80%A3%C2%B7%E7%BE%85%E4%BC%AF%E6%96%AF%E6%AF%94%E7%88%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%AC%E5%85%8B%E8%A5%BF%E7%B1%B3%E9%80%A3%C2%B7%E7%BE%85%E4%BC%AF%E6%96%AF%E6%AF%94%E7%88%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E5%85%8B%E8%A5%BF%E7%B1%B3%E9%80%A3%C2%B7%E7%BE%85%E4%BC%AF%E6%96%AF%E6%AF%94%E7%88%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A6%AC%E5%85%8B%E8%A5%BF%E7%B1%B3%E9%80%A3%C2%B7%E7%BE%85%E4%BC%AF%E6%96%AF%E6%AF%94%E7%88%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E5%85%8B%E8%A5%BF%E7%B1%B3%E9%80%A3%C2%B7%E7%BE%85%E4%BC%AF%E6%96%AF%E6%AF%94%E7%88%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%AC%E5%85%8B%E8%A5%BF%E7%B1%B3%E9%80%A3%C2%B7%E7%BE%85%E4%BC%AF%E6%96%AF%E6%AF%94%E7%88%BE"
+      }
+     },
+     "extract": "馬克西米連·法蘭索瓦·馬里·伊西多爾·德·羅伯斯比爾，法国政治家、律师，被广泛认为是法国大革命中最具影响力与最具争议性的人物，是雅各賓專政时期（1793年—1794年）的实际最高領導人物之一。\n",
+     "extract_html": "<p><b>馬克西米連·法蘭索瓦·馬里·伊西多爾·德·羅伯斯比爾</b>，法国政治家、律师，被广泛认为是法国大革命中最具影响力与最具争议性的人物，是雅各賓專政时期（1793年—1794年）的实际最高領導人物之一。\n</p>",
+     "normalizedtitle": "馬克西米連·羅伯斯比爾"
+    },
+    {
+     "type": "standard",
+     "title": "最高主宰崇拜",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">最高主宰崇拜</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1277069",
+     "titles": {
+      "canonical": "最高主宰崇拜",
+      "normalized": "最高主宰崇拜",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">最高主宰崇拜</span></span>"
+     },
+     "pageid": 1476910,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Hw-robespierre.jpg/330px-Hw-robespierre.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 369
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Hw-robespierre.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 370,
+      "height": 414
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96051840",
+     "tid": "eb274340-f85a-11f1-b7b9-c2db49ecd10d",
+     "timestamp": "2026-12-10T13:10:28Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E4%B8%BB%E5%AE%B0%E5%B4%87%E6%8B%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E4%B8%BB%E5%AE%B0%E5%B4%87%E6%8B%9C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E4%B8%BB%E5%AE%B0%E5%B4%87%E6%8B%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%80%E9%AB%98%E4%B8%BB%E5%AE%B0%E5%B4%87%E6%8B%9C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E4%B8%BB%E5%AE%B0%E5%B4%87%E6%8B%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%80%E9%AB%98%E4%B8%BB%E5%AE%B0%E5%B4%87%E6%8B%9C",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E4%B8%BB%E5%AE%B0%E5%B4%87%E6%8B%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%80%E9%AB%98%E4%B8%BB%E5%AE%B0%E5%B4%87%E6%8B%9C"
+      }
+     },
+     "extract": "最高主宰崇拜 是法国大革命时期马克西米连·罗伯斯庇尔建立的一套自然神论，并试图将其确立为法蘭西第一共和國的国教以取代天主教。\n",
+     "extract_html": "<p><b>最高主宰崇拜</b> 是法国大革命时期马克西米连·罗伯斯庇尔建立的一套自然神论，并试图将其确立为法蘭西第一共和國的国教以取代天主教。\n</p>",
+     "normalizedtitle": "最高主宰崇拜"
+    },
+    {
+     "type": "standard",
+     "title": "法兰西第一共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法兰西第一共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q58296",
+     "titles": {
+      "canonical": "法兰西第一共和国",
+      "normalized": "法兰西第一共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法兰西第一共和国</span></span>"
+     },
+     "pageid": 106216,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-330px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-960px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95840804",
+     "tid": "7ebfaf90-f836-11f1-8cd7-49cc88752421",
+     "timestamp": "2026-11-26T13:31:00Z",
+     "description": "法国大革命期间建立的共和政权（1792—1804）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "法兰西第一共和国，在史學史中又稱革命法國，是法国历史学家对1792年9月到1804年5月间多个共和政体习惯上的统称。在法国大革命期间，法国经历了短暂的君主立宪时期（1791年9月4日—1792年9月21日）。1792年8月10日，“无套裤汉”占领杜伊勒里宫，法国君主制最终结束，随后开启了法兰西第一共和国时期。它的领土包括现今法国领土的全部以及神圣罗马帝国位于莱茵河西岸的各省。神圣罗马帝国在莱茵河西岸的各省后来成为今天德国的一部分，以及比利时和卢森堡两个国家。\n",
+     "extract_html": "<p><b>法兰西第一共和国</b>，在史學史中又稱<b>革命法國</b>，是法国历史学家对1792年9月到1804年5月间多个共和政体习惯上的统称。在法国大革命期间，法国经历了短暂的君主立宪时期（1791年9月4日—1792年9月21日）。1792年8月10日，“无套裤汉”占领杜伊勒里宫，法国君主制最终结束，随后开启了法兰西第一共和国时期。它的领土包括现今法国领土的全部以及神圣罗马帝国位于莱茵河西岸的各省。神圣罗马帝国在莱茵河西岸的各省后来成为今天德国的一部分，以及比利时和卢森堡两个国家。\n</p>",
+     "normalizedtitle": "法兰西第一共和国"
+    }
+   ],
+   "year": 1794
+  },
+  {
+   "text": "位於君士坦丁堡的主圓頂徹底倒塌，拜占庭皇帝查士丁尼一世下令修復。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "558年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">558年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q32254",
+     "titles": {
+      "canonical": "558年",
+      "normalized": "558年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">558年</span></span>"
+     },
+     "pageid": 13987,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92684461",
+     "tid": "49337480-f60e-11f1-8659-a1d70fc64c5b",
+     "timestamp": "2026-05-17T00:35:55Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/558%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/558%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/558%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:558%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/558%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/558%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/558%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:558%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "558年"
+    },
+    {
+     "type": "standard",
+     "title": "君士坦丁堡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁堡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q16869",
+     "titles": {
+      "canonical": "君士坦丁堡",
+      "normalized": "君士坦丁堡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">君士坦丁堡</span></span>"
+     },
+     "pageid": 23190,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Byzantine_Constantinople-en.png/330px-Byzantine_Constantinople-en.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 298
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Byzantine_Constantinople-en.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3200,
+      "height": 2888
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96121192",
+     "tid": "277ecb40-f9d4-11f1-bfc6-c171fb25caf5",
+     "timestamp": "2026-12-16T11:41:39Z",
+     "coordinates": {
+      "lat": 41.0125,
+      "lon": 28.98
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%9B%E5%A3%AB%E5%9D%A6%E4%B8%81%E5%A0%A1"
+      }
+     },
+     "extract": "君士坦丁堡，又譯康斯坦丁堡，是土耳其最大城市伊斯坦堡的舊名，現在則指伊斯坦堡金角湾與马尔马拉海之間的地區。它曾经是羅馬帝国、東羅馬帝國（拜占庭帝国）、拉丁帝国和奥斯曼帝国的首都，並在歷史上多次成為世界第一大城市。\n",
+     "extract_html": "<p><b>君士坦丁堡</b>，又譯<b>康斯坦丁堡</b>，是土耳其最大城市伊斯坦堡的舊名，現在則指伊斯坦堡金角湾與马尔马拉海之間的地區。它曾经是羅馬帝国、東羅馬帝國（拜占庭帝国）、拉丁帝国和奥斯曼帝国的首都，並在歷史上多次成為<span class=\"ilh-all ilh-blue\"><span class=\"ilh-page\">世界第一大城市</span></span>。\n</p>",
+     "normalizedtitle": "君士坦丁堡"
+    },
+    {
+     "type": "standard",
+     "title": "阿亚索菲亚",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿亚索菲亚</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12506",
+     "titles": {
+      "canonical": "阿亚索菲亚",
+      "normalized": "阿亚索菲亚",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿亚索菲亚</span></span>"
+     },
+     "pageid": 85207,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/330px-Hagia_Sophia_Mars_2013.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Hagia_Sophia_Mars_2013.jpg/3840px-Hagia_Sophia_Mars_2013.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5514,
+      "height": 3681
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93739175",
+     "tid": "5ce4b400-f535-11f1-b62c-15ce74e0a548",
+     "timestamp": "2026-08-02T08:14:13Z",
+     "description": "土耳其伊斯坦布尔宗教建筑",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E4%BA%9A%E7%B4%A2%E8%8F%B2%E4%BA%9A"
+      }
+     },
+     "extract": "阿亚索菲亚 是位于君士坦丁堡、即现今土耳其伊斯坦布尔的宗教建筑，因原始用途為基督教（東正教會）教堂而又譯為聖索菲亞大教堂，現今則作為伊斯蘭教清真寺而稱為聖索菲亞大清真寺。最初在公元360年落成、並成為君士坦丁堡的主教座堂，415年建成第二代建築，至537年建成今日所見之第三代建築；其以巨大的圓頂而闻名于世，是一幢「改變了建築史」的拜占庭式建築典範。1453年鄂圖曼帝國征服君士坦丁堡後，其從教堂改為清真寺；土耳其建立共和後的1935年改為博物館，至2020年又恢復成為清真寺至今。\n",
+     "extract_html": "<p><b>阿亚索菲亚</b> 是位于君士坦丁堡、即现今土耳其伊斯坦布尔的宗教建筑，因原始用途為基督教（東正教會）教堂而又譯為<b>聖索菲亞大教堂</b>，現今則作為伊斯蘭教清真寺而稱為<b>聖索菲亞大清真寺</b>。最初在公元360年落成、並成為君士坦丁堡的主教座堂，415年建成第二代建築，至537年建成今日所見之第三代建築；其以巨大的圓頂而闻名于世，是一幢「改變了建築史」的拜占庭式建築典範。1453年鄂圖曼帝國征服君士坦丁堡後，其從教堂改為清真寺；土耳其建立共和後的1935年改為博物館，至2020年又恢復成為清真寺至今。\n</p>",
+     "normalizedtitle": "阿亚索菲亚"
+    },
+    {
+     "type": "standard",
+     "title": "查士丁尼一世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查士丁尼一世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q41866",
+     "titles": {
+      "canonical": "查士丁尼一世",
+      "normalized": "查士丁尼一世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查士丁尼一世</span></span>"
+     },
+     "pageid": 93375,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg/330px-Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 439
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_%28Ravenna%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1500,
+      "height": 1997
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96032714",
+     "tid": "15454c00-fa1b-11f1-aaae-6bfb3cc4225c",
+     "timestamp": "2026-12-09T00:15:56Z",
+     "description": "東羅馬帝國皇帝（拜占庭帝國皇帝）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E5%A3%AB%E4%B8%81%E5%B0%BC%E4%B8%80%E4%B8%96"
+      }
+     },
+     "extract": "查士丁尼一世 是527年至565年在位的東羅馬皇帝。他推动了罗马帝国复兴，标志着他雄心勃勃的执政风格，但执政内容仅有部分实现。他編纂了對現代大陸及普通法系影響深遠的《民法大全》。他被后世尊稱为查士丁尼大帝。\n",
+     "extract_html": "<p><b>查士丁尼一世</b> 是527年至565年在位的東羅馬皇帝。他推动了罗马帝国复兴，标志着他雄心勃勃的执政风格，但执政内容仅有部分实现。他編纂了對現代大陸及普通法系影響深遠的《民法大全》。他被后世尊稱为<b>查士丁尼大帝</b>。\n</p>",
+     "normalizedtitle": "查士丁尼一世"
+    }
+   ],
+   "year": 558
+  }
+ ]
+}

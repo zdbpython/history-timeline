@@ -1,0 +1,1294 @@
+{
+ "selected": [
+  {
+   "text": "尼泊爾制憲會議宣布廢除君主制並成立民主共和國，末代國王賈南德拉成為平民。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2008年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2004",
+     "titles": {
+      "canonical": "2008年",
+      "normalized": "2008年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年</span></span>"
+     },
+     "pageid": 54055,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fissure.jpg/330px-Fissure.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 496
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Fissure.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 532,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728418",
+     "tid": "b30b67a0-f82a-11f1-b6c2-9073b0543c00",
+     "timestamp": "2026-11-20T22:53:53Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2008%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4"
+      }
+     },
+     "extract": "2008年是一個閏年，第一天是星期二。\n",
+     "extract_html": "<p><b>2008年</b>是一個閏年，第一天是星期二。\n</p>",
+     "normalizedtitle": "2008年"
+    },
+    {
+     "type": "standard",
+     "title": "尼泊尔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼泊尔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q837",
+     "titles": {
+      "canonical": "尼泊尔",
+      "normalized": "尼泊尔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼泊尔</span></span>"
+     },
+     "pageid": 3298,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nepal_%28orthographic_projection%29.svg/langzh-330px-Nepal_%28orthographic_projection%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Nepal_%28orthographic_projection%29.svg/langzh-960px-Nepal_%28orthographic_projection%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 553,
+      "height": 553
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95304726",
+     "tid": "1f318690-f50f-11f1-88f1-c6ecbde9deaf",
+     "timestamp": "2026-10-27T12:20:28Z",
+     "description": "南亞國家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 26.53333333,
+      "lon": 86.73333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E6%B3%8A%E5%B0%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%BC%E6%B3%8A%E5%B0%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E6%B3%8A%E5%B0%94"
+      }
+     },
+     "extract": "尼泊尔联邦民主共和国，通称尼泊尔，是南亚喜马拉雅山脉地区的内陆国家，北与中国相接，其余三面与印度为鄰，与孟加拉国仅隔27公里的走廊。尼泊爾的領土面積為14万7516平方公里，約3千万人口。\n",
+     "extract_html": "<p><b>尼泊尔联邦民主共和国</b>，通称<b>尼泊尔</b>，是南亚喜马拉雅山脉地区的内陆国家，北与中国相接，其余三面与印度为鄰，与孟加拉国仅隔27公里的走廊。尼泊爾的領土面積為14万7516平方公里，約3千万人口。\n</p>",
+     "normalizedtitle": "尼泊尔"
+    },
+    {
+     "type": "standard",
+     "title": "尼泊爾王國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼泊爾王國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1078602",
+     "titles": {
+      "canonical": "尼泊爾王國",
+      "normalized": "尼泊爾王國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼泊爾王國</span></span>"
+     },
+     "pageid": 120406,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/LocationNepal.svg/langzh-330px-LocationNepal.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/LocationNepal.svg/langzh-1280px-LocationNepal.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 500
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95305528",
+     "tid": "20a67ac0-f92a-11f1-a2f1-e30cef0920aa",
+     "timestamp": "2026-10-27T13:03:50Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%8E%8B%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%8E%8B%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%8E%8B%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E6%B3%8A%E7%88%BE%E7%8E%8B%E5%9C%8B"
+      }
+     },
+     "extract": "尼泊爾王國，前期又稱廓爾喀王國，也有印度教真土 之稱，存在於1768年—2008年，是尼泊爾歷史上的國家。2006年8月，尼泊尔议会通过一项宪法修正案，改国号为尼泊尔。2008年5月28日，制宪会议通过决议廢除長達240年的君主制成立共和制，成立尼泊尔联邦民主共和国。\n",
+     "extract_html": "<p><b>尼泊爾王國</b>，前期又稱<b>廓爾喀王國</b>，也有<b>印度教真土</b> 之稱，存在於1768年—2008年，是尼泊爾歷史上的國家。2006年8月，尼泊尔议会通过一项宪法修正案，改国号为<b>尼泊尔</b>。2008年5月28日，制宪会议通过决议廢除長達240年的君主制成立共和制，成立尼泊尔联邦民主共和国。\n</p>",
+     "normalizedtitle": "尼泊爾王國"
+    },
+    {
+     "type": "standard",
+     "title": "贾南德拉",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">贾南德拉</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q201327",
+     "titles": {
+      "canonical": "贾南德拉",
+      "normalized": "贾南德拉",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">贾南德拉</span></span>"
+     },
+     "pageid": 73075,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Gyanendra_01.jpg/330px-Gyanendra_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 360
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Gyanendra_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2558,
+      "height": 2789
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94701504",
+     "tid": "e552dd20-f55e-11f1-9857-3892b7a652f8",
+     "timestamp": "2026-10-02T04:56:22Z",
+     "description": "尼泊尔沙阿王朝的末代国王",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E5%8D%97%E5%BE%B7%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E5%8D%97%E5%BE%B7%E6%8B%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E5%8D%97%E5%BE%B7%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B4%BE%E5%8D%97%E5%BE%B7%E6%8B%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E5%8D%97%E5%BE%B7%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B4%BE%E5%8D%97%E5%BE%B7%E6%8B%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B4%BE%E5%8D%97%E5%BE%B7%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B4%BE%E5%8D%97%E5%BE%B7%E6%8B%89"
+      }
+     },
+     "extract": "贾南德拉·比尔·比克拉姆·沙阿 是尼泊爾沙阿王朝第10、13任國王。\n",
+     "extract_html": "<p><b>贾南德拉·比尔·比克拉姆·沙阿</b> 是尼泊爾沙阿王朝第10、13任國王。\n</p>",
+     "normalizedtitle": "贾南德拉"
+    }
+   ],
+   "year": 2008
+  },
+  {
+   "text": "大日本帝國海軍聯合艦隊在對馬海峽海戰（圖）中徹底擊敗俄羅斯帝國海軍波羅的海艦隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1905年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1905年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2047",
+     "titles": {
+      "canonical": "1905年",
+      "normalized": "1905年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1905年</span></span>"
+     },
+     "pageid": 21136,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860470",
+     "tid": "18d63400-f4c2-11f1-9a27-c2aa107c9bb9",
+     "timestamp": "2026-05-31T01:19:48Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1905%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1905%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1905%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1905年"
+    },
+    {
+     "type": "standard",
+     "title": "大日本帝國海軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大日本帝國海軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q219712",
+     "titles": {
+      "canonical": "大日本帝國海軍",
+      "normalized": "大日本帝國海軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大日本帝國海軍</span></span>"
+     },
+     "pageid": 343696,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Naval_ensign_of_Japan_%281889%E2%80%931945%29.svg/langzh-330px-Naval_ensign_of_Japan_%281889%E2%80%931945%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Naval_ensign_of_Japan_%281889%E2%80%931945%29.svg/langzh-960px-Naval_ensign_of_Japan_%281889%E2%80%931945%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96092920",
+     "tid": "6c57ffb0-f912-11f1-b816-d84d871eef78",
+     "timestamp": "2026-12-14T03:47:51Z",
+     "description": "日本帝國的海上武裝部隊",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D"
+      }
+     },
+     "extract": "日本帝国海军 是日本军的海上武裝力量，有时会用“日本海军”或“帝国海军”来称呼，二次大戰後日本也称其为“旧日本海軍”、“旧帝国海軍”。組建於1872年（明治5年）、解散於1947年（昭和22年）。\n",
+     "extract_html": "<p><b>日本帝国海军</b> 是日本军的海上武裝力量，有时会用“<b>日本海军</b>”或“<b>帝国海军</b>”来称呼，二次大戰後日本也称其为“<b>旧日本海軍</b>”、“<b>旧帝国海軍</b>”。組建於1872年（明治5年）、解散於1947年（昭和22年）。\n</p>",
+     "normalizedtitle": "大日本帝國海軍"
+    },
+    {
+     "type": "standard",
+     "title": "聯合艦隊",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合艦隊</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q697037",
+     "titles": {
+      "canonical": "聯合艦隊",
+      "normalized": "聯合艦隊",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合艦隊</span></span>"
+     },
+     "pageid": 397253,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Naval_Ensign_of_Japan.svg/langzh-330px-Naval_Ensign_of_Japan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Naval_Ensign_of_Japan.svg/langzh-960px-Naval_Ensign_of_Japan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93560637",
+     "tid": "f3a1d9a0-f926-11f1-900f-ba3bbd642aba",
+     "timestamp": "2026-07-20T14:41:37Z",
+     "description": "大日本帝国时期海军舰队编制舰种",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A"
+      }
+     },
+     "extract": "聯合艦隊，一般指大日本帝國海軍編成的艦隊種別之一，然亦可解釋為由二隊以上的獨立艦隊編成的海上作戰部隊，日本海军内部略稱GF。\n",
+     "extract_html": "<p><b>聯合艦隊</b>，一般指大日本帝國海軍編成的<span class=\"mw-disambig\">艦隊</span>種別之一，然亦可解釋為由二隊以上的獨立艦隊編成的海上作戰部隊，日本海军内部略稱GF。\n</p>",
+     "normalizedtitle": "聯合艦隊"
+    },
+    {
+     "type": "standard",
+     "title": "对马海峡海战",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">对马海峡海战</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q208127",
+     "titles": {
+      "canonical": "对马海峡海战",
+      "normalized": "对马海峡海战",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">对马海峡海战</span></span>"
+     },
+     "pageid": 111390,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/MIKASAPAINTING.jpg/330px-MIKASAPAINTING.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 249
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b8/MIKASAPAINTING.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 795,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95081624",
+     "tid": "18ee9df0-fa68-11f1-a454-3a5c47c1ce92",
+     "timestamp": "2026-10-16T06:30:24Z",
+     "description": "1905年日俄海战",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AF%B9%E9%A9%AC%E6%B5%B7%E5%B3%A1%E6%B5%B7%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AF%B9%E9%A9%AC%E6%B5%B7%E5%B3%A1%E6%B5%B7%E6%88%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AF%B9%E9%A9%AC%E6%B5%B7%E5%B3%A1%E6%B5%B7%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AF%B9%E9%A9%AC%E6%B5%B7%E5%B3%A1%E6%B5%B7%E6%88%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AF%B9%E9%A9%AC%E6%B5%B7%E5%B3%A1%E6%B5%B7%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AF%B9%E9%A9%AC%E6%B5%B7%E5%B3%A1%E6%B5%B7%E6%88%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AF%B9%E9%A9%AC%E6%B5%B7%E5%B3%A1%E6%B5%B7%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AF%B9%E9%A9%AC%E6%B5%B7%E5%B3%A1%E6%B5%B7%E6%88%98"
+      }
+     },
+     "extract": "对马海峡海战，简称对马海战，是1905年日俄战争中日本帝國與俄罗斯帝国在對馬海峽进行的最後一场海战，由日本帝国海军大将东乡平八郎指挥的联合舰队对阵俄罗斯帝国海军中将齐诺维·罗杰斯特文斯基指挥的俄国第二太平洋舰队。戰役以日方大获全胜而告终。俄国第二太平洋舰队中三分之二的舰只被摧毀，几乎全军覆没；而日方仅损失三艘鱼雷艇。这是海战史上损失最为悬殊的海战之一。日本聯合艦隊透過艦隊機動取得有利的丁字射擊陣位，並在砲戰及魚雷攻擊中重創了俄罗斯帝国第二太平洋艦隊。\n",
+     "extract_html": "<p><b>对马海峡海战</b>，简称<b>对马海战</b>，是1905年日俄战争中日本帝國與俄罗斯帝国在對馬海峽进行的最後一场海战，由日本帝国海军大将东乡平八郎指挥的联合舰队对阵俄罗斯帝国海军中将齐诺维·罗杰斯特文斯基指挥的俄国第二太平洋舰队。戰役以日方大获全胜而告终。俄国第二太平洋舰队中三分之二的舰只被摧毀，几乎全军覆没；而日方仅损失三艘鱼雷艇。这是海战史上损失最为悬殊的海战之一。日本聯合艦隊透過艦隊機動取得有利的<span class=\"ilh-all\"><span class=\"ilh-page\">丁字射擊陣位</span></span>，並在砲戰及魚雷攻擊中重創了俄罗斯帝国第二太平洋艦隊。\n</p>",
+     "normalizedtitle": "对马海峡海战"
+    },
+    {
+     "type": "standard",
+     "title": "俄羅斯帝國海軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">俄羅斯帝國海軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q583941",
+     "titles": {
+      "canonical": "俄羅斯帝國海軍",
+      "normalized": "俄羅斯帝國海軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">俄羅斯帝國海軍</span></span>"
+     },
+     "pageid": 3842898,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/%D0%97%D0%BD%D0%B0%D0%BA_%D0%BD%D0%B0_%D0%BA%D0%B8%D0%B2%D0%B5%D1%80%D0%B0_%D0%93%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%84%D0%BB%D0%BE%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%8D%D0%BA%D0%B8%D0%BF%D0%B0%D0%B6%D0%B0.jpg/330px-%D0%97%D0%BD%D0%B0%D0%BA_%D0%BD%D0%B0_%D0%BA%D0%B8%D0%B2%D0%B5%D1%80%D0%B0_%D0%93%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%84%D0%BB%D0%BE%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%8D%D0%BA%D0%B8%D0%BF%D0%B0%D0%B6%D0%B0.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 213
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/%D0%97%D0%BD%D0%B0%D0%BA_%D0%BD%D0%B0_%D0%BA%D0%B8%D0%B2%D0%B5%D1%80%D0%B0_%D0%93%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%84%D0%BB%D0%BE%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%8D%D0%BA%D0%B8%D0%BF%D0%B0%D0%B6%D0%B0.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 362,
+      "height": 234
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95135236",
+     "tid": "d2df0bf0-f932-11f1-bbb5-7f7a76fd7976",
+     "timestamp": "2026-10-18T04:00:00Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BE%85%E6%96%AF%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BE%85%E6%96%AF%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BE%85%E6%96%AF%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BF%84%E7%BE%85%E6%96%AF%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BE%85%E6%96%AF%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BF%84%E7%BE%85%E6%96%AF%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BE%85%E6%96%AF%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BF%84%E7%BE%85%E6%96%AF%E5%B8%9D%E5%9C%8B%E6%B5%B7%E8%BB%8D"
+      }
+     },
+     "extract": "俄羅斯帝國海軍 是俄羅斯從1696年開始直到1917年之間的海軍力量。\n",
+     "extract_html": "<p><b>俄羅斯帝國海軍</b> 是俄羅斯從1696年開始直到1917年之間的海軍力量。\n</p>",
+     "normalizedtitle": "俄羅斯帝國海軍"
+    },
+    {
+     "type": "standard",
+     "title": "波羅的海艦隊",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波羅的海艦隊</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q805787",
+     "titles": {
+      "canonical": "波羅的海艦隊",
+      "normalized": "波羅的海艦隊",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波羅的海艦隊</span></span>"
+     },
+     "pageid": 709301,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Great_emblem_of_the_Baltic_fleet.svg/langzh-330px-Great_emblem_of_the_Baltic_fleet.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 439
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Great_emblem_of_the_Baltic_fleet.svg/langzh-250px-Great_emblem_of_the_Baltic_fleet.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 208,
+      "height": 277
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94959796",
+     "tid": "6e2006c0-f918-11f1-b09e-4bc27dd5a3df",
+     "timestamp": "2026-10-12T02:15:18Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E7%BE%85%E7%9A%84%E6%B5%B7%E8%89%A6%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E7%BE%85%E7%9A%84%E6%B5%B7%E8%89%A6%E9%9A%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E7%BE%85%E7%9A%84%E6%B5%B7%E8%89%A6%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E7%BE%85%E7%9A%84%E6%B5%B7%E8%89%A6%E9%9A%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E7%BE%85%E7%9A%84%E6%B5%B7%E8%89%A6%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%A2%E7%BE%85%E7%9A%84%E6%B5%B7%E8%89%A6%E9%9A%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E7%BE%85%E7%9A%84%E6%B5%B7%E8%89%A6%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E7%BE%85%E7%9A%84%E6%B5%B7%E8%89%A6%E9%9A%8A"
+      }
+     },
+     "extract": "波羅的海艦隊 在苏联时期叫双红旗波罗的海舰队 是俄羅斯帝國、\n蘇聯、俄羅斯聯邦在波羅的海現役海軍艦隊；在蘇聯時代此艦隊兩次榮膺紅旗勳章，艦隊司令部設在加里寧格勒。兩大主要基地為：波罗的斯克，與位於芬蘭灣的喀琅施塔得。\n",
+     "extract_html": "<p><b>波羅的海艦隊</b> 在苏联时期叫双红旗波罗的海舰队 是俄羅斯帝國、\n蘇聯、俄羅斯聯邦在波羅的海現役海軍艦隊；在蘇聯時代此艦隊兩次榮膺紅旗勳章，艦隊司令部設在加里寧格勒。兩大主要基地為：波罗的斯克，與位於芬蘭灣的喀琅施塔得。\n</p>",
+     "normalizedtitle": "波羅的海艦隊"
+    }
+   ],
+   "year": 1905
+  },
+  {
+   "text": "巴黎公社領導人在巴黎拉雪茲神父公墓遭到法蘭西第三共和國軍隊處決，流血周結束。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1871年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1871年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7746",
+     "titles": {
+      "canonical": "1871年",
+      "normalized": "1871年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1871年</span></span>"
+     },
+     "pageid": 15400,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860372",
+     "tid": "85741c10-f82a-11f1-8274-247960cd5f9c",
+     "timestamp": "2026-05-31T01:08:18Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1871%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1871%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1871%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1871%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1871年"
+    },
+    {
+     "type": "standard",
+     "title": "巴黎公社",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎公社</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q133132",
+     "titles": {
+      "canonical": "巴黎公社",
+      "normalized": "巴黎公社",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎公社</span></span>"
+     },
+     "pageid": 31118,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Barricade18March1871_%28cropped%29.jpg/330px-Barricade18March1871_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Barricade18March1871_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1920,
+      "height": 1276
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95586845",
+     "tid": "06126110-f925-11f1-a038-3415cdc71e7a",
+     "timestamp": "2026-11-14T07:56:11Z",
+     "description": "1871年内的一个短暂政权",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.8567,
+      "lon": 2.3522
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E%E5%85%AC%E7%A4%BE"
+      }
+     },
+     "extract": "巴黎公社 是一个在1871年3月18日（共和历79年风月27日）到5月28日（牧月8日）统治巴黎并且宣布要接管法国全境的政府。由于公社卫队杀了两名法国将军，加上公社拒绝承認法蘭西第三共和國，總統阿道夫·梯也爾決定派陸軍清場，最终导致了被称为“流血周”的严厉镇压。\n",
+     "extract_html": "<p><b>巴黎公社</b> 是一个在1871年3月18日（共和历79年风月27日）到5月28日（牧月8日）统治巴黎并且宣布要接管法国全境的政府。由于公社卫队杀了两名法国将军，加上公社拒绝承認法蘭西第三共和國，總統阿道夫·梯也爾決定派陸軍清場，最终导致了被称为“流血周”的严厉镇压。\n</p>",
+     "normalizedtitle": "巴黎公社"
+    },
+    {
+     "type": "standard",
+     "title": "巴黎",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q90",
+     "titles": {
+      "canonical": "巴黎",
+      "normalized": "巴黎",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎</span></span>"
+     },
+     "pageid": 2740,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/3840px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4592,
+      "height": 2870
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96119476",
+     "tid": "eff88690-fa6c-11f1-9b4a-a7c84c935e81",
+     "timestamp": "2026-12-16T08:39:43Z",
+     "description": "法國首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.856613,
+      "lon": 2.352222
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E9%BB%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E"
+      }
+     },
+     "extract": "巴黎 是法國的首都及最大都市，同時是法蘭西島大區首府，為法國的政治、经济與文化中心，隸屬法蘭西島大區之下的巴黎省（編號第75省），市與省的轄域重疊相同。目前的巴黎市轄區範圍大致為舊巴黎城牆內（環城大道內側），依照發展歷史共分成20個區，自從1860年代開始就沒有重大變化。截至2019年為止，巴黎市内人口超過216萬，巴黎都會區的人口則逾1,300萬，是歐洲最大的都會區之一。\n",
+     "extract_html": "<p><b>巴黎</b> 是法國的首都及最大都市，同時是法蘭西島大區首府，為法國的政治、经济與文化中心，隸屬法蘭西島大區之下的<b>巴黎省</b>（編號第75省），市與省的轄域重疊相同。目前的巴黎市轄區範圍大致為舊巴黎城牆內（環城大道內側），依照發展歷史共分成20個區，自從1860年代開始就沒有重大變化。截至2019年為止，巴黎市内人口超過216萬，巴黎都會區的人口則逾1,300萬，是歐洲最大的都會區之一。\n</p>",
+     "normalizedtitle": "巴黎"
+    },
+    {
+     "type": "standard",
+     "title": "法兰西第三共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法兰西第三共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q70802",
+     "titles": {
+      "canonical": "法兰西第三共和国",
+      "normalized": "法兰西第三共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法兰西第三共和国</span></span>"
+     },
+     "pageid": 129022,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-330px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-960px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95234450",
+     "tid": "01d03520-fa86-11f1-befe-d6a1c4bcdbcd",
+     "timestamp": "2026-10-24T10:13:21Z",
+     "description": "1870年至1940年法国",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.81666667,
+      "lon": 2.48333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%85%B0%E8%A5%BF%E7%AC%AC%E4%B8%89%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "法兰西第三共和国 是近代法國於1870年法兰西第二帝国崩潰至1940年7月10日维希法国成立間的政體，為議會共和國。該國是世界第二大殖民帝国，長期在農業、工業、软实力及軍事上位列全球前列，但在適齡人口數量與政治穩定上則遠不及其他強國，最終在第二次世界大戰中崩潰。\n",
+     "extract_html": "<p><b>法兰西第三共和国</b> 是近代法國於1870年法兰西第二帝国崩潰至1940年7月10日维希法国成立間的政體，為議會共和國。該國是世界第二大殖民帝国，長期在農業、工業、软实力及軍事上位列全球前列，但在適齡人口數量與政治穩定上則遠不及其他強國，最終在第二次世界大戰中崩潰。\n</p>",
+     "normalizedtitle": "法兰西第三共和国"
+    },
+    {
+     "type": "standard",
+     "title": "流血周",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">流血周</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3478362",
+     "titles": {
+      "canonical": "流血周",
+      "normalized": "流血周",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">流血周</span></span>"
+     },
+     "pageid": 7982522,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Commune_de_Paris_25_mai_combat_%C3%A0_Saint-Antoine.jpg/330px-Commune_de_Paris_25_mai_combat_%C3%A0_Saint-Antoine.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/70/Commune_de_Paris_25_mai_combat_%C3%A0_Saint-Antoine.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1793,
+      "height": 1346
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95237544",
+     "tid": "98418c90-f854-11f1-944c-678285ad92f8",
+     "timestamp": "2026-10-24T12:41:09Z",
+     "description": "亦称五月流血周",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B5%81%E8%A1%80%E5%91%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B5%81%E8%A1%80%E5%91%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B5%81%E8%A1%80%E5%91%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B5%81%E8%A1%80%E5%91%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B5%81%E8%A1%80%E5%91%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B5%81%E8%A1%80%E5%91%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B5%81%E8%A1%80%E5%91%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B5%81%E8%A1%80%E5%91%A8"
+      }
+     },
+     "extract": "流血周 发生于1871年5月21日至5月28日（共和历79年牧月1日至8日），是法兰西第三共和国總統阿道夫·梯也爾授權帕特里斯·麦克马洪元帥率领法國陸軍鎮壓在巴黎的巴黎公社政權所發動的一次軍事行動，屬於第三共和国政府自1871年起，為對抗於法國數個大城市影響甚廣的公社起義而發起的連串行動的其中之一。第三共和国凭此战夺回了巴黎的控制權，巴黎公社政权也因此覆灭。\n",
+     "extract_html": "<p><b>流血周</b> 发生于1871年5月21日至5月28日（共和历79年牧月1日至8日），是法兰西第三共和国總統阿道夫·梯也爾授權帕特里斯·麦克马洪元帥率领法國陸軍鎮壓在巴黎的巴黎公社政權所發動的一次軍事行動，屬於第三共和国政府自1871年起，為對抗於法國數個大城市影響甚廣的公社起義而發起的連串行動的其中之一。第三共和国凭此战夺回了巴黎的控制權，巴黎公社政权也因此覆灭。\n</p>",
+     "normalizedtitle": "流血周"
+    }
+   ],
+   "year": 1871
+  },
+  {
+   "text": "西班牙無敵艦隊從葡萄牙里斯本出發，前往英吉利海峽和英國皇家海軍作戰。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1588年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1588年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6757",
+     "titles": {
+      "canonical": "1588年",
+      "normalized": "1588年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1588年</span></span>"
+     },
+     "pageid": 15112,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856060",
+     "tid": "da4ec6c0-fa66-11f1-b5d8-22672ce87fc7",
+     "timestamp": "2026-05-30T13:58:19Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1588%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1588%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1588%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1588%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1588%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1588%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1588%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1588%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1588年"
+    },
+    {
+     "type": "standard",
+     "title": "西班牙無敵艦隊",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西班牙無敵艦隊</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q179684",
+     "titles": {
+      "canonical": "西班牙無敵艦隊",
+      "normalized": "西班牙無敵艦隊",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西班牙無敵艦隊</span></span>"
+     },
+     "pageid": 480282,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Invincible_Armada.jpg/330px-Invincible_Armada.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 258
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/17/Invincible_Armada.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2500,
+      "height": 1956
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91925956",
+     "tid": "37ac4540-fa3a-11f1-b370-5e92c3279dae",
+     "timestamp": "2026-03-17T13:30:31Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%84%A1%E6%95%B5%E8%89%A6%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%84%A1%E6%95%B5%E8%89%A6%E9%9A%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%84%A1%E6%95%B5%E8%89%A6%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E7%8F%AD%E7%89%99%E7%84%A1%E6%95%B5%E8%89%A6%E9%9A%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%84%A1%E6%95%B5%E8%89%A6%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%84%A1%E6%95%B5%E8%89%A6%E9%9A%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E7%8F%AD%E7%89%99%E7%84%A1%E6%95%B5%E8%89%A6%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E7%8F%AD%E7%89%99%E7%84%A1%E6%95%B5%E8%89%A6%E9%9A%8A"
+      }
+     },
+     "extract": "西班牙艦隊 為16世紀後期著名的海上艦隊，是由西班牙國王腓力二世在1588年所派出，意圖征服英格蘭卻失敗的艦隊。無敵艦隊之役是英西戰爭中其中一個大型的戰役，也是戰爭過程之中第一個侵略性攻擊意圖。无敌舰队战役 同時也是英國歷史中著名的战役之一。其可以划分为多个阶段，而在最终阶段格瑞福蘭海戰 中，西班牙船艦被法蘭西斯·德雷克所領導的英國海軍用秘密武器即八艘火船擊散，无敌舰队残部航向北方，宣告了无敌舰队战役的暂告一段落。\n",
+     "extract_html": "<p><b>西班牙艦隊</b> 為16世紀後期著名的海上艦隊，是由西班牙國王腓力二世在1588年所派出，意圖征服英格蘭卻失敗的艦隊。無敵艦隊之役是英西戰爭中其中一個大型的戰役，也是戰爭過程之中第一個侵略性攻擊意圖。无敌舰队战役 同時也是英國歷史中著名的战役之一。其可以划分为多个阶段，而在最终阶段格瑞福蘭海戰 中，西班牙船艦被法蘭西斯·德雷克所領導的英國海軍用秘密武器即八艘火船擊散，无敌舰队残部航向北方，宣告了无敌舰队战役的暂告一段落。\n</p>",
+     "normalizedtitle": "西班牙無敵艦隊"
+    },
+    {
+     "type": "standard",
+     "title": "里斯本",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">里斯本</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q597",
+     "titles": {
+      "canonical": "里斯本",
+      "normalized": "里斯本",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">里斯本</span></span>"
+     },
+     "pageid": 113027,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/330px-Lisbon_%2836831596786%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 171
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/3840px-Lisbon_%2836831596786%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5719,
+      "height": 2960
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96121331",
+     "tid": "37625c10-fa1b-11f1-8807-08790e268578",
+     "timestamp": "2026-12-16T11:55:46Z",
+     "description": "葡萄牙首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 38.7252668,
+      "lon": -9.1500193
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%8C%E6%96%AF%E6%9C%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%87%8C%E6%96%AF%E6%9C%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%8C%E6%96%AF%E6%9C%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%8C%E6%96%AF%E6%9C%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%8C%E6%96%AF%E6%9C%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%87%8C%E6%96%AF%E6%9C%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%8C%E6%96%AF%E6%9C%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%8C%E6%96%AF%E6%9C%AC"
+      }
+     },
+     "extract": "里斯本，亦稱為葡京，是葡萄牙第三共和國的首都和最大都市，它也是該國的政治中心，作為政府所在地和國家元首的住所。其位置位于葡萄牙中南部大西洋沿岸，城北为辛特拉山，城南为特茹河出海口，与伦敦、巴黎、罗马等同为西欧历史最悠久的城市。市區面積100.05平方公里、人口567,131人（2025年）。包含衛星城的都会区人口超過300萬，相當於葡萄牙人口的27%左右.。现今与波尔图同为葡萄牙两大代表性城市。\n",
+     "extract_html": "<p><b>里斯本</b>，亦稱為<b>葡京</b>，是葡萄牙第三共和國的首都和最大都市，它也是該國的政治中心，作為政府所在地和國家元首的住所。其位置位于葡萄牙中南部大西洋沿岸，城北为辛特拉山，城南为特茹河出海口，与伦敦、巴黎、罗马等同为西欧历史最悠久的城市。市區面積100.05平方公里、人口567,131人（2025年）。包含衛星城的都会区人口超過300萬，相當於葡萄牙人口的27%左右.。现今与波尔图同为葡萄牙两大代表性城市。\n</p>",
+     "normalizedtitle": "里斯本"
+    },
+    {
+     "type": "standard",
+     "title": "英吉利海峡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英吉利海峡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q34640",
+     "titles": {
+      "canonical": "英吉利海峡",
+      "normalized": "英吉利海峡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英吉利海峡</span></span>"
+     },
+     "pageid": 2913,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Zh_EnglishChannel.jpg/330px-Zh_EnglishChannel.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 197
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Zh_EnglishChannel.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1133,
+      "height": 677
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93632337",
+     "tid": "7476d280-f5a1-11f1-8a63-7b9d73d66c67",
+     "timestamp": "2026-07-24T15:09:16Z",
+     "description": "大西洋的一個分支，將英格蘭南部與法國北部分開",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 50.18361111,
+      "lon": -0.53111111
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%90%89%E5%88%A9%E6%B5%B7%E5%B3%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%90%89%E5%88%A9%E6%B5%B7%E5%B3%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%90%89%E5%88%A9%E6%B5%B7%E5%B3%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%90%89%E5%88%A9%E6%B5%B7%E5%B3%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%90%89%E5%88%A9%E6%B5%B7%E5%B3%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E5%90%89%E5%88%A9%E6%B5%B7%E5%B3%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%90%89%E5%88%A9%E6%B5%B7%E5%B3%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%90%89%E5%88%A9%E6%B5%B7%E5%B3%A1"
+      }
+     },
+     "extract": "英倫海峽，又名英吉利海峽 或拉芒什海峡，是分隔英国与歐洲大陸的法國、並連接大西洋與北海的海峡。海峡長560公里（350英里），寬240公里（150英里），最狭窄處又稱多佛海峡，僅寬34公里（21英里）。英国的多佛与法国的加莱在此處隔海相望。\n\n",
+     "extract_html": "<p><b>英倫海峽</b>，又名<b>英吉利海峽</b> 或<b>拉芒什海峡</b>，是分隔英国与歐洲大陸的法國、並連接大西洋與北海的海峡。海峡長560公里（350英里），寬240公里（150英里），最狭窄處又稱多佛海峡，僅寬34公里（21英里）。英国的多佛与法国的加莱在此處隔海相望。\n</p><ul><li class=\"mw-empty-elt\"></li>\n<li class=\"mw-empty-elt\"></li></ul>",
+     "normalizedtitle": "英吉利海峡"
+    },
+    {
+     "type": "standard",
+     "title": "英國皇家海軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英國皇家海軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q172771",
+     "titles": {
+      "canonical": "英國皇家海軍",
+      "normalized": "英國皇家海軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英國皇家海軍</span></span>"
+     },
+     "pageid": 199534,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95979487",
+     "tid": "0f457ff0-fa1b-11f1-837e-fd5fb0a1cec8",
+     "timestamp": "2026-12-04T16:01:37Z",
+     "description": "英國海上作戰軍種",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E6%B5%B7%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E6%B5%B7%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E6%B5%B7%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E6%B5%B7%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E6%B5%B7%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E6%B5%B7%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E6%B5%B7%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9C%8B%E7%9A%87%E5%AE%B6%E6%B5%B7%E8%BB%8D"
+      }
+     },
+     "extract": "皇家海军，亦称英国皇家海军或英国海军，是英国的首要海上作战部队。9世纪时阿尔弗雷德大帝首先开始使用海上军队，而自14世纪初起英格兰海军开始参与海战。现代皇家海军可追溯至16世纪初，为英国三军中最早成立的军种。因此，皇家海軍又稱為「資深軍種」。\n",
+     "extract_html": "<p><b>皇家海军</b>，亦称<b>英国皇家海军</b>或<b>英国海军</b>，是英国的首要海上作战部队。9世纪时阿尔弗雷德大帝首先开始使用海上军队，而自14世纪初起英格兰海军开始参与海战。现代皇家海军可追溯至16世纪初，为英国三军中最早成立的军种。因此，皇家海軍又稱為「<b>資深軍種</b>」。\n</p>",
+     "normalizedtitle": "英國皇家海軍"
+    },
+    {
+     "type": "standard",
+     "title": "英西戰爭_(1585年—1604年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英西戰爭 (1585年—1604年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q430726",
+     "titles": {
+      "canonical": "英西戰爭_(1585年—1604年)",
+      "normalized": "英西戰爭 (1585年—1604年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英西戰爭 (1585年—1604年)</span></span>"
+     },
+     "pageid": 1348754,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/English_Ships_and_the_Spanish_Armada%2C_August_1588_RMG_BHC0262.jpg/330px-English_Ships_and_the_Spanish_Armada%2C_August_1588_RMG_BHC0262.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 258
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/English_Ships_and_the_Spanish_Armada%2C_August_1588_RMG_BHC0262.jpg/3840px-English_Ships_and_the_Spanish_Armada%2C_August_1588_RMG_BHC0262.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 7200,
+      "height": 5634
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94268492",
+     "tid": "3c5a9dc0-f85b-11f1-b9de-06dc50dc2bb2",
+     "timestamp": "2026-09-09T21:13:45Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E8%A5%BF%E6%88%B0%E7%88%AD_(1585%E5%B9%B4%E2%80%941604%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E8%A5%BF%E6%88%B0%E7%88%AD_(1585%E5%B9%B4%E2%80%941604%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E8%A5%BF%E6%88%B0%E7%88%AD_(1585%E5%B9%B4%E2%80%941604%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E8%A5%BF%E6%88%B0%E7%88%AD_(1585%E5%B9%B4%E2%80%941604%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E8%A5%BF%E6%88%B0%E7%88%AD_(1585%E5%B9%B4%E2%80%941604%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E8%A5%BF%E6%88%B0%E7%88%AD_(1585%E5%B9%B4%E2%80%941604%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E8%A5%BF%E6%88%B0%E7%88%AD_(1585%E5%B9%B4%E2%80%941604%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E8%A5%BF%E6%88%B0%E7%88%AD_(1585%E5%B9%B4%E2%80%941604%E5%B9%B4)"
+      }
+     },
+     "extract": "\n英西戰爭 （1585年–1604年）是西班牙王國與英格蘭王國之間未經正式宣戰的斷續性衝突。英西戰爭係由多場大範圍戰役組成，起於1585年英格蘭在萊斯特伯爵指揮下遠征荷蘭、擁護荷蘭議會抵抗哈布斯堡王朝的統治。\n",
+     "extract_html": "<p><br />\n<b>英西戰爭</b> （1585年–1604年）是西班牙王國與英格蘭王國之間未經正式宣戰的斷續性衝突。英西戰爭係由多場大範圍戰役組成，起於1585年英格蘭在萊斯特伯爵指揮下遠征荷蘭、擁護荷蘭議會抵抗哈布斯堡王朝的統治。\n</p>",
+     "normalizedtitle": "英西戰爭 (1585年—1604年)"
+    }
+   ],
+   "year": 1588
+  },
+  {
+   "text": "在準確預言日食下，米底王國與同意以哈里斯河作為兩國疆界。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "前585年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">前585年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1059158",
+     "titles": {
+      "canonical": "前585年",
+      "normalized": "前585年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">前585年</span></span>"
+     },
+     "pageid": 186720,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92568218",
+     "tid": "4ae78b60-fa67-11f1-aea6-005c57e974b6",
+     "timestamp": "2026-05-07T12:57:33Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%89%8D585%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%89%8D585%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%89%8D585%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%89%8D585%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%89%8D585%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%89%8D585%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%89%8D585%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%89%8D585%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "前585年"
+    },
+    {
+     "type": "standard",
+     "title": "泰勒斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泰勒斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q36303",
+     "titles": {
+      "canonical": "泰勒斯",
+      "normalized": "泰勒斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泰勒斯</span></span>"
+     },
+     "pageid": 592,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Illustrerad_Verldshistoria_band_I_Ill_107.jpg/330px-Illustrerad_Verldshistoria_band_I_Ill_107.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 502
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Illustrerad_Verldshistoria_band_I_Ill_107.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1541,
+      "height": 2345
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94561096",
+     "tid": "c97389e0-f5c9-11f1-ad2a-9992f72e9e33",
+     "timestamp": "2026-09-25T14:58:03Z",
+     "description": "古希腊数学家、天文学家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%8B%92%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%8B%92%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%8B%92%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%B0%E5%8B%92%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%8B%92%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%B0%E5%8B%92%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%8B%92%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%B0%E5%8B%92%E6%96%AF"
+      }
+     },
+     "extract": "泰勒斯 腓尼基人, 古希腊古风时期的数学家、天文学家，前苏格拉底哲学家，希腊七贤之一。泰勒斯是米利都学派 的创始人，他与学生阿那克西曼德和阿那克西美尼是最早的伊奥尼亚哲学家。泰勒斯也是历史上记载的第一个用观察和逻辑解释自然现象的人，被后人誉为「科学和哲学之父」。\n",
+     "extract_html": "<p><b>泰勒斯</b> 腓尼基人, 古希腊古风时期的数学家、天文学家，前苏格拉底哲学家，希腊七贤之一。泰勒斯是米利都学派 的创始人，他与学生阿那克西曼德和阿那克西美尼是最早的伊奥尼亚哲学家。泰勒斯也是历史上记载的第一个用观察和逻辑解释自然现象的人，被后人誉为「科学和哲学之父」。\n</p>",
+     "normalizedtitle": "泰勒斯"
+    },
+    {
+     "type": "standard",
+     "title": "泰勒斯日食",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泰勒斯日食</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q537110",
+     "titles": {
+      "canonical": "泰勒斯日食",
+      "normalized": "泰勒斯日食",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泰勒斯日食</span></span>"
+     },
+     "pageid": 8758156,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/SoFi-584-05-28.gif/330px-SoFi-584-05-28.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 381
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/SoFi-584-05-28.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 520,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94732445",
+     "tid": "3c456810-f85b-11f1-a698-304c75c12317",
+     "timestamp": "2026-10-03T13:29:21Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%8B%92%E6%96%AF%E6%97%A5%E9%A3%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%8B%92%E6%96%AF%E6%97%A5%E9%A3%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%8B%92%E6%96%AF%E6%97%A5%E9%A3%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%B0%E5%8B%92%E6%96%AF%E6%97%A5%E9%A3%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%8B%92%E6%96%AF%E6%97%A5%E9%A3%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%B0%E5%8B%92%E6%96%AF%E6%97%A5%E9%A3%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E5%8B%92%E6%96%AF%E6%97%A5%E9%A3%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%B0%E5%8B%92%E6%96%AF%E6%97%A5%E9%A3%9F"
+      }
+     },
+     "extract": "泰勒斯日食指古希腊作家希罗多德的《历史》中记载，由米利都的泰勒斯所预测的一次日食，它使当时正在交战的吕底亚和米底亚两国媾和。由于这一时代的日食之中仅有前585年5月28日日食在推算中满足希罗多德的叙述，天文学和历史学者普遍认为泰勒斯预测的即是前585年5月28日日食。另一些学者则认为推算结果与历史记载之间仍有不合之处，且古希腊人当时不具备准确预测日食所需的知识，对泰勒斯预测的为哪一次日食，乃至预测本身的有无表示质疑。\n",
+     "extract_html": "<p><b>泰勒斯日食</b>指古希腊作家希罗多德的《历史》中记载，由米利都的泰勒斯所预测的一次日食，它使当时正在交战的吕底亚和米底亚两国媾和。由于这一时代的日食之中仅有<b>前585年5月28日日食</b>在推算中满足希罗多德的叙述，天文学和历史学者普遍认为泰勒斯预测的即是前585年5月28日日食。另一些学者则认为推算结果与历史记载之间仍有不合之处，且古希腊人当时不具备准确预测日食所需的知识，对泰勒斯预测的为哪一次日食，乃至预测本身的有无表示质疑。\n</p>",
+     "normalizedtitle": "泰勒斯日食"
+    },
+    {
+     "type": "standard",
+     "title": "米底王国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">米底王国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q20437507",
+     "titles": {
+      "canonical": "米底王国",
+      "normalized": "米底王国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">米底王国</span></span>"
+     },
+     "pageid": 194384,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Median_Empire.jpg/330px-Median_Empire.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 186
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Median_Empire.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1306,
+      "height": 735
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95969203",
+     "tid": "37969a60-fa3a-11f1-b40d-46e253701960",
+     "timestamp": "2026-12-03T22:45:43Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%BA%95%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%BA%95%E7%8E%8B%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%BA%95%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B1%B3%E5%BA%95%E7%8E%8B%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%BA%95%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%B1%B3%E5%BA%95%E7%8E%8B%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%BA%95%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B1%B3%E5%BA%95%E7%8E%8B%E5%9B%BD"
+      }
+     },
+     "extract": "米底王國，或稱米底亞王國／瑪代王國（Medes） /ˈmiːdz/ 是古伊朗人，是一個以埃克巴坦那為中心的王國，存在於西元前7世紀至西元前6世紀中葉。米底王國曾統治伊朗高原的廣大區域，也是阿契美尼德王朝的前身。位於上美索不達米亞的新亞述帝國頻繁幹預札格洛斯山脈地區，這促成了米底各部落的統一。西元前612年時，米底人與下美索不達米亞的巴比倫結盟，實力已足以推翻當時衰落的新亞述帝國。\n",
+     "extract_html": "<p><b>米底王國</b>，或稱<b>米底亞王國</b>／<b>瑪代王國</b>（Medes） <span class=\"nowrap\"><span class=\"IPA nopopups\"><span>/<span>ˈmiːdz</span>/</span></span></span> 是古伊朗人，是一個以埃克巴坦那為中心的王國，存在於西元前7世紀至西元前6世紀中葉。米底王國曾統治伊朗高原的廣大區域，也是阿契美尼德王朝的前身。位於上美索不達米亞的新亞述帝國頻繁幹預札格洛斯山脈地區，這促成了米底各部落的統一。西元前612年時，米底人與下美索不達米亞的巴比倫結盟，實力已足以推翻當時衰落的新亞述帝國。\n</p>",
+     "normalizedtitle": "米底王国"
+    },
+    {
+     "type": "standard",
+     "title": "呂底亞王國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">呂底亞王國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q620765",
+     "titles": {
+      "canonical": "呂底亞王國",
+      "normalized": "呂底亞王國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">呂底亞王國</span></span>"
+     },
+     "pageid": 194111,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kingdom_of_Lydia.png/330px-Kingdom_of_Lydia.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 184
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kingdom_of_Lydia.png/3840px-Kingdom_of_Lydia.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5338,
+      "height": 2979
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94663946",
+     "tid": "1910a4e0-fa68-11f1-99c4-5dff55ae82c8",
+     "timestamp": "2026-09-30T09:29:24Z",
+     "description": "小亞細亞中西部一古國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%91%82%E5%BA%95%E4%BA%9E%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%91%82%E5%BA%95%E4%BA%9E%E7%8E%8B%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%91%82%E5%BA%95%E4%BA%9E%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%91%82%E5%BA%95%E4%BA%9E%E7%8E%8B%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%91%82%E5%BA%95%E4%BA%9E%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%91%82%E5%BA%95%E4%BA%9E%E7%8E%8B%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%91%82%E5%BA%95%E4%BA%9E%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%91%82%E5%BA%95%E4%BA%9E%E7%8E%8B%E5%9C%8B"
+      }
+     },
+     "extract": "呂底亞，小亞細亞中西部一古國（公元前7世紀至公元前546年），瀕臨愛琴海，其居民的語言為印歐語系安那托利亞語族，以其富庶及其宏偉的首都薩第斯（Sardis）著稱，它大約在公元前640年開始鑄幣，可能是最早使用鑄幣的國家。\n",
+     "extract_html": "<p><b>呂底亞</b>，小亞細亞中西部一古國（公元前7世紀至公元前546年），瀕臨愛琴海，其居民的語言為印歐語系安那托利亞語族，以其富庶及其宏偉的首都薩第斯（Sardis）著稱，它大約在公元前640年開始鑄幣，可能是最早使用鑄幣的國家。\n</p>",
+     "normalizedtitle": "呂底亞王國"
+    }
+   ],
+   "year": -585
+  }
+ ]
+}
