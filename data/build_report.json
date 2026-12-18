@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-18T07:31:42",
+  "generated_at": "2026-12-18T08:54:51",
   "as_of": "2026-12-18",
-  "total_records": 88006,
+  "total_records": 157630,
   "parsed": {
     "history_cn": 62399,
     "baike": 4732,
-    "muffin": 20000
+    "muffin": 89624
   },
   "dropped": {
     "holiday_or_unknown_type": 1967,
-    "unknown_or_invalid_year": 529,
-    "too_short": 11
+    "unknown_or_invalid_year": 546,
+    "people_too_short": 49775,
+    "too_short": 626
   },
   "merged_exact": 3,
   "merged_near": 199,
@@ -27,16 +28,16 @@
   "wikimedia_selected_skipped": 0,
   "year_min": -4713,
   "year_max": 2026,
-  "bc_records": 266,
-  "leap_day_records": 114,
+  "bc_records": 289,
+  "leap_day_records": 226,
   "types": {
     "event": 37628,
-    "birth": 35440,
-    "death": 14938
+    "birth": 77253,
+    "death": 42749
   },
   "sources": {
     "Wikipedia-ZH": 62396,
-    "MuffinLabs": 20000,
+    "MuffinLabs": 89624,
     "BaiduBaike": 4732,
     "WikimediaSelected": 651,
     "Curated": 39,

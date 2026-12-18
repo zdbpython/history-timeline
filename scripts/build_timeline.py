@@ -469,35 +469,42 @@ def parse_muffinlabs(stats: Stats) -> list[dict[str, Any]]:
         if not valid_month_day(m, d):
             stats.dropped["invalid_date"] += 1
             continue
-        for e in obj.get("data", {}).get("Events", []):
-            year = parse_muffin_year(e.get("year"))
-            if year is None:
-                stats.dropped["unknown_or_invalid_year"] += 1
-                continue
-            if year < -5000 or year > 2030:
-                stats.dropped["year_out_of_range"] += 1
-                continue
-            links = e.get("links") or []
-            url = ""
-            if links and isinstance(links[0], dict):
-                url = str(links[0].get("link") or "")
-            if not url:
-                url = f"https://history.muffinlabs.com/date/{m}/{d}"
-            rec = make_record(
-                source_key="muffin",
-                year=year,
-                month=m,
-                day=d,
-                typ="event",
-                text=str(e.get("text") or ""),
-                url=url,
-                link_count=len(links),
-            )
-            if len(rec["event"]) < 3:
-                stats.dropped["too_short"] += 1
-                continue
-            records.append(rec)
-            stats.parsed["muffin"] += 1
+        payload = obj.get("data", {})
+        for section, typ in (("Events", "event"), ("Births", "birth"), ("Deaths", "death")):
+            for e in payload.get(section, []):
+                year = parse_muffin_year(e.get("year"))
+                if year is None:
+                    stats.dropped["unknown_or_invalid_year"] += 1
+                    continue
+                if year < -5000 or year > 2030:
+                    stats.dropped["year_out_of_range"] += 1
+                    continue
+                links = e.get("links") or []
+                url = ""
+                if links and isinstance(links[0], dict):
+                    url = str(links[0].get("link") or "")
+                if not url:
+                    url = f"https://history.muffinlabs.com/date/{m}/{d}"
+                rec = make_record(
+                    source_key="muffin",
+                    year=year,
+                    month=m,
+                    day=d,
+                    typ=typ,
+                    text=str(e.get("text") or ""),
+                    url=url,
+                    link_count=len(links),
+                )
+                if len(rec["event"]) < 3:
+                    stats.dropped["too_short"] += 1
+                    continue
+                # 出生/逝世条目极度海量：保留有实质描述的（>=50 字），避免把 8 万个
+                # 只有姓名的短条目塞进主时间线；完整原始响应仍在 data/raw。
+                if typ in {"birth", "death"} and len(rec["event"]) < 50:
+                    stats.dropped["people_too_short"] += 1
+                    continue
+                records.append(rec)
+                stats.parsed["muffin"] += 1
     return records
 
 

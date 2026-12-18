@@ -7,7 +7,7 @@
 >
 > GitHub 版本只提交最终数据与可复现脚本，**不提交 `data/raw/` 的 156.1 MB 中间响应**；克隆后运行抓取脚本可重建。
 >
-> 88,006 条带完整「年-月-日」的历史记录 ｜ 366 天全覆盖 ｜ 公元前 266 条 ｜ 2 月 29 日 114 条 ｜ 验收 26/26 通过
+> 157,630 条带完整「年-月-日」的历史记录 ｜ 366 天全覆盖 ｜ 公元前 289 条 ｜ 2 月 29 日 226 条 ｜ 验收 26/26 通过
 >
 > 主键不是「月-日」，而是可排序、可精确查询的 `date_full`；公元后用 `YYYY-MM-DD`，公元前用负数年份 `-YYYY-MM-DD`。
 
@@ -15,9 +15,9 @@
 
 | 文件/目录 | 说明 |
 |---|---|
-| `data/timeline.csv` | 全量时间线，UTF-8 BOM，24.0 MB，按年份/月/日升序 |
-| `data/timeline.json` | 同一份数据的 JSON 数组，48.2 MB |
-| `data/by_day/MM-DD.json` | 366 个「月-日」索引，供“历史上的今天”直接读取，49.9 MB |
+| `data/timeline.csv` | 全量时间线，UTF-8 BOM，43.6 MB，按年份/月/日升序 |
+| `data/timeline.json` | 同一份数据的 JSON 数组，93.1 MB |
+| `data/by_day/MM-DD.json` | 366 个「月-日」索引，供“历史上的今天”直接读取，92.0 MB |
 | `data/china_modern.csv` | 中国近现代专题（自动标记 `region=CN` 的事件），5,146 条 |
 | `data/china_modern_curated.csv/.json` | 512 条人工专题条目，含 `aliases`、来源链接、备注 |
 | `data/official_chronology.csv` | 940 条《中华人民共和国大事记》2019/2009 合并去重条目 |
@@ -37,7 +37,7 @@
 
 - **完整时间线**：公元前 4713 年—2026-12-17（`as_of` 取构建当天；当年未来的日期自动排除）。
 - **精确日期**：每条记录都有 `year`、`month`、`day`，并生成 `date_full`；没有年份的节日、无年份的“月-日”条目一律不进入主库。
-- **类型**：`event`（事件，37,628 条）、`birth`（出生，35,440 条）、`death`（逝世，14,938 条）。
+- **类型**：`event`（事件，37,628 条）、`birth`（出生，77,253 条）、`death`（逝世，42,749 条）。
 - **排序**：`timeline.csv` / `timeline.json` 按 `(year, month, day, -score)` 升序；同一个具体日期内按重要性降序。
 - **“历史上的今天”**：`data/by_day/07-20.json` 等 366 个文件，每个文件内按分数降序。
 - **验收结果**：4 条指定事件在各自具体日期均排第一。
@@ -52,7 +52,7 @@
 |---|---|---|---|---|---|
 | [history-today-cn](https://github.com/coco23888/history-today-cn) | GitHub 开源数据集 | 200，jsDelivr 镜像 10.2 MB | 366 天；样本 182 条/天，173 条有 `year`，缺的从正文年份补 | ✅ 有 | **主源**；简体中文，已清洗，62,399 条可用 |
 | [百度百科·历史上的今天](https://baike.baidu.com/calendar) | 官方 CMS 静态 JSON | 200，380 KB/月 | 12 个月 JSON；样本 397 条，397 条有 `year` | ✅ 有 | **次源**；中文，4,732 条可用，带词条链接 |
-| [Muffinlabs History API](https://history.muffinlabs.com/) | 免费 API | 200，427 KB/天 | 366 天；样本 69 条，69 条有 `year` | ✅ 有 | **英文补充 + 交叉验证**；20,000 条事件 |
+| [Muffinlabs History API](https://history.muffinlabs.com/) | 免费 API | 200，427 KB/天 | 366 天；原始 Events/Births/Deaths = 140,042 条 | ✅ 有 | **英文事件 + 出生/逝世补充**；保留 89,624 条有实质描述者 |
 | [Wikimedia OnThisDay API](https://api.wikimedia.org/feed/v1/wikipedia/zh/onthisday/selected/7/20) | 官方 API | 直连/浏览器超时；Cloudflare Worker 代理 200，约 50–80 KB/天 | 121 天样本 → 604 条，均有 `year` | ✅ 有 | 已部分入库；`selected` 每日≤4–6 条，剩余天受 429 限速待补 |
 | [Wikidata SPARQL](https://query.wikidata.org/) | 官方结构化 API | 直连 000；代理 200 但返回 203 B 错误体 | 无可解析结果 | ✅ 理论上有 | 未采用；需稳定放行 query.wikidata.org，并处理日期精度 |
 | [API Ninjas Historical Events](https://api-ninjas.com/api/historicalevents) | 付费/需注册 API | 400（无 key） | 需注册 | ✅ 有 | 未采用；`fetch_sources.py` 已留 `API_NINJAS_KEY` 接口 |
@@ -100,7 +100,7 @@
   - 公元后：`1969-07-20`、`0045-03-15`（年份补足 4 位）
   - 公元前：`-0045-03-15` 表示公元前 45 年 3 月 15 日；`year=-45`
   - 历史纪年没有公元 0 年；`-1` 表示公元前 1 年。
-- 2 月 29 日单独保留并索引；本次 114 条。非闰年的 2/29 会加 `flags=nonleap_feb29`（本次无）。
+- 2 月 29 日单独保留并索引；本次 226 条。非闰年的 2/29 会加 `flags=nonleap_feb29`（本次无）。
 - 农历、跨年表述：不擅自改日期。来源日期页本身给的是公历索引，正文出现「农历」「除夕」「12月31日夜」时写 `flags=lunar_text` / `cross_year_text`，保留原索引，便于人工复核；本次分别标记 6 条、4 条。没有可靠转换表时，硬改日期比标记更危险。
 
 ### 4.2 HTML 与文本
@@ -108,6 +108,7 @@
 - 去掉 `<a>`、`<br>` 等标签，反转义 `&nbsp;`，清理 `[1]` 类角标、`更多>>`。
 - 百度条目采用「标题 + 描述」；若描述已包含标题则不重复拼接。
 - 正文最长 320 字，优先在句号/分号处截断；保留完整可读性。
+- 出生/逝世条目海量，Muffinlabs 原始 120,031 条；主库只保留描述 ≥50 字者（89,624 条中 69,613 条出生/逝世），过滤掉 49,775 条只有姓名/极短描述的条目；原始响应仍保留在 `data/raw/muffinlabs/`。
 
 ### 4.3 去重合并
 
@@ -213,16 +214,16 @@ python scripts/validate.py
 本次结果：
 
 ```text
-PASS 时间线非空 :: rows=87963
+PASS 时间线非空 :: rows=157630
 PASS 时间线按年月日升序、同日按分数降序 :: numeric year sort (BC first)
-PASS CSV 与 JSON 行数一致 :: csv=87963 json=87963
+PASS CSV 与 JSON 行数一致 :: csv=157630 json=157630
 PASS 日期字段合法且 date_full 一致 :: bad=[] count=0
 PASS 包含公元前记录 :: count=265 min_year=-4713
 PASS 公元前日期格式正确 :: -0045-01-01
-PASS 包含 2 月 29 日记录与索引 :: records=114 index=True
+PASS 包含 2 月 29 日记录与索引 :: records=226 index=True
 PASS by_day 覆盖 366 天 :: files=366
 PASS by_day 索引内容/排序一致 :: bad=[] count=0
-PASS by_day 计数汇总等于时间线 :: sum=87963 json=87963
+PASS by_day 计数汇总等于时间线 :: sum=157630 json=157630
 PASS 验收 1969-07-20 排名第一 :: top=155 美国阿波罗11号登月舱...
 PASS 验收 1949-10-01 排名第一 :: top=156 中华人民共和国开国大典...
 PASS 验收 1903-12-17 排名第一 :: top=157 美国莱特兄弟...
@@ -231,7 +232,7 @@ PASS 同一月-日按分数降序 :: bad=[]
 PASS query.py 1969-07-20 命中 :: count=4 top=美国阿波罗11号...
 PASS 任意日期 2026-01-01 可在索引中过滤 :: count=6
 PASS 无完全重复事件 :: duplicate_groups=0
-PASS 中国近现代专题导出存在 :: events=5145
+PASS 中国近现代专题导出存在 :: events=5146
 PASS 中国近现代专题条目 >= 500 :: curated=512
 PASS 官方大事记配置 >= 900 :: official=940
 PASS 官方大事记净新增 >= 500 :: new=791
@@ -313,13 +314,13 @@ python query.py 07-20 --all                 # 全部
 python query.py 07-20 --json                # 机器可读
 ```
 
-- `query.py` 先读 `data/by_day/MM-DD.json`，再按 `year` 过滤；不加载 48.2 MB 的 `timeline.json`，日常查询约 0.1–0.2 秒。
+- `query.py` 先读 `data/by_day/MM-DD.json`，再按 `year` 过滤；不加载 93.1 MB 的 `timeline.json`，日常查询约 0.1–0.2 秒。
 - 负数日期直接作为第一个参数即可；若 shell 把 `-0045-...` 当选项，可写成 `python query.py -- -0045-01-01`。
 - 中国近现代可用 `--region CN`、`--era 近代`、`--era 现代` 过滤；512 条专题清单见 `data/china_modern_curated.csv`。
 
 ## 10. 已知限制（不要假装没有）
 
-1. **不是每一条都是“大事件”**：来源包含大量出生/逝世和中小事件，共 88,006 条。按 `score` 取前 N 或 `--type event` 使用；不要直接把 8 万条全部当“年度十大”。
+1. **不是每一条都是“大事件”**：来源包含大量出生/逝世和中小事件，共 157,630 条。按 `score` 取前 N 或 `--type event` 使用；不要直接把 15 万条全部当“年度十大”。
 2. **维基系来源不是独立三方**：`Wikipedia-ZH`、`MuffinLabs`、Wikimedia API 同源；跨源加分只算一个 `wikipedia` 家族。百度是独立中文源，`Curated` 是重点种子，`ChinaModern` 是人工专题层。
 3. **跨语言重复保留**：没有高置信度别名时不强行合并中英文条目；重点事件已人工合并。若要做纯中文库，可用 `--type event` 并自行按 `event` 语言过滤；后续可加 `lang` 字段。
 4. **公元前日期**：来源日期页给的是公历索引；早期历史纪年、儒略历/格里高利历转换、不同文明的历法起点存在争议。`-4713-01-01` 这类条目是历法纪元/传说日期，不等于现代考古学确认的事件日。

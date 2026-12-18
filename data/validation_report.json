@@ -1,10 +1,10 @@
 {
-  "total_records": 88006,
-  "bc_records": 266,
-  "leap_day_records": 114,
+  "total_records": 157630,
+  "bc_records": 289,
+  "leap_day_records": 226,
   "by_day_files": 366,
   "china_modern": {
-    "generated_at": "2026-12-18T07:31:42",
+    "generated_at": "2026-12-18T08:54:51",
     "range": "1840-01-01..2026-12-18",
     "range_days": 68288,
     "event_rows": 5146,
@@ -114,8 +114,8 @@
   },
   "flags": {
     "year_from_text": 11,
-    "bc": 266,
-    "leap_day": 114,
+    "bc": 289,
+    "leap_day": 226,
     "lunar_text": 6,
     "cross_year_text": 4
   },
@@ -123,7 +123,7 @@
     {
       "name": "时间线非空",
       "ok": true,
-      "detail": "rows=88006"
+      "detail": "rows=157630"
     },
     {
       "name": "时间线按年月日升序、同日按分数降序",
@@ -133,7 +133,7 @@
     {
       "name": "CSV 与 JSON 行数一致",
       "ok": true,
-      "detail": "csv=88006 json=88006"
+      "detail": "csv=157630 json=157630"
     },
     {
       "name": "日期字段合法且 date_full 一致",
@@ -143,7 +143,7 @@
     {
       "name": "包含公元前记录",
       "ok": true,
-      "detail": "count=266 min_year=-4713"
+      "detail": "count=289 min_year=-4713"
     },
     {
       "name": "公元前日期格式正确",
@@ -153,7 +153,7 @@
     {
       "name": "包含 2 月 29 日记录与索引",
       "ok": true,
-      "detail": "records=114 index=True"
+      "detail": "records=226 index=True"
     },
     {
       "name": "by_day 覆盖 366 天",
@@ -168,7 +168,7 @@
     {
       "name": "by_day 计数汇总等于时间线",
       "ok": true,
-      "detail": "sum=88006 json=88006"
+      "detail": "sum=157630 json=157630"
     },
     {
       "name": "验收 1969-07-20 排名第一",
