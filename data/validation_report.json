@@ -1,15 +1,15 @@
 {
-  "total_records": 157630,
-  "bc_records": 289,
+  "total_records": 158152,
+  "bc_records": 292,
   "leap_day_records": 226,
   "by_day_files": 366,
   "china_modern": {
-    "generated_at": "2026-12-18T08:54:51",
+    "generated_at": "2026-12-18T14:30:42",
     "range": "1840-01-01..2026-12-18",
     "range_days": 68288,
-    "event_rows": 5146,
-    "unique_ymd": 4473,
-    "coverage_pct": 6.55,
+    "event_rows": 5327,
+    "unique_ymd": 4580,
+    "coverage_pct": 6.71,
     "curated_entries": 512,
     "new_main_rows": 208,
     "merged_existing_rows": 304,
@@ -27,7 +27,7 @@
         "unique_ymd": 26
       },
       "1860": {
-        "events": 54,
+        "events": 55,
         "unique_ymd": 45
       },
       "1870": {
@@ -39,67 +39,69 @@
         "unique_ymd": 28
       },
       "1890": {
-        "events": 92,
-        "unique_ymd": 80
+        "events": 94,
+        "unique_ymd": 81
       },
       "1900": {
-        "events": 133,
-        "unique_ymd": 116
+        "events": 136,
+        "unique_ymd": 117
       },
       "1910": {
-        "events": 203,
-        "unique_ymd": 171
+        "events": 214,
+        "unique_ymd": 175
       },
       "1920": {
-        "events": 248,
-        "unique_ymd": 206
+        "events": 258,
+        "unique_ymd": 212
       },
       "1930": {
-        "events": 252,
-        "unique_ymd": 220
+        "events": 262,
+        "unique_ymd": 222
       },
       "1940": {
-        "events": 370,
-        "unique_ymd": 310
+        "events": 389,
+        "unique_ymd": 318
       },
       "1950": {
-        "events": 398,
-        "unique_ymd": 341
+        "events": 405,
+        "unique_ymd": 345
       },
       "1960": {
-        "events": 265,
+        "events": 267,
         "unique_ymd": 240
       },
       "1970": {
-        "events": 396,
+        "events": 404,
         "unique_ymd": 341
       },
       "1980": {
-        "events": 572,
-        "unique_ymd": 494
+        "events": 579,
+        "unique_ymd": 498
       },
       "1990": {
-        "events": 584,
-        "unique_ymd": 514
+        "events": 592,
+        "unique_ymd": 516
       },
       "2000": {
-        "events": 652,
-        "unique_ymd": 572
+        "events": 665,
+        "unique_ymd": 580
       },
       "2010": {
-        "events": 599,
-        "unique_ymd": 533
+        "events": 640,
+        "unique_ymd": 564
       },
       "2020": {
-        "events": 195,
-        "unique_ymd": 175
+        "events": 234,
+        "unique_ymd": 211
       }
     },
     "china_modern_sources": {
       "Wikipedia-ZH": 3692,
       "ChinaModern": 572,
+      "Textbook": 311,
       "WikimediaSelected": 52,
       "BaiduBaike": 506,
+      "TextbookExtract": 179,
       "Curated": 13,
       "MuffinLabs": 6,
       "OfficialChronology": 970
@@ -110,11 +112,66 @@
     "wikimedia_selected_entries": 604,
     "wikimedia_selected_new_main_rows": 128,
     "wikimedia_selected_merged_rows": 476,
+    "textbook_entries": {
+      "events": 72,
+      "people": 126,
+      "events_new": 6,
+      "events_matched": 66,
+      "people_matched": 115,
+      "people_new": 8,
+      "people_missing": 11,
+      "extract_events_new": 508,
+      "extract_events_matched": 188,
+      "extract_people_new": 0,
+      "extract_people_matched": 751
+    },
     "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。"
+  },
+  "textbook": {
+    "generated_at": "2026-12-18T14:30:42",
+    "config_events": 72,
+    "config_people": 126,
+    "textbook_event_rows": 685,
+    "textbook_people_rows": 1224,
+    "event_new": 6,
+    "event_matched": 66,
+    "people_new": 8,
+    "people_matched": 115,
+    "people_missing": 11,
+    "volumes": 59,
+    "units": 321,
+    "lessons": 531,
+    "entities_mapped_to_volumes": 36,
+    "extracted_events_config": 696,
+    "extracted_people_config": 751,
+    "extracted_events_new": 508,
+    "extracted_events_matched": 188,
+    "extracted_people_new": 0,
+    "extracted_people_matched": 751,
+    "levels": {
+      "初中": 1221,
+      "高中": 737,
+      "小学": 444
+    },
+    "subjects": {
+      "历史": 1169,
+      "语文": 611,
+      "物理": 11,
+      "思想政治": 167,
+      "政治": 7,
+      "生物": 6,
+      "道德与法治": 168,
+      "科学": 98,
+      "经济": 3,
+      "体育": 1,
+      "数学": 5,
+      "音乐": 8,
+      "美术": 7
+    }
   },
   "flags": {
     "year_from_text": 11,
-    "bc": 289,
+    "bc": 292,
     "leap_day": 226,
     "lunar_text": 6,
     "cross_year_text": 4
@@ -123,7 +180,7 @@
     {
       "name": "时间线非空",
       "ok": true,
-      "detail": "rows=157630"
+      "detail": "rows=158152"
     },
     {
       "name": "时间线按年月日升序、同日按分数降序",
@@ -133,7 +190,7 @@
     {
       "name": "CSV 与 JSON 行数一致",
       "ok": true,
-      "detail": "csv=157630 json=157630"
+      "detail": "csv=158152 json=158152"
     },
     {
       "name": "日期字段合法且 date_full 一致",
@@ -143,7 +200,7 @@
     {
       "name": "包含公元前记录",
       "ok": true,
-      "detail": "count=289 min_year=-4713"
+      "detail": "count=292 min_year=-4713"
     },
     {
       "name": "公元前日期格式正确",
@@ -168,7 +225,7 @@
     {
       "name": "by_day 计数汇总等于时间线",
       "ok": true,
-      "detail": "sum=157630 json=157630"
+      "detail": "sum=158152 json=158152"
     },
     {
       "name": "验收 1969-07-20 排名第一",
@@ -213,7 +270,7 @@
     {
       "name": "中国近现代专题导出存在",
       "ok": true,
-      "detail": "events=5146"
+      "detail": "events=5327"
     },
     {
       "name": "中国近现代专题条目 >= 500",
@@ -249,9 +306,49 @@
       "name": "中国近现代 366 个 MM-DD 全覆盖",
       "ok": true,
       "detail": "366/366"
+    },
+    {
+      "name": "教材事件全部覆盖",
+      "ok": true,
+      "detail": "72/72"
+    },
+    {
+      "name": "教材人物覆盖 >= 120",
+      "ok": true,
+      "detail": "123/126"
+    },
+    {
+      "name": "教材全册目录 >= 50 册",
+      "ok": true,
+      "detail": "volumes=59"
+    },
+    {
+      "name": "教材单元/课目录 >= 400",
+      "ok": true,
+      "detail": "units=321 lessons=531"
+    },
+    {
+      "name": "教材实体映射到册次 >= 30",
+      "ok": true,
+      "detail": "mapped=36"
+    },
+    {
+      "name": "教材正文抽取事件 >= 500",
+      "ok": true,
+      "detail": "new=508"
+    },
+    {
+      "name": "教材正文抽取人物 >= 700",
+      "ok": true,
+      "detail": "matched=751 new=0"
+    },
+    {
+      "name": "教材 undated 说明存在",
+      "ok": true,
+      "detail": "11 位生卒月日不可考人物单独列明"
     }
   ],
-  "passed": 26,
+  "passed": 34,
   "failed": 0,
   "acceptance": {
     "1969-07-20": "美国阿波罗11号登月舱在月球静海着陆，尼尔·阿姆斯特朗随后成为首位踏上月球的人类。",

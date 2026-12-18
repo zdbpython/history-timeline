@@ -41,12 +41,16 @@ SOURCE_LABELS = {
     "china_modern": "ChinaModern",
     "official": "OfficialChronology",
     "wikimedia_selected": "WikimediaSelected",
+    "textbook": "Textbook",
+    "textbook_extract": "TextbookExtract",
 }
 SOURCE_PRIORITY = {
     "curated": 100,
     "china_modern": 45,
     "official": 60,
     "wikimedia_selected": 55,
+    "textbook": 130,
+    "textbook_extract": 125,
     "history_cn": 30,
     "baike": 20,
     "muffin": 10,
@@ -59,6 +63,8 @@ SOURCE_FAMILY = {
     "china_modern": "china_modern",
     "official": "official",
     "wikimedia_selected": "wikimedia",
+    "textbook": "textbook",
+    "textbook_extract": "textbook",
 }
 TYPE_MAP = {
     "events": "event",
@@ -144,6 +150,16 @@ class Stats:
     wikimedia_selected_added: int = 0
     wikimedia_selected_matched: int = 0
     wikimedia_selected_skipped: int = 0
+    textbook_event_added: int = 0
+    textbook_event_matched: int = 0
+    textbook_people_matched: int = 0
+    textbook_people_added: int = 0
+    textbook_people_missing: int = 0
+    textbook_volume_mapped: int = 0
+    textbook_extract_event_added: int = 0
+    textbook_extract_event_matched: int = 0
+    textbook_extract_people_added: int = 0
+    textbook_extract_people_matched: int = 0
     flags: Counter = field(default_factory=Counter)
     dates: Counter = field(default_factory=Counter)
 
@@ -757,6 +773,331 @@ def apply_wikimedia_selected(records: list[dict[str, Any]], stats: Stats) -> lis
     return records
 
 
+def textbook_config() -> dict[str, Any]:
+    path = CONFIG / "textbook_index.json"
+    if not path.exists():
+        return {}
+    try:
+        data = load_json(path)
+    except Exception as exc:
+        print(f"[build] textbook_index.json invalid: {exc}", file=sys.stderr)
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def textbook_volumes_config() -> list[dict[str, Any]]:
+    path = CONFIG / "textbook_volumes.json"
+    if not path.exists():
+        return []
+    try:
+        data = load_json(path)
+    except Exception as exc:
+        print(f"[build] textbook_volumes.json invalid: {exc}", file=sys.stderr)
+        return []
+    return data if isinstance(data, list) else []
+
+
+def _textbook_tag(
+    rec: dict[str, Any],
+    *,
+    priority: int,
+    levels: Iterable[str],
+    subjects: Iterable[str],
+    must: bool,
+    ident: str,
+) -> None:
+    rec["_textbook"] = True
+    rec["_textbook_priority"] = max(int(rec.get("_textbook_priority", 0)), priority)
+    rec["_textbook_levels"] = list(dict.fromkeys(list(rec.get("_textbook_levels", [])) + list(levels)))
+    rec["_textbook_subjects"] = list(dict.fromkeys(list(rec.get("_textbook_subjects", [])) + list(subjects)))
+    rec["_textbook_must"] = bool(rec.get("_textbook_must")) or must
+    rec["_textbook_ids"] = list(dict.fromkeys(list(rec.get("_textbook_ids", [])) + [ident]))
+    rec["sources"] = list(dict.fromkeys(rec["sources"] + ["Textbook"]))
+    rec["families"] = set(rec["families"]) | {"textbook"}
+
+
+def _person_alias_hit(text: str, aliases: Iterable[str]) -> bool:
+    return any(text.startswith(a) for a in aliases)
+
+
+def apply_textbook(records: list[dict[str, Any]], stats: Stats) -> list[dict[str, Any]]:
+    cfg = textbook_config()
+    if not cfg:
+        return records
+    by_day: dict[tuple[int, int, int], list[dict[str, Any]]] = defaultdict(list)
+    by_name: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for rec in records:
+        by_day[(rec["year"], rec["month"], rec["day"])].append(rec)
+        if rec["type"] in {"birth", "death"}:
+            by_name[rec["_norm"]] = by_name.get(rec["_norm"], []) + [rec]
+
+    for idx, item in enumerate(cfg.get("events", [])):
+        date_s = str(item.get("date", ""))
+        m = re.fullmatch(r"(-?\d{1,6})-(\d{1,2})-(\d{1,2})", date_s)
+        if not m:
+            continue
+        y, mo, da = map(int, m.groups())
+        aliases = [normalize_for_match(str(a)) for a in [item.get("name", "")] + list(item.get("aliases", []))]
+        aliases = [a for a in aliases if len(a) >= 2]
+        candidates = [
+            rec for rec in by_day.get((y, mo, da), [])
+            if rec["type"] == "event" and any(a in rec["_norm"] for a in aliases)
+        ]
+        if candidates:
+            for rec in candidates:
+                _textbook_tag(
+                    rec,
+                    priority=130,
+                    levels=item.get("levels", []),
+                    subjects=item.get("subjects", []),
+                    must=bool(item.get("must", True)),
+                    ident=f"event-{idx}",
+                )
+            stats.textbook_event_matched += 1
+            continue
+        rec = make_record(
+            source_key="textbook",
+            year=y,
+            month=mo,
+            day=da,
+            typ="event",
+            text=f"{item.get('name', '')}（教材常考事件）",
+            url=str(item.get("url") or zh_day_url(mo, da)),
+            flags=[],
+        )
+        _textbook_tag(
+            rec,
+            priority=130,
+            levels=item.get("levels", []),
+            subjects=item.get("subjects", []),
+            must=bool(item.get("must", True)),
+            ident=f"event-{idx}",
+        )
+        rec["note"] = "教材常考事件"
+        records.append(rec)
+        by_day[(y, mo, da)].append(rec)
+        stats.textbook_event_added += 1
+
+    for idx, item in enumerate(cfg.get("people", [])):
+        aliases = [normalize_for_match(str(a)) for a in [item.get("name", "")] + list(item.get("aliases", []))]
+        aliases = [a for a in aliases if len(a) >= 2]
+        candidates = [
+            rec for rec in records
+            if rec["type"] in {"birth", "death"} and _person_alias_hit(rec["_norm"], aliases)
+        ]
+        if not candidates:
+            for date_field, typ in (("birth_date", "birth"), ("death_date", "death")):
+                date_s = str(item.get(date_field, ""))
+                m = re.fullmatch(r"(-?\d{1,6})-(\d{1,2})-(\d{1,2})", date_s)
+                if not m:
+                    continue
+                y, mo, da = map(int, m.groups())
+                if not valid_month_day(mo, da):
+                    continue
+                rec = make_record(
+                    source_key="textbook",
+                    year=y,
+                    month=mo,
+                    day=da,
+                    typ=typ,
+                    text=f"{item.get('name', '')}{'出生' if typ == 'birth' else '逝世'}",
+                    url=str(item.get("url") or zh_day_url(mo, da)),
+                    flags=[],
+                )
+                _textbook_tag(
+                    rec,
+                    priority=90,
+                    levels=item.get("levels", []),
+                    subjects=item.get("subjects", []),
+                    must=bool(item.get("must", True)),
+                    ident=f"person-{idx}",
+                )
+                rec["note"] = "教材常考人物（出生/逝世）"
+                records.append(rec)
+                candidates.append(rec)
+                stats.textbook_people_added += 1
+            if not candidates:
+                stats.textbook_people_missing += 1
+                continue
+        for rec in candidates:
+            _textbook_tag(
+                rec,
+                priority=90,
+                levels=item.get("levels", []),
+                subjects=item.get("subjects", []),
+                must=bool(item.get("must", True)),
+                ident=f"person-{idx}",
+            )
+        stats.textbook_people_matched += 1
+    return records
+
+
+def apply_textbook_volumes(records: list[dict[str, Any]], stats: Stats) -> list[dict[str, Any]]:
+    volumes = textbook_volumes_config()
+    cfg = textbook_config()
+    if not volumes or not cfg:
+        return records
+    lesson_rows: list[tuple[str, str, str, str]] = []
+    for vol in volumes:
+        for lesson in vol.get("lessons", []):
+            lesson_rows.append((vol.get("title", ""), str(vol.get("grade", "")), str(vol.get("subject", "")), str(lesson)))
+    by_ids: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for rec in records:
+        for ident in rec.get("_textbook_ids", []):
+            by_ids[ident].append(rec)
+    for idx, item in enumerate(cfg.get("events", [])):
+        aliases = [normalize_for_match(str(a)) for a in [item.get("name", "")] + list(item.get("aliases", []))]
+        aliases = [a for a in aliases if len(a) >= 2]
+        hit_volumes: list[str] = []
+        hit_lessons: list[str] = []
+        for title, grade, subject, lesson in lesson_rows:
+            n = normalize_for_match(lesson)
+            if any(a in n for a in aliases):
+                hit_volumes.append(f"{title}（{grade}年级/{subject}）")
+                hit_lessons.append(lesson)
+        if hit_lessons:
+            for rec in by_ids.get(f"event-{idx}", []):
+                rec["_textbook_volumes"] = list(dict.fromkeys(list(rec.get("_textbook_volumes", [])) + hit_volumes))
+                rec["_textbook_lessons"] = list(dict.fromkeys(list(rec.get("_textbook_lessons", [])) + hit_lessons))
+                stats.textbook_volume_mapped += 1
+    for idx, item in enumerate(cfg.get("people", [])):
+        aliases = [normalize_for_match(str(a)) for a in [item.get("name", "")] + list(item.get("aliases", []))]
+        aliases = [a for a in aliases if len(a) >= 2]
+        hit_volumes: list[str] = []
+        hit_lessons: list[str] = []
+        for title, grade, subject, lesson in lesson_rows:
+            n = normalize_for_match(lesson)
+            if any(a in n for a in aliases):
+                hit_volumes.append(f"{title}（{grade}年级/{subject}）")
+                hit_lessons.append(lesson)
+        if hit_lessons:
+            for rec in by_ids.get(f"person-{idx}", []):
+                rec["_textbook_volumes"] = list(dict.fromkeys(list(rec.get("_textbook_volumes", [])) + hit_volumes))
+                rec["_textbook_lessons"] = list(dict.fromkeys(list(rec.get("_textbook_lessons", [])) + hit_lessons))
+                stats.textbook_volume_mapped += 1
+    return records
+
+
+def textbook_extract_config() -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    base = CONFIG
+    events_path = base / "textbook_extracted_events.json"
+    people_path = base / "textbook_extracted_people.json"
+    events = load_json(events_path) if events_path.exists() else []
+    people = load_json(people_path) if people_path.exists() else []
+    return (
+        events if isinstance(events, list) else [],
+        people if isinstance(people, list) else [],
+    )
+
+
+def apply_textbook_extracted(records: list[dict[str, Any]], stats: Stats) -> list[dict[str, Any]]:
+    events, people = textbook_extract_config()
+    if not events and not people:
+        return records
+    by_day: dict[tuple[int, int, int], list[dict[str, Any]]] = defaultdict(list)
+    for rec in records:
+        by_day[(rec["year"], rec["month"], rec["day"])].append(rec)
+    for idx, item in enumerate(events):
+        date_s = str(item.get("date", ""))
+        m = re.fullmatch(r"(-?\d{1,6})-(\d{1,2})-(\d{1,2})", date_s)
+        if not m:
+            continue
+        y, mo, da = map(int, m.groups())
+        text = clean_text(item.get("text", ""))
+        if len(text) < 8:
+            continue
+        candidates = [
+            rec for rec in by_day.get((y, mo, da), [])
+            if rec["type"] == "event" and official_similar(rec["event"], text)
+        ]
+        if candidates:
+            for rec in candidates:
+                _textbook_tag(
+                    rec,
+                    priority=125,
+                    levels=[str(item.get("level", ""))] if item.get("level") else [],
+                    subjects=[str(item.get("subject", ""))] if item.get("subject") else [],
+                    must=True,
+                    ident=f"extract-event-{idx}",
+                )
+            stats.textbook_extract_event_matched += 1
+            continue
+        rec = make_record(
+            source_key="textbook_extract",
+            year=y,
+            month=mo,
+            day=da,
+            typ="event",
+            text=text,
+            url=str(item.get("url") or zh_day_url(mo, da)),
+            flags=[],
+        )
+        _textbook_tag(
+            rec,
+            priority=125,
+            levels=[str(item.get("level", ""))] if item.get("level") else [],
+            subjects=[str(item.get("subject", ""))] if item.get("subject") else [],
+            must=True,
+            ident=f"extract-event-{idx}",
+        )
+        rec["note"] = f"教材正文抽取：{item.get('subject', '')} {item.get('file', '')}"
+        records.append(rec)
+        by_day[(y, mo, da)].append(rec)
+        stats.textbook_extract_event_added += 1
+
+    for idx, item in enumerate(people):
+        date_s = str(item.get("date", ""))
+        m = re.fullmatch(r"(-?\d{1,6})-(\d{1,2})-(\d{1,2})", date_s)
+        if not m:
+            continue
+        y, mo, da = map(int, m.groups())
+        typ = str(item.get("type", ""))
+        if typ not in {"birth", "death"}:
+            continue
+        name = str(item.get("name", "")).strip()
+        if len(name) < 2:
+            continue
+        candidates = [
+            rec for rec in by_day.get((y, mo, da), [])
+            if rec["type"] == typ and name in rec["event"][:60]
+        ]
+        if candidates:
+            for rec in candidates:
+                _textbook_tag(
+                    rec,
+                    priority=90,
+                    levels=[str(item.get("level", ""))] if item.get("level") else [],
+                    subjects=[str(item.get("subject", ""))] if item.get("subject") else [],
+                    must=True,
+                    ident=f"extract-person-{idx}",
+                )
+            stats.textbook_extract_people_matched += 1
+            continue
+        rec = make_record(
+            source_key="textbook_extract",
+            year=y,
+            month=mo,
+            day=da,
+            typ=typ,
+            text=f"{name}{'出生' if typ == 'birth' else '逝世'}",
+            url=str(item.get("url") or zh_day_url(mo, da)),
+            flags=[],
+        )
+        _textbook_tag(
+            rec,
+            priority=90,
+            levels=[str(item.get("level", ""))] if item.get("level") else [],
+            subjects=[str(item.get("subject", ""))] if item.get("subject") else [],
+            must=True,
+            ident=f"extract-person-{idx}",
+        )
+        rec["note"] = f"教材正文抽取：{item.get('subject', '')} {item.get('file', '')}"
+        records.append(rec)
+        by_day[(y, mo, da)].append(rec)
+        stats.textbook_extract_people_added += 1
+    return records
+
+
 def tag_region_era(records: list[dict[str, Any]]) -> None:
     for rec in records:
         text = rec["event"]
@@ -847,6 +1188,9 @@ def compute_score(rec: dict[str, Any], cfg: dict[str, Any]) -> tuple[int, str]:
     elif rec.get("_wikimedia_priority"):
         total = int(rec["_wikimedia_priority"]) + family + links + recommend
         detail = f"wikimedia_selected={rec['_wikimedia_priority']};family=+{family};links=+{links};recommend=+{recommend};total={total}"
+    elif rec.get("_textbook_priority"):
+        total = int(rec["_textbook_priority"]) + family + links + recommend
+        detail = f"textbook={rec['_textbook_priority']};family=+{family};links=+{links};recommend=+{recommend};total={total}"
     else:
         total = base + keyword_points + family + links + recommend
         detail = f"base={base};kw=+{keyword_points}({','.join(hits) or 'none'});family=+{family};links=+{links};recommend=+{recommend};total={total}"
@@ -978,6 +1322,13 @@ def finalize(records: list[dict[str, Any]], cfg: dict[str, Any], stats: Stats) -
         rec["china_modern"] = bool(rec.get("_china_modern"))
         rec["official_chronology"] = bool(rec.get("_official"))
         rec["wikimedia_selected"] = bool(rec.get("_wikimedia_selected"))
+        rec["textbook"] = bool(rec.get("_textbook"))
+        rec["textbook_levels"] = "|".join(rec.get("_textbook_levels", []))
+        rec["textbook_subjects"] = "|".join(rec.get("_textbook_subjects", []))
+        rec["textbook_must"] = bool(rec.get("_textbook_must"))
+        rec["textbook_ids"] = "|".join(rec.get("_textbook_ids", []))
+        rec["textbook_volumes"] = "|".join(rec.get("_textbook_volumes", []))
+        rec["textbook_lessons"] = "|".join(rec.get("_textbook_lessons", []))
         rec["note"] = rec.get("note", "")
         # 清理内部字段
         for key in (
@@ -993,6 +1344,14 @@ def finalize(records: list[dict[str, Any]], cfg: dict[str, Any], stats: Stats) -
             "_official",
             "_wikimedia_priority",
             "_wikimedia_selected",
+            "_textbook",
+            "_textbook_priority",
+            "_textbook_levels",
+            "_textbook_subjects",
+            "_textbook_must",
+            "_textbook_ids",
+            "_textbook_volumes",
+            "_textbook_lessons",
             "_china_modern",
             "families",
             "date_key",
@@ -1026,6 +1385,13 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "china_modern",
         "official_chronology",
         "wikimedia_selected",
+        "textbook",
+        "textbook_levels",
+        "textbook_subjects",
+        "textbook_must",
+        "textbook_ids",
+        "textbook_volumes",
+        "textbook_lessons",
         "note",
     ]
     csv_path = OUT / "timeline.csv"
@@ -1035,7 +1401,11 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         for rec in records:
             writer.writerow(rec)
     # JSON
-    (OUT / "timeline.json").write_text(json.dumps(records, ensure_ascii=False, indent=1), encoding="utf-8")
+    # 15 万条记录用紧凑 JSON，避免 100 MB 单文件限制；CSV 仍可读。
+    (OUT / "timeline.json").write_text(
+        json.dumps(records, ensure_ascii=False, separators=(",", ":")),
+        encoding="utf-8",
+    )
 
     # by_day
     BY_DAY.mkdir(parents=True, exist_ok=True)
@@ -1054,7 +1424,10 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
                 "count": len(events),
                 "events": events,
             }
-            (BY_DAY / f"{key}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+            (BY_DAY / f"{key}.json").write_text(
+                json.dumps(payload, ensure_ascii=False, separators=(",", ":")),
+                encoding="utf-8",
+            )
 
     # build report
     years = [r["year"] for r in records]
@@ -1077,6 +1450,16 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "wikimedia_selected_added": stats.wikimedia_selected_added,
         "wikimedia_selected_matched": stats.wikimedia_selected_matched,
         "wikimedia_selected_skipped": stats.wikimedia_selected_skipped,
+        "textbook_event_added": stats.textbook_event_added,
+        "textbook_event_matched": stats.textbook_event_matched,
+        "textbook_people_matched": stats.textbook_people_matched,
+        "textbook_people_added": stats.textbook_people_added,
+        "textbook_people_missing": stats.textbook_people_missing,
+        "textbook_volume_mapped": stats.textbook_volume_mapped,
+        "textbook_extract_event_added": stats.textbook_extract_event_added,
+        "textbook_extract_event_matched": stats.textbook_extract_event_matched,
+        "textbook_extract_people_added": stats.textbook_extract_people_added,
+        "textbook_extract_people_matched": stats.textbook_extract_people_matched,
         "year_min": min(years) if years else None,
         "year_max": max(years) if years else None,
         "bc_records": sum(1 for r in records if r["year"] < 0),
@@ -1134,9 +1517,54 @@ def write_outputs(records: list[dict[str, Any]], stats: Stats) -> None:
         "wikimedia_selected_entries": len(wikimedia_selected_config()),
         "wikimedia_selected_new_main_rows": stats.wikimedia_selected_added,
         "wikimedia_selected_merged_rows": stats.wikimedia_selected_matched,
+        "textbook_entries": {
+            "events": len(textbook_config().get("events", [])),
+            "people": len(textbook_config().get("people", [])),
+            "events_new": stats.textbook_event_added,
+            "events_matched": stats.textbook_event_matched,
+            "people_matched": stats.textbook_people_matched,
+            "people_new": stats.textbook_people_added,
+            "people_missing": stats.textbook_people_missing,
+            "extract_events_new": stats.textbook_extract_event_added,
+            "extract_events_matched": stats.textbook_extract_event_matched,
+            "extract_people_new": stats.textbook_extract_people_added,
+            "extract_people_matched": stats.textbook_extract_people_matched,
+        },
         "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。",
     }
     (OUT / "china_modern_coverage.json").write_text(json.dumps(coverage, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 教材常考事件/人物覆盖率
+    tb_events = [r for r in records if r.get("textbook") and r["type"] == "event"]
+    tb_people = [r for r in records if r.get("textbook") and r["type"] in {"birth", "death"}]
+    cfg = textbook_config()
+    volumes = textbook_volumes_config()
+    extract_events, extract_people = textbook_extract_config()
+    textbook_coverage = {
+        "generated_at": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
+        "config_events": len(cfg.get("events", [])),
+        "config_people": len(cfg.get("people", [])),
+        "textbook_event_rows": len(tb_events),
+        "textbook_people_rows": len(tb_people),
+        "event_new": stats.textbook_event_added,
+        "event_matched": stats.textbook_event_matched,
+        "people_new": stats.textbook_people_added,
+        "people_matched": stats.textbook_people_matched,
+        "people_missing": stats.textbook_people_missing,
+        "volumes": len(volumes),
+        "units": sum(len(v.get("units", [])) for v in volumes),
+        "lessons": sum(len(v.get("lessons", [])) for v in volumes),
+        "entities_mapped_to_volumes": stats.textbook_volume_mapped,
+        "extracted_events_config": len(extract_events),
+        "extracted_people_config": len(extract_people),
+        "extracted_events_new": stats.textbook_extract_event_added,
+        "extracted_events_matched": stats.textbook_extract_event_matched,
+        "extracted_people_new": stats.textbook_extract_people_added,
+        "extracted_people_matched": stats.textbook_extract_people_matched,
+        "levels": dict(Counter(x for r in tb_events + tb_people for x in str(r.get("textbook_levels", "")).split("|") if x)),
+        "subjects": dict(Counter(x for r in tb_events + tb_people for x in str(r.get("textbook_subjects", "")).split("|") if x)),
+    }
+    (OUT / "textbook_coverage.json").write_text(json.dumps(textbook_coverage, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # 506 条人工专题条目的独立清单（与主表合并后的记录不重复计数）
     curated = china_modern_config()
@@ -1178,6 +1606,20 @@ def main() -> int:
     print(
         f"[build] wikimedia_selected added={stats.wikimedia_selected_added} "
         f"matched={stats.wikimedia_selected_matched} skipped={stats.wikimedia_selected_skipped}"
+    )
+    records = apply_textbook(records, stats)
+    print(
+        f"[build] textbook events added={stats.textbook_event_added} "
+        f"matched={stats.textbook_event_matched} people_matched={stats.textbook_people_matched} "
+        f"people_missing={stats.textbook_people_missing}"
+    )
+    records = apply_textbook_volumes(records, stats)
+    print(f"[build] textbook volume mappings={stats.textbook_volume_mapped}")
+    records = apply_textbook_extracted(records, stats)
+    print(
+        f"[build] textbook extract events +{stats.textbook_extract_event_added}"
+        f"/{stats.textbook_extract_event_matched} people +{stats.textbook_extract_people_added}"
+        f"/{stats.textbook_extract_people_matched}"
     )
     cfg = load_scoring()
     records = finalize(records, cfg, stats)

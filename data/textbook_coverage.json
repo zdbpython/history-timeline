@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-18T14:30:42",
+  "config_events": 72,
+  "config_people": 126,
+  "textbook_event_rows": 685,
+  "textbook_people_rows": 1224,
+  "event_new": 6,
+  "event_matched": 66,
+  "people_new": 8,
+  "people_matched": 115,
+  "people_missing": 11,
+  "volumes": 59,
+  "units": 321,
+  "lessons": 531,
+  "entities_mapped_to_volumes": 36,
+  "extracted_events_config": 696,
+  "extracted_people_config": 751,
+  "extracted_events_new": 508,
+  "extracted_events_matched": 188,
+  "extracted_people_new": 0,
+  "extracted_people_matched": 751,
+  "levels": {
+    "初中": 1221,
+    "高中": 737,
+    "小学": 444
+  },
+  "subjects": {
+    "历史": 1169,
+    "语文": 611,
+    "物理": 11,
+    "思想政治": 167,
+    "政治": 7,
+    "生物": 6,
+    "道德与法治": 168,
+    "科学": 98,
+    "经济": 3,
+    "体育": 1,
+    "数学": 5,
+    "音乐": 8,
+    "美术": 7
+  }
+}

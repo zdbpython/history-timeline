@@ -1,0 +1,3086 @@
+{
+  "events": [
+    {
+      "name": "鸦片战争爆发",
+      "aliases": [
+        "鸦片战争",
+        "第一次鸦片战争"
+      ],
+      "date": "1840-06-28",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "《南京条约》签订",
+      "aliases": [
+        "南京条约"
+      ],
+      "date": "1842-08-29",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "金田起义",
+      "aliases": [
+        "金田起义",
+        "太平天国运动"
+      ],
+      "date": "1851-01-11",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "火烧圆明园",
+      "aliases": [
+        "火烧圆明园",
+        "圆明园"
+      ],
+      "date": "1860-10-18",
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "丰岛海战",
+      "aliases": [
+        "丰岛海战",
+        "甲午战争"
+      ],
+      "date": "1894-07-25",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "《马关条约》签订",
+      "aliases": [
+        "马关条约"
+      ],
+      "date": "1895-04-17",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "戊戌变法",
+      "aliases": [
+        "戊戌变法",
+        "百日维新"
+      ],
+      "date": "1898-06-11",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "八国联军侵华",
+      "aliases": [
+        "八国联军"
+      ],
+      "date": "1900-06-10",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "《辛丑条约》签订",
+      "aliases": [
+        "辛丑条约"
+      ],
+      "date": "1901-09-07",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "武昌起义",
+      "aliases": [
+        "武昌起义",
+        "辛亥革命"
+      ],
+      "date": "1911-10-10",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "中华民国成立",
+      "aliases": [
+        "中华民国成立",
+        "南京临时政府"
+      ],
+      "date": "1912-01-01",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "新文化运动",
+      "aliases": [
+        "新文化运动",
+        "青年杂志"
+      ],
+      "date": "1915-09-15",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "五四运动",
+      "aliases": [
+        "五四运动",
+        "五四"
+      ],
+      "date": "1919-05-04",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "中国共产党成立",
+      "aliases": [
+        "中共一大",
+        "中国共产党成立"
+      ],
+      "date": "1921-07-23",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "国民党一大",
+      "aliases": [
+        "国民党一大",
+        "第一次国共合作"
+      ],
+      "date": "1924-01-20",
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "北伐战争",
+      "aliases": [
+        "北伐战争",
+        "北伐"
+      ],
+      "date": "1926-07-09",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "南昌起义",
+      "aliases": [
+        "南昌起义"
+      ],
+      "date": "1927-08-01",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "秋收起义",
+      "aliases": [
+        "秋收起义"
+      ],
+      "date": "1927-09-09",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "九一八事变",
+      "aliases": [
+        "九一八",
+        "九一八事变"
+      ],
+      "date": "1931-09-18",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "红军长征开始",
+      "aliases": [
+        "长征",
+        "红军长征"
+      ],
+      "date": "1934-10-16",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "遵义会议",
+      "aliases": [
+        "遵义会议"
+      ],
+      "date": "1935-01-15",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "西安事变",
+      "aliases": [
+        "西安事变"
+      ],
+      "date": "1936-12-12",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "卢沟桥事变",
+      "aliases": [
+        "卢沟桥事变",
+        "七七事变"
+      ],
+      "date": "1937-07-07",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "南京大屠杀",
+      "aliases": [
+        "南京大屠杀"
+      ],
+      "date": "1937-12-13",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "百团大战",
+      "aliases": [
+        "百团大战"
+      ],
+      "date": "1940-08-20",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "日本宣布投降",
+      "aliases": [
+        "日本宣布投降",
+        "日本无条件投降",
+        "终战诏书"
+      ],
+      "date": "1945-08-15",
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "全面内战爆发",
+      "aliases": [
+        "全面内战",
+        "内战爆发"
+      ],
+      "date": "1946-06-26",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "辽沈战役",
+      "aliases": [
+        "辽沈战役"
+      ],
+      "date": "1948-09-12",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "渡江战役",
+      "aliases": [
+        "渡江战役"
+      ],
+      "date": "1949-04-21",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "开国大典",
+      "aliases": [
+        "开国大典",
+        "中华人民共和国成立"
+      ],
+      "date": "1949-10-01",
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "道德与法治",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "抗美援朝",
+      "aliases": [
+        "抗美援朝",
+        "志愿军入朝"
+      ],
+      "date": "1950-10-19",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "西藏和平解放",
+      "aliases": [
+        "西藏和平解放"
+      ],
+      "date": "1951-05-23",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "第一届全国人民代表大会",
+      "aliases": [
+        "第一届全国人民代表大会",
+        "一届全国人大"
+      ],
+      "date": "1954-09-15",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "第一颗原子弹爆炸",
+      "aliases": [
+        "第一颗原子弹",
+        "原子弹爆炸"
+      ],
+      "date": "1964-10-16",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "东方红一号发射",
+      "aliases": [
+        "东方红一号"
+      ],
+      "date": "1970-04-24",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "恢复联合国合法席位",
+      "aliases": [
+        "恢复联合国",
+        "联合国合法席位"
+      ],
+      "date": "1971-10-25",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "尼克松访华",
+      "aliases": [
+        "尼克松访华",
+        "中美关系正常化"
+      ],
+      "date": "1972-02-21",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "十一届三中全会",
+      "aliases": [
+        "十一届三中全会",
+        "改革开放"
+      ],
+      "date": "1978-12-18",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "深圳经济特区建立",
+      "aliases": [
+        "深圳经济特区",
+        "经济特区"
+      ],
+      "date": "1980-08-26",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "香港回归",
+      "aliases": [
+        "香港回归",
+        "香港特别行政区"
+      ],
+      "date": "1997-07-01",
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "澳门回归",
+      "aliases": [
+        "澳门回归",
+        "澳门特别行政区"
+      ],
+      "date": "1999-12-20",
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "中国加入世界贸易组织",
+      "aliases": [
+        "加入世界贸易组织",
+        "中国入世",
+        "WTO"
+      ],
+      "date": "2001-12-11",
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "经济"
+      ],
+      "must": true
+    },
+    {
+      "name": "神舟五号载人飞行",
+      "aliases": [
+        "神舟五号",
+        "杨利伟"
+      ],
+      "date": "2003-10-15",
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "北京奥运会开幕",
+      "aliases": [
+        "北京奥运会",
+        "第29届奥运会"
+      ],
+      "date": "2008-08-08",
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "体育"
+      ],
+      "must": true
+    },
+    {
+      "name": "中共十八大",
+      "aliases": [
+        "十八大",
+        "中共十八大"
+      ],
+      "date": "2012-11-08",
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "中共十九大",
+      "aliases": [
+        "十九大",
+        "中共十九大"
+      ],
+      "date": "2017-10-18",
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "中国共产党成立100周年",
+      "aliases": [
+        "建党百年",
+        "中国共产党成立100周年"
+      ],
+      "date": "2021-07-01",
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "哥伦布到达美洲",
+      "aliases": [
+        "哥伦布",
+        "发现新大陆"
+      ],
+      "date": "1492-10-12",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "宗教改革",
+      "aliases": [
+        "宗教改革",
+        "马丁·路德"
+      ],
+      "date": "1517-10-31",
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "牛顿发表《自然哲学的数学原理》",
+      "aliases": [
+        "自然哲学的数学原理",
+        "牛顿"
+      ],
+      "date": "1687-07-05",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "物理"
+      ],
+      "must": true
+    },
+    {
+      "name": "美国独立",
+      "aliases": [
+        "美国独立",
+        "独立宣言"
+      ],
+      "date": "1776-07-04",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "法国大革命",
+      "aliases": [
+        "法国大革命",
+        "攻占巴士底狱"
+      ],
+      "date": "1789-07-14",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "拿破仑称帝",
+      "aliases": [
+        "拿破仑称帝",
+        "拿破仑"
+      ],
+      "date": "1804-12-02",
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "《共产党宣言》发表",
+      "aliases": [
+        "共产党宣言"
+      ],
+      "date": "1848-02-21",
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "政治"
+      ],
+      "must": true
+    },
+    {
+      "name": "《物种起源》发表",
+      "aliases": [
+        "物种起源",
+        "达尔文"
+      ],
+      "date": "1859-11-24",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "生物"
+      ],
+      "must": true
+    },
+    {
+      "name": "明治维新",
+      "aliases": [
+        "明治维新"
+      ],
+      "date": "1868-01-03",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "萨拉热窝事件",
+      "aliases": [
+        "萨拉热窝事件",
+        "萨拉热窝"
+      ],
+      "date": "1914-06-28",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "俄国十月革命",
+      "aliases": [
+        "十月革命"
+      ],
+      "date": "1917-11-07",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "第一次世界大战结束",
+      "aliases": [
+        "第一次世界大战结束",
+        "一战结束"
+      ],
+      "date": "1918-11-11",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "第二次世界大战爆发",
+      "aliases": [
+        "第二次世界大战",
+        "二战爆发"
+      ],
+      "date": "1939-09-01",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "珍珠港事件",
+      "aliases": [
+        "珍珠港",
+        "珍珠港事件"
+      ],
+      "date": "1941-12-07",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "诺曼底登陆",
+      "aliases": [
+        "诺曼底登陆",
+        "D-Day"
+      ],
+      "date": "1944-06-06",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "广岛原子弹爆炸",
+      "aliases": [
+        "广岛原子弹",
+        "广岛"
+      ],
+      "date": "1945-08-06",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "联合国成立",
+      "aliases": [
+        "联合国成立",
+        "联合国"
+      ],
+      "date": "1945-10-24",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "政治"
+      ],
+      "must": true
+    },
+    {
+      "name": "北约成立",
+      "aliases": [
+        "北约成立",
+        "北约"
+      ],
+      "date": "1949-04-04",
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "加加林进入太空",
+      "aliases": [
+        "加加林",
+        "东方一号"
+      ],
+      "date": "1961-04-12",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "阿波罗11号登月",
+      "aliases": [
+        "阿波罗11号",
+        "阿波罗登月"
+      ],
+      "date": "1969-07-20",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "柏林墙倒塌",
+      "aliases": [
+        "柏林墙"
+      ],
+      "date": "1989-11-09",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "苏联解体",
+      "aliases": [
+        "苏联解体"
+      ],
+      "date": "1991-12-26",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "九一一事件",
+      "aliases": [
+        "九一一",
+        "9·11",
+        "911"
+      ],
+      "date": "2001-09-11",
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "雷曼兄弟破产",
+      "aliases": [
+        "雷曼兄弟",
+        "金融危机"
+      ],
+      "date": "2008-09-15",
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "经济"
+      ],
+      "must": true
+    },
+    {
+      "name": "世卫宣布新冠疫情大流行",
+      "aliases": [
+        "新冠疫情",
+        "大流行"
+      ],
+      "date": "2020-03-11",
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "生物"
+      ],
+      "must": true
+    }
+  ],
+  "people": [
+    {
+      "name": "孔子",
+      "aliases": [
+        "孔子",
+        "孔丘"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "老子",
+      "aliases": [
+        "老子",
+        "李耳"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "孟子",
+      "aliases": [
+        "孟子"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "荀子",
+      "aliases": [
+        "荀子"
+      ],
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "墨子",
+      "aliases": [
+        "墨子"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "韩非",
+      "aliases": [
+        "韩非",
+        "韩非子"
+      ],
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "屈原",
+      "aliases": [
+        "屈原",
+        "屈平"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true,
+      "death_date": "-0278-06-27"
+    },
+    {
+      "name": "司马迁",
+      "aliases": [
+        "司马迁"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "张衡",
+      "aliases": [
+        "张衡"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "祖冲之",
+      "aliases": [
+        "祖冲之"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "历史",
+        "数学"
+      ],
+      "must": true
+    },
+    {
+      "name": "李时珍",
+      "aliases": [
+        "李时珍"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "曹雪芹",
+      "aliases": [
+        "曹雪芹"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "鲁迅",
+      "aliases": [
+        "鲁迅",
+        "周树人"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "老舍",
+      "aliases": [
+        "老舍",
+        "舒庆春"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "朱自清",
+      "aliases": [
+        "朱自清"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "冰心",
+      "aliases": [
+        "冰心",
+        "谢婉莹"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "巴金",
+      "aliases": [
+        "巴金"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "茅盾",
+      "aliases": [
+        "茅盾",
+        "沈雁冰"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "徐志摩",
+      "aliases": [
+        "徐志摩"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "艾青",
+      "aliases": [
+        "艾青"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "钱钟书",
+      "aliases": [
+        "钱钟书",
+        "钱锺书"
+      ],
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true,
+      "birth_date": "1910-11-21",
+      "death_date": "1998-12-19"
+    },
+    {
+      "name": "杨绛",
+      "aliases": [
+        "杨绛"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "沈从文",
+      "aliases": [
+        "沈从文"
+      ],
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "汪曾祺",
+      "aliases": [
+        "汪曾祺"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "史铁生",
+      "aliases": [
+        "史铁生"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "路遥",
+      "aliases": [
+        "路遥"
+      ],
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "李白",
+      "aliases": [
+        "李白"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "杜甫",
+      "aliases": [
+        "杜甫"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "白居易",
+      "aliases": [
+        "白居易"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "苏轼",
+      "aliases": [
+        "苏轼",
+        "苏东坡"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "辛弃疾",
+      "aliases": [
+        "辛弃疾"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "李清照",
+      "aliases": [
+        "李清照"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "陶渊明",
+      "aliases": [
+        "陶渊明",
+        "陶潜"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "王维",
+      "aliases": [
+        "王维"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "韩愈",
+      "aliases": [
+        "韩愈"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "柳宗元",
+      "aliases": [
+        "柳宗元"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "欧阳修",
+      "aliases": [
+        "欧阳修"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "王安石",
+      "aliases": [
+        "王安石"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "司马光",
+      "aliases": [
+        "司马光"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "关汉卿",
+      "aliases": [
+        "关汉卿"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "罗贯中",
+      "aliases": [
+        "罗贯中"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "施耐庵",
+      "aliases": [
+        "施耐庵"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "吴承恩",
+      "aliases": [
+        "吴承恩"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "蒲松龄",
+      "aliases": [
+        "蒲松龄"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "吴敬梓",
+      "aliases": [
+        "吴敬梓"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "叶圣陶",
+      "aliases": [
+        "叶圣陶"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "丰子恺",
+      "aliases": [
+        "丰子恺"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文",
+        "美术"
+      ],
+      "must": true
+    },
+    {
+      "name": "夏衍",
+      "aliases": [
+        "夏衍"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "田汉",
+      "aliases": [
+        "田汉"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "聂耳",
+      "aliases": [
+        "聂耳"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文",
+        "音乐",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "冼星海",
+      "aliases": [
+        "冼星海"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文",
+        "音乐",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "齐白石",
+      "aliases": [
+        "齐白石"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "美术"
+      ],
+      "must": true
+    },
+    {
+      "name": "徐悲鸿",
+      "aliases": [
+        "徐悲鸿"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "美术"
+      ],
+      "must": true
+    },
+    {
+      "name": "梅兰芳",
+      "aliases": [
+        "梅兰芳"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文",
+        "历史",
+        "音乐"
+      ],
+      "must": true
+    },
+    {
+      "name": "钱学森",
+      "aliases": [
+        "钱学森"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "邓稼先",
+      "aliases": [
+        "邓稼先"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "袁隆平",
+      "aliases": [
+        "袁隆平"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "屠呦呦",
+      "aliases": [
+        "屠呦呦"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "科学",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "华罗庚",
+      "aliases": [
+        "华罗庚"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "数学",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "陈景润",
+      "aliases": [
+        "陈景润"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "数学",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "竺可桢",
+      "aliases": [
+        "竺可桢"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "李四光",
+      "aliases": [
+        "李四光"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "詹天佑",
+      "aliases": [
+        "詹天佑"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文",
+        "历史",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "侯德榜",
+      "aliases": [
+        "侯德榜"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "茅以升",
+      "aliases": [
+        "茅以升"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文",
+        "科学"
+      ],
+      "must": true
+    },
+    {
+      "name": "童第周",
+      "aliases": [
+        "童第周"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "生物",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "钱三强",
+      "aliases": [
+        "钱三强"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "王淦昌",
+      "aliases": [
+        "王淦昌"
+      ],
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "郭永怀",
+      "aliases": [
+        "郭永怀"
+      ],
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "南仁东",
+      "aliases": [
+        "南仁东"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "钟南山",
+      "aliases": [
+        "钟南山"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "道德与法治",
+        "科学"
+      ],
+      "birth_date": "1936-10-20",
+      "must": true
+    },
+    {
+      "name": "张伯礼",
+      "aliases": [
+        "张伯礼"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "道德与法治",
+        "科学"
+      ],
+      "birth_date": "1948-02-26",
+      "must": true
+    },
+    {
+      "name": "陈薇",
+      "aliases": [
+        "陈薇"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "道德与法治"
+      ],
+      "birth_date": "1966-02-26",
+      "must": true
+    },
+    {
+      "name": "秦始皇",
+      "aliases": [
+        "秦始皇",
+        "嬴政"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "汉武帝",
+      "aliases": [
+        "汉武帝",
+        "刘彻"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "唐太宗",
+      "aliases": [
+        "唐太宗",
+        "李世民"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "武则天",
+      "aliases": [
+        "武则天"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "成吉思汗",
+      "aliases": [
+        "成吉思汗",
+        "铁木真"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "康熙",
+      "aliases": [
+        "康熙",
+        "玄烨"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "林则徐",
+      "aliases": [
+        "林则徐"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "李鸿章",
+      "aliases": [
+        "李鸿章"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "左宗棠",
+      "aliases": [
+        "左宗棠"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "曾国藩",
+      "aliases": [
+        "曾国藩"
+      ],
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "康有为",
+      "aliases": [
+        "康有为"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "梁启超",
+      "aliases": [
+        "梁启超"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "严复",
+      "aliases": [
+        "严复"
+      ],
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "孙中山",
+      "aliases": [
+        "孙中山",
+        "孙文"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "袁世凯",
+      "aliases": [
+        "袁世凯"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "蒋介石",
+      "aliases": [
+        "蒋介石"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "毛泽东",
+      "aliases": [
+        "毛泽东"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "周恩来",
+      "aliases": [
+        "周恩来"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "邓小平",
+      "aliases": [
+        "邓小平"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "道德与法治"
+      ],
+      "must": true
+    },
+    {
+      "name": "刘少奇",
+      "aliases": [
+        "刘少奇"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "朱德",
+      "aliases": [
+        "朱德"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "陈独秀",
+      "aliases": [
+        "陈独秀"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "李大钊",
+      "aliases": [
+        "李大钊"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "宋庆龄",
+      "aliases": [
+        "宋庆龄"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "张学良",
+      "aliases": [
+        "张学良"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "杨虎城",
+      "aliases": [
+        "杨虎城"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "牛顿",
+      "aliases": [
+        "牛顿",
+        "艾萨克·牛顿"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "物理",
+        "历史"
+      ],
+      "must": true,
+      "birth_date": "1643-01-04",
+      "death_date": "1727-03-31"
+    },
+    {
+      "name": "达尔文",
+      "aliases": [
+        "达尔文",
+        "查尔斯·达尔文"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "生物",
+        "历史"
+      ],
+      "must": true,
+      "birth_date": "1809-02-12",
+      "death_date": "1882-04-19"
+    },
+    {
+      "name": "爱因斯坦",
+      "aliases": [
+        "爱因斯坦"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "物理",
+        "科学",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "居里夫人",
+      "aliases": [
+        "居里夫人",
+        "玛丽·居里"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "物理",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "爱迪生",
+      "aliases": [
+        "爱迪生",
+        "托马斯·爱迪生"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "科学",
+        "语文"
+      ],
+      "must": true,
+      "birth_date": "1847-02-11",
+      "death_date": "1931-10-18"
+    },
+    {
+      "name": "林肯",
+      "aliases": [
+        "林肯"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "华盛顿",
+      "aliases": [
+        "华盛顿"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "拿破仑",
+      "aliases": [
+        "拿破仑"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "马克思",
+      "aliases": [
+        "马克思",
+        "卡尔·马克思"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "政治"
+      ],
+      "must": true,
+      "birth_date": "1818-05-05",
+      "death_date": "1883-03-14"
+    },
+    {
+      "name": "恩格斯",
+      "aliases": [
+        "恩格斯"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史",
+        "政治"
+      ],
+      "must": true
+    },
+    {
+      "name": "列宁",
+      "aliases": [
+        "列宁"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "莎士比亚",
+      "aliases": [
+        "莎士比亚",
+        "威廉·莎士比亚"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true,
+      "birth_date": "1564-04-23",
+      "death_date": "1616-04-23"
+    },
+    {
+      "name": "贝多芬",
+      "aliases": [
+        "贝多芬",
+        "路德维希·凡·贝多芬"
+      ],
+      "levels": [
+        "小学",
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "音乐",
+        "语文"
+      ],
+      "must": true,
+      "birth_date": "1770-12-16",
+      "death_date": "1827-03-26"
+    },
+    {
+      "name": "梵高",
+      "aliases": [
+        "梵高",
+        "文森特·梵高"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "美术"
+      ],
+      "must": true,
+      "birth_date": "1853-03-30",
+      "death_date": "1890-07-29"
+    },
+    {
+      "name": "托尔斯泰",
+      "aliases": [
+        "托尔斯泰",
+        "列夫·托尔斯泰"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true,
+      "birth_date": "1828-09-09",
+      "death_date": "1910-11-20"
+    },
+    {
+      "name": "海明威",
+      "aliases": [
+        "海明威",
+        "欧内斯特·海明威"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true,
+      "birth_date": "1899-07-21",
+      "death_date": "1961-07-02"
+    },
+    {
+      "name": "高尔基",
+      "aliases": [
+        "高尔基",
+        "马克西姆·高尔基"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true,
+      "birth_date": "1868-03-28",
+      "death_date": "1936-06-18"
+    },
+    {
+      "name": "泰戈尔",
+      "aliases": [
+        "泰戈尔",
+        "拉宾德拉纳特·泰戈尔"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true,
+      "birth_date": "1861-05-07",
+      "death_date": "1941-08-07"
+    },
+    {
+      "name": "雨果",
+      "aliases": [
+        "雨果"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "巴尔扎克",
+      "aliases": [
+        "巴尔扎克"
+      ],
+      "levels": [
+        "高中"
+      ],
+      "subjects": [
+        "语文",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "安徒生",
+      "aliases": [
+        "安徒生"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "语文"
+      ],
+      "must": true
+    },
+    {
+      "name": "哥白尼",
+      "aliases": [
+        "哥白尼",
+        "尼古拉·哥白尼"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "历史"
+      ],
+      "must": true,
+      "birth_date": "1473-02-19",
+      "death_date": "1543-05-24"
+    },
+    {
+      "name": "伽利略",
+      "aliases": [
+        "伽利略"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "物理",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "诺贝尔",
+      "aliases": [
+        "诺贝尔"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "富兰克林",
+      "aliases": [
+        "富兰克林"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "瓦特",
+      "aliases": [
+        "瓦特"
+      ],
+      "levels": [
+        "小学",
+        "初中"
+      ],
+      "subjects": [
+        "科学",
+        "历史"
+      ],
+      "must": true
+    },
+    {
+      "name": "史蒂芬孙",
+      "aliases": [
+        "史蒂芬孙",
+        "乔治·史蒂芬孙"
+      ],
+      "levels": [
+        "初中",
+        "高中"
+      ],
+      "subjects": [
+        "科学",
+        "历史"
+      ],
+      "must": true,
+      "birth_date": "1781-06-09",
+      "death_date": "1848-08-12"
+    }
+  ]
+}

@@ -170,12 +170,29 @@ def main() -> int:
     else:
         add("中国近现代专题覆盖报告存在", False, "missing data/china_modern_coverage.json")
 
+    tb_cov_path = DATA / "textbook_coverage.json"
+    if tb_cov_path.exists():
+        tb = json.loads(tb_cov_path.read_text(encoding="utf-8"))
+        covered_events = tb.get("event_matched", 0) + tb.get("event_new", 0)
+        covered_people = tb.get("people_matched", 0) + tb.get("people_new", 0)
+        add("教材事件全部覆盖", covered_events == tb.get("config_events"), f"{covered_events}/{tb.get('config_events')}")
+        add("教材人物覆盖 >= 120", covered_people >= 120, f"{covered_people}/{tb.get('config_people')}")
+        add("教材全册目录 >= 50 册", tb.get("volumes", 0) >= 50, f"volumes={tb.get('volumes')}")
+        add("教材单元/课目录 >= 400", tb.get("lessons", 0) >= 400, f"units={tb.get('units')} lessons={tb.get('lessons')}")
+        add("教材实体映射到册次 >= 30", tb.get("entities_mapped_to_volumes", 0) >= 30, f"mapped={tb.get('entities_mapped_to_volumes')}")
+        add("教材正文抽取事件 >= 500", tb.get("extracted_events_new", 0) >= 500, f"new={tb.get('extracted_events_new')}")
+        add("教材正文抽取人物 >= 700", tb.get("extracted_people_new", 0) + tb.get("extracted_people_matched", 0) >= 700, f"matched={tb.get('extracted_people_matched')} new={tb.get('extracted_people_new')}")
+        add("教材 undated 说明存在", (DATA / "textbook_undated_people.csv").exists(), "11 位生卒月日不可考人物单独列明")
+    else:
+        add("教材覆盖报告存在", False, "missing data/textbook_coverage.json")
+
     summary = {
         "total_records": len(records),
         "bc_records": len(bc),
         "leap_day_records": len(leap),
         "by_day_files": len(files),
         "china_modern": json.loads(cn_cov_path.read_text(encoding="utf-8")) if cn_cov_path.exists() else None,
+        "textbook": json.loads(tb_cov_path.read_text(encoding="utf-8")) if tb_cov_path.exists() else None,
         "flags": dict(flags),
         "checks": checks,
         "passed": sum(1 for c in checks if c["ok"]),

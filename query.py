@@ -10,6 +10,7 @@
   python query.py 07-20 --json        # 机器可读输出
   python query.py 07-20 --type event --limit 10
   python query.py 07-20 --region CN --era 现代
+  python query.py 07-20 --textbook
 """
 from __future__ import annotations
 
@@ -85,6 +86,8 @@ def format_event(idx: int, rec: dict[str, Any], *, show_flags: bool = True) -> s
     lines.append(f"    来源：{sources}")
     if rec.get("region"):
         lines.append(f"    标签：{rec['region']} ｜ {rec.get('era', '')} ｜ china_modern={rec.get('china_modern', False)}")
+    if rec.get("textbook"):
+        lines.append(f"    教材：{rec.get('textbook_levels', '')} ｜ {rec.get('textbook_subjects', '')} ｜ must={rec.get('textbook_must', False)}")
     if rec.get("url"):
         lines.append(f"    链接：{rec['url']}")
     if show_flags and rec.get("flags"):
@@ -113,6 +116,9 @@ def main() -> int:
     parser.add_argument("--type", choices=["event", "birth", "death"])
     parser.add_argument("--region", default="")
     parser.add_argument("--era", choices=["近代", "现代"])
+    parser.add_argument("--textbook", action="store_true", help="只看教材常考事件/人物")
+    parser.add_argument("--level", default="", help="教材层级：小学/初中/高中")
+    parser.add_argument("--subject", default="", help="教材学科：历史/语文/科学等")
     parser.add_argument("--search", default="")
     parser.add_argument("--limit", "--top", dest="limit", type=int, default=20)
     parser.add_argument("--all", action="store_true")
@@ -138,6 +144,12 @@ def main() -> int:
         events = [r for r in events if r.get("region") == args.region]
     if args.era:
         events = [r for r in events if r.get("era") == args.era]
+    if args.textbook:
+        events = [r for r in events if r.get("textbook")]
+    if args.level:
+        events = [r for r in events if args.level in str(r.get("textbook_levels", "")).split("|")]
+    if args.subject:
+        events = [r for r in events if args.subject in str(r.get("textbook_subjects", "")).split("|")]
     if args.search:
         needle = args.search.casefold()
         events = [r for r in events if needle in r["event"].casefold()]

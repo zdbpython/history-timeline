@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T08:54:51",
+  "generated_at": "2026-12-18T14:30:42",
   "range": "1840-01-01..2026-12-18",
   "range_days": 68288,
-  "event_rows": 5146,
-  "unique_ymd": 4473,
-  "coverage_pct": 6.55,
+  "event_rows": 5327,
+  "unique_ymd": 4580,
+  "coverage_pct": 6.71,
   "curated_entries": 512,
   "new_main_rows": 208,
   "merged_existing_rows": 304,
@@ -22,7 +22,7 @@
       "unique_ymd": 26
     },
     "1860": {
-      "events": 54,
+      "events": 55,
       "unique_ymd": 45
     },
     "1870": {
@@ -34,67 +34,69 @@
       "unique_ymd": 28
     },
     "1890": {
-      "events": 92,
-      "unique_ymd": 80
+      "events": 94,
+      "unique_ymd": 81
     },
     "1900": {
-      "events": 133,
-      "unique_ymd": 116
+      "events": 136,
+      "unique_ymd": 117
     },
     "1910": {
-      "events": 203,
-      "unique_ymd": 171
+      "events": 214,
+      "unique_ymd": 175
     },
     "1920": {
-      "events": 248,
-      "unique_ymd": 206
+      "events": 258,
+      "unique_ymd": 212
     },
     "1930": {
-      "events": 252,
-      "unique_ymd": 220
+      "events": 262,
+      "unique_ymd": 222
     },
     "1940": {
-      "events": 370,
-      "unique_ymd": 310
+      "events": 389,
+      "unique_ymd": 318
     },
     "1950": {
-      "events": 398,
-      "unique_ymd": 341
+      "events": 405,
+      "unique_ymd": 345
     },
     "1960": {
-      "events": 265,
+      "events": 267,
       "unique_ymd": 240
     },
     "1970": {
-      "events": 396,
+      "events": 404,
       "unique_ymd": 341
     },
     "1980": {
-      "events": 572,
-      "unique_ymd": 494
+      "events": 579,
+      "unique_ymd": 498
     },
     "1990": {
-      "events": 584,
-      "unique_ymd": 514
+      "events": 592,
+      "unique_ymd": 516
     },
     "2000": {
-      "events": 652,
-      "unique_ymd": 572
+      "events": 665,
+      "unique_ymd": 580
     },
     "2010": {
-      "events": 599,
-      "unique_ymd": 533
+      "events": 640,
+      "unique_ymd": 564
     },
     "2020": {
-      "events": 195,
-      "unique_ymd": 175
+      "events": 234,
+      "unique_ymd": 211
     }
   },
   "china_modern_sources": {
     "Wikipedia-ZH": 3692,
     "ChinaModern": 572,
+    "Textbook": 311,
     "WikimediaSelected": 52,
     "BaiduBaike": 506,
+    "TextbookExtract": 179,
     "Curated": 13,
     "MuffinLabs": 6,
     "OfficialChronology": 970
@@ -105,5 +107,18 @@
   "wikimedia_selected_entries": 604,
   "wikimedia_selected_new_main_rows": 128,
   "wikimedia_selected_merged_rows": 476,
+  "textbook_entries": {
+    "events": 72,
+    "people": 126,
+    "events_new": 6,
+    "events_matched": 66,
+    "people_matched": 115,
+    "people_new": 8,
+    "people_missing": 11,
+    "extract_events_new": 508,
+    "extract_events_matched": 188,
+    "extract_people_new": 0,
+    "extract_people_matched": 751
+  },
   "note": "这是高质量专题口径，不承诺 1840—今天每个具体日期都有广为人知事件；详见 README。"
 }

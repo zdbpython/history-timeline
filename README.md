@@ -7,7 +7,7 @@
 >
 > GitHub 版本只提交最终数据与可复现脚本，**不提交 `data/raw/` 的 156.1 MB 中间响应**；克隆后运行抓取脚本可重建。
 >
-> 157,630 条带完整「年-月-日」的历史记录 ｜ 366 天全覆盖 ｜ 公元前 289 条 ｜ 2 月 29 日 226 条 ｜ 验收 26/26 通过
+> 158,152 条带完整「年-月-日」的历史记录 ｜ 366 天全覆盖 ｜ 公元前 292 条 ｜ 2 月 29 日 226 条 ｜ 验收 34/34 通过
 >
 > 主键不是「月-日」，而是可排序、可精确查询的 `date_full`；公元后用 `YYYY-MM-DD`，公元前用负数年份 `-YYYY-MM-DD`。
 
@@ -15,13 +15,17 @@
 
 | 文件/目录 | 说明 |
 |---|---|
-| `data/timeline.csv` | 全量时间线，UTF-8 BOM，43.6 MB，按年份/月/日升序 |
-| `data/timeline.json` | 同一份数据的 JSON 数组，93.1 MB |
-| `data/by_day/MM-DD.json` | 366 个「月-日」索引，供“历史上的今天”直接读取，92.0 MB |
-| `data/china_modern.csv` | 中国近现代专题（自动标记 `region=CN` 的事件），5,146 条 |
+| `data/timeline.csv` | 全量时间线，UTF-8 BOM，44.4 MB，按年份/月/日升序 |
+| `data/timeline.json` | 同一份数据的 JSON 数组，95.8 MB |
+| `data/by_day/MM-DD.json` | 366 个「月-日」索引，供“历史上的今天”直接读取，95.8 MB |
+| `data/china_modern.csv` | 中国近现代专题（自动标记 `region=CN` 的事件），5,148 条 |
 | `data/china_modern_curated.csv/.json` | 512 条人工专题条目，含 `aliases`、来源链接、备注 |
 | `data/official_chronology.csv` | 940 条《中华人民共和国大事记》2019/2009 合并去重条目 |
 | `data/wikimedia_selected.csv` | 604 条 Wikimedia selected feed 条目（已抓 121/366 天） |
+| `data/textbook_volumes.csv` | 59 册教材的册次、321 单元、531 条课目录 |
+| `data/textbook_undated_people.csv` | 11 位无确证月日人物 |
+| `data/textbook_extracted_events.csv` | 59 册正文抽出的 696 条带完整年月日段落 |
+| `data/textbook_extracted_people.csv` | 59 册正文提及的 751 条人物 |
 | `data/china_modern_coverage.json` | 中国近现代覆盖报告：187/187 年、366/366 个 MM-DD、6.55% 具体日期 |
 | `query.py` | 查询具体日期 / 月-日，支持公元前、2 月 29 日、`--json` |
 | `scripts/fetch_sources.py` | 可复跑抓取脚本，原始响应落盘 `data/raw/`，断点续跑、限速、重试 |
@@ -37,7 +41,7 @@
 
 - **完整时间线**：公元前 4713 年—2026-12-17（`as_of` 取构建当天；当年未来的日期自动排除）。
 - **精确日期**：每条记录都有 `year`、`month`、`day`，并生成 `date_full`；没有年份的节日、无年份的“月-日”条目一律不进入主库。
-- **类型**：`event`（事件，37,628 条）、`birth`（出生，77,253 条）、`death`（逝世，42,749 条）。
+- **类型**：`event`（事件，38,142 条）、`birth`（出生，77,258 条）、`death`（逝世，42,752 条）。
 - **排序**：`timeline.csv` / `timeline.json` 按 `(year, month, day, -score)` 升序；同一个具体日期内按重要性降序。
 - **“历史上的今天”**：`data/by_day/07-20.json` 等 366 个文件，每个文件内按分数降序。
 - **验收结果**：4 条指定事件在各自具体日期均排第一。
@@ -74,7 +78,30 @@
 - 人民日报电子版页面本次返回 403，未作为逐条 URL；正文以可访问的新华网/中国理论网/中新网为准。
 - 清单：[china_modern_curated.csv](data/china_modern_curated.csv) ｜ [china_modern_coverage.json](data/china_modern_coverage.json)
 
-### 3.2 社区实践参考（本仓库采纳的约定）
+### 3.2 教材常考层（最高优先）
+
+按“小学/初中/高中教材中出现过、广为人知”的标准单独维护：
+
+- **72 条教材事件**：72/72 已命中或补入；优先级 **130**。
+- **126 位教材人物**：123 位有精确出生/逝世日期（115 位命中已有记录 + 8 位补入）；优先级 **90**。
+- **全册目录**：**59 册**（语文/历史/道德与法治/思想政治；小学—高中），**321 个单元 / 531 条课目录**；36 个实体已映射到具体册次/课。
+- **正文抽取**：59 册 PDF **全部带原生文字层**，共约 **398 万字符**，未做 OCR；抽出 **696 条带完整年月日的事件段落**（508 条净新增、188 条合并）和 **751 条人物提及**（全部命中现有出生/逝世记录，0 条新增）。
+- 剩余 **11 位**（老子、墨子、韩非、司马迁、张衡、陶渊明、关汉卿、罗贯中、施耐庵、吴承恩、吴敬梓）生卒月日无确证，**没有伪造精确日期**，单列在 `textbook_undated_people.csv`。
+- 字段：`textbook=true`、`textbook_levels`、`textbook_subjects`、`textbook_must=true`、`textbook_ids`、`textbook_volumes`、`textbook_lessons`。
+- 清单：[textbook_index.json](config/textbook_index.json) ｜ [textbook_volumes.json](config/textbook_volumes.json) ｜ [textbook_volumes.csv](data/textbook_volumes.csv) ｜ [textbook_coverage.json](data/textbook_coverage.json)
+- 正文来源：[textbook_extracted_events.csv](data/textbook_extracted_events.csv) ｜ [textbook_extracted_people.csv](data/textbook_extracted_people.csv)
+
+> 说明：电子课本网语文册页主要公开“单元”目录，单课正文是图片；因此语文多为单元级索引，历史/道法/思政能到课。没有把图片页 OCR 成假课名。
+
+查询：
+
+```bash
+python query.py 1969-07-20 --textbook
+python query.py 07-20 --textbook --level 初中 --subject 历史
+python query.py 1881-09-25 --textbook --type birth
+```
+
+### 3.3 社区实践参考（本仓库采纳的约定）
 
 发布前参考了几个同类项目的常见做法：
 
@@ -143,6 +170,13 @@
 | `china_modern` | bool | 是否命中/新增中国近现代专题 |
 | `official_chronology` | bool | 是否命中/新增《中华人民共和国大事记》 |
 | `wikimedia_selected` | bool | 是否命中/新增 Wikimedia selected feed |
+| `textbook` | bool | 是否教材常考事件/人物 |
+| `textbook_levels` | string | 小学/初中/高中，管道分隔 |
+| `textbook_subjects` | string | 历史/语文/科学等，管道分隔 |
+| `textbook_must` | bool | 是否必须项 |
+| `textbook_ids` | string | 教材清单稳定 ID |
+| `textbook_volumes` | string | 命中的教材册次（管道分隔） |
+| `textbook_lessons` | string | 命中的单元/课目录（管道分隔） |
 | `note` | string | 人工备注（如验收说明） |
 
 > CSV 为 Excel 兼容使用 `utf-8-sig`；Python 读取请用 `encoding="utf-8-sig"`。
@@ -197,13 +231,22 @@ score = selected 基础分 55
       + 推荐标记加分
 ```
 
+教材常考事件/人物：
+
+```text
+score = 教材事件 130 / 教材人物 90
+      + 跨来源家族加分
+      + 链接加分
+      + 推荐标记加分
+```
+
 - 事件基础分 5；出生/逝世基础分 0。这样“名人出生/逝世”不会仅凭身份压过重大事件。
 - 关键词组包括：首次/里程碑、登月/深空、投降/终战、建国/成立、独立/解放、革命/政变、战争/战役、条约/协定、发明/发现、灾难/事故、航天/太空、奥运/大会、王朝/帝国、国家元首。
 - 每一行都有 `score_detail`，例如：
   `seed=140;family=+12;links=+3;recommend=+0;total=155`
 - 同一具体日期内按 `score` 降序；全量时间线按日期升序、同日按分数降序。
 
-## 7. 验收结果（26/26 PASS）
+## 7. 验收结果（34/34 PASS）
 
 运行：
 
@@ -214,16 +257,16 @@ python scripts/validate.py
 本次结果：
 
 ```text
-PASS 时间线非空 :: rows=157630
+PASS 时间线非空 :: rows=158152
 PASS 时间线按年月日升序、同日按分数降序 :: numeric year sort (BC first)
-PASS CSV 与 JSON 行数一致 :: csv=157630 json=157630
+PASS CSV 与 JSON 行数一致 :: csv=158152 json=158152
 PASS 日期字段合法且 date_full 一致 :: bad=[] count=0
 PASS 包含公元前记录 :: count=265 min_year=-4713
 PASS 公元前日期格式正确 :: -0045-01-01
 PASS 包含 2 月 29 日记录与索引 :: records=226 index=True
 PASS by_day 覆盖 366 天 :: files=366
 PASS by_day 索引内容/排序一致 :: bad=[] count=0
-PASS by_day 计数汇总等于时间线 :: sum=157630 json=157630
+PASS by_day 计数汇总等于时间线 :: sum=158152 json=158152
 PASS 验收 1969-07-20 排名第一 :: top=155 美国阿波罗11号登月舱...
 PASS 验收 1949-10-01 排名第一 :: top=156 中华人民共和国开国大典...
 PASS 验收 1903-12-17 排名第一 :: top=157 美国莱特兄弟...
@@ -232,12 +275,20 @@ PASS 同一月-日按分数降序 :: bad=[]
 PASS query.py 1969-07-20 命中 :: count=4 top=美国阿波罗11号...
 PASS 任意日期 2026-01-01 可在索引中过滤 :: count=6
 PASS 无完全重复事件 :: duplicate_groups=0
-PASS 中国近现代专题导出存在 :: events=5146
+PASS 中国近现代专题导出存在 :: events=5148
 PASS 中国近现代专题条目 >= 500 :: curated=512
 PASS 官方大事记配置 >= 900 :: official=940
 PASS 官方大事记净新增 >= 500 :: new=791
 PASS Wikimedia selected 配置 >= 400 :: selected=604
-PASS Wikimedia selected 净新增 >= 50 :: new=85
+PASS Wikimedia selected 净新增 >= 50 :: new=128
+PASS 教材事件全部覆盖 :: 72/72
+PASS 教材人物覆盖 >= 120 :: 123/126
+PASS 教材全册目录 >= 50 册 :: volumes=59
+PASS 教材单元/课目录 >= 400 :: units=321 lessons=531
+PASS 教材实体映射到册次 >= 30 :: mapped=36
+PASS 教材正文抽取事件 >= 500 :: new=508
+PASS 教材正文抽取人物 >= 700 :: matched=751 new=0
+PASS 教材 undated 说明存在 :: 11 位生卒月日不可考人物单独列明
 PASS 中国近现代每年至少 1 条事件 :: missing=[]
 PASS 中国近现代 366 个 MM-DD 全覆盖 :: 366/366
 ```
@@ -314,13 +365,13 @@ python query.py 07-20 --all                 # 全部
 python query.py 07-20 --json                # 机器可读
 ```
 
-- `query.py` 先读 `data/by_day/MM-DD.json`，再按 `year` 过滤；不加载 93.1 MB 的 `timeline.json`，日常查询约 0.1–0.2 秒。
+- `query.py` 先读 `data/by_day/MM-DD.json`，再按 `year` 过滤；不加载 95.8 MB 的 `timeline.json`，日常查询约 0.1–0.2 秒。
 - 负数日期直接作为第一个参数即可；若 shell 把 `-0045-...` 当选项，可写成 `python query.py -- -0045-01-01`。
 - 中国近现代可用 `--region CN`、`--era 近代`、`--era 现代` 过滤；512 条专题清单见 `data/china_modern_curated.csv`。
 
 ## 10. 已知限制（不要假装没有）
 
-1. **不是每一条都是“大事件”**：来源包含大量出生/逝世和中小事件，共 157,630 条。按 `score` 取前 N 或 `--type event` 使用；不要直接把 15 万条全部当“年度十大”。
+1. **不是每一条都是“大事件”**：来源包含大量出生/逝世和中小事件，共 158,152 条。按 `score` 取前 N 或 `--type event` 使用；不要直接把 15 万条全部当“年度十大”。
 2. **维基系来源不是独立三方**：`Wikipedia-ZH`、`MuffinLabs`、Wikimedia API 同源；跨源加分只算一个 `wikipedia` 家族。百度是独立中文源，`Curated` 是重点种子，`ChinaModern` 是人工专题层。
 3. **跨语言重复保留**：没有高置信度别名时不强行合并中英文条目；重点事件已人工合并。若要做纯中文库，可用 `--type event` 并自行按 `event` 语言过滤；后续可加 `lang` 字段。
 4. **公元前日期**：来源日期页给的是公历索引；早期历史纪年、儒略历/格里高利历转换、不同文明的历法起点存在争议。`-4713-01-01` 这类条目是历法纪元/传说日期，不等于现代考古学确认的事件日。
@@ -350,6 +401,7 @@ history-timeline/
 ├─ LICENSE
 ├─ NOTICE.md
 ├─ query.py
+├─ requirements.txt
 ├─ .github/workflows/validate.yml
 ├─ .github/workflows/wikimedia-daily.yml
 ├─ config/
@@ -357,6 +409,10 @@ history-timeline/
 │  ├─ china_modern_events.json # 512 条中国近现代专题
 │  ├─ official_chronology_events.json # 940 条官方大事记
 │  ├─ wikimedia_selected_events.json  # 604 条 selected feed 条目
+│  ├─ textbook_index.json             # 72 事件 + 126 人物
+│  ├─ textbook_volumes.json           # 59 册 / 321 单元 / 531 课目录
+│  ├─ textbook_extracted_events.json  # 696 条正文日期段落
+│  ├─ textbook_extracted_people.json  # 751 条正文人物
 │  └─ scoring.json             # 可调打分规则
 ├─ data/
 │  ├─ timeline.csv
@@ -367,6 +423,12 @@ history-timeline/
 │  ├─ china_modern_coverage.json
 │  ├─ official_chronology.csv
 │  ├─ wikimedia_selected.csv
+│  ├─ textbook_coverage.json
+│  ├─ textbook_undated_people.csv
+│  ├─ textbook_volumes.csv
+│  ├─ textbook_extracted_events.csv
+│  ├─ textbook_extracted_people.csv
+│  ├─ textbook_text/           # 59 册 PDF/TXT（约 1.5GB，本地不提交）
 │  ├─ wikimedia_selected/       # 已提交的 selected 进度（121 天）
 │  ├─ RAW_README.md             # 原始缓存说明（raw/ 不提交）
 │  ├─ build_report.json
@@ -378,6 +440,8 @@ history-timeline/
    ├─ build_timeline.py
    ├─ parse_official_chronicle.py
    ├─ parse_wikimedia_selected.py
-│  └─ validate.py
+   ├─ fetch_textbook_pdfs.py
+   ├─ extract_textbook_entities.py
+   └─ validate.py
 └─ infra/cloudflare-worker/wikimedia-proxy.js
 ```
