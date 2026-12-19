@@ -1,0 +1,1276 @@
+{
+ "selected": [
+  {
+   "text": "中國人民解放軍戒嚴部隊對北京市示威群眾佔領的天安門廣場展開清場，造成嚴重死傷。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1989年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1989年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2425",
+     "titles": {
+      "canonical": "1989年",
+      "normalized": "1989年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1989年</span></span>"
+     },
+     "pageid": 5161,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95453129",
+     "tid": "21884eb0-fb2c-11f1-a5d9-0d6e7a924fd5",
+     "timestamp": "2026-11-08T03:26:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1989%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1989%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1989%E5%B9%B4"
+      }
+     },
+     "extract": "1989年是一個平年，第一天是星期日。\n",
+     "extract_html": "<p><b>1989年</b>是一個平年，第一天是星期日。\n</p>",
+     "normalizedtitle": "1989年"
+    },
+    {
+     "type": "standard",
+     "title": "中国人民解放军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国人民解放军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q200106",
+     "titles": {
+      "canonical": "中国人民解放军",
+      "normalized": "中国人民解放军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国人民解放军</span></span>"
+     },
+     "pageid": 10476,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/China_Emblem_PLA_shaded.svg/langzh-330px-China_Emblem_PLA_shaded.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 314
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/China_Emblem_PLA_shaded.svg/langzh-120px-China_Emblem_PLA_shaded.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 85,
+      "height": 81
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95776456",
+     "tid": "166a7700-f579-11f1-8dd0-17429e36e090",
+     "timestamp": "2026-11-23T10:34:59Z",
+     "description": "中华人民共和国武装力量主要组成部分",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E8%A7%A3%E6%94%BE%E5%86%9B"
+      }
+     },
+     "extract": "中国人民解放军，通称人民解放军及解放军，是指中华人民共和国主要的武装力量。中国人民解放军由陆军、海军、空军、火箭军四大军种以及军事航天部队、网络空间部队、信息支援部队、联勤保障部队等四个独立兵种组成。中国人民解放军自成立起坚持“党指挥枪”原则，由中央军事委员会领导，中央军委主席统率全军。\n",
+     "extract_html": "<p><b>中国人民解放军</b>，通称<b>人民解放军</b>及<b>解放军</b>，是指中华人民共和国主要的武装力量。中国人民解放军由陆军、海军、空军、火箭军四大军种以及军事航天部队、网络空间部队、信息支援部队、联勤保障部队等四个独立兵种组成。中国人民解放军自成立起坚持“党指挥枪”原则，由中央军事委员会领导，中央军委主席统率全军。\n</p>",
+     "normalizedtitle": "中国人民解放军"
+    },
+    {
+     "type": "standard",
+     "title": "北京市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北京市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q956",
+     "titles": {
+      "canonical": "北京市",
+      "normalized": "北京市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北京市</span></span>"
+     },
+     "pageid": 463,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg/330px-Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg/3840px-Skyline_of_Beijing_CBD_with_B-5906_approaching_%2820211016171955%29_%281%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 6787,
+      "height": 4525
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96092332",
+     "tid": "18783ff0-fb2d-11f1-be0c-b39436556829",
+     "timestamp": "2026-12-14T03:04:03Z",
+     "description": "中華人民共和國的首都",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E4%BA%AC%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8C%97%E4%BA%AC%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E4%BA%AC%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E4%BA%AC%E5%B8%82"
+      }
+     },
+     "extract": "北京市，简称“京”，旧称幽州、燕京、北平，是中华人民共和国的首都及直辖市，也是中国的政治、文化、科技、教育、军事和国际交往中心。北京是一座全球城市，也是世界人口第三多的城市和人口最多的首都。北京位於華北平原的北部边缘，背靠燕山，毗邻天津市、河北省，为京津冀城市群的重要组成部分之一。\n",
+     "extract_html": "<p><b>北京市</b>，简称“<b>京</b>”，旧称<b>幽州</b>、<b>燕京</b>、<b>北平</b>，是中华人民共和国的首都及直辖市，也是中国的政治、文化、科技、教育、军事和国际交往中心。北京是一座全球城市，也是世界人口第三多的城市和人口最多的首都。北京位於華北平原的北部边缘，背靠燕山，毗邻天津市、河北省，为京津冀城市群的重要组成部分之一。\n</p>",
+     "normalizedtitle": "北京市"
+    },
+    {
+     "type": "standard",
+     "title": "六四事件",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">六四事件</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q99717",
+     "titles": {
+      "canonical": "六四事件",
+      "normalized": "六四事件",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">六四事件</span></span>"
+     },
+     "pageid": 748618,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ud%C3%A1losti_na_n%C3%A1m%C4%9Bst%C3%AD_Tian_an_men%2C_%C4%8C%C3%ADna_1989%2C_foto_Ji%C5%99%C3%AD_Tondl.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 299,
+      "height": 199
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ud%C3%A1losti_na_n%C3%A1m%C4%9Bst%C3%AD_Tian_an_men%2C_%C4%8C%C3%ADna_1989%2C_foto_Ji%C5%99%C3%AD_Tondl.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 299,
+      "height": 199
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96089464",
+     "tid": "8372b670-fb4e-11f1-a3e5-1425e425ee21",
+     "timestamp": "2026-12-13T18:30:47Z",
+     "description": "1989年4月开始的中华人民共和国抗议示威活动，当年6月4日始遭到中国人民解放军武力镇压",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%AD%E5%9B%9B%E4%BA%8B%E4%BB%B6"
+      }
+     },
+     "extract": "六四事件，又稱八九民运、八九学运、八九学潮或六四天安門事件，中国大陆官方称1989年春夏之交的政治风波或反革命暴乱，广义上是指自1989年4月中旬开始的，以胡耀邦逝世为导火索、由中国大陆高校学生发起、持续近两个月，要求反腐败、新闻自由及政治改革的全国性示威活動；狭义上指六四清场，即同年6月3日晚间至6月4日凌晨，中央军委调集解放军戒严部队、武警部队与民警在天安门广场及周边地区进行的武力清场行动。\n",
+     "extract_html": "<p><b>六四事件</b>，又稱<b>八九民运</b>、<b>八九学运</b>、<b>八九学潮</b>或<b>六四天安門事件</b>，中国大陆官方称<b>1989年春夏之交的政治风波</b>或<b>反革命暴乱</b>，广义上是指自1989年4月中旬开始的，以胡耀邦逝世为导火索、由中国大陆高校学生发起、持续近两个月，要求反腐败、新闻自由及政治改革的全国性示威活動；狭义上指六四清场，即同年6月3日晚间至6月4日凌晨，中央军委调集解放军戒严部队、武警部队与民警在天安门广场及周边地区进行的武力清场行动。\n</p>",
+     "normalizedtitle": "六四事件"
+    },
+    {
+     "type": "standard",
+     "title": "天安门广场",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天安门广场</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q164055",
+     "titles": {
+      "canonical": "天安门广场",
+      "normalized": "天安门广场",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天安门广场</span></span>"
+     },
+     "pageid": 4118,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Tian%27anmen_from_the_square_%2820200825114150%29.jpg/330px-Tian%27anmen_from_the_square_%2820200825114150%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Tian%27anmen_from_the_square_%2820200825114150%29.jpg/3840px-Tian%27anmen_from_the_square_%2820200825114150%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 6621,
+      "height": 4414
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927360",
+     "tid": "92eb2fa0-f843-11f1-a8ae-c219e23047a9",
+     "timestamp": "2026-11-30T15:17:20Z",
+     "description": "位於中國北京的公眾廣場",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 39.90333333,
+      "lon": 116.39166667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E5%AE%89%E9%97%A8%E5%B9%BF%E5%9C%BA"
+      }
+     },
+     "extract": "天安门广场是位于中华人民共和国北京市中心的城市广场，是世界上最大的城市广场之一。因位于明清北京皇城的南门「天安门」外而得名。广场位于北京中軸線上，南北長880米東西寬500米，面積44萬平方米。广场北端设有国旗杆，每天都會隨日出、日落進行升旗、降旗仪式。\n",
+     "extract_html": "<p><b>天安门广场</b>是位于中华人民共和国北京市中心的城市广场，是世界上最大的城市广场之一。因位于明清北京皇城的南门「天安门」外而得名。广场位于北京中軸線上，南北長880米東西寬500米，面積44萬平方米。广场北端设有国旗杆，每天都會隨日出、日落進行升旗、降旗仪式。\n</p>",
+     "normalizedtitle": "天安门广场"
+    }
+   ],
+   "year": 1989
+  },
+  {
+   "text": "納粹德國軍隊成功攻陷法國臨海市鎮，俘虜未能撤離至英國的同盟國軍隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1940年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1940年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18633",
+     "titles": {
+      "canonical": "1940年",
+      "normalized": "1940年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1940年</span></span>"
+     },
+     "pageid": 33530,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95362078",
+     "tid": "85abf4f0-f82a-11f1-8b61-c65362f51c89",
+     "timestamp": "2026-11-01T09:53:53Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1940%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1940%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1940%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1940年"
+    },
+    {
+     "type": "standard",
+     "title": "納粹德國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">納粹德國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7318",
+     "titles": {
+      "canonical": "納粹德國",
+      "normalized": "納粹德國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">納粹德國</span></span>"
+     },
+     "pageid": 9186,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Germany_%281935%E2%80%931945%29.svg/langzh-330px-Flag_of_Germany_%281935%E2%80%931945%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Germany_%281935%E2%80%931945%29.svg/langzh-1280px-Flag_of_Germany_%281935%E2%80%931945%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96018183",
+     "tid": "be67c300-fb2c-11f1-8fa0-a92480a22b21",
+     "timestamp": "2026-12-07T17:02:12Z",
+     "description": "1933—1945年納粹黨統治下的德國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%BE%B7%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%BE%B7%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%BE%B7%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B4%8D%E7%B2%B9%E5%BE%B7%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%BE%B7%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%B4%8D%E7%B2%B9%E5%BE%B7%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E5%BE%B7%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B4%8D%E7%B2%B9%E5%BE%B7%E5%9C%8B"
+      }
+     },
+     "extract": "纳粹德国，其正式国号沿用帝政時期和威瑪共和時期的國號德意志国，也稱「第三帝國」，是1933年至1945年阿道夫·希特勒领导的國家社會主義德意志勞工黨（簡稱纳粹党）所统治德国的通称。在希特勒统治下，德国转变為纳粹主义极权国家，国内近乎一切事务均为纳粹党所控制，並且實施军国主义。希特勒所領導的納粹黨也將該國稱為「千年帝國」，12年後，德國被同盟国擊敗，宣告第二次世界大战欧洲战场结束。盟军占领德国后，纳粹党被解散，纳粹德国不复存在，分裂为受美国、英國及法國控制的西德和受苏联控制的东德，直到1990年10月3日两德统一。\n",
+     "extract_html": "<p><b>纳粹德国</b>，其正式国号沿用帝政時期和威瑪共和時期的國號<b>德意志国</b>，也稱「<b>第三帝國</b>」，是1933年至1945年阿道夫·希特勒领导的國家社會主義德意志勞工黨（簡稱纳粹党）所统治德国的通称。在希特勒统治下，德国转变為纳粹主义极权国家，国内近乎一切事务均为纳粹党所控制，並且實施军国主义。希特勒所領導的納粹黨也將該國稱為「<b>千年帝國</b>」，12年後，德國被同盟国擊敗，宣告第二次世界大战欧洲战场结束。盟军占领德国后，纳粹党被解散，纳粹德国不复存在，分裂为受美国、英國及法國控制的西德和受苏联控制的东德，直到1990年10月3日两德统一。\n</p>",
+     "normalizedtitle": "納粹德國"
+    },
+    {
+     "type": "standard",
+     "title": "敦刻尔克战役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">敦刻尔克战役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q208529",
+     "titles": {
+      "canonical": "敦刻尔克战役",
+      "normalized": "敦刻尔克战役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">敦刻尔克战役</span></span>"
+     },
+     "pageid": 250565,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/21May-4June1940-Fall_Gelb.jpg/330px-21May-4June1940-Fall_Gelb.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 251
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/21May-4June1940-Fall_Gelb.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1256,
+      "height": 956
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95355249",
+     "tid": "43e20b70-f930-11f1-928d-3e49c0b69424",
+     "timestamp": "2026-10-31T20:12:20Z",
+     "coordinates": {
+      "lat": 51.0343,
+      "lon": 2.37682
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B%E6%88%98%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B%E6%88%98%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B%E6%88%98%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B%E6%88%98%E5%BD%B9"
+      }
+     },
+     "extract": "敦克爾克戰役，又稱敦克爾克大撤退，是第二次世界大戰時在歐洲大陸執行的一次戰略性撤退。德國軍隊瓦解法國馬奇諾防線後包抄英法盟軍，盟軍撤至敦克爾克（法國北部靠近比利時的港口）後，為了避免被德軍圍殲，執行了當時最大規模的撤退行動，名為「发电机行动」。撤退過程中，法軍在里爾圍城戰中拖延德軍進攻，至少多挽救了10萬以上的軍隊，以及在敦克爾克外圍奮勇抵禦。最終英國動員各種大小船隻，將大部分的士兵撤離歐洲大陸。同時留在大陸的法軍仍繼續抵抗，但無法阻止德軍於6月14日佔領巴黎，最終法國於6月22日與德國簽訂贡比涅停战协定。\n",
+     "extract_html": "<p><b>敦克爾克戰役</b>，又稱<b>敦克爾克大撤退</b>，是第二次世界大戰時在歐洲大陸執行的一次戰略性撤退。德國軍隊瓦解法國馬奇諾防線後包抄英法盟軍，盟軍撤至敦克爾克（法國北部靠近比利時的港口）後，為了避免被德軍圍殲，執行了當時最大規模的撤退行動，名為「<b>发电机行动</b>」。撤退過程中，法軍在里爾圍城戰中拖延德軍進攻，至少多挽救了10萬以上的軍隊，以及在敦克爾克外圍奮勇抵禦。最終英國動員各種大小船隻，將大部分的士兵撤離歐洲大陸。同時留在大陸的法軍仍繼續抵抗，但無法阻止德軍於6月14日佔領巴黎，最終法國於6月22日與德國簽訂贡比涅停战协定。\n</p>",
+     "normalizedtitle": "敦刻尔克战役"
+    },
+    {
+     "type": "standard",
+     "title": "敦刻尔克",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">敦刻尔克</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q45797",
+     "titles": {
+      "canonical": "敦刻尔克",
+      "normalized": "敦刻尔克",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">敦刻尔克</span></span>"
+     },
+     "pageid": 5683,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Dunkerque_Town_Hall_.jpg/330px-Dunkerque_Town_Hall_.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 495
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/09/Dunkerque_Town_Hall_.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3168,
+      "height": 4752
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95705697",
+     "tid": "1050e320-f602-11f1-92fb-ad23b6b5b586",
+     "timestamp": "2026-11-19T19:41:34Z",
+     "description": "法国北部省市镇与副省会",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%A6%E5%88%BB%E5%B0%94%E5%85%8B"
+      }
+     },
+     "extract": "鄧寇克 是法国上法兰西大区北部诺尔省的臨海市镇，它原属北部-加来海峡大区，十公里之外便是法國與比利时边境。敦刻尔克是排在勒阿弗尔和马赛之后法国的第三大港口。它也是一个工业城市，主要行业包括钢铁，食品加工，炼油，造船和化工。\n",
+     "extract_html": "<p><b>鄧寇克</b> 是法国上法兰西大区北部诺尔省的臨海市镇，它原属北部-加来海峡大区，十公里之外便是法國與比利时边境。敦刻尔克是排在勒阿弗尔和马赛之后法国的第三大港口。它也是一个工业城市，主要行业包括钢铁，食品加工，炼油，造船和化工。\n</p>",
+     "normalizedtitle": "敦刻尔克"
+    },
+    {
+     "type": "standard",
+     "title": "同盟國_(第二次世界大戰)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">同盟國 (第二次世界大戰)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q329888",
+     "titles": {
+      "canonical": "同盟國_(第二次世界大戰)",
+      "normalized": "同盟國 (第二次世界大戰)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">同盟國 (第二次世界大戰)</span></span>"
+     },
+     "pageid": 248266,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Map_of_participants_in_World_War_II.png/330px-Map_of_participants_in_World_War_II.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 139
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Map_of_participants_in_World_War_II.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1480,
+      "height": 625
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997600",
+     "tid": "df7c3cb0-fb2c-11f1-a865-012f922be354",
+     "timestamp": "2026-12-06T04:29:03Z",
+     "description": "第二次世界大戰中的戰勝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)"
+      }
+     },
+     "extract": "同盟國 是第二次世界大戰期間為對抗軸心國而成立的國際军事同盟，其中「四警察」，即英國、蘇聯、美國和中國為主要成員國。此同盟在苏联、中国大陆等国又稱「反法西斯同盟」。\n",
+     "extract_html": "<p><b>同盟國</b> 是第二次世界大戰期間為對抗軸心國而成立的國際军事同盟，其中「四警察」，即英國、蘇聯、美國和中國為主要成員國。此同盟在苏联、中国大陆等国又稱「<b>反法西斯同盟</b>」。\n</p>",
+     "normalizedtitle": "同盟國 (第二次世界大戰)"
+    }
+   ],
+   "year": 1940
+  },
+  {
+   "text": "匈牙利王國與協約國簽署決定國界的《》，失去絕大部分奧匈帝國的領土。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1920年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1920年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2155",
+     "titles": {
+      "canonical": "1920年",
+      "normalized": "1920年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1920年</span></span>"
+     },
+     "pageid": 20732,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95544462",
+     "tid": "c4347080-f910-11f1-9e61-4b9282fec9d2",
+     "timestamp": "2026-11-12T06:48:52Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1920%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1920%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1920%E5%B9%B4"
+      }
+     },
+     "extract": "1920年是一個閏年，第一天從星期四開始。\n",
+     "extract_html": "<p><b>1920年</b>是一個閏年，第一天從星期四開始。\n</p>",
+     "normalizedtitle": "1920年"
+    },
+    {
+     "type": "standard",
+     "title": "匈牙利王國_(1920年—1946年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">匈牙利王國 (1920年—1946年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q600018",
+     "titles": {
+      "canonical": "匈牙利王國_(1920年—1946年)",
+      "normalized": "匈牙利王國 (1920年—1946年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">匈牙利王國 (1920年—1946年)</span></span>"
+     },
+     "pageid": 900148,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Flag_of_Hungary_%281915-1918%2C_1919-1946%29.svg/langzh-330px-Flag_of_Hungary_%281915-1918%2C_1919-1946%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Flag_of_Hungary_%281915-1918%2C_1919-1946%29.svg/langzh-1280px-Flag_of_Hungary_%281915-1918%2C_1919-1946%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95881418",
+     "tid": "67e22e10-f859-11f1-b8c3-9007d72d136b",
+     "timestamp": "2026-11-28T13:37:02Z",
+     "description": "历史国家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%88%E7%89%99%E5%88%A9%E7%8E%8B%E5%9C%8B_(1920%E5%B9%B4%E2%80%941946%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8C%88%E7%89%99%E5%88%A9%E7%8E%8B%E5%9C%8B_(1920%E5%B9%B4%E2%80%941946%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%88%E7%89%99%E5%88%A9%E7%8E%8B%E5%9C%8B_(1920%E5%B9%B4%E2%80%941946%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%88%E7%89%99%E5%88%A9%E7%8E%8B%E5%9C%8B_(1920%E5%B9%B4%E2%80%941946%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%88%E7%89%99%E5%88%A9%E7%8E%8B%E5%9C%8B_(1920%E5%B9%B4%E2%80%941946%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8C%88%E7%89%99%E5%88%A9%E7%8E%8B%E5%9C%8B_(1920%E5%B9%B4%E2%80%941946%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%88%E7%89%99%E5%88%A9%E7%8E%8B%E5%9C%8B_(1920%E5%B9%B4%E2%80%941946%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%88%E7%89%99%E5%88%A9%E7%8E%8B%E5%9C%8B_(1920%E5%B9%B4%E2%80%941946%E5%B9%B4)"
+      }
+     },
+     "extract": "匈牙利王国 是第一次世界大戰結束到第二次世界大戰期间（1920–1946）在中欧存在的一个国家，雖然號稱是王國，但王位始終處於空缺狀態。在1919年擊潰匈牙利蘇維埃共和國的霍爾蒂·米克洛什擔任攝政職位直到1944年，是國家的實際統治者，實行獨裁統治，故此段時期又史稱霍爾蒂時期（Horthy-korszaknak）。匈牙利王国在二战期间，加入了轴心国一方，成為德國盟友。但是在第二次世界大戰末期1944年德國已经濒临崩溃，匈牙利派出政府官员密謀與盟軍停战，但被德國獲悉，德軍立即佔領王國全境以防匈牙利轉投陣營，建立極權箭十字黨「民族團結政府」政權。但在蘇聯打败了德匈联軍並攻破布達佩斯后，2月13日匈牙利投降，箭十字黨政權崩潰。匈牙利王國直到1946年匈牙利共和國（第二共和國）成立為止都在理論上存在。首都設為布達佩斯(Budapest)\n",
+     "extract_html": "<p><b>匈牙利王国</b> 是第一次世界大戰結束到第二次世界大戰期间（1920–1946）在中欧存在的一个国家，雖然號稱是王國，但王位始終處於空缺狀態。在1919年擊潰匈牙利蘇維埃共和國的霍爾蒂·米克洛什擔任攝政職位直到1944年，是國家的實際統治者，實行獨裁統治，故此段時期又史稱<b>霍爾蒂時期</b>（Horthy-korszaknak）。匈牙利王国在二战期间，加入了轴心国一方，成為德國盟友。但是在第二次世界大戰末期1944年德國已经濒临崩溃，匈牙利派出政府官员密謀與盟軍停战，但被德國獲悉，德軍立即佔領王國全境以防匈牙利轉投陣營，建立極權箭十字黨「民族團結政府」政權。但在蘇聯打败了德匈联軍並攻破布達佩斯后，2月13日匈牙利投降，箭十字黨政權崩潰。匈牙利王國直到1946年匈牙利共和國（第二共和國）成立為止都在理論上存在。首都設為布達佩斯(Budapest)\n</p>",
+     "normalizedtitle": "匈牙利王國 (1920年—1946年)"
+    },
+    {
+     "type": "standard",
+     "title": "協約國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">協約國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q215669",
+     "titles": {
+      "canonical": "協約國",
+      "normalized": "協約國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">協約國</span></span>"
+     },
+     "pageid": 221378,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Le_grande_pavois_des_Allies_%28cropped%29.jpg/330px-Le_grande_pavois_des_Allies_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 224
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Le_grande_pavois_des_Allies_%28cropped%29.jpg/3840px-Le_grande_pavois_des_Allies_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 6437,
+      "height": 4374
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95749190",
+     "tid": "544a1f80-fb2d-11f1-9c02-7a927d4ae0c4",
+     "timestamp": "2026-11-22T02:06:19Z",
+     "description": "第一次世界大戰的戰勝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%94%E7%B4%84%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%94%E7%B4%84%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%94%E7%B4%84%E5%9C%8B"
+      }
+     },
+     "extract": "協約國，或稱盟軍，是法蘭西共和國、大英帝国、俄罗斯帝国、義大利王國和美國領導的國際軍事聯盟，曾在第一次世界大戰期間與德意志帝國、奧匈帝國、鄂圖曼帝國和保加利亞王國組成的同盟國交戰。\n",
+     "extract_html": "<p><b>協約國</b>，或稱<b>盟軍</b>，是法蘭西共和國、大英帝国、俄罗斯帝国、義大利王國和美國領導的國際軍事聯盟，曾在第一次世界大戰期間與德意志帝國、奧匈帝國、鄂圖曼帝國和保加利亞王國組成的同盟國交戰。\n</p>",
+     "normalizedtitle": "協約國"
+    },
+    {
+     "type": "standard",
+     "title": "特里亞農條約",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">特里亞農條約</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q181902",
+     "titles": {
+      "canonical": "特里亞農條約",
+      "normalized": "特里亞農條約",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">特里亞農條約</span></span>"
+     },
+     "pageid": 280397,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94441012",
+     "tid": "41cd3530-f930-11f1-ba77-98f0f6300e5d",
+     "timestamp": "2026-09-19T11:28:30Z",
+     "description": "多邊條約",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%87%8C%E4%BA%9E%E8%BE%B2%E6%A2%9D%E7%B4%84",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%87%8C%E4%BA%9E%E8%BE%B2%E6%A2%9D%E7%B4%84?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%87%8C%E4%BA%9E%E8%BE%B2%E6%A2%9D%E7%B4%84?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%89%B9%E9%87%8C%E4%BA%9E%E8%BE%B2%E6%A2%9D%E7%B4%84"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%87%8C%E4%BA%9E%E8%BE%B2%E6%A2%9D%E7%B4%84",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%89%B9%E9%87%8C%E4%BA%9E%E8%BE%B2%E6%A2%9D%E7%B4%84",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%89%B9%E9%87%8C%E4%BA%9E%E8%BE%B2%E6%A2%9D%E7%B4%84?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%89%B9%E9%87%8C%E4%BA%9E%E8%BE%B2%E6%A2%9D%E7%B4%84"
+      }
+     },
+     "extract": "《特里亚农条约》是1920年一项制定匈牙利边界的条约。第一次世界大战结束前，奥匈帝国灭亡，奥地利帝国的伙伴匈牙利王国宣布独立。由于奥匈帝国包含数个不同种族，故此需要重新划定匈牙利、奥地利及其他刚刚独立之新国家的边界。条约在6月4日于法国凡尔赛的大特里亚农宫由数个国家签署，分别是战胜国美国、英国、法国与意大利，以及刚独立的罗马尼亚、塞尔维亚人、克罗地亚人和斯洛文尼亚人王国与捷克斯洛伐克；战败国就是代表奥匈帝国的匈牙利。\n",
+     "extract_html": "<p><b>《特里亚农条约》</b>是1920年一项制定匈牙利边界的条约。第一次世界大战结束前，奥匈帝国灭亡，奥地利帝国的伙伴匈牙利王国宣布独立。由于奥匈帝国包含数个不同种族，故此需要重新划定匈牙利、奥地利及其他刚刚独立之新国家的边界。条约在6月4日于法国凡尔赛的大特里亚农宫由数个国家签署，分别是战胜国美国、英国、法国与意大利，以及刚独立的罗马尼亚、塞尔维亚人、克罗地亚人和斯洛文尼亚人王国与捷克斯洛伐克；战败国就是代表奥匈帝国的匈牙利。\n</p>",
+     "normalizedtitle": "特里亞農條約"
+    },
+    {
+     "type": "standard",
+     "title": "奥匈帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥匈帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q28513",
+     "titles": {
+      "canonical": "奥匈帝国",
+      "normalized": "奥匈帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥匈帝国</span></span>"
+     },
+     "pageid": 54715,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Austria-Hungaria_transparency.png/330px-Austria-Hungaria_transparency.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 197
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Austria-Hungaria_transparency.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 972,
+      "height": 580
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927092",
+     "tid": "32bd9470-f5ef-11f1-be5e-3b4ff1feecc2",
+     "timestamp": "2026-11-30T15:00:56Z",
+     "description": "歷史國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8C%88%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8C%88%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8C%88%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E5%8C%88%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8C%88%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A5%E5%8C%88%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8C%88%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E5%8C%88%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "奥匈帝国，又称奥地利—匈牙利，官方国号奥地利—匈牙利君主国，是一个1867年至1918年间存在于中东欧一带的复合君主制国家。帝国主要构成国匈牙利王国（外莱塔尼亚）和奧地利帝國（内莱塔尼亚），是由共同君主以及外交、军事和税收等共同事务所维系在一起的两个独立主权国家。1867年7月28日，《1867年奥地利-匈牙利折衷方案》经弗朗茨·约瑟夫一世签署批准，原奥地利帝国正式改组为匈牙利、奥地利的政合联邦。\n",
+     "extract_html": "<p><b>奥匈帝国</b>，又称<b>奥地利—匈牙利</b>，官方国号<b>奥地利—匈牙利君主国</b>，是一个1867年至1918年间存在于中东欧一带的复合君主制国家。帝国主要构成国匈牙利王国（外莱塔尼亚）和奧地利帝國（内莱塔尼亚），是由共同君主以及外交、军事和税收等共同事务所维系在一起的两个独立主权国家。1867年7月28日，《1867年奥地利-匈牙利折衷方案》经弗朗茨·约瑟夫一世签署批准，原奥地利帝国正式改组为匈牙利、奥地利的政合联邦。\n</p>",
+     "normalizedtitle": "奥匈帝国"
+    },
+    {
+     "type": "standard",
+     "title": "聖史蒂芬王冠領",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聖史蒂芬王冠領</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q696970",
+     "titles": {
+      "canonical": "聖史蒂芬王冠領",
+      "normalized": "聖史蒂芬王冠領",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聖史蒂芬王冠領</span></span>"
+     },
+     "pageid": 5250101,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Hungary_%281915-1918%3B_angels%3B_3-2_aspect_ratio%29.svg/langzh-330px-Flag_of_Hungary_%281915-1918%3B_angels%3B_3-2_aspect_ratio%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Hungary_%281915-1918%3B_angels%3B_3-2_aspect_ratio%29.svg/langzh-960px-Flag_of_Hungary_%281915-1918%3B_angels%3B_3-2_aspect_ratio%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94684413",
+     "tid": "1a3577f0-fb3b-11f1-8849-883140da395d",
+     "timestamp": "2026-10-01T08:20:29Z",
+     "description": "歐洲國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%8F%B2%E8%92%82%E8%8A%AC%E7%8E%8B%E5%86%A0%E9%A0%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%8F%B2%E8%92%82%E8%8A%AC%E7%8E%8B%E5%86%A0%E9%A0%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%8F%B2%E8%92%82%E8%8A%AC%E7%8E%8B%E5%86%A0%E9%A0%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%96%E5%8F%B2%E8%92%82%E8%8A%AC%E7%8E%8B%E5%86%A0%E9%A0%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%8F%B2%E8%92%82%E8%8A%AC%E7%8E%8B%E5%86%A0%E9%A0%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%96%E5%8F%B2%E8%92%82%E8%8A%AC%E7%8E%8B%E5%86%A0%E9%A0%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%96%E5%8F%B2%E8%92%82%E8%8A%AC%E7%8E%8B%E5%86%A0%E9%A0%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%96%E5%8F%B2%E8%92%82%E8%8A%AC%E7%8E%8B%E5%86%A0%E9%A0%98"
+      }
+     },
+     "extract": "聖史蒂芬王冠領，非正式名稱外萊塔尼亞，是奧匈帝國的匈牙利領土，隨著後者的解體而分裂。因對匈牙利有象徵意義的聖伊什特萬王冠而得名。\n",
+     "extract_html": "<p><b>聖史蒂芬王冠領</b>，非正式名稱<b>外萊塔尼亞</b>，是奧匈帝國的匈牙利領土，隨著後者的解體而分裂。因對匈牙利有象徵意義的聖伊什特萬王冠而得名。\n</p>",
+     "normalizedtitle": "聖史蒂芬王冠領"
+    }
+   ],
+   "year": 1920
+  },
+  {
+   "text": "法國造紙廠商孟格菲兄弟發明熱氣球，並在東部城市阿諾奈進行首次公開實驗。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1783年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1783年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7745",
+     "titles": {
+      "canonical": "1783年",
+      "normalized": "1783年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1783年</span></span>"
+     },
+     "pageid": 15304,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860069",
+     "tid": "860e3930-f82a-11f1-8663-d67111f45794",
+     "timestamp": "2026-05-31T00:21:22Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1783%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1783%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1783%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1783%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1783%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1783%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1783%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1783%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1783年"
+    },
+    {
+     "type": "standard",
+     "title": "孟格菲兄弟",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">孟格菲兄弟</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q193751",
+     "titles": {
+      "canonical": "孟格菲兄弟",
+      "normalized": "孟格菲兄弟",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">孟格菲兄弟</span></span>"
+     },
+     "pageid": 111940,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Jacques_%C3%89tienne_Montgolfier.jpg/330px-Jacques_%C3%89tienne_Montgolfier.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 495
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Jacques_%C3%89tienne_Montgolfier.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 832,
+      "height": 1248
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90336280",
+     "tid": "b748cdc0-f82b-11f1-be1a-9dcc9605071c",
+     "timestamp": "2025-11-28T10:34:58Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E6%A0%BC%E8%8F%B2%E5%85%84%E5%BC%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E6%A0%BC%E8%8F%B2%E5%85%84%E5%BC%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E6%A0%BC%E8%8F%B2%E5%85%84%E5%BC%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AD%9F%E6%A0%BC%E8%8F%B2%E5%85%84%E5%BC%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E6%A0%BC%E8%8F%B2%E5%85%84%E5%BC%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AD%9F%E6%A0%BC%E8%8F%B2%E5%85%84%E5%BC%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AD%9F%E6%A0%BC%E8%8F%B2%E5%85%84%E5%BC%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AD%9F%E6%A0%BC%E8%8F%B2%E5%85%84%E5%BC%9F"
+      }
+     },
+     "extract": "孟格菲兄弟，即约瑟夫-米歇尔·孟格菲 和雅克-艾蒂安·孟格菲 是法国的造纸商、发明家、热气球之父。\n",
+     "extract_html": "<p><b>孟格菲兄弟</b>，即<b>约瑟夫-米歇尔·孟格菲</b> 和<b>雅克-艾蒂安·孟格菲</b> 是法国的造纸商、发明家、热气球之父。\n</p>",
+     "normalizedtitle": "孟格菲兄弟"
+    },
+    {
+     "type": "standard",
+     "title": "热气球",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">热气球</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1551574",
+     "titles": {
+      "canonical": "热气球",
+      "normalized": "热气球",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">热气球</span></span>"
+     },
+     "pageid": 1707607,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/2006_Ojiya_balloon_festival_011.jpg/330px-2006_Ojiya_balloon_festival_011.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 496
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/2006_Ojiya_balloon_festival_011.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1896,
+      "height": 2852
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88877674",
+     "tid": "e0ff4c30-fa19-11f1-ba08-73e48cdd4f9b",
+     "timestamp": "2025-08-25T07:40:30Z",
+     "description": "轻于空气的飞机，由一个称为气囊的袋子组成，里面装有加热的空气",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%83%AD%E6%B0%94%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%83%AD%E6%B0%94%E7%90%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%83%AD%E6%B0%94%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%83%AD%E6%B0%94%E7%90%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%83%AD%E6%B0%94%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%83%AD%E6%B0%94%E7%90%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%83%AD%E6%B0%94%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%83%AD%E6%B0%94%E7%90%83"
+      }
+     },
+     "extract": "熱氣球 是娛樂性航空器的一种，它配备有用來填充氣體的袋狀物，当充入氣體的密度小於其周圍的環境的氣體密度，且由此壓力差產生的静浮力大於氣球本身與其搭載物的重量時热气球就可浮升。热气球作为一种娛樂性交通工具可用来运载观测仪器和遊客，只装载设备的无載人气球经常用于对高空大气环境的科学研究，有时也用于测定射线。另外，用作娛樂性熱氣球的例子有海洋公園。\n",
+     "extract_html": "<p><b>熱氣球</b> 是娛樂性航空器的一种，它配备有用來填充氣體的袋狀物，当充入氣體的密度小於其周圍的環境的氣體密度，且由此壓力差產生的静浮力大於氣球本身與其搭載物的重量時热气球就可浮升。热气球作为一种娛樂性交通工具可用来运载观测仪器和遊客，只装载设备的无載人气球经常用于对高空大气环境的科学研究，有时也用于测定射线。另外，用作娛樂性熱氣球的例子有海洋公園。\n</p>",
+     "normalizedtitle": "热气球"
+    }
+   ],
+   "year": 1783
+  },
+  {
+   "text": "日本江戶幕府征夷大將軍德川家康率領大批軍隊攻下大阪城（圖），城主豐臣秀賴被迫自殺。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1615年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1615年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6784",
+     "titles": {
+      "canonical": "1615年",
+      "normalized": "1615年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1615年</span></span>"
+     },
+     "pageid": 15140,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856314",
+     "tid": "42bb2a30-f8d9-11f1-9530-05b89772c25c",
+     "timestamp": "2026-05-30T14:23:13Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1615%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1615%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1615%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1615%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1615%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1615%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1615%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1615%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1615年"
+    },
+    {
+     "type": "standard",
+     "title": "江户幕府",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">江户幕府</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q205662",
+     "titles": {
+      "canonical": "江户幕府",
+      "normalized": "江户幕府",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">江户幕府</span></span>"
+     },
+     "pageid": 123166,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flag_of_the_Tokugawa_Shogunate.svg/langzh-330px-Flag_of_the_Tokugawa_Shogunate.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flag_of_the_Tokugawa_Shogunate.svg/langzh-960px-Flag_of_the_Tokugawa_Shogunate.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 450
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96069762",
+     "tid": "82c004b0-f61e-11f1-ad9b-4d71207a94f6",
+     "timestamp": "2026-12-12T04:17:34Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%88%B7%E5%B9%95%E5%BA%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%88%B7%E5%B9%95%E5%BA%9C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%88%B7%E5%B9%95%E5%BA%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%9F%E6%88%B7%E5%B9%95%E5%BA%9C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%88%B7%E5%B9%95%E5%BA%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B1%9F%E6%88%B7%E5%B9%95%E5%BA%9C",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B1%9F%E6%88%B7%E5%B9%95%E5%BA%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B1%9F%E6%88%B7%E5%B9%95%E5%BA%9C"
+      }
+     },
+     "extract": "江戶幕府，又称德川幕府，是日本歷史上第三個、也是最後一个幕府政權，由德川氏開設於江戶（今东京）而得名。該幕府設置的历史时期也因此称为江户时代。\n",
+     "extract_html": "<p><b>江戶幕府</b>，又称<b>德川幕府</b>，是日本歷史上第三個、也是最後一个幕府政權，由德川氏開設於江戶（今东京）而得名。該幕府設置的历史时期也因此称为江户时代。\n</p>",
+     "normalizedtitle": "江户幕府"
+    },
+    {
+     "type": "standard",
+     "title": "征夷大將軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">征夷大將軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q131767",
+     "titles": {
+      "canonical": "征夷大將軍",
+      "normalized": "征夷大將軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">征夷大將軍</span></span>"
+     },
+     "pageid": 90508,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Minamoto_no_Yoritomo.jpg/330px-Minamoto_no_Yoritomo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 411
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/76/Minamoto_no_Yoritomo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1584,
+      "height": 1974
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94699109",
+     "tid": "183cbcf0-f911-11f1-a1fa-26989e432068",
+     "timestamp": "2026-10-02T02:10:09Z",
+     "description": "封建日本事實上的統治者（1192-1868）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%81%E5%A4%B7%E5%A4%A7%E5%B0%87%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%81%E5%A4%B7%E5%A4%A7%E5%B0%87%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%81%E5%A4%B7%E5%A4%A7%E5%B0%87%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%81%E5%A4%B7%E5%A4%A7%E5%B0%87%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%81%E5%A4%B7%E5%A4%A7%E5%B0%87%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%81%E5%A4%B7%E5%A4%A7%E5%B0%87%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%81%E5%A4%B7%E5%A4%A7%E5%B0%87%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%81%E5%A4%B7%E5%A4%A7%E5%B0%87%E8%BB%8D"
+      }
+     },
+     "extract": "征夷大將軍 是日本历史上的武家政权的最高領導人，被視為武家之棟梁。原為大和王權為對抗蝦夷人所設立的臨時的高級軍官職位，本應於停戰時即功成身退。「夷」指的就是曾在本州和北海道居住的蝦夷人，而「将军」一词指军阶中的高階領導職務。唐名為大樹。征夷大將軍的衙門称为幕府，故中文俗稱征夷大將軍為「幕府將軍」，也常簡稱其為「將軍」。\n",
+     "extract_html": "<p><b>征夷大將軍</b> 是日本历史上的武家政权的最高領導人，被視為<span class=\"ilh-all\"><span class=\"ilh-page\">武家之棟梁</span></span>。原為大和王權為對抗蝦夷人所設立的臨時的高級軍官職位，本應於停戰時即功成身退。「夷」指的就是曾在本州和北海道居住的蝦夷人，而「将军」一词指军阶中的高階領導職務。唐名為大樹。征夷大將軍的衙門称为幕府，故中文俗稱征夷大將軍為「幕府將軍」，也常簡稱其為「將軍」。\n</p>",
+     "normalizedtitle": "征夷大將軍"
+    },
+    {
+     "type": "standard",
+     "title": "德川家康",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德川家康</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q171977",
+     "titles": {
+      "canonical": "德川家康",
+      "normalized": "德川家康",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德川家康</span></span>"
+     },
+     "pageid": 20729,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tokugawa_Ieyasu_kao.jpg/330px-Tokugawa_Ieyasu_kao.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 191
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tokugawa_Ieyasu_kao.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 561,
+      "height": 325
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95297469",
+     "tid": "2075c520-f82a-11f1-be40-26013108d236",
+     "timestamp": "2026-10-27T05:48:47Z",
+     "description": "日本江戶幕府初代征夷大將軍",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B7%9D%E5%AE%B6%E5%BA%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B7%9D%E5%AE%B6%E5%BA%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B7%9D%E5%AE%B6%E5%BA%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E5%B7%9D%E5%AE%B6%E5%BA%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B7%9D%E5%AE%B6%E5%BA%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E5%B7%9D%E5%AE%B6%E5%BA%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%B7%9D%E5%AE%B6%E5%BA%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E5%B7%9D%E5%AE%B6%E5%BA%B7"
+      }
+     },
+     "extract": "德川家康 是日本江户時代的初代幕府将军，官至太政大臣，也是慶長五年至元和二年期间日本的实际统治者。\n",
+     "extract_html": "<p><b>德川家康</b> 是日本江户時代的初代幕府将军，官至太政大臣，也是慶長五年至元和二年期间日本的实际统治者。\n</p>",
+     "normalizedtitle": "德川家康"
+    },
+    {
+     "type": "standard",
+     "title": "大坂之役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大坂之役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q475780",
+     "titles": {
+      "canonical": "大坂之役",
+      "normalized": "大坂之役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大坂之役</span></span>"
+     },
+     "pageid": 161726,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/The_Siege_of_Osaka_Castle.jpg/330px-The_Siege_of_Osaka_Castle.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 147
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/The_Siege_of_Osaka_Castle.jpg/3840px-The_Siege_of_Osaka_Castle.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 12583,
+      "height": 5608
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95188035",
+     "tid": "1a2f3660-fb3b-11f1-ac5b-695e08ec3e77",
+     "timestamp": "2026-10-20T11:58:47Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E4%B9%8B%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E4%B9%8B%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E4%B9%8B%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E5%9D%82%E4%B9%8B%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E4%B9%8B%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E5%9D%82%E4%B9%8B%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9D%82%E4%B9%8B%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E5%9D%82%E4%B9%8B%E5%BD%B9"
+      }
+     },
+     "extract": "大坂之役是日本江戶時代初期 江戶幕府為消滅豐臣家而發起的戰爭，為日本戰國時代的最後一場戰役，戰爭主要範圍是大坂城附近（今大阪府大阪市中央區），其中包括在1614年11月-12月的大坂冬之陣、以及1615年5月的大坂夏之陣。該戰爭最常用的說法是「大坂之陣」，大日本帝國陸軍參謀本部著書則稱為「大坂之役」。\n",
+     "extract_html": "<p><b>大坂之役</b>是日本江戶時代初期 江戶幕府為消滅豐臣家而發起的戰爭，為日本戰國時代的最後一場戰役，戰爭主要範圍是大坂城附近（今大阪府大阪市中央區），其中包括在1614年11月-12月的<b>大坂冬之陣</b>、以及1615年5月的<b>大坂夏之陣</b>。該戰爭最常用的說法是「<b>大坂之陣</b>」，大日本帝國陸軍參謀本部著書則稱為「大坂之役」。\n</p>",
+     "normalizedtitle": "大坂之役"
+    },
+    {
+     "type": "standard",
+     "title": "大阪城",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大阪城</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q321242",
+     "titles": {
+      "canonical": "大阪城",
+      "normalized": "大阪城",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大阪城</span></span>"
+     },
+     "pageid": 419643,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Osaka_Castle_02bs3200.jpg/330px-Osaka_Castle_02bs3200.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 216
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Osaka_Castle_02bs3200.jpg/3840px-Osaka_Castle_02bs3200.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4167,
+      "height": 2728
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94656861",
+     "tid": "41b28140-f930-11f1-9a2e-06ad6ef3d113",
+     "timestamp": "2026-09-30T02:38:13Z",
+     "coordinates": {
+      "lat": 34.68737778,
+      "lon": 135.52584444
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9F%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9F%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9F%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E9%98%AA%E5%9F%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9F%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E9%98%AA%E5%9F%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%98%AA%E5%9F%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E9%98%AA%E5%9F%8E"
+      }
+     },
+     "extract": "大坂城或大阪城（おおさかじょう），是位於現今大阪府大阪市中央區大阪城 的一座日本城堡，最初建於安土桃山時代，並於江戶時代、舊帝國時代分別重建。別名為錦城。該城作為「大阪城跡」被指定為國之特別史跡。此外，包含城址在內的一帶已規劃為大阪城公園（おおさかじょうこうえん）。於1931年重建的天守則作為博物館使用，稱為「大阪城天守閣」。\n",
+     "extract_html": "<p><b>大坂城</b>或<b>大阪城</b>（おおさかじょう），是位於現今大阪府大阪市中央區大阪城 的一座日本城堡，最初建於安土桃山時代，並於江戶時代、舊帝國時代分別重建。別名為錦城。該城作為「大阪城跡」被指定為國之特別史跡。此外，包含城址在內的一帶已規劃為<b>大阪城公園</b>（おおさかじょうこうえん）。於1931年重建的天守則作為博物館使用，稱為「<span class=\"ilh-all\"><span class=\"ilh-page\">大阪城天守閣</span></span>」。\n</p>",
+     "normalizedtitle": "大阪城"
+    },
+    {
+     "type": "standard",
+     "title": "豐臣秀賴",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">豐臣秀賴</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q313641",
+     "titles": {
+      "canonical": "豐臣秀賴",
+      "normalized": "豐臣秀賴",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">豐臣秀賴</span></span>"
+     },
+     "pageid": 100104,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Toyotomi_Hideyori_2.jpg/330px-Toyotomi_Hideyori_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 647
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Toyotomi_Hideyori_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2550,
+      "height": 5000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92964299",
+     "tid": "769e2080-f82c-11f1-b03c-8a811e2a7b6f",
+     "timestamp": "2026-06-06T05:28:00Z",
+     "description": "豐臣秀吉之子、豐臣政權的第三代家督",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B1%90%E8%87%A3%E7%A7%80%E8%B3%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B1%90%E8%87%A3%E7%A7%80%E8%B3%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B1%90%E8%87%A3%E7%A7%80%E8%B3%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B1%90%E8%87%A3%E7%A7%80%E8%B3%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B1%90%E8%87%A3%E7%A7%80%E8%B3%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B1%90%E8%87%A3%E7%A7%80%E8%B3%B4",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B1%90%E8%87%A3%E7%A7%80%E8%B3%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B1%90%E8%87%A3%E7%A7%80%E8%B3%B4"
+      }
+     },
+     "extract": "豐臣秀賴，豐臣秀吉之子，側室淀殿（淀夫人）所生，幼名拾丸。娶德川秀忠之女千姬为妻，但和側室之間生有國松與天秀尼，官至正二位右大臣，豐臣政權的第三代家督。\n",
+     "extract_html": "<p><b>豐臣秀賴</b>，豐臣秀吉之子，側室淀殿（淀夫人）所生，幼名拾丸。娶德川秀忠之女千姬为妻，但和側室之間生有國松與天秀尼，官至正二位右大臣，豐臣政權的第三代家督。\n</p>",
+     "normalizedtitle": "豐臣秀賴"
+    }
+   ],
+   "year": 1615
+  }
+ ]
+}

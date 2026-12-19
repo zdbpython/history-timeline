@@ -1,0 +1,972 @@
+{
+ "selected": [
+  {
+   "text": "美國總統·卡特與蘇聯領導人簽署《第二階段》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1979年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1979年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2484",
+     "titles": {
+      "canonical": "1979年",
+      "normalized": "1979年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1979年</span></span>"
+     },
+     "pageid": 26283,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95437383",
+     "tid": "ee441470-f82a-11f1-a5b9-5bb2f81dda3b",
+     "timestamp": "2026-11-07T05:24:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1979%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1979%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1979%E5%B9%B4"
+      }
+     },
+     "extract": "1979年是一個平年，第一天是星期一。联合国教科文组织将本年定为国际儿童年。\n",
+     "extract_html": "<p><b>1979年</b>是一個平年，第一天是星期一。联合国教科文组织将本年定为国际儿童年。\n</p>",
+     "normalizedtitle": "1979年"
+    },
+    {
+     "type": "standard",
+     "title": "吉米·卡特",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">吉米·卡特</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q23685",
+     "titles": {
+      "canonical": "吉米·卡特",
+      "normalized": "吉米·卡特",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">吉米·卡特</span></span>"
+     },
+     "pageid": 37091,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/JimmyCarterPortrait2.jpg/330px-JimmyCarterPortrait2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 405
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5a/JimmyCarterPortrait2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1650,
+      "height": 2027
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95143648",
+     "tid": "36dcb970-faac-11f1-b3a0-1a7f80874956",
+     "timestamp": "2026-10-18T09:52:47Z",
+     "description": "美國第39任總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%89%E7%B1%B3%C2%B7%E5%8D%A1%E7%89%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%90%89%E7%B1%B3%C2%B7%E5%8D%A1%E7%89%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%89%E7%B1%B3%C2%B7%E5%8D%A1%E7%89%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%89%E7%B1%B3%C2%B7%E5%8D%A1%E7%89%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%89%E7%B1%B3%C2%B7%E5%8D%A1%E7%89%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%90%89%E7%B1%B3%C2%B7%E5%8D%A1%E7%89%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%89%E7%B1%B3%C2%B7%E5%8D%A1%E7%89%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%89%E7%B1%B3%C2%B7%E5%8D%A1%E7%89%B9"
+      }
+     },
+     "extract": "小詹姆斯·厄尔·“吉米”·卡特 是美國民主黨籍政治人物、人道主義者，第39任美国总统（1977年—1981年）。他生於乔治亚州普莱恩斯，早年一直在海军服役，並曾經營花生農場；1963年至1967年在佐治亞州參議院任職，1971年至1975年擔任佐治亞州第76任州長，此後競選總統，並擊敗時任總統杰拉尔德·福特而當選。\n",
+     "extract_html": "<p><b>小詹姆斯·厄尔·“吉米”·卡特</b> 是美國民主黨籍政治人物、人道主義者，第39任美国总统（1977年—1981年）。他生於乔治亚州普莱恩斯，早年一直在海军服役，並曾經營花生農場；1963年至1967年在佐治亞州參議院任職，1971年至1975年擔任佐治亞州第76任州長，此後競選總統，並擊敗時任總統杰拉尔德·福特而當選。\n</p>",
+     "normalizedtitle": "吉米·卡特"
+    },
+    {
+     "type": "standard",
+     "title": "列昂尼德·勃列日涅夫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">列昂尼德·勃列日涅夫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q765165",
+     "titles": {
+      "canonical": "列昂尼德·勃列日涅夫",
+      "normalized": "列昂尼德·勃列日涅夫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">列昂尼德·勃列日涅夫</span></span>"
+     },
+     "pageid": 16337,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Leonid_Brezjnev%2C_leider_van_de_Sovjet-Unie%2C_Bestanddeelnr_925-6564.jpg/330px-Leonid_Brezjnev%2C_leider_van_de_Sovjet-Unie%2C_Bestanddeelnr_925-6564.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 451
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Leonid_Brezjnev%2C_leider_van_de_Sovjet-Unie%2C_Bestanddeelnr_925-6564.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1653,
+      "height": 2260
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95858799",
+     "tid": "17b1e100-f76f-11f1-8adf-3edbf38e49ee",
+     "timestamp": "2026-11-27T09:59:19Z",
+     "description": "蘇聯共產黨中央委員會總書記",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB"
+      }
+     },
+     "extract": "列昂尼德·伊里奇·勃列日涅夫，苏联政治人物，為第五代最高领导人，曾任苏联共产党中央委员会总书记（1964年—1966年间任苏联共产党中央委员会第一书记），以及苏联最高苏维埃主席团主席（苏联国会议长）、苏联国防会议主席。1976年被授予苏联元帅军衔。\n",
+     "extract_html": "<p><b>列昂尼德·伊里奇·勃列日涅夫</b>，苏联政治人物，為第五代最高领导人，曾任苏联共产党中央委员会总书记（1964年—1966年间任苏联共产党中央委员会第一书记），以及苏联最高苏维埃主席团主席（苏联国会议长）、苏联国防会议主席。1976年被授予苏联元帅军衔。\n</p>",
+     "normalizedtitle": "列昂尼德·勃列日涅夫"
+    },
+    {
+     "type": "standard",
+     "title": "战略武器限制谈判",
+     "displaytitle": "限制战略武器谈判",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q623994",
+     "titles": {
+      "canonical": "战略武器限制谈判",
+      "normalized": "战略武器限制谈判",
+      "display": "限制战略武器谈判"
+     },
+     "pageid": 378689,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94889249",
+     "tid": "caabf870-f6fe-11f1-865a-ad112ff99527",
+     "timestamp": "2026-10-09T18:44:59Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%88%98%E7%95%A5%E6%AD%A6%E5%99%A8%E9%99%90%E5%88%B6%E8%B0%88%E5%88%A4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%88%98%E7%95%A5%E6%AD%A6%E5%99%A8%E9%99%90%E5%88%B6%E8%B0%88%E5%88%A4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%88%98%E7%95%A5%E6%AD%A6%E5%99%A8%E9%99%90%E5%88%B6%E8%B0%88%E5%88%A4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%88%98%E7%95%A5%E6%AD%A6%E5%99%A8%E9%99%90%E5%88%B6%E8%B0%88%E5%88%A4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%88%98%E7%95%A5%E6%AD%A6%E5%99%A8%E9%99%90%E5%88%B6%E8%B0%88%E5%88%A4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%88%98%E7%95%A5%E6%AD%A6%E5%99%A8%E9%99%90%E5%88%B6%E8%B0%88%E5%88%A4",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%88%98%E7%95%A5%E6%AD%A6%E5%99%A8%E9%99%90%E5%88%B6%E8%B0%88%E5%88%A4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%88%98%E7%95%A5%E6%AD%A6%E5%99%A8%E9%99%90%E5%88%B6%E8%B0%88%E5%88%A4"
+      }
+     },
+     "extract": "限制戰略武器談判 首度舉行於1963年，談判雙方的美蘇兩個超級大國，目的在於減少雙方毀滅性核子武器。迄今近50年以來，進行的相關協議有八種以上。除此條約，1980年代之前因大規模殺傷性武器多集中於美蘇之核武存量，因此此類限武談判都集中於美、蘇兩國，如何避免核災難成了美蘇兩國的共識，也成為雙方談判的主要動因，而此談判即使於蘇聯解體及冷戰結束後，迄今仍然持續。\n",
+     "extract_html": "<p><b>限制戰略武器談判</b> 首度舉行於1963年，談判雙方的美蘇兩個超級大國，目的在於減少雙方毀滅性核子武器。迄今近50年以來，進行的相關協議有八種以上。除此條約，1980年代之前因大規模殺傷性武器多集中於美蘇之核武存量，因此此類限武談判都集中於美、蘇兩國，如何避免核災難成了美蘇兩國的共識，也成為雙方談判的主要動因，而此談判即使於蘇聯解體及冷戰結束後，迄今仍然持續。\n</p>",
+     "normalizedtitle": "战略武器限制谈判"
+    }
+   ],
+   "year": 1979
+  },
+  {
+   "text": "自由軍官領導人穆罕默德·納吉布宣布埃及廢除君主制，並由其擔任第一任埃及總統。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1953年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1953年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18585",
+     "titles": {
+      "canonical": "1953年",
+      "normalized": "1953年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1953年</span></span>"
+     },
+     "pageid": 31218,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96131425",
+     "tid": "3d8c3060-fb02-11f1-ba38-ce0826caf96f",
+     "timestamp": "2026-12-17T09:06:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1953%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1953%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1953%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1953年"
+    },
+    {
+     "type": "standard",
+     "title": "自由軍官運動",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">自由軍官運動</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q781607",
+     "titles": {
+      "canonical": "自由軍官運動",
+      "normalized": "自由軍官運動",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">自由軍官運動</span></span>"
+     },
+     "pageid": 1540221,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Free_Officers.jpg/330px-Free_Officers.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 289
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Free_Officers.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 350,
+      "height": 307
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89840425",
+     "tid": "61b492c0-f9ef-11f1-95c0-700beb146364",
+     "timestamp": "2025-11-07T02:51:47Z",
+     "description": "组织",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E8%BB%8D%E5%AE%98%E9%81%8B%E5%8B%95",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E8%BB%8D%E5%AE%98%E9%81%8B%E5%8B%95?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E8%BB%8D%E5%AE%98%E9%81%8B%E5%8B%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%AA%E7%94%B1%E8%BB%8D%E5%AE%98%E9%81%8B%E5%8B%95"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E8%BB%8D%E5%AE%98%E9%81%8B%E5%8B%95",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%87%AA%E7%94%B1%E8%BB%8D%E5%AE%98%E9%81%8B%E5%8B%95",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E8%BB%8D%E5%AE%98%E9%81%8B%E5%8B%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%AA%E7%94%B1%E8%BB%8D%E5%AE%98%E9%81%8B%E5%8B%95"
+      }
+     },
+     "extract": "自由軍官运动 是埃及历史上的一个军官組織，由贾迈勒·阿卜杜-纳赛尔等中下級軍官创建。该组织奉行泛阿拉伯主義，主张推翻埃及的君主制，建立共和制。1952年，该组织发动7月23日革命，夺取政权；1953年，推翻法鲁克王朝，建立埃及共和国。\n",
+     "extract_html": "<p><b>自由軍官运动</b> 是埃及历史上的一个军官組織，由贾迈勒·阿卜杜-纳赛尔等中下級軍官创建。该组织奉行泛阿拉伯主義，主张推翻埃及的君主制，建立共和制。1952年，该组织发动7月23日革命，夺取政权；1953年，推翻法鲁克王朝，建立埃及共和国。\n</p>",
+     "normalizedtitle": "自由軍官運動"
+    },
+    {
+     "type": "standard",
+     "title": "埃及",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">埃及</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q79",
+     "titles": {
+      "canonical": "埃及",
+      "normalized": "埃及",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">埃及</span></span>"
+     },
+     "pageid": 21631,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Flag_of_Egypt_%28darker_shade_of_gold%29.svg/langzh-330px-Flag_of_Egypt_%28darker_shade_of_gold%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Flag_of_Egypt_%28darker_shade_of_gold%29.svg/langzh-960px-Flag_of_Egypt_%28darker_shade_of_gold%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96113445",
+     "tid": "ccabf3f0-fb2c-11f1-90de-b3c7d52c0a4f",
+     "timestamp": "2026-12-15T17:15:46Z",
+     "description": "非洲北部與亞洲國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%83%E5%8F%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9F%83%E5%8F%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%83%E5%8F%8A"
+      }
+     },
+     "extract": "阿拉伯埃及共和國，通稱埃及，是位於北非的國家。地跨亚非两洲，大部分國土位於北非地區，惟西奈半島位於西南亞。伊斯蘭教為國教。埃及人大部分信仰伊斯兰教遜尼派，最大的宗教少数派为科普特正教。另外還有基督教其他教派和伊斯兰教什叶派。官方語言為阿拉伯語。\n",
+     "extract_html": "<p><b>阿拉伯埃及共和國</b>，通稱<b>埃及</b>，是位於北非的國家。地跨亚非两洲，大部分國土位於北非地區，惟西奈半島位於西南亞。伊斯蘭教為國教。埃及人大部分信仰伊斯兰教遜尼派，最大的宗教少数派为科普特正教。另外還有基督教其他教派和伊斯兰教什叶派。官方語言為阿拉伯語。\n</p>",
+     "normalizedtitle": "埃及"
+    },
+    {
+     "type": "standard",
+     "title": "埃及總統列表",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">埃及總統列表</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q774262",
+     "titles": {
+      "canonical": "埃及總統列表",
+      "normalized": "埃及總統列表",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">埃及總統列表</span></span>"
+     },
+     "pageid": 130422,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/AbdelFattah_Elsisi_%28cropped%29.jpg/330px-AbdelFattah_Elsisi_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 415
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/AbdelFattah_Elsisi_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 703,
+      "height": 885
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94341788",
+     "tid": "1b8b4ec0-f82c-11f1-abfa-5bdd5e957fc7",
+     "timestamp": "2026-09-13T16:06:01Z",
+     "description": "维基媒体",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A%E7%B8%BD%E7%B5%B1%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A%E7%B8%BD%E7%B5%B1%E5%88%97%E8%A1%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A%E7%B8%BD%E7%B5%B1%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%83%E5%8F%8A%E7%B8%BD%E7%B5%B1%E5%88%97%E8%A1%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A%E7%B8%BD%E7%B5%B1%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9F%83%E5%8F%8A%E7%B8%BD%E7%B5%B1%E5%88%97%E8%A1%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%8F%8A%E7%B8%BD%E7%B5%B1%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%83%E5%8F%8A%E7%B8%BD%E7%B5%B1%E5%88%97%E8%A1%A8"
+      }
+     },
+     "extract": "埃及阿拉伯共和国总统，通称埃及总统，是经选举产生的埃及阿拉伯共和国国家元首。\n",
+     "extract_html": "<p><b>埃及阿拉伯共和国总统</b>，通称<b>埃及总统</b>，是经选举产生的埃及阿拉伯共和国国家元首。\n</p>",
+     "normalizedtitle": "埃及總統列表"
+    }
+   ],
+   "year": 1953
+  },
+  {
+   "text": "英國和普魯士等國組成的聯軍在戰役中擊敗率領的法國百日王朝軍隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1815年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1815年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6948",
+     "titles": {
+      "canonical": "1815年",
+      "normalized": "1815年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1815年</span></span>"
+     },
+     "pageid": 15336,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92477013",
+     "tid": "4969c460-f5da-11f1-8965-6ceec00f2e8c",
+     "timestamp": "2026-05-01T00:57:40Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1815%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1815%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1815%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1815%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1815%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1815%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1815%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1815%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1815年"
+    },
+    {
+     "type": "standard",
+     "title": "滑鐵盧之戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">滑鐵盧之戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q48314",
+     "titles": {
+      "canonical": "滑鐵盧之戰",
+      "normalized": "滑鐵盧之戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">滑鐵盧之戰</span></span>"
+     },
+     "pageid": 98746,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Battle_of_Waterloo_1815.PNG/330px-Battle_of_Waterloo_1815.PNG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 151
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/72/Battle_of_Waterloo_1815.PNG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1854,
+      "height": 846
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95763461",
+     "tid": "c894b670-f899-11f1-93ad-e23191d42f43",
+     "timestamp": "2026-11-22T18:20:22Z",
+     "coordinates": {
+      "lat": 50.68333333,
+      "lon": 4.4
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BB%91%E9%90%B5%E7%9B%A7%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%BB%91%E9%90%B5%E7%9B%A7%E4%B9%8B%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BB%91%E9%90%B5%E7%9B%A7%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BB%91%E9%90%B5%E7%9B%A7%E4%B9%8B%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BB%91%E9%90%B5%E7%9B%A7%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%BB%91%E9%90%B5%E7%9B%A7%E4%B9%8B%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BB%91%E9%90%B5%E7%9B%A7%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BB%91%E9%90%B5%E7%9B%A7%E4%B9%8B%E6%88%B0"
+      }
+     },
+     "extract": "滑铁卢之戰 是1815年6月18日布魯塞爾南部滑鐵盧發生的大規模會戰，交戰雙方分別是法蘭西第一帝国和大不列顛聯合王國、荷蘭聯合王國、普魯士王國所率之反法同盟。拿破崙率領的法軍在此戰不敵威靈頓公爵與布吕歇尔元帥指揮的反法聯軍，最終帝國覆滅，終結拿破崙戰爭。\n",
+     "extract_html": "<p><b>滑铁卢之戰</b> 是1815年6月18日布魯塞爾南部滑鐵盧發生的大規模會戰，交戰雙方分別是法蘭西第一帝国和大不列顛聯合王國、荷蘭聯合王國、普魯士王國所率之反法同盟。拿破崙率領的法軍在此戰不敵威靈頓公爵與布吕歇尔元帥指揮的反法聯軍，最終帝國覆滅，終結拿破崙戰爭。\n</p>",
+     "normalizedtitle": "滑鐵盧之戰"
+    },
+    {
+     "type": "standard",
+     "title": "拿破仑一世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拿破仑一世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q517",
+     "titles": {
+      "canonical": "拿破仑一世",
+      "normalized": "拿破仑一世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拿破仑一世</span></span>"
+     },
+     "pageid": 2458,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/330px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 550
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3079,
+      "height": 5135
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96124121",
+     "tid": "a8cae910-f9f5-11f1-8f7a-97e80dc53b59",
+     "timestamp": "2026-12-16T16:37:29Z",
+     "description": "法國軍事家與政治家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96"
+      }
+     },
+     "extract": "拿破崙·波拿巴，法國軍事家和政治家，曾任法兰西共和國第一執政與法国人的皇帝，號拿破崙一世。他於1796年至1815年在法国大革命战争與拿破崙戰爭期間，領導法軍征伐歐陸，除統治法國外還兼任意大利國王、萊茵邦聯護國主，並在其統治區域內推行多項改革。\n",
+     "extract_html": "<p><b>拿破崙·波拿巴</b>，法國軍事家和政治家，曾任法兰西共和國第一執政與法国人的皇帝，號<b>拿破崙一世</b>。他於1796年至1815年在法国大革命战争與拿破崙戰爭期間，領導法軍征伐歐陸，除統治法國外還兼任意大利國王、萊茵邦聯護國主，並在其統治區域內推行多項改革。\n</p>",
+     "normalizedtitle": "拿破仑一世"
+    },
+    {
+     "type": "standard",
+     "title": "百日王朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">百日王朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q199955",
+     "titles": {
+      "canonical": "百日王朝",
+      "normalized": "百日王朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">百日王朝</span></span>"
+     },
+     "pageid": 248267,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-330px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-960px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95989392",
+     "tid": "c6968030-fb30-11f1-8f05-b604f186b6b8",
+     "timestamp": "2026-12-05T09:16:51Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%99%BE%E6%97%A5%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%99%BE%E6%97%A5%E7%8E%8B%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%99%BE%E6%97%A5%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%99%BE%E6%97%A5%E7%8E%8B%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%99%BE%E6%97%A5%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%99%BE%E6%97%A5%E7%8E%8B%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%99%BE%E6%97%A5%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%99%BE%E6%97%A5%E7%8E%8B%E6%9C%9D"
+      }
+     },
+     "extract": "百日王朝，或称百日，指1815年拿破仑自厄尔巴岛返回法国、重建帝国至波旁王朝第二次复辟之间的一段时期。其起讫习惯上系于拿破仑1815年3月20日返抵巴黎与路易十八7月8日重返首都之间，历时约一百一十天。这一名称本身出自塞纳省长夏布罗尔在7月8日欢迎国王返都的致辞，起初指国王缺位的这段时间，后世才移指拿破仑复位的整段。\n",
+     "extract_html": "<p><b>百日王朝</b>，或称<b>百日</b>，指1815年拿破仑自厄尔巴岛返回法国、重建帝国至波旁王朝第二次复辟之间的一段时期。其起讫习惯上系于拿破仑1815年3月20日返抵巴黎与路易十八7月8日重返首都之间，历时约一百一十天。这一名称本身出自塞纳省长<span class=\"ilh-all\"><span class=\"ilh-page\">夏布罗尔</span></span>在7月8日欢迎国王返都的致辞，起初指国王缺位的这段时间，后世才移指拿破仑复位的整段。\n</p>",
+     "normalizedtitle": "百日王朝"
+    }
+   ],
+   "year": 1815
+  },
+  {
+   "text": "美國總統以維護航海自由為由對大英帝國正式宣戰，1812年戰爭爆發。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1812年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1812年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6933",
+     "titles": {
+      "canonical": "1812年",
+      "normalized": "1812年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1812年</span></span>"
+     },
+     "pageid": 15333,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92425014",
+     "tid": "086aa360-fb5e-11f1-84b1-8d83cff8bdef",
+     "timestamp": "2026-04-26T13:41:26Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1812%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1812%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1812%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1812年"
+    },
+    {
+     "type": "standard",
+     "title": "美国总统",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国总统</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11696",
+     "titles": {
+      "canonical": "美国总统",
+      "normalized": "美国总统",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国总统</span></span>"
+     },
+     "pageid": 1594,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Flag_of_the_President_of_the_United_States.svg/langzh-330px-Flag_of_the_President_of_the_United_States.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 228
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Flag_of_the_President_of_the_United_States.svg/langzh-960px-Flag_of_the_President_of_the_United_States.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 942,
+      "height": 651
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95724729",
+     "tid": "1b5aac50-f8f1-11f1-ae2d-56364b55f530",
+     "timestamp": "2026-11-20T18:14:18Z",
+     "description": "美利堅合眾國的國家元首、政府首腦兼三軍統帥",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%80%BB%E7%BB%9F"
+      }
+     },
+     "extract": "美利坚合众国总统 是美国的国家元首、政府首脑和三軍統帥。根据1787年通过的《美国宪法》而设立，行使宪法赋予的行政权。首任总统乔治·华盛顿于1789年4月30日就职，之后至1933年的历任总统均为3月4日就职，而其後則於1月20日就職。1951年开始生效的《美国宪法第二十二修正案》规定总统每届任期4年，连选连任不得多于2次，也不能担任总统或执行总统职责超过2年后再當选为总统多于1次。其作为公认当今世界唯一超级大国的国家元首与政府首脑，并号称“自由世界的領導者”及“世界上最有權力的人”。现任（第47任）美国总统是唐納·川普，于2025年1月20日上任。\n",
+     "extract_html": "<p><b>美利坚合众国总统</b> 是美国的国家元首、政府首脑和三軍統帥。根据1787年通过的《美国宪法》而设立，行使宪法赋予的行政权。首任总统乔治·华盛顿于1789年4月30日就职，之后至1933年的历任总统均为3月4日就职，而其後則於1月20日就職。1951年开始生效的《美国宪法第二十二修正案》规定总统每届任期4年，连选连任不得多于2次，也不能担任总统或执行总统职责超过2年后再當选为总统多于1次。其作为公认当今世界唯一超级大国的国家元首与政府首脑，并号称“自由世界的領導者”及“世界上最有權力的人”。现任（第47任）美国总统是唐納·川普，于2025年1月20日上任。\n</p>",
+     "normalizedtitle": "美国总统"
+    },
+    {
+     "type": "standard",
+     "title": "詹姆斯·麦迪逊",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">詹姆斯·麦迪逊</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11813",
+     "titles": {
+      "canonical": "詹姆斯·麦迪逊",
+      "normalized": "詹姆斯·麦迪逊",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">詹姆斯·麦迪逊</span></span>"
+     },
+     "pageid": 3043,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/James_Madison.jpg/330px-James_Madison.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 402
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/James_Madison.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2465,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93728667",
+     "tid": "fd1bc120-f9fe-11f1-b79b-641af3b6f97e",
+     "timestamp": "2026-08-01T12:25:51Z",
+     "description": "美國第4任總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E9%BA%A6%E8%BF%AA%E9%80%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E9%BA%A6%E8%BF%AA%E9%80%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E9%BA%A6%E8%BF%AA%E9%80%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E9%BA%A6%E8%BF%AA%E9%80%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E9%BA%A6%E8%BF%AA%E9%80%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E9%BA%A6%E8%BF%AA%E9%80%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E9%BA%A6%E8%BF%AA%E9%80%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E9%BA%A6%E8%BF%AA%E9%80%8A"
+      }
+     },
+     "extract": "小詹姆士·麥迪遜，美国政治人物、開國元勛、第四任總統 （1809年－1817年）。因在起草和力薦《美國憲法》和《權利法案》中的關鍵作用，而被譽為「憲法之父」。\n",
+     "extract_html": "<p><b>小詹姆士·麥迪遜</b>，美国政治人物、開國元勛、第四任總統 （1809年－1817年）。因在起草和力薦《美國憲法》和《權利法案》中的關鍵作用，而被譽為「憲法之父」。\n</p>",
+     "normalizedtitle": "詹姆斯·麦迪逊"
+    },
+    {
+     "type": "standard",
+     "title": "大英帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大英帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8680",
+     "titles": {
+      "canonical": "大英帝国",
+      "normalized": "大英帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大英帝国</span></span>"
+     },
+     "pageid": 67516,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/langzh-330px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Great_Britain_%281707%E2%80%931800%29.svg/langzh-1280px-Flag_of_Great_Britain_%281707%E2%80%931800%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95325931",
+     "tid": "a75c05d0-fab0-11f1-ab3c-80d49896b1b2",
+     "timestamp": "2026-10-29T08:59:29Z",
+     "description": "歷史國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E8%8B%B1%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "大英帝国 指英格兰王国以及《1707年聯合法令》生效以来由英国统治的殖民帝国，是歷史上領土面積最大的帝國，亦被称做“日不落帝国”。大英帝國的最大面積曾達3400萬平方公里（一说为3550万平方公里），其帝国的领土及管辖范围囊括英格兰王国以及《1707年聯合法令》生效以来的英国管辖的自治領、殖民地及其它类型之领土。\n",
+     "extract_html": "<p><b>大英帝国</b> 指英格兰王国以及《1707年聯合法令》生效以来由英国统治的殖民帝国，是歷史上領土面積最大的帝國，亦被称做“日不落帝国”。大英帝國的最大面積曾達3400萬平方公里（一说为3550万平方公里），其帝国的领土及管辖范围囊括英格兰王国以及《1707年聯合法令》生效以来的英国管辖的自治領、殖民地及其它类型之领土。\n</p>",
+     "normalizedtitle": "大英帝国"
+    },
+    {
+     "type": "standard",
+     "title": "1812年战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1812年战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q26013",
+     "titles": {
+      "canonical": "1812年战争",
+      "normalized": "1812年战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1812年战争</span></span>"
+     },
+     "pageid": 206251,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/War_of_1812_Montage.jpg/330px-War_of_1812_Montage.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 490
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/War_of_1812_Montage.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1144,
+      "height": 1700
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95985338",
+     "tid": "645505f0-f5b7-11f1-bffd-941cb74ca12c",
+     "timestamp": "2026-12-05T01:34:48Z",
+     "description": "英美战争",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1812%E5%B9%B4%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1812%E5%B9%B4%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1812%E5%B9%B4%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "1812年战争，又稱第二次美國獨立戰爭 、第二次美國革命 、美英戰爭，是美国方同盟与英国方同盟之间发生于1812年至1815年的战争。名義上是美国正式向英国宣战，然而英国军队有50%兵员是加拿大的民兵；同时，美洲原住民部落由于种种原因也卷入了战争。\n",
+     "extract_html": "<p><b>1812年战争</b>，又稱<b>第二次美國獨立戰爭</b> 、<b>第二次美國革命</b> 、<b>美英戰爭</b>，是美国方同盟与英国方同盟之间发生于1812年至1815年的战争。名義上是美国正式向英国宣战，然而英国军队有50%兵员是加拿大的民兵；同时，美洲原住民部落由于种种原因也卷入了战争。\n</p>",
+     "normalizedtitle": "1812年战争"
+    }
+   ],
+   "year": 1812
+  },
+  {
+   "text": "英格蘭長弓部隊在帕提戰役（圖）中被拉海爾率領的法軍擊潰，重創位於法國中部的英格蘭野戰軍部隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1429年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1429年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6326",
+     "titles": {
+      "canonical": "1429年",
+      "normalized": "1429年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1429年</span></span>"
+     },
+     "pageid": 14949,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92854806",
+     "tid": "94e7e140-f807-11f1-9703-299eee194dc8",
+     "timestamp": "2026-05-30T12:10:01Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1429%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1429%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1429%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1429%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1429%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1429%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1429%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1429%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1429年"
+    },
+    {
+     "type": "standard",
+     "title": "帕提戰役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">帕提戰役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q648535",
+     "titles": {
+      "canonical": "帕提戰役",
+      "normalized": "帕提戰役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">帕提戰役</span></span>"
+     },
+     "pageid": 1575604,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Patay.JPG/330px-Patay.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 340
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/11/Patay.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1500,
+      "height": 1546
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95265363",
+     "tid": "1e085a70-fb52-11f1-bc3a-9e5efed01913",
+     "timestamp": "2026-10-25T18:00:16Z",
+     "coordinates": {
+      "lat": 48.0483,
+      "lon": 1.6958
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%95%E6%8F%90%E6%88%B0%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B8%95%E6%8F%90%E6%88%B0%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%95%E6%8F%90%E6%88%B0%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%95%E6%8F%90%E6%88%B0%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%95%E6%8F%90%E6%88%B0%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B8%95%E6%8F%90%E6%88%B0%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%95%E6%8F%90%E6%88%B0%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%95%E6%8F%90%E6%88%B0%E5%BD%B9"
+      }
+     },
+     "extract": "帕提之戰 發生於1429年6月18日，是百年戰爭羅亞爾河流域一系列交戰的決定性會戰。在戰鬥中拉海爾率領法軍騎兵完全擊垮了英格蘭王國部隊，絕大部分長弓手皆遭法軍屠殺，英軍幾乎所有高級軍官皆遭俘虜。這場勝利導致了英格蘭在法國中部的野戰軍被重創，導致英格蘭在法國的勢力受到毀滅性的打擊。\n",
+     "extract_html": "<p><b>帕提之戰</b> 發生於1429年6月18日，是百年戰爭羅亞爾河流域一系列交戰的決定性會戰。在戰鬥中拉海爾率領法軍騎兵完全擊垮了英格蘭王國部隊，絕大部分長弓手皆遭法軍屠殺，英軍幾乎所有高級軍官皆遭俘虜。這場勝利導致了英格蘭在法國中部的野戰軍被重創，導致英格蘭在法國的勢力受到毀滅性的打擊。\n</p>",
+     "normalizedtitle": "帕提戰役"
+    },
+    {
+     "type": "standard",
+     "title": "拉海爾",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拉海爾</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q290247",
+     "titles": {
+      "canonical": "拉海爾",
+      "normalized": "拉海爾",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拉海爾</span></span>"
+     },
+     "pageid": 1580079,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Xaintrailles_and_La_Hire.jpg/330px-Xaintrailles_and_La_Hire.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 325
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Xaintrailles_and_La_Hire.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1969,
+      "height": 1941
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91972961",
+     "tid": "1dff32b0-fb52-11f1-8fd6-5bbab409ae7a",
+     "timestamp": "2026-03-21T03:06:43Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%89%E6%B5%B7%E7%88%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8B%89%E6%B5%B7%E7%88%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%89%E6%B5%B7%E7%88%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%89%E6%B5%B7%E7%88%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%89%E6%B5%B7%E7%88%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8B%89%E6%B5%B7%E7%88%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%89%E6%B5%B7%E7%88%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%89%E6%B5%B7%E7%88%BE"
+      }
+     },
+     "extract": "艾蒂安·德·維尼奧勒，又名拉海爾，是百年戰爭中法蘭西王國的軍事指揮官。他跟隨聖女貞德參加1429年一系列的戰役。他最重要的一次行動為領導前鋒部隊在帕提戰役中獲得一次重要的勝利。\n",
+     "extract_html": "<p><b>艾蒂安·德·維尼奧勒</b>，又名<b>拉海爾</b>，是百年戰爭中法蘭西王國的軍事指揮官。他跟隨聖女貞德參加1429年一系列的戰役。他最重要的一次行動為領導前鋒部隊在帕提戰役中獲得一次重要的勝利。\n</p>",
+     "normalizedtitle": "拉海爾"
+    }
+   ],
+   "year": 1429
+  }
+ ]
+}

@@ -1,0 +1,1278 @@
+{
+ "selected": [
+  {
+   "text": "美國最高法院在奧貝格費爾訴霍奇斯案裁定同性婚姻受到《美國憲法》修正案的保障。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2015年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2015年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2002",
+     "titles": {
+      "canonical": "2015年",
+      "normalized": "2015年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2015年</span></span>"
+     },
+     "pageid": 186383,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96028519",
+     "tid": "e67475b0-fb30-11f1-ac98-74dcd97ff729",
+     "timestamp": "2026-12-08T14:14:08Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2015%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2015%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2015%E5%B9%B4"
+      }
+     },
+     "extract": "2015年是一個平年，第一天是星期四。\n",
+     "extract_html": "<p><b>2015年</b>是一個平年，第一天是星期四。\n</p>",
+     "normalizedtitle": "2015年"
+    },
+    {
+     "type": "standard",
+     "title": "美国最高法院",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国最高法院</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11201",
+     "titles": {
+      "canonical": "美国最高法院",
+      "normalized": "美国最高法院",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国最高法院</span></span>"
+     },
+     "pageid": 134194,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Seal_of_the_United_States_Supreme_Court.svg/langzh-330px-Seal_of_the_United_States_Supreme_Court.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Seal_of_the_United_States_Supreme_Court.svg/langzh-960px-Seal_of_the_United_States_Supreme_Court.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 720,
+      "height": 720
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96052408",
+     "tid": "0eecc980-f9d7-11f1-a8c0-969d6d49c0d7",
+     "timestamp": "2026-12-10T13:59:17Z",
+     "description": "美國的終審法院",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 38.89070833,
+      "lon": -77.00434444
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%9C%80%E9%AB%98%E6%B3%95%E9%99%A2"
+      }
+     },
+     "extract": "美国最高法院，即美国联邦最高法院，是美国最高级别的联邦法院，為美國三權繼总统、国會後最為重要的一環。根据1789年《美国宪法第三条》的规定，最高法院对所有联邦法院、州法院和涉及联邦法律问题的诉讼案件具有最终（并且在很大程度上是有斟酌决定权的）上诉管辖权，以及对小范围案件具有初审管辖权。在美国的法律制度中，最高法院通常是包括《美国宪法》在内的联邦法律的最终解释者，但仅在具有管辖权的案件范围内；例如最高法院并不享有判定政治问题的权力，关于政治问题的执法机关是行政机关，而不是司法部门。\n",
+     "extract_html": "<p><b>美国最高法院</b>，即<b>美国联邦最高法院</b>，是美国最高级别的联邦法院，為美國三權繼总统、国會後最為重要的一環。根据1789年《美国宪法第三条》的规定，最高法院对所有联邦法院、州法院和涉及联邦法律问题的诉讼案件具有最终（并且在很大程度上是有斟酌决定权的）上诉管辖权，以及对小范围案件具有初审管辖权。在美国的法律制度中，最高法院通常是包括《美国宪法》在内的联邦法律的最终解释者，但仅在具有管辖权的案件范围内；例如最高法院并不享有判定政治问题的权力，关于政治问题的执法机关是行政机关，而不是司法部门。\n</p>",
+     "normalizedtitle": "美国最高法院"
+    },
+    {
+     "type": "standard",
+     "title": "美国同性婚姻",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国同性婚姻</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17476",
+     "titles": {
+      "canonical": "美国同性婚姻",
+      "normalized": "美国同性婚姻",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国同性婚姻</span></span>"
+     },
+     "pageid": 3157,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Flag_map_of_United_States_%28American_Pride_Flag%29.png/330px-Flag_map_of_United_States_%28American_Pride_Flag%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 207
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/29/Flag_map_of_United_States_%28American_Pride_Flag%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2000,
+      "height": 1253
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94801196",
+     "tid": "ca22f790-f899-11f1-82e5-765b2bd13926",
+     "timestamp": "2026-10-06T17:34:45Z",
+     "description": "生理性別相同的美國公民所締結的婚姻",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%90%8C%E6%80%A7%E5%A9%9A%E5%A7%BB"
+      }
+     },
+     "extract": "美國同性婚姻在2015年6月26日全國合法。在過去曾極具爭議，僅在為數不多的判例中曖昧的未加以否定，最高法院在奥贝格费尔诉霍奇斯案的判決，各州亦須給予承認，並且不得拒絕發放結婚證書給予同性伴侶，拒絕對同性配偶發放結婚證書已違反美國憲法正當法律程序和第十四修正案的平等保護條款。2022年6月，保守派大法官佔多數的美國最高法院以現行案例推翻過往保障女性墮胎權判決後，民主共和兩黨國會議員為避免最高法院會再推翻保障同性婚姻權判決而在同年7月與11月分別在參眾兩院通過聯邦法《尊重婚姻法》，該法廢除將婚姻定義為一男一女結合的舊法，雖然並未要求各州需立同性婚姻法，但要求各州承認在外地結婚的同性伴侶，同年12月13日美國總統也迅速簽署立法。\n",
+     "extract_html": "<p><b>美國同性婚姻</b>在2015年6月26日全國合法。在過去曾極具爭議，僅在為數不多的判例中曖昧的未加以否定，最高法院在奥贝格费尔诉霍奇斯案的判決，各州亦須給予承認，並且不得拒絕發放結婚證書給予同性伴侶，拒絕對同性配偶發放結婚證書已違反美國憲法正當法律程序和第十四修正案的平等保護條款。2022年6月，保守派大法官佔多數的美國最高法院以現行案例推翻過往保障女性墮胎權判決後，民主共和兩黨國會議員為避免最高法院會再推翻保障同性婚姻權判決而在同年7月與11月分別在參眾兩院通過聯邦法《尊重婚姻法》，該法廢除將婚姻定義為一男一女結合的舊法，雖然並未要求各州需立同性婚姻法，但要求各州承認在外地結婚的同性伴侶，同年12月13日美國總統也迅速簽署立法。\n</p>",
+     "normalizedtitle": "美国同性婚姻"
+    },
+    {
+     "type": "standard",
+     "title": "美国宪法",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国宪法</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11698",
+     "titles": {
+      "canonical": "美国宪法",
+      "normalized": "美国宪法",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国宪法</span></span>"
+     },
+     "pageid": 134197,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg/330px-Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 399
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg/3840px-Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 7258,
+      "height": 8785
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927158",
+     "tid": "86c933b0-f849-11f1-aba1-a9f67a137964",
+     "timestamp": "2026-11-30T15:04:15Z",
+     "description": "美國的根本大法",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95"
+      }
+     },
+     "extract": "《美利坚合众国宪法》，简称《美国宪法》或《合眾國憲法》，是美利坚合众国的最高法律，自1789年3月4日起生效，取代了之前的《邦联条例》。这部宪法由七篇正文构成，确立了联邦政府的基本框架，是当今世界上最早、持续运作时间最长的成文国家宪法，亦为日后许多国家成文宪法的制定提供了成功的典范。\n",
+     "extract_html": "<p><b>《美利坚合众国宪法》</b>，简称<b>《美国宪法》</b>或<b>《合眾國憲法》</b>，是美利坚合众国的最高法律，自1789年3月4日起生效，取代了之前的《邦联条例》。这部宪法由七篇正文构成，确立了联邦政府的基本框架，是当今世界上最早、持续运作时间最长的成文国家宪法，亦为日后许多国家成文宪法的制定提供了成功的典范。\n</p>",
+     "normalizedtitle": "美国宪法"
+    }
+   ],
+   "year": 2015
+  },
+  {
+   "text": "加拿大多倫多的加拿大國家電視塔（圖）首次向公眾開放，為當時世界上最高的自立式建築。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1976年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1976年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2480",
+     "titles": {
+      "canonical": "1976年",
+      "normalized": "1976年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1976年</span></span>"
+     },
+     "pageid": 2279,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tangshan_earthquake.jpg/330px-Tangshan_earthquake.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 218
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tangshan_earthquake.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 756,
+      "height": 499
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94457530",
+     "tid": "cc661490-f7fb-11f1-9b2d-0db610ff20da",
+     "timestamp": "2026-09-20T08:09:00Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1976%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1976%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1976%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1976年"
+    },
+    {
+     "type": "standard",
+     "title": "多伦多",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">多伦多</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q172",
+     "titles": {
+      "canonical": "多伦多",
+      "normalized": "多伦多",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">多伦多</span></span>"
+     },
+     "pageid": 3132,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/CC_2022-06-18_193-Pano_%28cropped%29_01.jpg/330px-CC_2022-06-18_193-Pano_%28cropped%29_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 172
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a8/CC_2022-06-18_193-Pano_%28cropped%29_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1742,
+      "height": 908
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997541",
+     "tid": "da1648d0-f60c-11f1-ae1a-7d455f2ffa1e",
+     "timestamp": "2026-12-06T04:25:32Z",
+     "description": "加拿大安大略省的首府和最大城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 43.65,
+      "lon": -79.38333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%A6%E5%A4%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%A6%E5%A4%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%A6%E5%A4%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%9A%E4%BC%A6%E5%A4%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%A6%E5%A4%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%9A%E4%BC%A6%E5%A4%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%A6%E5%A4%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%9A%E4%BC%A6%E5%A4%9A"
+      }
+     },
+     "extract": "多伦多 是加拿大人口最多的城市，也是安大略省的首府，位于安大略湖西北岸的南安大略地区。多伦多坐落于多伦多港沿岸，是北美洲人口第四多的城市，仅次于墨西哥城、纽约市和洛杉矶。根据2021年加拿大人口普查，多伦多市人口为2,794,356人。\n",
+     "extract_html": "<p><b>多伦多</b> 是加拿大人口最多的城市，也是安大略省的首府，位于安大略湖西北岸的南安大略地区。多伦多坐落于多伦多港沿岸，是北美洲人口第四多的城市，仅次于墨西哥城、纽约市和洛杉矶。根据2021年加拿大人口普查，多伦多市人口为2,794,356人。\n</p>",
+     "normalizedtitle": "多伦多"
+    },
+    {
+     "type": "standard",
+     "title": "CN電視塔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">CN電視塔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q134883",
+     "titles": {
+      "canonical": "CN電視塔",
+      "normalized": "CN電視塔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">CN電視塔</span></span>"
+     },
+     "pageid": 65117,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Toronto_-_ON_-_Toronto_Harbourfront7.jpg/330px-Toronto_-_ON_-_Toronto_Harbourfront7.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 520
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/96/Toronto_-_ON_-_Toronto_Harbourfront7.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2434,
+      "height": 3834
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95170140",
+     "tid": "269ad250-f6ff-11f1-b3ac-7c42697dd312",
+     "timestamp": "2026-10-19T15:38:21Z",
+     "coordinates": {
+      "lat": 43.6426,
+      "lon": -79.3871
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/CN%E9%9B%BB%E8%A6%96%E5%A1%94",
+       "revisions": "https://zh.wikipedia.org/wiki/CN%E9%9B%BB%E8%A6%96%E5%A1%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/CN%E9%9B%BB%E8%A6%96%E5%A1%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:CN%E9%9B%BB%E8%A6%96%E5%A1%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/CN%E9%9B%BB%E8%A6%96%E5%A1%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/CN%E9%9B%BB%E8%A6%96%E5%A1%94",
+       "edit": "https://zh.wikipedia.org/wiki/CN%E9%9B%BB%E8%A6%96%E5%A1%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:CN%E9%9B%BB%E8%A6%96%E5%A1%94"
+      }
+     },
+     "extract": "CN電視塔，又稱加拿大國家電視塔、西恩塔，是一座位於加拿大安大略省多倫多的電波塔。英文原名裡的“CN”最初是「Canadian National」首字母縮寫，現在則是「Canada's National」的縮寫。塔高553.33米，现为世界上第五高的自立式建築物。\n",
+     "extract_html": "<p><b>CN電視塔</b>，又稱<b>加拿大國家電視塔</b>、<b>西恩塔</b>，是一座位於加拿大安大略省多倫多的電波塔。英文原名裡的“CN”最初是「Canadian National」首字母縮寫，現在則是「Canada's National」的縮寫。塔高553.33米，现为世界上第五高的自立式建築物。\n</p>",
+     "normalizedtitle": "CN電視塔"
+    },
+    {
+     "type": "standard",
+     "title": "最高建築及結構物列表",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">最高建築及結構物列表</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q134531759",
+     "titles": {
+      "canonical": "最高建築及結構物列表",
+      "normalized": "最高建築及結構物列表",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">最高建築及結構物列表</span></span>"
+     },
+     "pageid": 6044783,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95907416",
+     "tid": "ccbf7300-f85a-11f1-9223-d929589bf19a",
+     "timestamp": "2026-11-29T17:33:14Z",
+     "description": "维基媒体列表条目",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89%E5%8F%8A%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89%E5%8F%8A%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89%E5%8F%8A%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89%E5%8F%8A%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89%E5%8F%8A%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89%E5%8F%8A%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89%E5%8F%8A%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%80%E9%AB%98%E5%BB%BA%E7%AF%89%E5%8F%8A%E7%B5%90%E6%A7%8B%E7%89%A9%E5%88%97%E8%A1%A8"
+      }
+     },
+     "extract": "本列表旨在比較全球各類「最高」人工垂直建造物，區分具可持續使用樓層的摩天建築（building）與非可居住的功能性結構（structure），例如通訊塔、觀光塔、桅杆、煙囪、索塔與部分離岸平台等，避免不同性質高度混合排名所造成的混淆。 \n根據 CTBUH 的高度判準，「建築高度」 自其最顯露、正式入口處平均地面標高量至最高永久性建築元素 ；「尖端高度」 可包含天線或技術裝置，往往高於建築高度；另「最高使用樓層」 指最後有人員正常活動之樓層標高，上述多種指標可能導致排名不同。 \n",
+     "extract_html": "<p>本列表旨在比較<b>全球各類「最高」人工垂直建造物</b>，區分具可持續使用樓層的摩天建築（building）與非可居住的功能性結構（structure），例如通訊塔、觀光塔、桅杆、煙囪、索塔與部分離岸平台等，避免不同性質高度混合排名所造成的混淆。 \n根據 CTBUH 的高度判準，「建築高度」 自其最顯露、正式入口處平均地面標高量至最高永久性建築元素 ；「尖端高度」 可包含天線或技術裝置，往往高於建築高度；另「最高使用樓層」 指最後有人員正常活動之樓層標高，上述多種指標可能導致排名不同。 \n</p>",
+     "normalizedtitle": "最高建築及結構物列表"
+    }
+   ],
+   "year": 1976
+  },
+  {
+   "text": "在蘇聯與東德建立柏林圍牆後，美國總統約翰·發表支持西德的「我是柏林人」演講。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1963年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1963年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2755",
+     "titles": {
+      "canonical": "1963年",
+      "normalized": "1963年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1963年</span></span>"
+     },
+     "pageid": 29870,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96076358",
+     "tid": "2f5a3840-f82b-11f1-9308-3369e09dc973",
+     "timestamp": "2026-12-12T15:46:00Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1963%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1963%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1963%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1963%E5%B9%B4"
+      }
+     },
+     "extract": "1963年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1963年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1963年"
+    },
+    {
+     "type": "standard",
+     "title": "東德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q16957",
+     "titles": {
+      "canonical": "東德",
+      "normalized": "東德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東德</span></span>"
+     },
+     "pageid": 6746,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Flag_of_the_German_Democratic_Republic.svg/langzh-330px-Flag_of_the_German_Democratic_Republic.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Flag_of_the_German_Democratic_Republic.svg/langzh-1280px-Flag_of_the_German_Democratic_Republic.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96087454",
+     "tid": "12a3d430-fb2e-11f1-a58e-006a6bda3323",
+     "timestamp": "2026-12-13T13:56:45Z",
+     "description": "1949年成立於德國蘇佔區的的社會主義國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%B1%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E5%BE%B7"
+      }
+     },
+     "extract": "德意志民主共和國，簡稱民主德國，通稱東德，是1949年至1990年間存在於中歐的社會主義國家，首都為東柏林。其領土位於今日德國東北部，面積約10.8萬平方公里，西鄰德意志聯邦共和國、東接波蘭、南界捷克斯洛伐克，北濱波羅的海，全境大部分位於平坦而多湖的北歐平原。東德是東方集團的一員，通常被視為蘇聯的衛星國；其人口在存續期間因持續外移而不斷下降，約由1900萬減至1600萬。\n",
+     "extract_html": "<p><b>德意志民主共和國</b>，簡稱<b>民主德國</b>，通稱<b>東德</b>，是1949年至1990年間存在於中歐的社會主義國家，首都為東柏林。其領土位於今日德國東北部，面積約10.8萬平方公里，西鄰德意志聯邦共和國、東接波蘭、南界捷克斯洛伐克，北濱波羅的海，全境大部分位於平坦而多湖的北歐平原。東德是東方集團的一員，通常被視為蘇聯的衛星國；其人口在存續期間因持續外移而不斷下降，約由1900萬減至1600萬。\n</p>",
+     "normalizedtitle": "東德"
+    },
+    {
+     "type": "standard",
+     "title": "柏林圍牆",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">柏林圍牆</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5086",
+     "titles": {
+      "canonical": "柏林圍牆",
+      "normalized": "柏林圍牆",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">柏林圍牆</span></span>"
+     },
+     "pageid": 3870,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Berlinermauer.jpg/330px-Berlinermauer.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 251
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Berlinermauer.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1200,
+      "height": 913
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96031023",
+     "tid": "679f27a0-fb38-11f1-ac59-abe3a0623d80",
+     "timestamp": "2026-12-08T19:41:16Z",
+     "description": "冷戰時蘇聯在西柏林外圍建立的邊界",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 52.51611111,
+      "lon": 13.37694444
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%8F%E6%9E%97%E5%9C%8D%E7%89%86"
+      }
+     },
+     "extract": "柏林圍牆，港台常称柏林围墙，是二次世界大战后德国分裂期间，隶属于社会主义国家的德意志民主共和国（东德）政府环绕西柏林边境修筑的全封闭边防系统。它最早建于1961年8月13日，全长167.8公里，最初以铁丝网和砖石为材料，后期加固为由瞭望塔、混凝土墙、开放地带以及反车辆壕沟组成的边防设施。東德政府稱此牆為“反法西斯防衛牆” 和“强化边境”，建造柏林墙的目的在于阻止东德居民通过西柏林前往西德。因为柏林墙把西柏林地区如孤岛一般地包围封锁在东德范围之内，所以也被称之为“自由世界的橱窗”。它不仅是第二次世界大戰後德國分裂和冷戰的重要標誌性建築，更是分割东西欧的铁幕的象征。\n",
+     "extract_html": "<p><b>柏林圍牆</b>，港台常称<b>柏林围墙</b>，是二次世界大战后德国分裂期间，隶属于社会主义国家的德意志民主共和国（东德）政府环绕西柏林边境修筑的全封闭边防系统。它最早建于1961年8月13日，全长167.8公里，最初以铁丝网和砖石为材料，后期加固为由瞭望塔、混凝土墙、开放地带以及反车辆壕沟组成的边防设施。東德政府稱此牆為“<b>反法西斯防衛牆</b>” 和“<b>强化边境</b>”，建造柏林墙的目的在于阻止东德居民通过西柏林前往西德。因为柏林墙把西柏林地区如孤岛一般地包围封锁在东德范围之内，所以也被称之为“自由世界的橱窗”。它不仅是第二次世界大戰後德國分裂和冷戰的重要標誌性建築，更是分割东西欧的铁幕的象征。\n</p>",
+     "normalizedtitle": "柏林圍牆"
+    },
+    {
+     "type": "standard",
+     "title": "约翰·肯尼迪",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">约翰·肯尼迪</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9696",
+     "titles": {
+      "canonical": "约翰·肯尼迪",
+      "normalized": "约翰·肯尼迪",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">约翰·肯尼迪</span></span>"
+     },
+     "pageid": 7702,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg/330px-John_F._Kennedy%2C_White_House_color_photo_portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 428
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1419,
+      "height": 1840
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96089923",
+     "tid": "bc5d7a90-f9ac-11f1-8822-8f2e2eb2edb8",
+     "timestamp": "2026-12-13T19:59:53Z",
+     "description": "1961年至1963年美國第35任總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A6%E7%BF%B0%C2%B7%E8%82%AF%E5%B0%BC%E8%BF%AA"
+      }
+     },
+     "extract": "约翰·菲茨杰拉德·肯尼迪，縮寫JFK，是第35任美国总统。1963年11月22日，肯尼迪總統在德州達拉斯遭人行刺身亡，成为第四位遇刺身亡的美国总统。肯尼迪之死改變了美国政壇的发展方向，被视为影响美国历史的關鍵轉捩點。\n",
+     "extract_html": "<p><b>约翰·菲茨杰拉德·肯尼迪</b>，縮寫<b>JFK</b>，是第35任美国总统。1963年11月22日，肯尼迪總統在德州達拉斯遭人行刺身亡，成为第四位遇刺身亡的美国总统。肯尼迪之死改變了美国政壇的发展方向，被视为影响美国历史的關鍵轉捩點。\n</p>",
+     "normalizedtitle": "约翰·肯尼迪"
+    },
+    {
+     "type": "standard",
+     "title": "西德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q713750",
+     "titles": {
+      "canonical": "西德",
+      "normalized": "西德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西德</span></span>"
+     },
+     "pageid": 1747,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/langzh-330px-Flag_of_Germany.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/langzh-1280px-Flag_of_Germany.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94201129",
+     "tid": "d7783170-fb06-11f1-80b2-c79c0daa4082",
+     "timestamp": "2026-09-05T07:58:44Z",
+     "description": "存在於1949年至1990年的歐洲國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E5%BE%B7"
+      }
+     },
+     "extract": "西德，又稱聯邦德國，是對於1949年5月23日成立至1990年10月3日兩德統一期間的德意志聯邦共和國 之稱呼。首都設於波昂，因此又別稱為「波昂共和國」。\n",
+     "extract_html": "<p><b>西德</b>，又稱<b>聯邦德國</b>，是對於1949年5月23日成立至1990年10月3日兩德統一期間的<b>德意志聯邦共和國</b> 之稱呼。首都設於波昂，因此又別稱為「<b>波昂共和國</b>」。\n</p>",
+     "normalizedtitle": "西德"
+    },
+    {
+     "type": "standard",
+     "title": "我是柏林人",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">我是柏林人</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q443",
+     "titles": {
+      "canonical": "我是柏林人",
+      "normalized": "我是柏林人",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">我是柏林人</span></span>"
+     },
+     "pageid": 1068738,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ich_bin_ein_Berliner_Speech_%28June_26%2C_1963%29_John_Fitzgerald_Kennedy_trimmed.theora.ogv/250px-Ich_bin_ein_Berliner_Speech_%28June_26%2C_1963%29_John_Fitzgerald_Kennedy_trimmed.theora.ogv.jpg",
+      "width": 320,
+      "height": 240
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Ich_bin_ein_Berliner_Speech_%28June_26%2C_1963%29_John_Fitzgerald_Kennedy_trimmed.theora.ogv/250px-Ich_bin_ein_Berliner_Speech_%28June_26%2C_1963%29_John_Fitzgerald_Kennedy_trimmed.theora.ogv.jpg",
+      "width": 320,
+      "height": 240
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94404506",
+     "tid": "eed9a640-f841-11f1-b2da-765968ad3c01",
+     "timestamp": "2026-09-17T07:49:40Z",
+     "description": "美國總統約翰·甘迺迪在西柏林的演講",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 52.484932,
+      "lon": 13.344395
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%98%AF%E6%9F%8F%E6%9E%97%E4%BA%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%98%AF%E6%9F%8F%E6%9E%97%E4%BA%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%98%AF%E6%9F%8F%E6%9E%97%E4%BA%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%88%91%E6%98%AF%E6%9F%8F%E6%9E%97%E4%BA%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%98%AF%E6%9F%8F%E6%9E%97%E4%BA%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%88%91%E6%98%AF%E6%9F%8F%E6%9E%97%E4%BA%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%88%91%E6%98%AF%E6%9F%8F%E6%9E%97%E4%BA%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%88%91%E6%98%AF%E6%9F%8F%E6%9E%97%E4%BA%BA"
+      }
+     },
+     "extract": "「我是柏林人」 是1963年6月26日美國總統約翰·肯尼迪在西柏林演講中的一句名言，该演说亦被逐渐冠名为“我是柏林人”演说。當時正值冷戰，柏林牆已開始建造，西柏林被東德包圍。\n",
+     "extract_html": "<p>「<b>我是柏林人</b>」 是1963年6月26日美國總統約翰·肯尼迪在西柏林演講中的一句名言，该演说亦被逐渐冠名为“我是柏林人”演说。當時正值冷戰，柏林牆已開始建造，西柏林被東德包圍。\n</p>",
+     "normalizedtitle": "我是柏林人"
+    }
+   ],
+   "year": 1963
+  },
+  {
+   "text": "聯合國國際組織會議的會員國代表在美國簽署《聯合國憲章》，正式建立聯合國。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1945年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1945年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5240",
+     "titles": {
+      "canonical": "1945年",
+      "normalized": "1945年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1945年</span></span>"
+     },
+     "pageid": 18474,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95861647",
+     "tid": "072dca50-f8b0-11f1-8800-14136cfc66be",
+     "timestamp": "2026-11-27T12:52:57Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1945%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1945%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1945%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1945年"
+    },
+    {
+     "type": "standard",
+     "title": "聯合國國際組織會議",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國國際組織會議</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1504861",
+     "titles": {
+      "canonical": "聯合國國際組織會議",
+      "normalized": "聯合國國際組織會議",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國國際組織會議</span></span>"
+     },
+     "pageid": 4413714,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91853909",
+     "tid": "16ffdb20-fb09-11f1-ae44-6d4c5cb9811a",
+     "timestamp": "2026-03-12T06:50:34Z",
+     "description": "聯合國成立大會",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%9C%8B%E9%9A%9B%E7%B5%84%E7%B9%94%E6%9C%83%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%9C%8B%E9%9A%9B%E7%B5%84%E7%B9%94%E6%9C%83%E8%AD%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%9C%8B%E9%9A%9B%E7%B5%84%E7%B9%94%E6%9C%83%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E5%9C%8B%E9%9A%9B%E7%B5%84%E7%B9%94%E6%9C%83%E8%AD%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%9C%8B%E9%9A%9B%E7%B5%84%E7%B9%94%E6%9C%83%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%AF%E5%90%88%E5%9C%8B%E5%9C%8B%E9%9A%9B%E7%B5%84%E7%B9%94%E6%9C%83%E8%AD%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%9C%8B%E9%9A%9B%E7%B5%84%E7%B9%94%E6%9C%83%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E5%9C%8B%E9%9A%9B%E7%B5%84%E7%B9%94%E6%9C%83%E8%AD%B0"
+      }
+     },
+     "extract": "聯合國國際組織會議又称旧金山会议，是1945年4月25日至1945年6月26日在美國舊金山，由50個同盟國國家的代表團召開的一場國際會議。在會議上，與會代表複審並重寫了敦巴頓橡樹園協議。會議的結果是《聯合國憲章》的缔结，憲章在6月26日開放供簽署。會議由由美國外交官阿爾杰·希斯主持。\n",
+     "extract_html": "<p><b>聯合國國際組織會議</b>又称<b>旧金山会议</b>，是1945年4月25日至1945年6月26日在美國舊金山，由50個同盟國國家的代表團召開的一場國際會議。在會議上，與會代表複審並重寫了敦巴頓橡樹園協議。會議的結果是《聯合國憲章》的缔结，憲章在6月26日開放供簽署。會議由由美國外交官阿爾杰·希斯主持。\n</p>",
+     "normalizedtitle": "聯合國國際組織會議"
+    },
+    {
+     "type": "standard",
+     "title": "聯合國會員國列表",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國會員國列表</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19696543",
+     "titles": {
+      "canonical": "聯合國會員國列表",
+      "normalized": "聯合國會員國列表",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國會員國列表</span></span>"
+     },
+     "pageid": 1369,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93448846",
+     "tid": "ee1c2230-fb2c-11f1-be35-2fb7dc632836",
+     "timestamp": "2026-07-13T16:53:21Z",
+     "description": "維基媒體列表條目",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E6%9C%83%E5%93%A1%E5%9C%8B%E5%88%97%E8%A1%A8"
+      }
+     },
+     "extract": "聯合國會員國是聯合國大會的正式成員，在聯合國大會中擁有平等的代表權。截至2024年，聯合國一共有193個會員國。\n",
+     "extract_html": "<p><b>聯合國會員國</b>是聯合國大會的正式成員，在聯合國大會中擁有平等的代表權。截至2024年，聯合國一共有193個會員國。\n</p>",
+     "normalizedtitle": "聯合國會員國列表"
+    },
+    {
+     "type": "standard",
+     "title": "旧金山",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">旧金山</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q62",
+     "titles": {
+      "canonical": "旧金山",
+      "normalized": "旧金山",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">旧金山</span></span>"
+     },
+     "pageid": 23829,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/San_Francisco_skyline_%28Unsplash%29.jpg/330px-San_Francisco_skyline_%28Unsplash%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/San_Francisco_skyline_%28Unsplash%29.jpg/3840px-San_Francisco_skyline_%28Unsplash%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5176,
+      "height": 3451
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95974800",
+     "tid": "37524e40-f630-11f1-8011-7d5c9e11f005",
+     "timestamp": "2026-12-04T08:25:30Z",
+     "description": "美国加利福尼亚州大型城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A7%E9%87%91%E5%B1%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%97%A7%E9%87%91%E5%B1%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A7%E9%87%91%E5%B1%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A7%E9%87%91%E5%B1%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A7%E9%87%91%E5%B1%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%97%A7%E9%87%91%E5%B1%B1",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A7%E9%87%91%E5%B1%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A7%E9%87%91%E5%B1%B1"
+      }
+     },
+     "extract": "旧金山，又译圣弗朗西斯科，官方正式名稱為旧金山市县，是位於美國西南太平洋沿岸中部的大型城市，為加利福尼亚州唯一市郡合一的行政區，亦別名「金門城市」、「灣邊之城」、「霧城」等。旧金山位於舊金山半島的北端，東臨舊金山灣、西臨太平洋，人口86萬，是加州僅次於洛杉磯、聖地牙哥及聖荷西的第四大城市；其與灣邊各都市組成的舊金山灣區，人口總數達768萬，是僅次於大洛杉磯地區的美國西岸第二大都會區。\n",
+     "extract_html": "<p><b>旧金山</b>，又译<b>圣弗朗西斯科</b>，官方正式名稱為<b>旧金山市县</b>，是位於美國西南太平洋沿岸中部的大型城市，為加利福尼亚州唯一市郡合一的行政區，亦別名「金門城市」、「灣邊之城」、「霧城」等。旧金山位於舊金山半島的北端，東臨舊金山灣、西臨太平洋，人口86萬，是加州僅次於洛杉磯、聖地牙哥及聖荷西的第四大城市；其與灣邊各都市組成的舊金山灣區，人口總數達768萬，是僅次於大洛杉磯地區的美國西岸第二大都會區。\n</p>",
+     "normalizedtitle": "旧金山"
+    },
+    {
+     "type": "standard",
+     "title": "联合国宪章",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国宪章</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q171328",
+     "titles": {
+      "canonical": "联合国宪章",
+      "normalized": "联合国宪章",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国宪章</span></span>"
+     },
+     "pageid": 22002,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Uncharter.pdf/page1-330px-Uncharter.pdf.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 423
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Uncharter.pdf/page1-1280px-Uncharter.pdf.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1291,
+      "height": 1654
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91853988",
+     "tid": "bf2f50f0-f6c7-11f1-9be3-65fc28494428",
+     "timestamp": "2026-03-12T06:58:24Z",
+     "description": "國際組織聯合國建立的基礎條約",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%AA%E7%AB%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%AA%E7%AB%A0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%AA%E7%AB%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%AA%E7%AB%A0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%AA%E7%AB%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%AA%E7%AB%A0",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%AA%E7%AB%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD%E5%AE%AA%E7%AB%A0"
+      }
+     },
+     "extract": "《联合国宪章》 是联合国建立的基礎條約，它既确立了联合国的宗旨、原则和组织机构设置，又规定了成员国的责任、权利和义务，以及处理国际关系、维护世界和平与安全的基本原则和方法。《联合国宪章》规定，遵守《联合国宪章》、维护联合国威信，是每个成员国不可推脱的责任。\n",
+     "extract_html": "<p>《<b>联合国宪章</b>》 是联合国建立的基礎條約，它既确立了联合国的宗旨、原则和组织机构设置，又规定了成员国的责任、权利和义务，以及处理国际关系、维护世界和平与安全的基本原则和方法。《联合国宪章》规定，遵守《联合国宪章》、维护联合国威信，是每个成员国不可推脱的责任。\n</p>",
+     "normalizedtitle": "联合国宪章"
+    },
+    {
+     "type": "standard",
+     "title": "联合国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1065",
+     "titles": {
+      "canonical": "联合国",
+      "normalized": "联合国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国</span></span>"
+     },
+     "pageid": 1182,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/langzh-330px-Flag_of_the_United_Nations.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_the_United_Nations.svg/langzh-1280px-Flag_of_the_United_Nations.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95933641",
+     "tid": "5c439c50-fab7-11f1-bae0-d0a9a57d958e",
+     "timestamp": "2026-12-01T01:54:37Z",
+     "description": "全球国际跨政府组织",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%94%E5%90%88%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD"
+      }
+     },
+     "extract": "聯合國是一個由世界各主權國家組成的政府間國際組織，致力於促進各國在國際法、國際安全、經濟發展、社會進步、人權、公民自由、政治自由、民主、實現持久世界和平等各方面的國際合作。聯合國成立於第二次世界大戰結束後的1945年，取代國際聯盟以防止戰爭的發生並為各國提供外交平臺。聯合國下設了許多附屬機構以實現其宗旨。聯合國總部設在美国纽约的曼哈頓，並受到治外法權的約束。其他主要辦事處設在日內瓦、內羅畢和維也納。\n",
+     "extract_html": "<p><b>聯合國</b>是一個由世界各主權國家組成的政府間國際組織，致力於促進各國在國際法、國際安全、經濟發展、社會進步、人權、公民自由、政治自由、民主、實現持久世界和平等各方面的國際合作。聯合國成立於第二次世界大戰結束後的1945年，取代國際聯盟以防止戰爭的發生並為各國提供外交平臺。聯合國下設了許多附屬機構以實現其宗旨。聯合國總部設在美国纽约的曼哈頓，並受到治外法權的約束。其他主要辦事處設在日內瓦、內羅畢和維也納。\n</p>",
+     "normalizedtitle": "联合国"
+    }
+   ],
+   "year": 1945
+  },
+  {
+   "text": "羅馬帝國皇帝尤利安在率領軍隊遠征波斯薩珊王朝時陣亡，軍隊推立約維安為新任皇帝。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "363年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">363年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q47962",
+     "titles": {
+      "canonical": "363年",
+      "normalized": "363年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">363年</span></span>"
+     },
+     "pageid": 13254,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92672616",
+     "tid": "3a35a230-f6ab-11f1-bf48-ce2171c7a6b5",
+     "timestamp": "2026-05-16T01:52:52Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/363%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/363%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/363%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:363%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/363%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/363%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/363%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:363%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "363年"
+    },
+    {
+     "type": "standard",
+     "title": "羅馬帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅馬帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2277",
+     "titles": {
+      "canonical": "羅馬帝國",
+      "normalized": "羅馬帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅馬帝國</span></span>"
+     },
+     "pageid": 459860,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Roman_Empire.svg/langzh-330px-Flag_of_the_Roman_Empire.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 298
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Roman_Empire.svg/langzh-250px-Flag_of_the_Roman_Empire.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 245,
+      "height": 221
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927078",
+     "tid": "e830a170-fb2c-11f1-8eee-149d79609799",
+     "timestamp": "2026-11-30T15:00:21Z",
+     "description": "古羅馬帝制時期",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "羅馬帝國是古典时代統治環地中海地區、部分歐洲、西亞和北非地區的帝國，為罗马共和国的繼承者。前27年，屋大維崛起並建立奧古斯都元首制，共和國轉型為帝國。3世紀末，帝國數度被分為東西羅馬，最終西羅馬帝國於476年滅亡，而東羅馬帝國則持續存在至1453年君士坦丁堡陷落。古代中國稱該國為大秦或海西國，於明代經天主教传教士利玛窦音譯後改稱羅馬。\n",
+     "extract_html": "<p><b>羅馬帝國</b>是古典时代統治環地中海地區、部分歐洲、西亞和北非地區的帝國，為罗马共和国的繼承者。前27年，屋大維崛起並建立奧古斯都元首制，共和國轉型為帝國。3世紀末，帝國數度被分為東西羅馬，最終西羅馬帝國於476年滅亡，而東羅馬帝國則持續存在至1453年君士坦丁堡陷落。古代中國稱該國為大秦或海西國，於明代經天主教传教士利玛窦音譯後改稱羅馬。\n</p>",
+     "normalizedtitle": "羅馬帝國"
+    },
+    {
+     "type": "standard",
+     "title": "尤利安",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尤利安</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q33941",
+     "titles": {
+      "canonical": "尤利安",
+      "normalized": "尤利安",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尤利安</span></span>"
+     },
+     "pageid": 470953,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Juliancng8851obverse.jpg/330px-Juliancng8851obverse.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 312
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/49/Juliancng8851obverse.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1300,
+      "height": 1228
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96133995",
+     "tid": "d59fcf30-fa1a-11f1-958d-2c8b7d825996",
+     "timestamp": "2026-12-17T13:07:29Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E5%88%A9%E5%AE%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E5%88%A9%E5%AE%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E5%88%A9%E5%AE%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%A4%E5%88%A9%E5%AE%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E5%88%A9%E5%AE%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%A4%E5%88%A9%E5%AE%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%A4%E5%88%A9%E5%AE%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%A4%E5%88%A9%E5%AE%89"
+      }
+     },
+     "extract": "弗拉維烏斯·克勞狄烏斯·尤利安努斯，通稱尤利安（Julian），是一位羅馬帝國皇帝、著名的希臘哲學家和作家，於361年–363年在位。他也是帝國最後一位信仰古羅馬多神教的皇帝。他在位期間摒棄基督教，推崇新柏拉圖主義、宗教自由及迫害基督徒，因此被基督教稱為叛教者尤利安。對外則在357年斯特拉斯堡戰役作為君士坦提烏斯二世的凯撒（副皇帝）徹底擊敗了阿勒曼尼人部落聯盟，登基為帝後東征薩珊波斯帝國，但戰死沙場。\n",
+     "extract_html": "<p><b>弗拉維烏斯·克勞狄烏斯·尤利安努斯</b>，通稱<b>尤利安</b>（Julian），是一位羅馬帝國皇帝、著名的希臘哲學家和作家，於361年–363年在位。他也是帝國最後一位信仰古羅馬多神教的皇帝。他在位期間摒棄基督教，推崇新柏拉圖主義、宗教自由及迫害基督徒，因此被基督教稱為<b>叛教者尤利安</b>。對外則在357年斯特拉斯堡戰役作為君士坦提烏斯二世的凯撒（副皇帝）徹底擊敗了阿勒曼尼人部落聯盟，登基為帝後東征薩珊波斯帝國，但戰死沙場。\n</p>",
+     "normalizedtitle": "尤利安"
+    },
+    {
+     "type": "standard",
+     "title": "波斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q83311",
+     "titles": {
+      "canonical": "波斯",
+      "normalized": "波斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波斯</span></span>"
+     },
+     "pageid": 57870,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/LocationIran.svg/langzh-330px-LocationIran.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/LocationIran.svg/langzh-1280px-LocationIran.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 500
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94704179",
+     "tid": "17dc2700-fb2d-11f1-9d82-496281959a90",
+     "timestamp": "2026-10-02T07:42:45Z",
+     "description": "伊朗古代的國名",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%A2%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E6%96%AF"
+      }
+     },
+     "extract": "波斯 是伊朗及周边地区的旧称和外名，又译作波剌斯（《大唐西域记》）、巴西（《本草拾遗》）、巴喇西（《野记》）、巴剌西（《明史》）、吧儿西（《瀛涯胜览》《西洋番国志》）。历史上在这一西南亚地区曾出現过多个帝国，全盛時期其範圍東至印度河平原，西北至小亚细亚、欧洲的马其顿、希腊、色雷斯，西南至埃及或也门。波斯兴起于伊朗高原的西南部。\n",
+     "extract_html": "<p><b>波斯</b> 是伊朗及周边地区的旧称和外名，又译作<b>波剌斯</b>（《大唐西域记》）、<b>巴西</b>（《本草拾遗》）、<b>巴喇西</b>（《野记》）、<b>巴剌西</b>（《明史》）、<b>吧儿西</b>（《瀛涯胜览》《西洋番国志》）。历史上在这一西南亚地区曾出現过多个帝国，全盛時期其範圍東至印度河平原，西北至小亚细亚、欧洲的<span class=\"mw-disambig\">马其顿</span>、希腊、色雷斯，西南至埃及或也门。波斯兴起于伊朗高原的西南部。\n</p>",
+     "normalizedtitle": "波斯"
+    },
+    {
+     "type": "standard",
+     "title": "薩珊帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">薩珊帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q83891",
+     "titles": {
+      "canonical": "薩珊帝國",
+      "normalized": "薩珊帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">薩珊帝國</span></span>"
+     },
+     "pageid": 175706,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Sasanian_Empire_at_its_apex_under_Khosrow_II.svg/langzh-330px-The_Sasanian_Empire_at_its_apex_under_Khosrow_II.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 194
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/The_Sasanian_Empire_at_its_apex_under_Khosrow_II.svg/langzh-3840px-The_Sasanian_Empire_at_its_apex_under_Khosrow_II.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 2474,
+      "height": 1452
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96092761",
+     "tid": "74d7f100-fa51-11f1-a0d8-c30c1ffb76ad",
+     "timestamp": "2026-12-14T03:38:03Z",
+     "description": "224年—651年统治伊朗的王朝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%96%A9%E7%8F%8A%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%96%A9%E7%8F%8A%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%96%A9%E7%8F%8A%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%96%A9%E7%8F%8A%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%96%A9%E7%8F%8A%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%96%A9%E7%8F%8A%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%96%A9%E7%8F%8A%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%96%A9%E7%8F%8A%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "薩珊帝國，國號伊朗国或伊朗，史稱波斯第二帝国，是224年至651年間存在的伊朗帝國，取代了安息帝國後與羅馬帝國雙雄並立。\n",
+     "extract_html": "<p><b>薩珊帝國</b>，國號<b>伊朗国</b>或<b>伊朗</b>，史稱<b>波斯第二帝国</b>，是224年至651年間存在的伊朗帝國，取代了安息帝國後與羅馬帝國雙雄並立。\n</p>",
+     "normalizedtitle": "薩珊帝國"
+    },
+    {
+     "type": "standard",
+     "title": "约维安",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">约维安</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q34074",
+     "titles": {
+      "canonical": "约维安",
+      "normalized": "约维安",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">约维安</span></span>"
+     },
+     "pageid": 107707,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Solidus_of_Jovian2_%28obverse%29.jpg/330px-Solidus_of_Jovian2_%28obverse%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 314
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Solidus_of_Jovian2_%28obverse%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1304,
+      "height": 1242
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93537314",
+     "tid": "ca01db00-f899-11f1-94d6-6be63bb9b159",
+     "timestamp": "2026-07-18T22:03:49Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BB%B4%E5%AE%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BB%B4%E5%AE%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BB%B4%E5%AE%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A6%E7%BB%B4%E5%AE%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BB%B4%E5%AE%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%A6%E7%BB%B4%E5%AE%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BB%B4%E5%AE%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A6%E7%BB%B4%E5%AE%89"
+      }
+     },
+     "extract": "約維安努斯，是一位羅馬帝國皇帝，於363年–364年在位，是最後一位在完整在位期間統治環地中海全境的羅馬皇帝。身為宫廷护卫队的一員，他隨尤利安皇帝遠征薩珊波斯帝國。尤利安陣亡後，疲憊不堪和糧草匱乏的軍隊擁立約維安為皇帝。由於無法渡過底格里斯河，約維安被迫與波斯議和，並接受了極度屈辱的條件。在他7個月的統治期間，他一直在返回君士坦丁堡的途中。最終在達達斯塔納去世，未能抵達首都。\n",
+     "extract_html": "<p><b>約維安努斯</b>，是一位羅馬帝國皇帝，於363年–364年在位，是最後一位在完整在位期間統治環地中海全境的羅馬皇帝。身為<span class=\"ilh-all\"><span class=\"ilh-page\">宫廷护卫队</span></span>的一員，他隨尤利安皇帝遠征薩珊波斯帝國。尤利安陣亡後，疲憊不堪和糧草匱乏的軍隊擁立約維安為皇帝。由於無法渡過底格里斯河，約維安被迫與波斯議和，並接受了極度屈辱的條件。在他7個月的統治期間，他一直在返回君士坦丁堡的途中。最終在<span class=\"ilh-all\"><span class=\"ilh-page\">達達斯塔納</span></span>去世，未能抵達首都。\n</p>",
+     "normalizedtitle": "约维安"
+    }
+   ],
+   "year": 363
+  }
+ ]
+}
