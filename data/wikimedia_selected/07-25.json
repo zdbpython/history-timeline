@@ -1,0 +1,922 @@
+{
+ "selected": [
+  {
+   "text": "法國航空4590號班機在巴黎夏爾·戴高樂機場起飛後不久墜毀，造成機上113人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2000年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2000年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1985",
+     "titles": {
+      "canonical": "2000年",
+      "normalized": "2000年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2000年</span></span>"
+     },
+     "pageid": 5136,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96059074",
+     "tid": "b4d70770-fabd-11f1-a878-2f16c977ca4a",
+     "timestamp": "2026-12-11T05:33:20Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2000%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2000%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2000%E5%B9%B4"
+      }
+     },
+     "extract": "2000年是一個閏年，第一天是星期六。\n",
+     "extract_html": "<p><b>2000年</b>是一個閏年，第一天是星期六。\n</p>",
+     "normalizedtitle": "2000年"
+    },
+    {
+     "type": "standard",
+     "title": "法國航空4590號班機空難",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法國航空4590號班機空難</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q406535",
+     "titles": {
+      "canonical": "法國航空4590號班機空難",
+      "normalized": "法國航空4590號班機空難",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法國航空4590號班機空難</span></span>"
+     },
+     "pageid": 120410,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/b/ba/Air_France_Flight_4590.jpg/330px-Air_France_Flight_4590.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/b/ba/Air_France_Flight_4590.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 400,
+      "height": 250
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94362439",
+     "tid": "ab483730-fc3c-11f1-bc10-e2a76825da7c",
+     "timestamp": "2026-09-14T20:27:29Z",
+     "description": "“破碎协和梦”",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.98555556,
+      "lon": 2.47222222
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E8%88%AA%E7%A9%BA4590%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E8%88%AA%E7%A9%BA4590%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E8%88%AA%E7%A9%BA4590%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%9C%8B%E8%88%AA%E7%A9%BA4590%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E8%88%AA%E7%A9%BA4590%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E5%9C%8B%E8%88%AA%E7%A9%BA4590%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E5%9C%8B%E8%88%AA%E7%A9%BA4590%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E5%9C%8B%E8%88%AA%E7%A9%BA4590%E8%99%9F%E7%8F%AD%E6%A9%9F%E7%A9%BA%E9%9B%A3"
+      }
+     },
+     "extract": "法國航空4590號班機是一趟由法國巴黎夏尔·戴高乐国际机场飛往美國紐約甘迺迪國際機場的國際線航班，2000年7月25日，一架執飛該航班的协和式飞机在起飞后不久坠毁于巴黎市郊的戈內斯，机上100名乘客和9名机组人员全部罹難，另造成地面4人罹難及1人受伤，共有113人死亡。\n",
+     "extract_html": "<p><b>法國航空4590號班機</b>是一趟由法國巴黎夏尔·戴高乐国际机场飛往美國紐約甘迺迪國際機場的國際線航班，2000年7月25日，一架執飛該航班的协和式飞机在起飞后不久坠毁于巴黎市郊的戈內斯，机上100名乘客和9名机组人员全部罹難，另造成地面4人罹難及1人受伤，共有113人死亡。\n</p>",
+     "normalizedtitle": "法國航空4590號班機空難"
+    }
+   ],
+   "year": 2000
+  },
+  {
+   "text": "法西斯大委員會解除的政府職務，由佩特羅·巴多格里奧繼任首相。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1943年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1943年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18623",
+     "titles": {
+      "canonical": "1943年",
+      "normalized": "1943年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1943年</span></span>"
+     },
+     "pageid": 19488,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95362400",
+     "tid": "63095290-fb8a-11f1-930c-0a8f1fc7bf80",
+     "timestamp": "2026-11-01T10:22:43Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1943%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1943%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1943%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1943%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1943%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1943%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1943%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1943%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1943年"
+    },
+    {
+     "type": "standard",
+     "title": "贝尼托·墨索里尼",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">贝尼托·墨索里尼</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q23559",
+     "titles": {
+      "canonical": "贝尼托·墨索里尼",
+      "normalized": "贝尼托·墨索里尼",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">贝尼托·墨索里尼</span></span>"
+     },
+     "pageid": 26626,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Mussolini_mezzobusto.jpg/330px-Mussolini_mezzobusto.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 447
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 958,
+      "height": 1297
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95510473",
+     "tid": "327485e0-fac3-11f1-b2e3-6913f9fb845c",
+     "timestamp": "2026-11-10T13:44:33Z",
+     "description": "記者 會前任義大利首相",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%B0%BC%E6%89%98%C2%B7%E5%A2%A8%E7%B4%A2%E9%87%8C%E5%B0%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%B0%BC%E6%89%98%C2%B7%E5%A2%A8%E7%B4%A2%E9%87%8C%E5%B0%BC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%B0%BC%E6%89%98%C2%B7%E5%A2%A8%E7%B4%A2%E9%87%8C%E5%B0%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B4%9D%E5%B0%BC%E6%89%98%C2%B7%E5%A2%A8%E7%B4%A2%E9%87%8C%E5%B0%BC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%B0%BC%E6%89%98%C2%B7%E5%A2%A8%E7%B4%A2%E9%87%8C%E5%B0%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B4%9D%E5%B0%BC%E6%89%98%C2%B7%E5%A2%A8%E7%B4%A2%E9%87%8C%E5%B0%BC",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E5%B0%BC%E6%89%98%C2%B7%E5%A2%A8%E7%B4%A2%E9%87%8C%E5%B0%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B4%9D%E5%B0%BC%E6%89%98%C2%B7%E5%A2%A8%E7%B4%A2%E9%87%8C%E5%B0%BC"
+      }
+     },
+     "extract": "贝尼托·阿米尔卡雷·安德烈亚·墨索里尼，義大利政治家和記者，曾於1922年至1943年間任意大利首相，為法西斯義大利獨裁者。他是意大利法西斯主義的「Duce」（即領袖），創建法西斯主义，在战间期推廣該主義至全球。\n",
+     "extract_html": "<p><b>贝尼托·阿米尔卡雷·安德烈亚·墨索里尼</b>，義大利政治家和記者，曾於1922年至1943年間任意大利首相，為法西斯義大利獨裁者。他是意大利法西斯主義的「Duce」（即領袖），創建法西斯主义，在战间期推廣該主義至全球。\n</p>",
+     "normalizedtitle": "贝尼托·墨索里尼"
+    }
+   ],
+   "year": 1943
+  },
+  {
+   "text": "清朝北洋水师与日本联合舰队在朝鲜丰岛近海交战（圖），打响甲午战争的首场战役。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1895年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1895年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7844",
+     "titles": {
+      "canonical": "1895年",
+      "normalized": "1895年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1895年</span></span>"
+     },
+     "pageid": 15421,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860444",
+     "tid": "92a37cf0-fbe0-11f1-82b3-ab042e320d89",
+     "timestamp": "2026-05-31T01:17:08Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1895%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1895%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1895%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1895%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1895%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1895%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1895%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1895%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1895年"
+    },
+    {
+     "type": "standard",
+     "title": "北洋水師",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北洋水師</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q702430",
+     "titles": {
+      "canonical": "北洋水師",
+      "normalized": "北洋水師",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北洋水師</span></span>"
+     },
+     "pageid": 98665,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/%E6%B5%B7%E5%86%9B%E5%85%AC%E6%89%80_-_panoramio.jpg/330px-%E6%B5%B7%E5%86%9B%E5%85%AC%E6%89%80_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/%E6%B5%B7%E5%86%9B%E5%85%AC%E6%89%80_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2048,
+      "height": 1536
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95772388",
+     "tid": "e3cc1ad0-f837-11f1-bfdf-a937f17a0c0e",
+     "timestamp": "2026-11-23T06:04:40Z",
+     "description": "清朝海軍隊伍",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E6%B0%B4%E5%B8%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E6%B0%B4%E5%B8%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E6%B0%B4%E5%B8%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E6%B4%8B%E6%B0%B4%E5%B8%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E6%B0%B4%E5%B8%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8C%97%E6%B4%8B%E6%B0%B4%E5%B8%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E6%B4%8B%E6%B0%B4%E5%B8%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E6%B4%8B%E6%B0%B4%E5%B8%AB"
+      }
+     },
+     "extract": "北洋水師是大清帝國建立的现代化海军，1880年代筹建，1888年12月17日在山东省威海卫刘公岛正式成立，根据《北洋海军章程》及李鸿章等官员奏折，其官方正式名称应为“北洋海军”，军事最高负责人职位为“北洋海军提督”。北洋水師是清朝新式海軍四支艦隊中規模最大、投資最巨者，规模一度號稱為世界第八、亚洲第一。但北洋大臣兼直隸總督李鴻章與北洋水师提督丁汝昌对现代海战的残酷性缺乏认识，李鴻章的政敵戶部尚書翁同龢不給北洋艦隊撥款購買新艦與砲彈，及清政府內部存在的貪腐問題，导致这支清政府倾全国之力建構的近代化艦队，在甲午海戰中全军覆没。\n",
+     "extract_html": "<p><b>北洋水師</b>是大清帝國建立的现代化海军，1880年代筹建，1888年12月17日在山东省威海卫刘公岛正式成立，根据《北洋海军章程》及李鸿章等官员奏折，其官方正式名称应为“<b>北洋海军</b>”，军事最高负责人职位为“<b>北洋海军提督</b>”。北洋水師是清朝新式海軍四支艦隊中規模最大、投資最巨者，规模一度號稱為世界第八、亚洲第一。但北洋大臣兼直隸總督李鴻章與北洋水师提督丁汝昌对现代海战的残酷性缺乏认识，李鴻章的政敵戶部尚書翁同龢不給北洋艦隊撥款購買新艦與砲彈，及清政府內部存在的貪腐問題，导致这支清政府倾全国之力建構的近代化艦队，在甲午海戰中全军覆没。\n</p>",
+     "normalizedtitle": "北洋水師"
+    },
+    {
+     "type": "standard",
+     "title": "聯合艦隊",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合艦隊</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q697037",
+     "titles": {
+      "canonical": "聯合艦隊",
+      "normalized": "聯合艦隊",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合艦隊</span></span>"
+     },
+     "pageid": 397253,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Naval_Ensign_of_Japan.svg/langzh-330px-Naval_Ensign_of_Japan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Naval_Ensign_of_Japan.svg/langzh-960px-Naval_Ensign_of_Japan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93560637",
+     "tid": "c8f09050-fa81-11f1-9887-08ebc4f26c1d",
+     "timestamp": "2026-07-20T14:41:37Z",
+     "description": "大日本帝国时期海军舰队编制舰种",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E8%89%A6%E9%9A%8A"
+      }
+     },
+     "extract": "聯合艦隊，一般指大日本帝國海軍編成的艦隊種別之一，然亦可解釋為由二隊以上的獨立艦隊編成的海上作戰部隊，日本海军内部略稱GF。\n",
+     "extract_html": "<p><b>聯合艦隊</b>，一般指大日本帝國海軍編成的<span class=\"mw-disambig\">艦隊</span>種別之一，然亦可解釋為由二隊以上的獨立艦隊編成的海上作戰部隊，日本海军内部略稱GF。\n</p>",
+     "normalizedtitle": "聯合艦隊"
+    },
+    {
+     "type": "standard",
+     "title": "豐島海戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">豐島海戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q701890",
+     "titles": {
+      "canonical": "豐島海戰",
+      "normalized": "豐島海戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">豐島海戰</span></span>"
+     },
+     "pageid": 77899,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Battle_of_Phungdo.jpg/330px-Battle_of_Phungdo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 160
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Battle_of_Phungdo.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1553,
+      "height": 755
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95506472",
+     "tid": "9beed0d0-fa3b-11f1-95bf-90412f82aae6",
+     "timestamp": "2026-11-10T11:47:58Z",
+     "description": "中日甲午战争开局战役",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B1%90%E5%B3%B6%E6%B5%B7%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B1%90%E5%B3%B6%E6%B5%B7%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B1%90%E5%B3%B6%E6%B5%B7%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B1%90%E5%B3%B6%E6%B5%B7%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B1%90%E5%B3%B6%E6%B5%B7%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B1%90%E5%B3%B6%E6%B5%B7%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B1%90%E5%B3%B6%E6%B5%B7%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B1%90%E5%B3%B6%E6%B5%B7%E6%88%B0"
+      }
+     },
+     "extract": "豐島海戰（日方称豊島沖海戦）發生於公元1894年7月25日，是中日甲午战争黄海海战期間，在朝鮮牙山灣入口處的豐島（現屬韓國京畿道安山市檀園區）所發生的一次遭遇战，也是中日双方第一次海战，清廷戰敗，济远艦以小擊大、以一敌三，不敌败走，日舰在追击过程中遇到清军租用的英國运兵船高陞号，将其击沉，船上七百余名中外官兵除少數獲救之外，悉数遇难。\n",
+     "extract_html": "<p><b>豐島海戰</b>（日方称<span><span><b>豊島沖海戦</b></span></span>）發生於公元1894年7月25日，是中日甲午战争黄海海战期間，在朝鮮牙山灣入口處的<span class=\"ilh-all\"><span class=\"ilh-page\">豐島</span></span>（現屬韓國京畿道安山市檀園區）所發生的一次遭遇战，也是中日双方第一次海战，清廷戰敗，济远艦以小擊大、以一敌三，不敌败走，日舰在追击过程中遇到清军租用的英國运兵船高陞号，将其击沉，船上七百余名中外官兵除少數獲救之外，悉数遇难。\n</p>",
+     "normalizedtitle": "豐島海戰"
+    },
+    {
+     "type": "standard",
+     "title": "甲午战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">甲午战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q178687",
+     "titles": {
+      "canonical": "甲午战争",
+      "normalized": "甲午战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">甲午战争</span></span>"
+     },
+     "pageid": 43267,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/First_Sino-Japanese_War_-_Chinese_version.jpg/330px-First_Sino-Japanese_War_-_Chinese_version.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 431
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/74/First_Sino-Japanese_War_-_Chinese_version.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2000,
+      "height": 2615
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93973594",
+     "tid": "603275c0-fb93-11f1-8f5c-15c09a5717f8",
+     "timestamp": "2026-08-20T18:10:59Z",
+     "description": "19世纪末中国与日本之间爆发的海陆战争",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%94%B2%E5%8D%88%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%94%B2%E5%8D%88%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%94%B2%E5%8D%88%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%94%B2%E5%8D%88%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "甲午战争，又称第一次中日战争 、清日战争 或日清战争，是西元1894年7月至1895年4月间中国（清朝）与日本之间的一場大规模海陆联合战争。由于西元1894年是中国农历甲午年，因此被称为“甲午战争”。该场战争由日本策动，以朝鲜东学党起义为导火线，以丰岛海战为爆发标志，以中日《马关条约》的订立为终结。此战陆战主战场位于朝鲜半岛、辽东半岛及胶东半岛，海战主战场位于黄海。开战前，中日双方均进行了不同程度的西化，采买了大量欧洲生产的先进铁甲军舰及武器弹药，训练组建了近代化的海军部队，并派遣军事留学生赴西方学习。最终中国战败，被迫与日本签订《马关条约》，对日割地赔款、放弃藩属国并开放经贸资源。\n",
+     "extract_html": "<p><b>甲午战争</b>，又称<b>第一次中日战争</b> 、<b>清日战争</b> 或<b>日清战争</b>，是西元1894年7月至1895年4月间中国（清朝）与日本之间的一場大规模海陆联合战争。由于西元1894年是中国农历甲午年，因此被称为“甲午战争”。该场战争由日本策动，以朝鲜东学党起义为导火线，以丰岛海战为爆发标志，以中日《马关条约》的订立为终结。此战陆战主战场位于朝鲜半岛、辽东半岛及胶东半岛，海战主战场位于黄海。开战前，中日双方均进行了不同程度的西化，采买了大量欧洲生产的先进铁甲军舰及武器弹药，训练组建了近代化的海军部队，并派遣军事留学生赴西方学习。最终中国战败，被迫与日本签订《马关条约》，对日割地赔款、放弃藩属国并开放经贸资源。\n</p>",
+     "normalizedtitle": "甲午战争"
+    }
+   ],
+   "year": 1895
+  },
+  {
+   "text": "蘇格蘭國王詹姆士六世加冕為英格蘭國王詹姆士一世，英格蘭王國與蘇格蘭王國正式成为共主邦聯。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1603年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1603年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6735",
+     "titles": {
+      "canonical": "1603年",
+      "normalized": "1603年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1603年</span></span>"
+     },
+     "pageid": 15130,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856190",
+     "tid": "eda72190-fbe2-11f1-b028-f4b67fb5560e",
+     "timestamp": "2026-05-30T14:10:17Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1603%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1603%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1603%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1603%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1603%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1603%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1603%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1603%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1603年"
+    },
+    {
+     "type": "standard",
+     "title": "詹姆士六世及一世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">詹姆士六世及一世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q79972",
+     "titles": {
+      "canonical": "詹姆士六世及一世",
+      "normalized": "詹姆士六世及一世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">詹姆士六世及一世</span></span>"
+     },
+     "pageid": 64602,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/JamesIEngland.jpg/330px-JamesIEngland.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 557
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/63/JamesIEngland.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1750,
+      "height": 2952
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95379801",
+     "tid": "c8632f00-fbe2-11f1-ac2f-346867d7f1c8",
+     "timestamp": "2026-11-02T14:33:01Z",
+     "description": "蘇格蘭、英格蘭國王",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E5%A3%AB%E5%85%AD%E4%B8%96%E5%8F%8A%E4%B8%80%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E5%A3%AB%E5%85%AD%E4%B8%96%E5%8F%8A%E4%B8%80%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E5%A3%AB%E5%85%AD%E4%B8%96%E5%8F%8A%E4%B8%80%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A9%B9%E5%A7%86%E5%A3%AB%E5%85%AD%E4%B8%96%E5%8F%8A%E4%B8%80%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E5%A3%AB%E5%85%AD%E4%B8%96%E5%8F%8A%E4%B8%80%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A9%B9%E5%A7%86%E5%A3%AB%E5%85%AD%E4%B8%96%E5%8F%8A%E4%B8%80%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E5%A3%AB%E5%85%AD%E4%B8%96%E5%8F%8A%E4%B8%80%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A9%B9%E5%A7%86%E5%A3%AB%E5%85%AD%E4%B8%96%E5%8F%8A%E4%B8%80%E4%B8%96"
+      }
+     },
+     "extract": "詹姆士六世及一世 是英格蘭國王以及蘇格蘭國王。作为苏格兰国王，被稱为詹姆士六世，1567年7月24日到1625年3月27日在位。1603年终生未婚的英格蘭女王伊丽莎白一世逝世後，詹姆斯繼承英格蘭王位，稱詹姆士一世，1603年3月24日到1625年3月27日在位，開啟蘇格蘭、英格蘭及愛爾蘭共主邦聯的時代。占士一世本身也是一位多產作家，他著有《惡魔學》（Daemonologie）、《自由君主制的真正法則》 和《國王的天賦能力》 等作品。他也資助了聖經的英文翻譯（後來以他的名字命名為欽定版聖經），以及 1604 年對《公禱書》的修訂。\n",
+     "extract_html": "<p><b>詹姆士六世及一世</b> 是英格蘭國王以及蘇格蘭國王。作为苏格兰国王，被稱为<b>詹姆士六世</b>，1567年7月24日到1625年3月27日在位。1603年终生未婚的英格蘭女王伊丽莎白一世逝世後，詹姆斯繼承英格蘭王位，稱<b>詹姆士一世</b>，1603年3月24日到1625年3月27日在位，開啟蘇格蘭、英格蘭及愛爾蘭共主邦聯的時代。占士一世本身也是一位多產作家，他著有《惡魔學》（Daemonologie）、《自由君主制的真正法則》 和《國王的天賦能力》 等作品。他也資助了聖經的英文翻譯（後來以他的名字命名為欽定版聖經），以及 1604 年對《公禱書》的修訂。\n</p>",
+     "normalizedtitle": "詹姆士六世及一世"
+    },
+    {
+     "type": "standard",
+     "title": "英格蘭君主列表",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭君主列表</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q82850",
+     "titles": {
+      "canonical": "英格蘭君主列表",
+      "normalized": "英格蘭君主列表",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭君主列表</span></span>"
+     },
+     "pageid": 679592,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dahl%2C_Michael_-_Queen_Anne_-_NPG_6187.jpg/330px-Dahl%2C_Michael_-_Queen_Anne_-_NPG_6187.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 545
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Dahl%2C_Michael_-_Queen_Anne_-_NPG_6187.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2400,
+      "height": 3966
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96116312",
+     "tid": "da18b660-f918-11f1-90b0-fde6bee5f66c",
+     "timestamp": "2026-12-16T02:25:02Z",
+     "description": "維基媒體列表條目",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8"
+      }
+     },
+     "extract": "英格蘭君主 是英格蘭王國的国家元首。作为统一王国意义上的英格兰君主，其起源常追溯至10世纪的威塞克斯王朝，尤其是国王埃塞尔斯坦。927年，埃塞尔斯坦征服诺森布里亚，使英格兰主要地区由同一君主统治，被视为第一位真正意义上的英格兰国王。英格兰王国作为独立主权国家延续至1707年，该年英格兰与苏格兰通过《聯合法令》合并，组成大不列颠王国，英格兰君主头衔也随之并入大不列颠。\n",
+     "extract_html": "<p><b>英格蘭君主</b> 是英格蘭王國的国家元首。作为统一王国意义上的英格兰君主，其起源常追溯至10世纪的威塞克斯王朝，尤其是国王埃塞尔斯坦。927年，埃塞尔斯坦征服诺森布里亚，使英格兰主要地区由同一君主统治，被视为第一位真正意义上的英格兰国王。英格兰王国作为独立主权国家延续至1707年，该年英格兰与苏格兰通过《聯合法令》合并，组成大不列颠王国，英格兰君主头衔也随之并入大不列颠。\n</p>",
+     "normalizedtitle": "英格蘭君主列表"
+    },
+    {
+     "type": "standard",
+     "title": "英格蘭王國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭王國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q179876",
+     "titles": {
+      "canonical": "英格蘭王國",
+      "normalized": "英格蘭王國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭王國</span></span>"
+     },
+     "pageid": 330539,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/langzh-330px-Flag_of_England.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_England.svg/langzh-960px-Flag_of_England.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 800,
+      "height": 480
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94646395",
+     "tid": "9c0a2fd0-fbe2-11f1-9716-0fe7ef06200a",
+     "timestamp": "2026-09-29T14:42:47Z",
+     "description": "不列顛群島歷史主權王國（927-1649; 1660-1707）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E7%8E%8B%E5%9C%8B"
+      }
+     },
+     "extract": "英格兰王国 是西欧历史上的一个国家，地处大不列顛島南部，包含现今的英格兰与威尔士。王室的首要居所原本是汉普郡的温切斯特，但伦敦和格洛斯特被授予同样的地位——特别是伦敦，从1066年开始已经成为英格兰王国以及1707年聯合法令生效以来的英国事实上的首都。\n",
+     "extract_html": "<p><b>英格兰王国</b> 是西欧历史上的一个国家，地处大不列顛島南部，包含现今的英格兰与威尔士。王室的首要居所原本是汉普郡的温切斯特，但伦敦和格洛斯特被授予同样的地位——特别是伦敦，从1066年开始已经成为英格兰王国以及1707年聯合法令生效以来的英国事实上的首都。\n</p>",
+     "normalizedtitle": "英格蘭王國"
+    },
+    {
+     "type": "standard",
+     "title": "苏格兰王国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏格兰王国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q230791",
+     "titles": {
+      "canonical": "苏格兰王国",
+      "normalized": "苏格兰王国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏格兰王国</span></span>"
+     },
+     "pageid": 608728,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Scotland.svg/langzh-330px-Flag_of_Scotland.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Flag_of_Scotland.svg/langzh-1280px-Flag_of_Scotland.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92958835",
+     "tid": "015bed80-f82b-11f1-b13b-04529a5b966a",
+     "timestamp": "2026-06-05T13:28:39Z",
+     "description": "历史国家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%A0%BC%E5%85%B0%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%A0%BC%E5%85%B0%E7%8E%8B%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%A0%BC%E5%85%B0%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%8F%E6%A0%BC%E5%85%B0%E7%8E%8B%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%A0%BC%E5%85%B0%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%8F%E6%A0%BC%E5%85%B0%E7%8E%8B%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E6%A0%BC%E5%85%B0%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%8F%E6%A0%BC%E5%85%B0%E7%8E%8B%E5%9B%BD"
+      }
+     },
+     "extract": "苏格兰王国 是位于西欧的一个古国，最大版图包括大不列颠岛北部以及周围的数个群岛，即今天联合王国苏格兰地区的范畴。苏格兰王国最早约出现于公元843年以后。1707年，苏格兰王国与英格兰王国正式合并，成为现在的联合王国（英国）的主要组成部分，王国从此消失。1700年左右，王国总人口约为110万。王国的主要行政中心在爱丁堡市。\n",
+     "extract_html": "<p><b>苏格兰王国</b> 是位于西欧的一个古国，最大版图包括大不列颠岛北部以及周围的数个群岛，即今天联合王国苏格兰地区的范畴。苏格兰王国最早约出现于公元843年以后。1707年，苏格兰王国与英格兰王国正式合并，成为现在的联合王国（英国）的主要组成部分，王国从此消失。1700年左右，王国总人口约为110万。王国的主要行政中心在爱丁堡市。\n</p>",
+     "normalizedtitle": "苏格兰王国"
+    },
+    {
+     "type": "standard",
+     "title": "王室联合",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">王室联合</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2732400",
+     "titles": {
+      "canonical": "王室联合",
+      "normalized": "王室联合",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">王室联合</span></span>"
+     },
+     "pageid": 4823054,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96033353",
+     "tid": "ed4f8bb0-fbe2-11f1-8146-4c16ba715623",
+     "timestamp": "2026-12-09T01:55:10Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%A4%E8%81%94%E5%90%88",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%A4%E8%81%94%E5%90%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%A4%E8%81%94%E5%90%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%8E%8B%E5%AE%A4%E8%81%94%E5%90%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%A4%E8%81%94%E5%90%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%8E%8B%E5%AE%A4%E8%81%94%E5%90%88",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E5%AE%A4%E8%81%94%E5%90%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%8E%8B%E5%AE%A4%E8%81%94%E5%90%88"
+      }
+     },
+     "extract": "《1603年王室联合》，也称为《1603年联合法令》，于1603年3月24日实行。英格兰女王伊丽莎白一世指定苏格兰国王詹姆斯六世为其继承人后驾崩。随后苏格兰国王詹姆斯六世即位为英格兰国王詹姆斯一世。 此项法令出台之後，苏格兰王国、英格兰王国、愛爾蘭王國自1603年起成爲共主邦聯。\n",
+     "extract_html": "<p>《<b>1603年王室联合</b>》，也称为《<b>1603年联合法令</b>》，于1603年3月24日实行。英格兰女王伊丽莎白一世指定苏格兰国王詹姆斯六世为其继承人后驾崩。随后苏格兰国王詹姆斯六世即位为英格兰国王詹姆斯一世。 此项法令出台之後，苏格兰王国、英格兰王国、愛爾蘭王國自1603年起成爲共主邦聯。\n</p>",
+     "normalizedtitle": "王室联合"
+    }
+   ],
+   "year": 1603
+  },
+  {
+   "text": "阿風索一世率領軍隊在奧里基戰役中擊敗穆拉比特王朝軍隊，並宣布建立葡萄牙王國。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1139年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1139年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19608",
+     "titles": {
+      "canonical": "1139年",
+      "normalized": "1139年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1139年</span></span>"
+     },
+     "pageid": 14661,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92796560",
+     "tid": "6c7df380-fb5d-11f1-b18d-3b2e6923c734",
+     "timestamp": "2026-05-25T22:51:13Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1139%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1139%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1139%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1139%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1139%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1139%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1139%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1139%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1139年"
+    },
+    {
+     "type": "standard",
+     "title": "阿方索一世_(葡萄牙)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿方索一世 (葡萄牙)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q587697",
+     "titles": {
+      "canonical": "阿方索一世_(葡萄牙)",
+      "normalized": "阿方索一世 (葡萄牙)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿方索一世 (葡萄牙)</span></span>"
+     },
+     "pageid": 129112,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/D._Afonso_Henriques_-_Compendio_de_cr%C3%B3nicas_de_reyes_%28Biblioteca_Nacional_de_Espa%C3%B1a%29.png/330px-D._Afonso_Henriques_-_Compendio_de_cr%C3%B3nicas_de_reyes_%28Biblioteca_Nacional_de_Espa%C3%B1a%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 530
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0d/D._Afonso_Henriques_-_Compendio_de_cr%C3%B3nicas_de_reyes_%28Biblioteca_Nacional_de_Espa%C3%B1a%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 896,
+      "height": 1438
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91980567",
+     "tid": "9db772a0-fb8a-11f1-ae87-a07ce55c6da8",
+     "timestamp": "2026-03-21T11:32:05Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%E4%B8%80%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%E4%B8%80%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%E4%B8%80%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%96%B9%E7%B4%A2%E4%B8%80%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%E4%B8%80%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%96%B9%E7%B4%A2%E4%B8%80%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%E4%B8%80%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%96%B9%E7%B4%A2%E4%B8%80%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)"
+      }
+     },
+     "extract": "阿方索一世·恩里克斯，外号征服者，澳門又作殷豐素，葡萄牙独立后的第一个國王（1139年－1185年在位）。\n",
+     "extract_html": "<p><b>阿方索一世·恩里克斯</b>，外号<b>征服者</b>，澳門又作<b>殷豐素</b>，葡萄牙独立后的第一个國王（1139年－1185年在位）。\n</p>",
+     "normalizedtitle": "阿方索一世 (葡萄牙)"
+    },
+    {
+     "type": "standard",
+     "title": "穆拉比特王朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">穆拉比特王朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q75613",
+     "titles": {
+      "canonical": "穆拉比特王朝",
+      "normalized": "穆拉比特王朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">穆拉比特王朝</span></span>"
+     },
+     "pageid": 242306,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/AlmoravidEmirate_%28orthographic_projection%29.svg/langzh-330px-AlmoravidEmirate_%28orthographic_projection%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/AlmoravidEmirate_%28orthographic_projection%29.svg/langzh-960px-AlmoravidEmirate_%28orthographic_projection%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 550,
+      "height": 550
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95363476",
+     "tid": "321094b0-fb57-11f1-9a40-c7aeb01ef2ea",
+     "timestamp": "2026-11-01T12:22:36Z",
+     "description": "历史国家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8B%89%E6%AF%94%E7%89%B9%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8B%89%E6%AF%94%E7%89%B9%E7%8E%8B%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8B%89%E6%AF%94%E7%89%B9%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A9%86%E6%8B%89%E6%AF%94%E7%89%B9%E7%8E%8B%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8B%89%E6%AF%94%E7%89%B9%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A9%86%E6%8B%89%E6%AF%94%E7%89%B9%E7%8E%8B%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A9%86%E6%8B%89%E6%AF%94%E7%89%B9%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A9%86%E6%8B%89%E6%AF%94%E7%89%B9%E7%8E%8B%E6%9C%9D"
+      }
+     },
+     "extract": "穆拉比特王朝，又译阿尔摩拉维德王朝，是11至12世紀橫跨非洲西北部和歐洲西南部的一個伊斯蘭教國家，首都位於马拉喀什。穆拉比特王朝最初诞生于一场致力于在沙漠部落间传播正统伊斯兰教义的部落战争，创立者是來自柏柏尔部落的马立克派神学家阿卜杜拉·本·亚辛。\n",
+     "extract_html": "<p><b>穆拉比特王朝</b>，又译<b>阿尔摩拉维德王朝</b>，是11至12世紀橫跨非洲西北部和歐洲西南部的一個伊斯蘭教國家，首都位於马拉喀什。穆拉比特王朝最初诞生于一场致力于在沙漠部落间传播正统伊斯兰教义的部落战争，创立者是來自柏柏尔部落的马立克派神学家阿卜杜拉·本·亚辛。\n</p>",
+     "normalizedtitle": "穆拉比特王朝"
+    },
+    {
+     "type": "standard",
+     "title": "葡萄牙王國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">葡萄牙王國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q45670",
+     "titles": {
+      "canonical": "葡萄牙王國",
+      "normalized": "葡萄牙王國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">葡萄牙王國</span></span>"
+     },
+     "pageid": 528472,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_Portugal_%281830%E2%80%931910%29.svg/langzh-330px-Flag_of_Portugal_%281830%E2%80%931910%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Flag_of_Portugal_%281830%E2%80%931910%29.svg/langzh-3840px-Flag_of_Portugal_%281830%E2%80%931910%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 2100,
+      "height": 1400
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94759807",
+     "tid": "3eddc0f0-fba2-11f1-82b6-269a982ef25b",
+     "timestamp": "2026-10-04T21:13:26Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E7%8E%8B%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%91%A1%E8%90%84%E7%89%99%E7%8E%8B%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%91%A1%E8%90%84%E7%89%99%E7%8E%8B%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%91%A1%E8%90%84%E7%89%99%E7%8E%8B%E5%9C%8B"
+      }
+     },
+     "extract": "葡萄牙及阿爾加維王國 是位於南欧伊比利亚半岛西部的一个君主制国家，是現今葡萄牙共和國的前身。王國存在於1139年至1910年間，歷經四個王朝，依次是勃艮第王朝、阿維斯王朝、費利佩王朝和布拉干萨王朝。\n",
+     "extract_html": "<p><b>葡萄牙及阿爾加維王國</b> 是位於南欧伊比利亚半岛西部的一个君主制国家，是現今葡萄牙共和國的前身。王國存在於1139年至1910年間，歷經四個王朝，依次是勃艮第王朝、阿維斯王朝、費利佩王朝和布拉干萨王朝。\n</p>",
+     "normalizedtitle": "葡萄牙王國"
+    }
+   ],
+   "year": 1139
+  }
+ ]
+}

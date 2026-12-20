@@ -1,0 +1,1090 @@
+{
+ "selected": [
+  {
+   "text": "為了讓與太陽日實際情況相符，國際時間局第一次引入閏秒調整系統。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1972年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1972年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2476",
+     "titles": {
+      "canonical": "1972年",
+      "normalized": "1972年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1972年</span></span>"
+     },
+     "pageid": 12029,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96086548",
+     "tid": "68e44020-f82a-11f1-84f2-0f3e29c6f128",
+     "timestamp": "2026-12-13T12:29:37Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1972%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1972%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1972%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1972%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1972%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1972%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1972%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1972%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1972年"
+    },
+    {
+     "type": "standard",
+     "title": "协调世界时",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">协调世界时</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1536",
+     "titles": {
+      "canonical": "协调世界时",
+      "normalized": "协调世界时",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">协调世界时</span></span>"
+     },
+     "pageid": 1343,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/World_Time_Zones_Map.png/330px-World_Time_Zones_Map.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 178
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/World_Time_Zones_Map.png/3840px-World_Time_Zones_Map.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4000,
+      "height": 2157
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95280851",
+     "tid": "bde32f40-f8f3-11f1-8ad5-4be921d4fb22",
+     "timestamp": "2026-10-26T10:47:57Z",
+     "description": "世界主要時間標準",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%8F%E8%B0%83%E4%B8%96%E7%95%8C%E6%97%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%8F%E8%B0%83%E4%B8%96%E7%95%8C%E6%97%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%8F%E8%B0%83%E4%B8%96%E7%95%8C%E6%97%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%8F%E8%B0%83%E4%B8%96%E7%95%8C%E6%97%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%8F%E8%B0%83%E4%B8%96%E7%95%8C%E6%97%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%8F%E8%B0%83%E4%B8%96%E7%95%8C%E6%97%B6",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%8F%E8%B0%83%E4%B8%96%E7%95%8C%E6%97%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%8F%E8%B0%83%E4%B8%96%E7%95%8C%E6%97%B6"
+      }
+     },
+     "extract": "协调世界时 是最主要的世界時間標準，其以原子时的秒长为基础，在时刻上尽量接近于格林尼治标准时间。台灣採用CNS 7648的《資料元及交換格式–資訊交換–日期及時間的表示法》 稱之為「世界協調時間」。\n",
+     "extract_html": "<p><b>协调世界时</b> 是最主要的世界時間標準，其以原子时的秒长为基础，在时刻上尽量接近于<b>格林尼治标准时间</b>。台灣採用CNS 7648的《資料元及交換格式–資訊交換–日期及時間的表示法》 稱之為「世界協調時間」。\n</p>",
+     "normalizedtitle": "协调世界时"
+    },
+    {
+     "type": "standard",
+     "title": "闰秒",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">闰秒</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q194230",
+     "titles": {
+      "canonical": "闰秒",
+      "normalized": "闰秒",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">闰秒</span></span>"
+     },
+     "pageid": 98330,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Leapsecond2016.png/330px-Leapsecond2016.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 173
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/Leapsecond2016.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 684,
+      "height": 359
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95957926",
+     "tid": "aa533570-fb63-11f1-98e6-f6145f8971f2",
+     "timestamp": "2026-12-03T02:39:57Z",
+     "description": "協定世界時與世界時之差異的調整用秒",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%97%B0%E7%A7%92",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%97%B0%E7%A7%92?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%97%B0%E7%A7%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%97%B0%E7%A7%92"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%97%B0%E7%A7%92",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%97%B0%E7%A7%92",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%97%B0%E7%A7%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%97%B0%E7%A7%92"
+      }
+     },
+     "extract": "閏秒 是1972年至2016年間，為了彌補國際原子時（TAI）與觀測太陽時（UT1）之間的差異，而不定期對協調世界時（UTC）進行的一秒鐘調整。國際原子時由原子鐘精確測定，而觀測太陽時則會受到地球自轉的不規則變化及長期減速的影響。\n",
+     "extract_html": "<p><b>閏秒</b> 是1972年至2016年間，為了彌補國際原子時（TAI）與觀測太陽時（UT1）之間的差異，而不定期對協調世界時（UTC）進行的一秒鐘調整。國際原子時由原子鐘精確測定，而觀測太陽時則會受到地球自轉的不規則變化及長期減速的影響。\n</p>",
+     "normalizedtitle": "闰秒"
+    }
+   ],
+   "year": 1972
+  },
+  {
+   "text": "阿道夫·派遣德國納粹黨打擊恩斯特·羅姆等衝鋒隊成員，造成至少85人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1934年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1934年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18714",
+     "titles": {
+      "canonical": "1934年",
+      "normalized": "1934年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1934年</span></span>"
+     },
+     "pageid": 36577,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96000516",
+     "tid": "eea631a0-f82a-11f1-ad88-5a9fcdaadb59",
+     "timestamp": "2026-12-06T08:42:16Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1934%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1934%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1934%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1934%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1934%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1934%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1934%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1934%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1934年"
+    },
+    {
+     "type": "standard",
+     "title": "阿道夫·希特勒",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿道夫·希特勒</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q352",
+     "titles": {
+      "canonical": "阿道夫·希特勒",
+      "normalized": "阿道夫·希特勒",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿道夫·希特勒</span></span>"
+     },
+     "pageid": 2306,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Bundesarchiv_Bild_183-H1216-0500-002%2C_Adolf_Hitler.jpg/330px-Bundesarchiv_Bild_183-H1216-0500-002%2C_Adolf_Hitler.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 500
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bundesarchiv_Bild_183-H1216-0500-002%2C_Adolf_Hitler.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 528,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997586",
+     "tid": "536654f0-fb8a-11f1-bac1-339397a5ca95",
+     "timestamp": "2026-12-06T04:28:14Z",
+     "description": "前任德國元首",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92"
+      }
+     },
+     "extract": "阿道夫·希特勒，德国政治家和纳粹党领袖，曾於1933年至1945年間任德国总理，於1934年至1945年兼任德国元首。他於1939年9月发动波兰战役，引發第二次世界大战，並在戰爭期間主導策劃德軍軍事行動及纳粹大屠杀，導致約600萬猶太人喪生和上千萬其他平民死亡。\n",
+     "extract_html": "<p><b>阿道夫·希特勒</b>，德国政治家和纳粹党领袖，曾於1933年至1945年間任德国总理，於1934年至1945年兼任德国元首。他於1939年9月发动波兰战役，引發第二次世界大战，並在戰爭期間主導策劃德軍軍事行動及纳粹大屠杀，導致約600萬猶太人喪生和上千萬其他平民死亡。\n</p>",
+     "normalizedtitle": "阿道夫·希特勒"
+    },
+    {
+     "type": "standard",
+     "title": "纳粹党",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">纳粹党</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7320",
+     "titles": {
+      "canonical": "纳粹党",
+      "normalized": "纳粹党",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">纳粹党</span></span>"
+     },
+     "pageid": 9194,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Parteiadler_Nationalsozialistische_Deutsche_Arbeiterpartei_%281933%E2%80%931945%29.svg/langzh-330px-Parteiadler_Nationalsozialistische_Deutsche_Arbeiterpartei_%281933%E2%80%931945%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 215
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Parteiadler_Nationalsozialistische_Deutsche_Arbeiterpartei_%281933%E2%80%931945%29.svg/langzh-1920px-Parteiadler_Nationalsozialistische_Deutsche_Arbeiterpartei_%281933%E2%80%931945%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1297,
+      "height": 846
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96018256",
+     "tid": "e388f070-fbde-11f1-8102-2312477ec20e",
+     "timestamp": "2026-12-07T17:11:30Z",
+     "description": "20世紀初的德國極右翼政黨",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E7%B2%B9%E5%85%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E7%B2%B9%E5%85%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E7%B2%B9%E5%85%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%B3%E7%B2%B9%E5%85%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E7%B2%B9%E5%85%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%B3%E7%B2%B9%E5%85%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%B3%E7%B2%B9%E5%85%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%B3%E7%B2%B9%E5%85%9A"
+      }
+     },
+     "extract": "国家社会主义德国工人党，簡稱國社黨，通稱納粹黨，舊譯南尖黨，是20世紀前半葉的一個德國極右翼政黨，創立於魏瑪共和時代，前身為於1919年創立的德國工人黨，於1920年更名。首任領袖是安東·德萊克斯勒，後由阿道夫·希特勒所領導。納粹黨在1932年的德國議會選舉中獲勝。希特勒也於1933年出任德國總理，次年兼任元首。納粹黨執政後，威瑪共和時代結束，德國進入希特勒獨裁時代，通稱納粹德國或第三帝國。1945年5月德國在第二次世界大戰中戰敗及由盟國占領後，以盟國管制理事會第2號法令將納粹黨解散。納粹來自术语Nazi，為「国家社会主义」或者“民族社会主义” 的簡寫。\n",
+     "extract_html": "<p><b>国家社会主义德国工人党</b>，簡稱<b>國社黨</b>，通稱<b>納粹黨</b>，舊譯<b>南尖黨</b>，是20世紀前半葉的一個德國極右翼政黨，創立於魏瑪共和時代，前身為於1919年創立的德國工人黨，於1920年更名。首任領袖是安東·德萊克斯勒，後由阿道夫·希特勒所領導。納粹黨在1932年的德國議會選舉中獲勝。希特勒也於1933年出任德國總理，次年兼任元首。納粹黨執政後，威瑪共和時代結束，德國進入希特勒獨裁時代，通稱納粹德國或第三帝國。1945年5月德國在第二次世界大戰中戰敗及由盟國占領後，以盟國管制理事會第2號法令將納粹黨解散。納粹來自术语<span><span><b>Nazi</b></span></span>，為「国家社会主义」或者“民族社会主义” 的簡寫。\n</p>",
+     "normalizedtitle": "纳粹党"
+    },
+    {
+     "type": "standard",
+     "title": "党卫队",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">党卫队</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q44687",
+     "titles": {
+      "canonical": "党卫队",
+      "normalized": "党卫队",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">党卫队</span></span>"
+     },
+     "pageid": 76135,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Flag_of_the_Schutzstaffel.svg/langzh-330px-Flag_of_the_Schutzstaffel.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Flag_of_the_Schutzstaffel.svg/langzh-960px-Flag_of_the_Schutzstaffel.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 341
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94344484",
+     "tid": "feebd0b0-fac3-11f1-b2c1-f3b7276fd3ef",
+     "timestamp": "2026-09-13T20:05:47Z",
+     "description": "阿道夫·希特拉和納粹黨的主要准軍事組織",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%9A%E5%8D%AB%E9%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%9A%E5%8D%AB%E9%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%9A%E5%8D%AB%E9%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%9A%E5%8D%AB%E9%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%9A%E5%8D%AB%E9%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%9A%E5%8D%AB%E9%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%9A%E5%8D%AB%E9%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%9A%E5%8D%AB%E9%98%9F"
+      }
+     },
+     "extract": "黨衛隊，為德國納粹黨內負責監察黨紀及對黨魁個人忠誠、以及執行黨中央（黨魁）決策命令的分部。其前身為希特勒的個人衛隊，於長刀之夜後兼併失勢的衝鋒隊建制而正式成型。 \n",
+     "extract_html": "<p><b>黨衛隊</b>，為德國納粹黨內負責監察黨紀及對黨魁個人忠誠、以及執行黨中央（黨魁）決策命令的分部。其前身為希特勒的個人衛隊，於長刀之夜後兼併失勢的衝鋒隊建制而正式成型。 \n</p>",
+     "normalizedtitle": "党卫队"
+    },
+    {
+     "type": "standard",
+     "title": "恩斯特·罗姆",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">恩斯特·罗姆</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q58583",
+     "titles": {
+      "canonical": "恩斯特·罗姆",
+      "normalized": "恩斯特·罗姆",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">恩斯特·罗姆</span></span>"
+     },
+     "pageid": 227779,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Bundesarchiv_Bild_102-15282A%2C_Ernst_R%C3%B6hm.jpg/330px-Bundesarchiv_Bild_102-15282A%2C_Ernst_R%C3%B6hm.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 466
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Bundesarchiv_Bild_102-15282A%2C_Ernst_R%C3%B6hm.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 567,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91985215",
+     "tid": "0a3f1ff0-f9d7-11f1-ad7c-308afc4f5d8b",
+     "timestamp": "2026-03-21T16:14:05Z",
+     "description": "纳粹德国冲锋队领导人",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%81%A9%E6%96%AF%E7%89%B9%C2%B7%E7%BD%97%E5%A7%86",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%81%A9%E6%96%AF%E7%89%B9%C2%B7%E7%BD%97%E5%A7%86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%81%A9%E6%96%AF%E7%89%B9%C2%B7%E7%BD%97%E5%A7%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%81%A9%E6%96%AF%E7%89%B9%C2%B7%E7%BD%97%E5%A7%86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%81%A9%E6%96%AF%E7%89%B9%C2%B7%E7%BD%97%E5%A7%86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%81%A9%E6%96%AF%E7%89%B9%C2%B7%E7%BD%97%E5%A7%86",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%81%A9%E6%96%AF%E7%89%B9%C2%B7%E7%BD%97%E5%A7%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%81%A9%E6%96%AF%E7%89%B9%C2%B7%E7%BD%97%E5%A7%86"
+      }
+     },
+     "extract": "恩斯特·尤利乌斯·金特·羅姆，是德国纳粹运动早期高层人士，衝鋒隊的组织者。在纳粹党在德国执政之后，罗姆希望发起二次革命，将商界、社会界和政治界的精英从德国经济政治的权力职位上赶出去。其更加激进的社会主义倾向越发明显，与纳粹党领袖希特勒政见越发不合。最终，希特勒在1934年的「長刀之夜」中将其谋杀，并捏造了其企图政变的阴谋。此后，纳粹党便彻底走上了个人独裁的道路。\n",
+     "extract_html": "<p><b>恩斯特·尤利乌斯·金特·羅姆</b>，是德国纳粹运动早期高层人士，衝鋒隊的组织者。在纳粹党在德国执政之后，罗姆希望发起二次革命，将商界、社会界和政治界的精英从德国经济政治的权力职位上赶出去。其更加激进的社会主义倾向越发明显，与纳粹党领袖希特勒政见越发不合。最终，希特勒在1934年的「長刀之夜」中将其谋杀，并捏造了其企图政变的阴谋。此后，纳粹党便彻底走上了个人独裁的道路。\n</p>",
+     "normalizedtitle": "恩斯特·罗姆"
+    },
+    {
+     "type": "standard",
+     "title": "长刀之夜",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">长刀之夜</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q130783",
+     "titles": {
+      "canonical": "长刀之夜",
+      "normalized": "长刀之夜",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">长刀之夜</span></span>"
+     },
+     "pageid": 224828,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Bundesarchiv_Bild_102-14886%2C_Kurt_Daluege%2C_Heinrich_Himmler%2C_Ernst_R%C3%B6hm.jpg/330px-Bundesarchiv_Bild_102-14886%2C_Kurt_Daluege%2C_Heinrich_Himmler%2C_Ernst_R%C3%B6hm.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 233
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bundesarchiv_Bild_102-14886%2C_Kurt_Daluege%2C_Heinrich_Himmler%2C_Ernst_R%C3%B6hm.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 564
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94277437",
+     "tid": "d5e79e60-fb5e-11f1-9998-85c505a18c2d",
+     "timestamp": "2026-09-10T09:05:50Z",
+     "description": "纳粹党领袖兼德国元首希特勒为肃清罗姆领导下的纳粹冲锋队而发起的武力政变事件",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%88%80%E4%B9%8B%E5%A4%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%88%80%E4%B9%8B%E5%A4%9C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%88%80%E4%B9%8B%E5%A4%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%95%BF%E5%88%80%E4%B9%8B%E5%A4%9C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%88%80%E4%B9%8B%E5%A4%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%95%BF%E5%88%80%E4%B9%8B%E5%A4%9C",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%95%BF%E5%88%80%E4%B9%8B%E5%A4%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%95%BF%E5%88%80%E4%B9%8B%E5%A4%9C"
+      }
+     },
+     "extract": "長刀之夜 或蜂鳥行動，又称血洗冲锋队，在德語中按当时纳粹党宣传的口径，作为历史术语稱为羅姆政變，是一個發生於德國1934年6月30日至7月2日的清算行動，納粹政權進行了一系列對保守勢力和黨內的政治清洗，大多數被清算的黨員為納粹衝鋒隊成員。\n",
+     "extract_html": "<p><b>長刀之夜</b> 或<b>蜂鳥行動</b>，又称<b>血洗冲锋队</b>，在德語中按当时纳粹党宣传的口径，作为历史术语稱为<b>羅姆政變</b>，是一個發生於德國1934年6月30日至7月2日的清算行動，納粹政權進行了一系列對保守勢力和黨內的政治清洗，大多數被清算的黨員為納粹衝鋒隊成員。\n</p>",
+     "normalizedtitle": "长刀之夜"
+    }
+   ],
+   "year": 1934
+  },
+  {
+   "text": "俄羅斯西伯利亞石泉河附近發生大爆炸，2,150多平方公里的森林焚毀傾倒。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1908年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1908年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2056",
+     "titles": {
+      "canonical": "1908年",
+      "normalized": "1908年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1908年</span></span>"
+     },
+     "pageid": 36009,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95816723",
+     "tid": "ee4218a0-f82a-11f1-ab63-b2fc6e9343fb",
+     "timestamp": "2026-11-25T09:03:11Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1908%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1908%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1908%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1908%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1908%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1908%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1908%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1908%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1908年"
+    },
+    {
+     "type": "standard",
+     "title": "西伯利亚",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西伯利亚</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5428",
+     "titles": {
+      "canonical": "西伯利亚",
+      "normalized": "西伯利亚",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西伯利亚</span></span>"
+     },
+     "pageid": 11126,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Siberia_%28orthographic_projection%29.svg/langzh-330px-Siberia_%28orthographic_projection%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Siberia_%28orthographic_projection%29.svg/langzh-960px-Siberia_%28orthographic_projection%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 600,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95437756",
+     "tid": "cc34cfe0-f691-11f1-a58d-80f0a7c40acc",
+     "timestamp": "2026-11-07T06:02:35Z",
+     "description": "烏拉爾以東的俄羅斯領土",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 60,
+      "lon": 105
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E4%BC%AF%E5%88%A9%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E4%BC%AF%E5%88%A9%E4%BA%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E4%BC%AF%E5%88%A9%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E4%BC%AF%E5%88%A9%E4%BA%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E4%BC%AF%E5%88%A9%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E4%BC%AF%E5%88%A9%E4%BA%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E4%BC%AF%E5%88%A9%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E4%BC%AF%E5%88%A9%E4%BA%9A"
+      }
+     },
+     "extract": "西伯利亞，又名「羅荒野」、「沉睡之地」、「鮮卑利亞」、「錫伯利亞」，是烏拉山脈以東廣大地區之總稱，佔北亚的大部分，面積超过1310万平方千米，東至太平洋、北至北冰洋、南至中亚北部。自16世纪下半叶以来至今属于俄罗斯，相當於俄國領土总面积的75％，不過仅占该国五分之一的人口。此外，中國部分朝代（唐、元、明、清等）、蒙古帝國、渤海国、高句丽、西伯利亞汗國過去也都有統治或佔領部分西伯利亞領土。\n",
+     "extract_html": "<p><b>西伯利亞</b>，又名「<b>羅荒野</b>」、「<b>沉睡之地</b>」、「<b>鮮卑利亞</b>」、「<b>錫伯利亞</b>」，是烏拉山脈以東廣大地區之總稱，佔北亚的大部分，面積超过1310万平方千米，東至太平洋、北至北冰洋、南至中亚北部。自16世纪下半叶以来至今属于俄罗斯，相當於俄國領土总面积的75％，不過仅占该国五分之一的人口。此外，中國部分朝代（唐、元、明、清等）、蒙古帝國、渤海国、高句丽、西伯利亞汗國過去也都有統治或佔領部分西伯利亞領土。\n</p>",
+     "normalizedtitle": "西伯利亚"
+    },
+    {
+     "type": "standard",
+     "title": "石泉通古斯河",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">石泉通古斯河</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q26361",
+     "titles": {
+      "canonical": "石泉通古斯河",
+      "normalized": "石泉通古斯河",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">石泉通古斯河</span></span>"
+     },
+     "pageid": 794419,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Yeniseirivermap.png/330px-Yeniseirivermap.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 329
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Yeniseirivermap.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 988,
+      "height": 986
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94726303",
+     "tid": "09b3bc30-f950-11f1-8c41-d1a0e13d7879",
+     "timestamp": "2026-10-03T08:13:45Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B3%89%E9%80%9A%E5%8F%A4%E6%96%AF%E6%B2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B3%89%E9%80%9A%E5%8F%A4%E6%96%AF%E6%B2%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B3%89%E9%80%9A%E5%8F%A4%E6%96%AF%E6%B2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9F%B3%E6%B3%89%E9%80%9A%E5%8F%A4%E6%96%AF%E6%B2%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B3%89%E9%80%9A%E5%8F%A4%E6%96%AF%E6%B2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%9F%B3%E6%B3%89%E9%80%9A%E5%8F%A4%E6%96%AF%E6%B2%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B3%89%E9%80%9A%E5%8F%A4%E6%96%AF%E6%B2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9F%B3%E6%B3%89%E9%80%9A%E5%8F%A4%E6%96%AF%E6%B2%B3"
+      }
+     },
+     "extract": "石泉通古斯河，又稱中通古斯河，是叶尼塞河右岸主要支流之一，发源于中西伯利亚高原，在克拉斯诺亚尔斯克边疆区境内汇入叶尼塞河。该河全长1865公里，流域面积24万平方公里。1908年通古斯大爆炸即发生在该河流域。\n",
+     "extract_html": "<p><b>石泉通古斯河</b>，又稱<b>中通古斯河</b>，是叶尼塞河右岸主要支流之一，发源于中西伯利亚高原，在克拉斯诺亚尔斯克边疆区境内汇入叶尼塞河。该河全长1865公里，流域面积24万平方公里。1908年通古斯大爆炸即发生在该河流域。\n</p>",
+     "normalizedtitle": "石泉通古斯河"
+    },
+    {
+     "type": "standard",
+     "title": "通古斯大爆炸",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">通古斯大爆炸</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q125953",
+     "titles": {
+      "canonical": "通古斯大爆炸",
+      "normalized": "通古斯大爆炸",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">通古斯大爆炸</span></span>"
+     },
+     "pageid": 20769,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ru200007310039.jpg/330px-Ru200007310039.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 216
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Ru200007310039.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 917,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94748371",
+     "tid": "09838470-f950-11f1-9c32-992fa3f7da90",
+     "timestamp": "2026-10-04T08:31:35Z",
+     "description": "1908年6月俄国远东地区重大爆炸事件",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 60.91666667,
+      "lon": 101.95
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8F%A4%E6%96%AF%E5%A4%A7%E7%88%86%E7%82%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8F%A4%E6%96%AF%E5%A4%A7%E7%88%86%E7%82%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8F%A4%E6%96%AF%E5%A4%A7%E7%88%86%E7%82%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%80%9A%E5%8F%A4%E6%96%AF%E5%A4%A7%E7%88%86%E7%82%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8F%A4%E6%96%AF%E5%A4%A7%E7%88%86%E7%82%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%80%9A%E5%8F%A4%E6%96%AF%E5%A4%A7%E7%88%86%E7%82%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%80%9A%E5%8F%A4%E6%96%AF%E5%A4%A7%E7%88%86%E7%82%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%80%9A%E5%8F%A4%E6%96%AF%E5%A4%A7%E7%88%86%E7%82%B8"
+      }
+     },
+     "extract": "通古斯大爆炸 是当地时间1908年6月30日上午7時17分（格林威治標準時間1908年6月30日0:17）發生在俄羅斯西伯利亞葉尼塞省（現克拉斯诺亚尔斯克边疆区）上空的隕石空爆事件。爆炸發生於通古斯河附近、貝加爾湖西北方800公里處，北緯60.55度，東經101.57度，當時估計爆炸威力相當於2千萬噸TNT炸药，超過2,150平方公里內的8千萬棵樹焚毀倒下。目擊者的報告表明事件中至少有3人死亡。\n",
+     "extract_html": "<p><b>通古斯大爆炸</b> 是当地时间1908年6月30日上午7時17分（格林威治標準時間1908年6月30日0:17）發生在俄羅斯西伯利亞葉尼塞省（現克拉斯诺亚尔斯克边疆区）上空的隕石空爆事件。爆炸發生於通古斯河附近、貝加爾湖西北方800公里處，北緯60.55度，東經101.57度，當時估計爆炸威力相當於2千萬噸TNT炸药，超過2,150平方公里內的8千萬棵樹焚毀倒下。目擊者的報告表明事件中至少有3人死亡。\n</p>",
+     "normalizedtitle": "通古斯大爆炸"
+    }
+   ],
+   "year": 1908
+  },
+  {
+   "text": "德國物理學家阿爾伯特·愛因斯坦（圖）發表《論動體的電動力學》，首次提出狹義相對論。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1905年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1905年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2047",
+     "titles": {
+      "canonical": "1905年",
+      "normalized": "1905年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1905年</span></span>"
+     },
+     "pageid": 21136,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860470",
+     "tid": "51b8e160-faed-11f1-a0ac-9fae18a31576",
+     "timestamp": "2026-05-31T01:19:48Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1905%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1905%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1905%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1905年"
+    },
+    {
+     "type": "standard",
+     "title": "阿尔伯特·爱因斯坦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿尔伯特·爱因斯坦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q937",
+     "titles": {
+      "canonical": "阿尔伯特·爱因斯坦",
+      "normalized": "阿尔伯特·爱因斯坦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿尔伯特·爱因斯坦</span></span>"
+     },
+     "pageid": 9507,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Einstein_1921_by_F_Schmutzer_-_restoration.jpg/330px-Einstein_1921_by_F_Schmutzer_-_restoration.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 433
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Einstein_1921_by_F_Schmutzer_-_restoration.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2523,
+      "height": 3313
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94726183",
+     "tid": "d19d0af0-f651-11f1-9fe5-b23cfe090b1b",
+     "timestamp": "2026-10-03T08:06:53Z",
+     "description": "猶太裔美國物理學家，相對論創立者",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6"
+      }
+     },
+     "extract": "阿尔伯特·爱因斯坦，德国猶太裔理論物理學家，拥有瑞士和美国国籍。其创立了現代物理學的兩大支柱的相对论及量子力学，也是质能等价的發現者。他在科學哲學領域頗具影響力。因為“對理論物理的貢獻，特別是發現了光電效應的原理”，他榮獲1921年度的諾貝爾物理學獎。該發現為量子理論的建立踏出了關鍵性的一步。\n",
+     "extract_html": "<p><b>阿尔伯特·爱因斯坦</b>，德国猶太裔理論物理學家，拥有瑞士和美国国籍。其创立了現代物理學的兩大支柱的相对论及量子力学，也是质能等价的發現者。他在科學哲學領域頗具影響力。因為“對理論物理的貢獻，特別是發現了光電效應的原理”，他榮獲1921年度的諾貝爾物理學獎。該發現為量子理論的建立踏出了關鍵性的一步。\n</p>",
+     "normalizedtitle": "阿尔伯特·爱因斯坦"
+    },
+    {
+     "type": "standard",
+     "title": "論動體的電動力學",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">論動體的電動力學</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3020388",
+     "titles": {
+      "canonical": "論動體的電動力學",
+      "normalized": "論動體的電動力學",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">論動體的電動力學</span></span>"
+     },
+     "pageid": 214589,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88938664",
+     "tid": "78649660-f831-11f1-a695-b214a1410e39",
+     "timestamp": "2025-08-29T16:46:16Z",
+     "description": "科學文章",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AB%96%E5%8B%95%E9%AB%94%E7%9A%84%E9%9B%BB%E5%8B%95%E5%8A%9B%E5%AD%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%AB%96%E5%8B%95%E9%AB%94%E7%9A%84%E9%9B%BB%E5%8B%95%E5%8A%9B%E5%AD%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AB%96%E5%8B%95%E9%AB%94%E7%9A%84%E9%9B%BB%E5%8B%95%E5%8A%9B%E5%AD%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AB%96%E5%8B%95%E9%AB%94%E7%9A%84%E9%9B%BB%E5%8B%95%E5%8A%9B%E5%AD%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AB%96%E5%8B%95%E9%AB%94%E7%9A%84%E9%9B%BB%E5%8B%95%E5%8A%9B%E5%AD%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%AB%96%E5%8B%95%E9%AB%94%E7%9A%84%E9%9B%BB%E5%8B%95%E5%8A%9B%E5%AD%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AB%96%E5%8B%95%E9%AB%94%E7%9A%84%E9%9B%BB%E5%8B%95%E5%8A%9B%E5%AD%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AB%96%E5%8B%95%E9%AB%94%E7%9A%84%E9%9B%BB%E5%8B%95%E5%8A%9B%E5%AD%B8"
+      }
+     },
+     "extract": "《論動體的電動力學》 是阿爾伯特·愛因斯坦於1905年6月30日投稿於德國《物理年鑑》 發表的第一篇狹義相對論論文。\n",
+     "extract_html": "<p>《<b>論動體的電動力學</b>》 是阿爾伯特·愛因斯坦於1905年6月30日投稿於德國《物理年鑑》 發表的第一篇狹義相對論論文。\n</p>",
+     "normalizedtitle": "論動體的電動力學"
+    },
+    {
+     "type": "standard",
+     "title": "奇蹟年論文",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奇蹟年論文</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q51497",
+     "titles": {
+      "canonical": "奇蹟年論文",
+      "normalized": "奇蹟年論文",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奇蹟年論文</span></span>"
+     },
+     "pageid": 6859693,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Einstein_patentoffice.jpg/330px-Einstein_patentoffice.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 431
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Einstein_patentoffice.jpg/3840px-Einstein_patentoffice.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4360,
+      "height": 5699
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90170293",
+     "tid": "0cc649c0-fa08-11f1-8feb-a1d0f1cc895f",
+     "timestamp": "2025-11-22T06:10:40Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%AB%96%E6%96%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%AB%96%E6%96%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%AB%96%E6%96%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%AB%96%E6%96%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%AB%96%E6%96%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%AB%96%E6%96%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%AB%96%E6%96%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%87%E8%B9%9F%E5%B9%B4%E8%AB%96%E6%96%87"
+      }
+     },
+     "extract": "奇蹟年論文 指的是阿尔伯特·爱因斯坦在公元1905年在德國科學期刊《物理年鑑》所發表的四篇論文。這四篇論文推進了近代物理學的基礎，並且讓人重新理解空間、時間、質量與能量。公元1905年也因此被稱為愛因斯坦奇蹟年。\n",
+     "extract_html": "<p><b>奇蹟年論文</b> 指的是阿尔伯特·爱因斯坦在公元1905年在德國科學期刊《物理年鑑》所發表的四篇論文。這四篇論文推進了近代物理學的基礎，並且讓人重新理解空間、時間、質量與能量。公元1905年也因此被稱為愛因斯坦奇蹟年。\n</p>",
+     "normalizedtitle": "奇蹟年論文"
+    },
+    {
+     "type": "standard",
+     "title": "狭义相对论",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">狭义相对论</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11455",
+     "titles": {
+      "canonical": "狭义相对论",
+      "normalized": "狭义相对论",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">狭义相对论</span></span>"
+     },
+     "pageid": 11795,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/World_line_%28zh-hans%29.svg/langzh-330px-World_line_%28zh-hans%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 337
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/World_line_%28zh-hans%29.svg/langzh-960px-World_line_%28zh-hans%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 523
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95162454",
+     "tid": "d5101eb0-f9e0-11f1-90f9-72ce4a835810",
+     "timestamp": "2026-10-19T08:20:28Z",
+     "description": "爱因斯坦在1905年提出的，以狭义相对性原理和光速不变原理为基本假设的物理理论",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%8B%AD%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%8B%AD%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%8B%AD%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%8B%AD%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%8B%AD%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%8B%AD%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%8B%AD%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%8B%AD%E4%B9%89%E7%9B%B8%E5%AF%B9%E8%AE%BA"
+      }
+     },
+     "extract": "狭义相对论 是由阿尔伯特·爱因斯坦、亨德里克·洛仑兹和亨利·庞加莱等物理學家创立的一個應用在惯性参考系下的时空理论，是对牛顿时空观的拓展和修正。爱因斯坦在其於1905年完成的論文《論動體的電動力學》中提出了狭义相对论。\n",
+     "extract_html": "<p><b>狭义相对论</b> 是由阿尔伯特·爱因斯坦、亨德里克·洛仑兹和亨利·庞加莱等物理學家创立的一個應用在惯性参考系下的时空理论，是对牛顿时空观的拓展和修正。爱因斯坦在其於1905年完成的論文《論動體的電動力學》中提出了狭义相对论。\n</p>",
+     "normalizedtitle": "狭义相对论"
+    }
+   ],
+   "year": 1905
+  },
+  {
+   "text": "在歷經長達8年的興建，位在英國首都倫敦、橫跨泰晤士河的懸索橋倫敦塔橋正式啟用。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1894年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1894年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7843",
+     "titles": {
+      "canonical": "1894年",
+      "normalized": "1894年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1894年</span></span>"
+     },
+     "pageid": 15420,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Port_Arthur_Massacre.jpg/330px-Port_Arthur_Massacre.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 265
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/de/Port_Arthur_Massacre.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 502,
+      "height": 403
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860443",
+     "tid": "68d80b20-f82a-11f1-b7d7-0bc2acb31cd2",
+     "timestamp": "2026-05-31T01:17:02Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1894%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1894%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1894%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1894%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1894%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1894%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1894%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1894%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1894年"
+    },
+    {
+     "type": "standard",
+     "title": "伦敦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦敦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q84",
+     "titles": {
+      "canonical": "伦敦",
+      "normalized": "伦敦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦敦</span></span>"
+     },
+     "pageid": 3443,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/London_from_a_hot_air_balloon.jpg/330px-London_from_a_hot_air_balloon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 224
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/London_from_a_hot_air_balloon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3816,
+      "height": 2592
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93999849",
+     "tid": "768d99a0-fa38-11f1-8cb5-4ffd78d90917",
+     "timestamp": "2026-08-22T15:30:48Z",
+     "description": "英國的首都與最大城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%A6%E6%95%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%A6%E6%95%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%A6%E6%95%A6"
+      }
+     },
+     "extract": "伦敦 是英国首都，也是英國最大都市以及其構成國英格蘭的首府，總人口約8,866,180人。位于泰晤士河流域，于公元50年由罗马人建立，当名为「伦蒂尼恩」，在此后两个世纪内为这一地区最重要的定居点之一。伦敦的历史核心区——倫敦市一直维持其中世纪的界限，面积606.95平方英里（1,572.0平方公里）；自19世纪起，“伦敦”一称亦用于指稱围绕这一核心区发展的周围地带。这一城区集合自1965年起构成大倫敦行政区，由32個倫敦自治市鎮加上倫敦市組成，由倫敦市長（大倫敦市長）及伦敦议会管辖，為英格蘭的大區之一；其中僅有倫敦市、西敏市等2個市鎮擁有法定的城市地位。\n",
+     "extract_html": "<p><b>伦敦</b> 是英国首都，也是英國最大都市以及其構成國英格蘭的首府，總人口約8,866,180人。位于泰晤士河流域，于公元50年由罗马人建立，当名为「伦蒂尼恩」，在此后两个世纪内为这一地区最重要的定居点之一。伦敦的历史核心区——倫敦市一直维持其中世纪的界限，面积606.95平方英里（1,572.0平方公里）；自19世纪起，“伦敦”一称亦用于指稱围绕这一核心区发展的周围地带。这一城区集合自1965年起构成大倫敦行政区，由32個倫敦自治市鎮加上倫敦市組成，由倫敦市長（大倫敦市長）及伦敦议会管辖，為英格蘭的大區之一；其中僅有倫敦市、西敏市等2個市鎮擁有法定的城市地位。\n</p>",
+     "normalizedtitle": "伦敦"
+    },
+    {
+     "type": "standard",
+     "title": "泰晤士河",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泰晤士河</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19686",
+     "titles": {
+      "canonical": "泰晤士河",
+      "normalized": "泰晤士河",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泰晤士河</span></span>"
+     },
+     "pageid": 102167,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Thames_and_London_Eye_from_Westminster_Bridge.jpg/330px-Thames_and_London_Eye_from_Westminster_Bridge.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 189
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Thames_and_London_Eye_from_Westminster_Bridge.jpg/3840px-Thames_and_London_Eye_from_Westminster_Bridge.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 7376,
+      "height": 4224
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94349185",
+     "tid": "26671d30-fae6-11f1-9485-75274874a70a",
+     "timestamp": "2026-09-14T03:22:59Z",
+     "description": "英國河流",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E6%99%A4%E5%A3%AB%E6%B2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E6%99%A4%E5%A3%AB%E6%B2%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E6%99%A4%E5%A3%AB%E6%B2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%B0%E6%99%A4%E5%A3%AB%E6%B2%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E6%99%A4%E5%A3%AB%E6%B2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%B0%E6%99%A4%E5%A3%AB%E6%B2%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E6%99%A4%E5%A3%AB%E6%B2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%B0%E6%99%A4%E5%A3%AB%E6%B2%B3"
+      }
+     },
+     "extract": "泰晤士河 是位於南英格兰的一条河流，全長346公里，流經英格蘭的三個郡，為英格蘭最長之河流、英國第二长河，次于354公里的塞文河，也是全世界水面交通最繁忙的都市河流和倫敦地標之一。在泰晤士流域形成了許多英格蘭城市，除去倫敦之外，還有牛津、雷丁和溫莎等。\n",
+     "extract_html": "<p><b>泰晤士河</b> 是位於南英格兰的一条河流，全長346公里，流經英格蘭的三個郡，為英格蘭最長之河流、英國第二长河，次于354公里的塞文河，也是全世界水面交通最繁忙的都市河流和倫敦地標之一。在泰晤士流域形成了許多英格蘭城市，除去倫敦之外，還有牛津、雷丁和溫莎等。\n</p>",
+     "normalizedtitle": "泰晤士河"
+    },
+    {
+     "type": "standard",
+     "title": "倫敦塔橋",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">倫敦塔橋</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q83125",
+     "titles": {
+      "canonical": "倫敦塔橋",
+      "normalized": "倫敦塔橋",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">倫敦塔橋</span></span>"
+     },
+     "pageid": 94010,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tower_Bridge_from_Pool_of_London_River_Thames_London_England_lighter.jpg/330px-Tower_Bridge_from_Pool_of_London_River_Thames_London_England_lighter.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tower_Bridge_from_Pool_of_London_River_Thames_London_England_lighter.jpg/3840px-Tower_Bridge_from_Pool_of_London_River_Thames_London_England_lighter.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4608,
+      "height": 3456
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94349218",
+     "tid": "09ab09a0-f950-11f1-b26c-62d9cf41c6e1",
+     "timestamp": "2026-09-14T03:25:11Z",
+     "coordinates": {
+      "lat": 51.50555556,
+      "lon": -0.07527778
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%A1%94%E6%A9%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%A1%94%E6%A9%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%A1%94%E6%A9%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%80%AB%E6%95%A6%E5%A1%94%E6%A9%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%A1%94%E6%A9%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%80%AB%E6%95%A6%E5%A1%94%E6%A9%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%A1%94%E6%A9%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%80%AB%E6%95%A6%E5%A1%94%E6%A9%8B"
+      }
+     },
+     "extract": "倫敦塔橋 是一座位於英國倫敦的高塔式鐵橋，為一座結合上開橋、悬索桥以及直到1960年前曾兼具懸臂橋功能的橋樑。該橋建於1886年至1894年間，由建築師霍勒斯·瓊斯設計，並由工程師約翰·沃爾夫·巴里與亨利·馬克·布魯內爾協力完成。該橋橫跨泰晤士河，鄰近倫敦塔，是由城市橋樑基金會擁有與維護的五座倫敦橋梁之一。\n",
+     "extract_html": "<p><b>倫敦塔橋</b> 是一座位於英國倫敦的高塔式鐵橋，為一座結合上開橋、悬索桥以及直到1960年前曾兼具懸臂橋功能的橋樑。該橋建於1886年至1894年間，由建築師<span class=\"ilh-all\"><span class=\"ilh-page\">霍勒斯·瓊斯</span></span>設計，並由工程師<span class=\"ilh-all\"><span class=\"ilh-page\">約翰·沃爾夫·巴里</span></span>與<span class=\"ilh-all\"><span class=\"ilh-page\">亨利·馬克·布魯內爾</span></span>協力完成。該橋橫跨泰晤士河，鄰近倫敦塔，是由<span class=\"ilh-all\"><span class=\"ilh-page\">城市橋樑基金會</span></span>擁有與維護的五座倫敦橋梁之一。\n</p>",
+     "normalizedtitle": "倫敦塔橋"
+    }
+   ],
+   "year": 1894
+  }
+ ]
+}

@@ -1,0 +1,984 @@
+{
+ "selected": [
+  {
+   "text": "中華民國總統蔣經國正式宣布解除在臺灣與澎湖群島實行長達38年的《臺灣省戒嚴令》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1987年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1987年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2429",
+     "titles": {
+      "canonical": "1987年",
+      "normalized": "1987年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1987年</span></span>"
+     },
+     "pageid": 910801,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96059992",
+     "tid": "589dfe70-f7fa-11f1-9e55-d5c98e582ce7",
+     "timestamp": "2026-12-11T07:15:09Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1987%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1987%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1987%E5%B9%B4"
+      }
+     },
+     "extract": "1987年是一個平年，第一天是星期四。\n",
+     "extract_html": "<p><b>1987年</b>是一個平年，第一天是星期四。\n</p>",
+     "normalizedtitle": "1987年"
+    },
+    {
+     "type": "standard",
+     "title": "中華民國總統",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華民國總統</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q887003",
+     "titles": {
+      "canonical": "中華民國總統",
+      "normalized": "中華民國總統",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華民國總統</span></span>"
+     },
+     "pageid": 201806,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Commander-in-Chief_Flag_of_the_Republic_of_China.svg/langzh-330px-Commander-in-Chief_Flag_of_the_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Commander-in-Chief_Flag_of_the_Republic_of_China.svg/langzh-1280px-Commander-in-Chief_Flag_of_the_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1020,
+      "height": 680
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95743197",
+     "tid": "7d29d900-f915-11f1-9687-193c21f36acb",
+     "timestamp": "2026-11-21T16:25:43Z",
+     "description": "中華民國國家元首暨三軍統帥",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%B8%BD%E7%B5%B1"
+      }
+     },
+     "extract": "中華民國總統是中華民國的國家元首，設立於1948年，繼承國民政府主席的職能。依據《中華民國憲法》規定，總統對外代表國家，可行使締結條約及宣戰、媾和之權；對內得依法公布法律、發布命令，宣布戒严，行使大赦、特赦、減刑及復權之權，任免行政院院長等文、武官員，以及授與榮典。總統同時也是三軍統帥，統率中華民國國軍。《中華民國憲法增修條文》則另外規定總統得經行政院會議之決議發布緊急命令，以及當立法院通過對行政院院長之不信任案時，在諮詢立法院院長後宣告解散立法院。此外，因應行使職權需要，總統並有總統府為幕僚機關、國家安全會議為諮詢機關。\n",
+     "extract_html": "<p><b>中華民國總統</b>是中華民國的國家元首，設立於1948年，繼承國民政府主席的職能。依據《中華民國憲法》規定，總統對外代表國家，可行使締結條約及宣戰、媾和之權；對內得依法公布法律、發布命令，宣布戒严，行使大赦、特赦、減刑及復權之權，任免行政院院長等文、武官員，以及授與榮典。總統同時也是三軍統帥，統率中華民國國軍。《中華民國憲法增修條文》則另外規定總統得經行政院會議之決議發布緊急命令，以及當立法院通過對行政院院長之不信任案時，在諮詢立法院院長後宣告解散立法院。此外，因應行使職權需要，總統並有總統府為幕僚機關、國家安全會議為諮詢機關。\n</p>",
+     "normalizedtitle": "中華民國總統"
+    },
+    {
+     "type": "standard",
+     "title": "蔣經國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蔣經國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q313598",
+     "titles": {
+      "canonical": "蔣經國",
+      "normalized": "蔣經國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蔣經國</span></span>"
+     },
+     "pageid": 30029,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/%E8%94%A3%E7%B6%93%E5%9C%8B%E7%B8%BD%E7%B5%B1_1.jpg/330px-%E8%94%A3%E7%B6%93%E5%9C%8B%E7%B8%BD%E7%B5%B1_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 414
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/%E8%94%A3%E7%B6%93%E5%9C%8B%E7%B8%BD%E7%B5%B1_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 587,
+      "height": 737
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95939565",
+     "tid": "66131020-fb8a-11f1-9e24-53a844e3dd1b",
+     "timestamp": "2026-12-01T11:54:45Z",
+     "description": "前任中華民國總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%94%A3%E7%B6%93%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%94%A3%E7%B6%93%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%94%A3%E7%B6%93%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%94%A3%E7%B6%93%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%94%A3%E7%B6%93%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%94%A3%E7%B6%93%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%94%A3%E7%B6%93%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%94%A3%E7%B6%93%E5%9C%8B"
+      }
+     },
+     "extract": "蔣經國（1910年4月27日—1988年1月13日），字建豐，浙江奉化人，中華民國政治人物。蔣經國為蔣中正與毛福梅之獨子，青年時曾赴蘇聯留學，回國後曾在江西、上海等地工作。1949年中華民國政府遷臺後，蔣氏先是主掌國家情報及治安工作，並重建政治作戰體制，維護政權穩定；其後歷任中國青年反共救國團主任、行政院國軍退除役官兵就業輔導委員會主任委員、行政院政務委員、國防部部長等黨政要職。\n",
+     "extract_html": "<p><b>蔣經國</b>（1910年4月27日—1988年1月13日），字<b>建豐</b>，浙江奉化人，中華民國政治人物。蔣經國為蔣中正與毛福梅之獨子，青年時曾赴蘇聯留學，回國後曾在江西、上海等地工作。1949年中華民國政府遷臺後，蔣氏先是主掌國家情報及治安工作，並重建政治作戰體制，維護政權穩定；其後歷任中國青年反共救國團主任、行政院國軍退除役官兵就業輔導委員會主任委員、行政院政務委員、國防部部長等黨政要職。\n</p>",
+     "normalizedtitle": "蔣經國"
+    },
+    {
+     "type": "standard",
+     "title": "臺灣",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">臺灣</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q22502",
+     "titles": {
+      "canonical": "臺灣",
+      "normalized": "臺灣",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">臺灣</span></span>"
+     },
+     "pageid": 690,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Taiwan_NASA_Terra_MODIS_2022-07-21.jpg/330px-Taiwan_NASA_Terra_MODIS_2022-07-21.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 468
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Taiwan_NASA_Terra_MODIS_2022-07-21.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1330,
+      "height": 1886
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96127779",
+     "tid": "25c80dd0-f9c4-11f1-b344-681f964c51e3",
+     "timestamp": "2026-12-17T02:46:58Z",
+     "description": "位於西太平洋的東亞島嶼，現今中華民國的主要國土",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%BA%E7%81%A3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%87%BA%E7%81%A3",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%BA%E7%81%A3"
+      }
+     },
+     "extract": "臺灣（俗字寫作台灣），西方國家在歷史上亦稱福爾摩沙，是位於東亞、太平洋西北側的島嶼，地處琉球群島與菲律賓群島之間，西隔臺灣海峽與亚洲大陆相望，海峽最窄距離約130公里，周圍海域以順時鐘方向分別為太平洋（菲律賓海）、巴士海峽（呂宋海峽）、南海、臺灣海峽、東海。目前為中華民國有效統治領土的主要部分。\n",
+     "extract_html": "<p><b>臺灣</b>（俗字寫作<b>台灣</b>），西方國家在歷史上亦稱<b>福爾摩沙</b>，是位於東亞、太平洋西北側的島嶼，地處琉球群島與菲律賓群島之間，西隔臺灣海峽與亚洲大陆相望，海峽最窄距離約130公里，周圍海域以順時鐘方向分別為太平洋（菲律賓海）、巴士海峽（呂宋海峽）、南海、臺灣海峽、東海。目前為中華民國有效統治領土的主要部分。\n</p>",
+     "normalizedtitle": "臺灣"
+    },
+    {
+     "type": "standard",
+     "title": "澎湖群島",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">澎湖群島</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q918799",
+     "titles": {
+      "canonical": "澎湖群島",
+      "normalized": "澎湖群島",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">澎湖群島</span></span>"
+     },
+     "pageid": 610380,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Penghu_201506.jpg/330px-Penghu_201506.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Penghu_201506.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2112,
+      "height": 1408
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95710011",
+     "tid": "f0e9da00-f930-11f1-87fc-6344a5ecf5aa",
+     "timestamp": "2026-11-20T01:48:16Z",
+     "description": "台灣位於台灣海峽的離島",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 23.4945,
+      "lon": 119.518
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%8E%E6%B9%96%E7%BE%A4%E5%B3%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%BE%8E%E6%B9%96%E7%BE%A4%E5%B3%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%8E%E6%B9%96%E7%BE%A4%E5%B3%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%8E%E6%B9%96%E7%BE%A4%E5%B3%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BE%8E%E6%B9%96%E7%BE%A4%E5%B3%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%BE%8E%E6%B9%96%E7%BE%A4%E5%B3%B6",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BE%8E%E6%B9%96%E7%BE%A4%E5%B3%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BE%8E%E6%B9%96%E7%BE%A4%E5%B3%B6"
+      }
+     },
+     "extract": "澎湖群島，亦稱澎湖列島，是位於臺灣海峽上的一組群島，東距臺灣本島約45公里，由90個大小島嶼組成，總面積約為128平方公里，現全境均屬中華民國臺灣省澎湖縣管轄，為中華民國實際管轄區域第一大離島群。澎湖群島多漁港，夜間萬點漁火流動，忽明忽滅，與水中映射之星斗互相煇映，1953年臺灣省政府將「澎湖漁火」選定作為臺灣八景之一。觀光遊憩是現今澎湖群島的重要產業之一，中華民國交通部觀光局也在1995年於澎湖群島設立國家級風景特定區「澎湖國家風景區」。\n",
+     "extract_html": "<p><b>澎湖群島</b>，亦稱<b>澎湖列島</b>，是位於臺灣海峽上的一組群島，東距臺灣本島約45公里，由90個大小島嶼組成，總面積約為128平方公里，現全境均屬中華民國臺灣省澎湖縣管轄，為中華民國實際管轄區域第一大離島群。澎湖群島多漁港，夜間萬點漁火流動，忽明忽滅，與水中映射之星斗互相煇映，1953年臺灣省政府將「澎湖漁火」選定作為臺灣八景之一。觀光遊憩是現今澎湖群島的重要產業之一，中華民國交通部觀光局也在1995年於澎湖群島設立國家級風景特定區「<b>澎湖國家風景區</b>」。\n</p>",
+     "normalizedtitle": "澎湖群島"
+    },
+    {
+     "type": "standard",
+     "title": "臺灣省戒嚴令",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">臺灣省戒嚴令</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q4501943",
+     "titles": {
+      "canonical": "臺灣省戒嚴令",
+      "normalized": "臺灣省戒嚴令",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">臺灣省戒嚴令</span></span>"
+     },
+     "pageid": 342874,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Martial_law_order_taiwan_may_1949.jpg/330px-Martial_law_order_taiwan_may_1949.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 244
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/67/Martial_law_order_taiwan_may_1949.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 925,
+      "height": 685
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94783833",
+     "tid": "b1553a00-f918-11f1-bd63-37cdab7ee532",
+     "timestamp": "2026-10-06T02:16:07Z",
+     "description": "1949年至1987年期間中華民國政府以臺灣及其附屬島嶼為範圍公佈的戒嚴令",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%9C%81%E6%88%92%E5%9A%B4%E4%BB%A4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%9C%81%E6%88%92%E5%9A%B4%E4%BB%A4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%9C%81%E6%88%92%E5%9A%B4%E4%BB%A4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%BA%E7%81%A3%E7%9C%81%E6%88%92%E5%9A%B4%E4%BB%A4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%9C%81%E6%88%92%E5%9A%B4%E4%BB%A4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%87%BA%E7%81%A3%E7%9C%81%E6%88%92%E5%9A%B4%E4%BB%A4",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%BA%E7%81%A3%E7%9C%81%E6%88%92%E5%9A%B4%E4%BB%A4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%BA%E7%81%A3%E7%9C%81%E6%88%92%E5%9A%B4%E4%BB%A4"
+      }
+     },
+     "extract": "《臺灣省戒嚴令》，全稱為《臺灣省政府、臺灣省警備總司令部佈告戒字第一號》，是由時任中華民國臺灣省政府主席兼臺灣省警備總司令部陸軍一級上將總司令陳誠於1949年5月19日頒佈的戒嚴令，宣告自同年5月20日零時 （中原標準時間）起在臺灣省全境實施戒嚴。\n",
+     "extract_html": "<p>《<b>臺灣省戒嚴令</b>》，全稱為《<b>臺灣省政府、臺灣省警備總司令部佈告戒字第一號</b>》，是由時任中華民國臺灣省政府主席兼臺灣省警備總司令部陸軍一級上將總司令陳誠於1949年5月19日頒佈的戒嚴令，宣告自同年5月20日零時 （中原標準時間）起在臺灣省全境實施戒嚴。\n</p>",
+     "normalizedtitle": "臺灣省戒嚴令"
+    }
+   ],
+   "year": 1987
+  },
+  {
+   "text": "德意志帝國陸軍與法國陸軍為首的協約國聯軍在第二次馬恩河戰役中交戰。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1918年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1918年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2094",
+     "titles": {
+      "canonical": "1918年",
+      "normalized": "1918年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1918年</span></span>"
+     },
+     "pageid": 30831,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95753602",
+     "tid": "58118720-f911-11f1-b67d-0dd5d12953c5",
+     "timestamp": "2026-11-22T07:20:54Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1918%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1918%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1918%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1918%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1918%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1918%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1918%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1918%E5%B9%B4"
+      }
+     },
+     "extract": "1918年是一个平年，第一天从星期二开始。\n",
+     "extract_html": "<p><b>1918年</b>是一个平年，第一天从星期二开始。\n</p>",
+     "normalizedtitle": "1918年"
+    },
+    {
+     "type": "standard",
+     "title": "德意志帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德意志帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q43287",
+     "titles": {
+      "canonical": "德意志帝國",
+      "normalized": "德意志帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德意志帝國</span></span>"
+     },
+     "pageid": 102411,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Germany_%281867%E2%80%931918%29.svg/langzh-330px-Flag_of_Germany_%281867%E2%80%931918%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Germany_%281867%E2%80%931918%29.svg/langzh-960px-Flag_of_Germany_%281867%E2%80%931918%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927068",
+     "tid": "7d076010-fb8a-11f1-84b0-a3612dbd6dfd",
+     "timestamp": "2026-11-30T14:59:58Z",
+     "description": "1871年普鲁士王國建立的德意志第二帝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "德意志帝國，正式國號德意志國，史稱「第二帝國」，是指從在普法戰爭之後的1871年1月18日，普魯士的德皇威廉一世在凡爾賽登基並宣佈統一德意志，且被授予德意志的皇帝頭銜之時，到1918年11月9日霍亨索倫王朝末任皇帝威廉二世宣佈退位為止，這47年間的德國。\n",
+     "extract_html": "<p><b>德意志帝國</b>，正式國號<b>德意志國</b>，史稱「<b>第二帝國</b>」，是指從在普法戰爭之後的1871年1月18日，普魯士的德皇威廉一世在凡爾賽登基並宣佈統一德意志，且被授予德意志的皇帝頭銜之時，到1918年11月9日霍亨索倫王朝末任皇帝威廉二世宣佈退位為止，這47年間的德國。\n</p>",
+     "normalizedtitle": "德意志帝國"
+    },
+    {
+     "type": "standard",
+     "title": "協約國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">協約國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q215669",
+     "titles": {
+      "canonical": "協約國",
+      "normalized": "協約國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">協約國</span></span>"
+     },
+     "pageid": 221378,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Le_grande_pavois_des_Allies_%28cropped%29.jpg/330px-Le_grande_pavois_des_Allies_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 224
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Le_grande_pavois_des_Allies_%28cropped%29.jpg/3840px-Le_grande_pavois_des_Allies_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 6437,
+      "height": 4374
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95749190",
+     "tid": "b5d93e10-fbe2-11f1-9976-1e58dc774eda",
+     "timestamp": "2026-11-22T02:06:19Z",
+     "description": "第一次世界大戰的戰勝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%94%E7%B4%84%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%94%E7%B4%84%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%94%E7%B4%84%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%94%E7%B4%84%E5%9C%8B"
+      }
+     },
+     "extract": "協約國，或稱盟軍，是法蘭西共和國、大英帝国、俄罗斯帝国、義大利王國和美國領導的國際軍事聯盟，曾在第一次世界大戰期間與德意志帝國、奧匈帝國、鄂圖曼帝國和保加利亞王國組成的同盟國交戰。\n",
+     "extract_html": "<p><b>協約國</b>，或稱<b>盟軍</b>，是法蘭西共和國、大英帝国、俄罗斯帝国、義大利王國和美國領導的國際軍事聯盟，曾在第一次世界大戰期間與德意志帝國、奧匈帝國、鄂圖曼帝國和保加利亞王國組成的同盟國交戰。\n</p>",
+     "normalizedtitle": "協約國"
+    },
+    {
+     "type": "standard",
+     "title": "第二次马恩河战役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第二次马恩河战役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q876417",
+     "titles": {
+      "canonical": "第二次马恩河战役",
+      "normalized": "第二次马恩河战役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第二次马恩河战役</span></span>"
+     },
+     "pageid": 701408,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Western_front_1918_german.jpg/330px-Western_front_1918_german.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 255
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/42/Western_front_1918_german.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1242,
+      "height": 961
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95265779",
+     "tid": "dc228cf0-fb85-11f1-902c-8bf6b23a965f",
+     "timestamp": "2026-10-25T18:30:17Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%A9%AC%E6%81%A9%E6%B2%B3%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%A9%AC%E6%81%A9%E6%B2%B3%E6%88%98%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%A9%AC%E6%81%A9%E6%B2%B3%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%A9%AC%E6%81%A9%E6%B2%B3%E6%88%98%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%A9%AC%E6%81%A9%E6%B2%B3%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%A9%AC%E6%81%A9%E6%B2%B3%E6%88%98%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%A9%AC%E6%81%A9%E6%B2%B3%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%BA%8C%E6%AC%A1%E9%A9%AC%E6%81%A9%E6%B2%B3%E6%88%98%E5%BD%B9"
+      }
+     },
+     "extract": "第二次馬恩河戰役 或稱漢斯戰役 是在第一次世界大戰西方戰線上發生於1918年7月15日至8月6日的戰役，是在西方戰線战役中德軍最後一次發動大規模攻擊的戰役。德軍最後落败。由法國軍隊領導的协约国軍隊发动反擊，粉碎了德軍的进攻，而且使德軍遭受到嚴重的傷亡。\n",
+     "extract_html": "<p><b>第二次馬恩河戰役</b> 或稱<b>漢斯戰役</b> 是在第一次世界大戰西方戰線上發生於1918年7月15日至8月6日的戰役，是在西方戰線战役中德軍最後一次發動大規模攻擊的戰役。德軍最後落败。由法國軍隊領導的协约国軍隊发动反擊，粉碎了德軍的进攻，而且使德軍遭受到嚴重的傷亡。\n</p>",
+     "normalizedtitle": "第二次马恩河战役"
+    }
+   ],
+   "year": 1918
+  },
+  {
+   "text": "法國軍隊在埃及港口城市羅塞塔發現羅塞塔石碑（圖），成為後來破譯古埃及聖書體的關鍵。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1799年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1799年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7827",
+     "titles": {
+      "canonical": "1799年",
+      "normalized": "1799年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1799年</span></span>"
+     },
+     "pageid": 15320,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95697467",
+     "tid": "bbc4bac0-f7f0-11f1-a39a-a1cc7b215bdb",
+     "timestamp": "2026-11-19T09:52:30Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1799%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1799%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1799%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1799%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1799%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1799%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1799%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1799%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1799年"
+    },
+    {
+     "type": "standard",
+     "title": "羅塞塔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅塞塔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q243699",
+     "titles": {
+      "canonical": "羅塞塔",
+      "normalized": "羅塞塔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅塞塔</span></span>"
+     },
+     "pageid": 929056,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Rashid_For_Wiki-46.jpg/330px-Rashid_For_Wiki-46.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Rashid_For_Wiki-46.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2362,
+      "height": 1575
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94708519",
+     "tid": "77482490-fc3c-11f1-8a60-287ce3916b32",
+     "timestamp": "2026-10-02T12:10:40Z",
+     "description": "埃及城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A1%9E%E5%A1%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A1%9E%E5%A1%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A1%9E%E5%A1%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E5%A1%9E%E5%A1%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A1%9E%E5%A1%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%85%E5%A1%9E%E5%A1%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A1%9E%E5%A1%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E5%A1%9E%E5%A1%94"
+      }
+     },
+     "extract": "羅塞塔，亦稱拉希德，為埃及的港口都市。位於尼羅河三角洲西北部，距羅塞塔河口約13公里，人口約4萬人。\n",
+     "extract_html": "<p><b>羅塞塔</b>，亦稱<b>拉希德</b>，為埃及的港口都市。位於尼羅河三角洲西北部，距羅塞塔河口約13公里，人口約4萬人。\n</p>",
+     "normalizedtitle": "羅塞塔"
+    },
+    {
+     "type": "standard",
+     "title": "羅塞塔石碑",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅塞塔石碑</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q48584",
+     "titles": {
+      "canonical": "羅塞塔石碑",
+      "normalized": "羅塞塔石碑",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅塞塔石碑</span></span>"
+     },
+     "pageid": 160429,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Rosetta_Stone.JPG/330px-Rosetta_Stone.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 386
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/Rosetta_Stone.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3665,
+      "height": 4288
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93790710",
+     "tid": "555fd070-f918-11f1-ad61-e2665f11e610",
+     "timestamp": "2026-08-06T10:06:44Z",
+     "description": "古埃及文明的遗存石碑",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A1%9E%E5%A1%94%E7%9F%B3%E7%A2%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A1%9E%E5%A1%94%E7%9F%B3%E7%A2%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A1%9E%E5%A1%94%E7%9F%B3%E7%A2%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E5%A1%9E%E5%A1%94%E7%9F%B3%E7%A2%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A1%9E%E5%A1%94%E7%9F%B3%E7%A2%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%85%E5%A1%9E%E5%A1%94%E7%9F%B3%E7%A2%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%A1%9E%E5%A1%94%E7%9F%B3%E7%A2%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E5%A1%9E%E5%A1%94%E7%9F%B3%E7%A2%91"
+      }
+     },
+     "extract": "羅塞塔石碑，是一塊製作於公元前196年的花崗閃長岩石碑，原本只是一塊刻有古埃及法老托勒密五世詔書的石碑，但這塊石碑同時刻有同一段内容的三種不同文字版本，让近代的考古學家得以有機會對照埃及語和希臘語版本的內容後，解讀出已經失傳千餘年的埃及象形文之意義與結構，而成為今日研究古埃及歷史的重要里程碑。羅塞塔石碑最早是在1799年時由法軍上尉皮埃尔·弗朗索瓦·札維耶·布夏賀在一個埃及港灣城市羅塞塔（今日亦稱為拉希德）發現，但在英法兩國的戰爭之中輾轉到英國手中，自1802年起保存於大英博物館中並公開展示。\n",
+     "extract_html": "<p><b>羅塞塔石碑</b>，是一塊製作於公元前196年的花崗閃長岩石碑，原本只是一塊刻有古埃及法老托勒密五世詔書的石碑，但這塊石碑同時刻有同一段内容的三種不同文字版本，让近代的考古學家得以有機會對照埃及語和希臘語版本的內容後，解讀出已經失傳千餘年的埃及象形文之意義與結構，而成為今日研究古埃及歷史的重要里程碑。羅塞塔石碑最早是在1799年時由法軍上尉<span class=\"ilh-all\"><span class=\"ilh-page\">皮埃尔·弗朗索瓦·札維耶·布夏賀</span></span>在一個埃及港灣城市羅塞塔（今日亦稱為拉希德）發現，但在英法兩國的戰爭之中輾轉到英國手中，自1802年起保存於大英博物館中並公開展示。\n</p>",
+     "normalizedtitle": "羅塞塔石碑"
+    },
+    {
+     "type": "standard",
+     "title": "圣书体",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">圣书体</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q132659",
+     "titles": {
+      "canonical": "圣书体",
+      "normalized": "圣书体",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">圣书体</span></span>"
+     },
+     "pageid": 54615,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%E5%BD%AD%E5%B8%83%E7%9A%84%E5%96%AA%E8%91%AC%E7%9F%B3%E7%A2%91.jpg/330px-%E5%BD%AD%E5%B8%83%E7%9A%84%E5%96%AA%E8%91%AC%E7%9F%B3%E7%A2%91.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/83/%E5%BD%AD%E5%B8%83%E7%9A%84%E5%96%AA%E8%91%AC%E7%9F%B3%E7%A2%91.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3072,
+      "height": 4096
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95226592",
+     "tid": "06bdc140-fb5f-11f1-8eec-663d959a7614",
+     "timestamp": "2026-10-23T18:33:19Z",
+     "description": "古埃及人使用的正式書寫系統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E4%B9%A6%E4%BD%93",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E4%B9%A6%E4%BD%93?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E4%B9%A6%E4%BD%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%A3%E4%B9%A6%E4%BD%93"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E4%B9%A6%E4%BD%93",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%A3%E4%B9%A6%E4%BD%93",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E4%B9%A6%E4%BD%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%A3%E4%B9%A6%E4%BD%93"
+      }
+     },
+     "extract": "圣书体 是古代埃及的正式书写体系，它由表音字母、表意文字、限定符號（類似中國六書裡面的「象形」）共同构成，并被分为音节。它拥有1000多个单独的文字图形。圣书字有三种字体，其中碑铭体（圣书体）被视为正规体，此外還有草体的「僧侣体」和简化的「世俗体」（或称大众体）。幾乎所有現代字母系統均發源於聖書體。\n",
+     "extract_html": "<p><b>圣书体</b> 是古代埃及的正式书写体系，它由表音字母、表意文字、限定符號（類似中國六書裡面的「象形」）共同构成，并被分为音节。它拥有1000多个单独的文字图形。圣书字有三种字体，其中碑铭体（圣书体）被视为正规体，此外還有草体的「僧侣体」和简化的「世俗体」（或称大众体）。幾乎所有現代字母系統均發源於聖書體。\n</p>",
+     "normalizedtitle": "圣书体"
+    }
+   ],
+   "year": 1799
+  },
+  {
+   "text": "波蘭王國王冠領地與立陶宛大公國聯軍在格倫瓦德之戰擊敗條頓騎士團國軍隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1410年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1410年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6151",
+     "titles": {
+      "canonical": "1410年",
+      "normalized": "1410年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1410年</span></span>"
+     },
+     "pageid": 14930,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95526373",
+     "tid": "78b84050-f910-11f1-9391-8288a66b0e5d",
+     "timestamp": "2026-11-11T07:58:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1410%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1410%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1410%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1410%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1410%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1410%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1410%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1410%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1410年"
+    },
+    {
+     "type": "standard",
+     "title": "立陶宛大公国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">立陶宛大公国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q49683",
+     "titles": {
+      "canonical": "立陶宛大公国",
+      "normalized": "立陶宛大公国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">立陶宛大公国</span></span>"
+     },
+     "pageid": 609588,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Grand_Duchy_of_Lithuania_banner.svg/langzh-330px-Grand_Duchy_of_Lithuania_banner.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 203
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Grand_Duchy_of_Lithuania_banner.svg/langzh-500px-Grand_Duchy_of_Lithuania_banner.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 363,
+      "height": 223
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95431711",
+     "tid": "de654cc0-f9df-11f1-870b-6034a13f8b56",
+     "timestamp": "2026-11-06T16:18:44Z",
+     "description": "歷史國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AB%8B%E9%99%B6%E5%AE%9B%E5%A4%A7%E5%85%AC%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AB%8B%E9%99%B6%E5%AE%9B%E5%A4%A7%E5%85%AC%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AB%8B%E9%99%B6%E5%AE%9B%E5%A4%A7%E5%85%AC%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AB%8B%E9%99%B6%E5%AE%9B%E5%A4%A7%E5%85%AC%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AB%8B%E9%99%B6%E5%AE%9B%E5%A4%A7%E5%85%AC%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AB%8B%E9%99%B6%E5%AE%9B%E5%A4%A7%E5%85%AC%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AB%8B%E9%99%B6%E5%AE%9B%E5%A4%A7%E5%85%AC%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AB%8B%E9%99%B6%E5%AE%9B%E5%A4%A7%E5%85%AC%E5%9B%BD"
+      }
+     },
+     "extract": "立陶宛大公国 是位于东北欧的一个独立国家，始于12世纪（或13世纪），直至1795年波兰—立陶宛被第三次瓜分国家灭亡。该国是一个由立陶宛人所建立的国家，而立陶宛人是起源于奥克什泰蒂亚的波罗的部落之一，信奉多神教。到1440年，立陶宛大公国成为当时欧洲最大的国家，其领土北起波罗的海，南达黑海。\n",
+     "extract_html": "<p><b>立陶宛大公国</b> 是位于东北欧的一个独立国家，始于12世纪（或13世纪），直至1795年波兰—立陶宛被第三次瓜分国家灭亡。该国是一个由立陶宛人所建立的国家，而立陶宛人是起源于奥克什泰蒂亚的波罗的部落之一，信奉多神教。到1440年，立陶宛大公国成为当时欧洲最大的国家，其领土北起波罗的海，南达黑海。\n</p>",
+     "normalizedtitle": "立陶宛大公国"
+    }
+   ],
+   "year": 1410
+  },
+  {
+   "text": "布永的戈弗雷率領第一次十字軍在耶路撒冷圍城戰擊敗王朝，成功佔領耶路撒冷。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1099年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1099年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19496",
+     "titles": {
+      "canonical": "1099年",
+      "normalized": "1099年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1099年</span></span>"
+     },
+     "pageid": 14624,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92792690",
+     "tid": "e0841ef0-faac-11f1-90b0-c0a7dbf934bc",
+     "timestamp": "2026-05-25T14:14:33Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1099%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1099%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1099%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1099%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1099%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1099%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1099%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1099%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1099年"
+    },
+    {
+     "type": "standard",
+     "title": "布永的戈弗雷",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">布永的戈弗雷</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q76721",
+     "titles": {
+      "canonical": "布永的戈弗雷",
+      "normalized": "布永的戈弗雷",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">布永的戈弗雷</span></span>"
+     },
+     "pageid": 260067,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Godfrey_of_Bouillon%2C_holding_a_pollaxe._%28Manta_Castle%2C_Cuneo%2C_Italy%29.jpg/330px-Godfrey_of_Bouillon%2C_holding_a_pollaxe._%28Manta_Castle%2C_Cuneo%2C_Italy%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 539
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Godfrey_of_Bouillon%2C_holding_a_pollaxe._%28Manta_Castle%2C_Cuneo%2C_Italy%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 450,
+      "height": 735
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93960501",
+     "tid": "8e32bc50-fb93-11f1-ac30-7c99c2ae87ae",
+     "timestamp": "2026-08-20T04:56:10Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%B0%B8%E7%9A%84%E6%88%88%E5%BC%97%E9%9B%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%B0%B8%E7%9A%84%E6%88%88%E5%BC%97%E9%9B%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%B0%B8%E7%9A%84%E6%88%88%E5%BC%97%E9%9B%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%83%E6%B0%B8%E7%9A%84%E6%88%88%E5%BC%97%E9%9B%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%B0%B8%E7%9A%84%E6%88%88%E5%BC%97%E9%9B%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B8%83%E6%B0%B8%E7%9A%84%E6%88%88%E5%BC%97%E9%9B%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%B0%B8%E7%9A%84%E6%88%88%E5%BC%97%E9%9B%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B8%83%E6%B0%B8%E7%9A%84%E6%88%88%E5%BC%97%E9%9B%B7"
+      }
+     },
+     "extract": "布永的戈弗雷，下洛林公爵，在第一次十字軍東征期間擔任要職，於1099年耶路撒冷王國建國後，自稱「聖墓守护者」統治該國。\n",
+     "extract_html": "<p><b>布永的戈弗雷</b>，下洛林公爵，在第一次十字軍東征期間擔任要職，於1099年耶路撒冷王國建國後，自稱「聖墓守护者」統治該國。\n</p>",
+     "normalizedtitle": "布永的戈弗雷"
+    },
+    {
+     "type": "standard",
+     "title": "第一次十字军东征",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第一次十字军东征</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q51649",
+     "titles": {
+      "canonical": "第一次十字军东征",
+      "normalized": "第一次十字军东征",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第一次十字军东征</span></span>"
+     },
+     "pageid": 107527,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/1099_Ascalon.jpg/330px-1099_Ascalon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 187
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/1099_Ascalon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3815,
+      "height": 2166
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94674108",
+     "tid": "bcfb7050-f890-11f1-82a3-cdc51f00fd8b",
+     "timestamp": "2026-09-30T19:16:40Z",
+     "description": "军事行动",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%8D%81%E5%AD%97%E5%86%9B%E4%B8%9C%E5%BE%81"
+      }
+     },
+     "extract": "第一次十字军东征（1096年－1099年）是由西方基督教世界所发起的一项军事行动，旨在收复穆斯林的征服中被占领的黎凡特聖地，最终以1099年十字军攻陷耶路撒冷收尾。1095年，教宗乌尔巴诺二世最初为了应东罗马帝国皇帝阿歷克塞一世的求援，而号召西方志愿军前往拜占庭帝国抵御塞尔柱人从安纳托利亚而来的入侵，此入侵可能是達尼什曼德王朝，一個源自亞美尼亞的突厥化亞美尼亞裔伊斯蘭國家，而突厥人的民族主要來源可能就是自該國。后来，东征的目的逐渐演变为夺回圣地及耶路撒冷城，并将东方基督教从伊斯兰的统治中解放出来。\n",
+     "extract_html": "<p><b>第一次十字军东征</b>（1096年－1099年）是由西方基督教世界所发起的一项军事行动，旨在收复穆斯林的征服中被占领的黎凡特聖地，最终以1099年十字军攻陷耶路撒冷收尾。1095年，教宗乌尔巴诺二世最初为了应东罗马帝国皇帝阿歷克塞一世的求援，而号召西方志愿军前往拜占庭帝国抵御塞尔柱人从安纳托利亚而来的入侵，此入侵可能是達尼什曼德王朝，一個源自亞美尼亞的突厥化亞美尼亞裔伊斯蘭國家，而突厥人的民族主要來源可能就是自該國。后来，东征的目的逐渐演变为夺回圣地及耶路撒冷城，并将东方基督教从伊斯兰的统治中解放出来。\n</p>",
+     "normalizedtitle": "第一次十字军东征"
+    },
+    {
+     "type": "standard",
+     "title": "耶路撒冷",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">耶路撒冷</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1218",
+     "titles": {
+      "canonical": "耶路撒冷",
+      "normalized": "耶路撒冷",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">耶路撒冷</span></span>"
+     },
+     "pageid": 19997,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jerusalem_infobox_image.JPG/330px-Jerusalem_infobox_image.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 476
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Jerusalem_infobox_image.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1734,
+      "height": 2500
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94996335",
+     "tid": "e125ad70-fc1d-11f1-809d-07d89d6962cb",
+     "timestamp": "2026-10-13T08:10:26Z",
+     "description": "圣城",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%80%B6%E8%B7%AF%E6%92%92%E5%86%B7"
+      }
+     },
+     "extract": "耶路撒（sā）冷 为黎凡特南部地區城市，位於地中海和死海之间，是史前的全球宗教重镇，也是完整保留亚伯拉罕诸教信仰文明演进史的一个城市。耶路撒冷同时是亚伯拉罕诸教（或称「三大天启宗教」以及一神论）的聖地。目前，以色列實際控制全城，並将其视为本国首都，而巴勒斯坦国則視其东部为該国首都。\n",
+     "extract_html": "<p><b>耶路撒（sā）冷</b> 为黎凡特南部地區城市，位於地中海和死海之间，是史前的全球宗教重镇，也是完整保留亚伯拉罕诸教信仰文明演进史的一个城市。耶路撒冷同时是亚伯拉罕诸教（或称「三大天启宗教」以及一神论）的聖地。目前，以色列實際控制全城，並将其视为本国首都，而巴勒斯坦国則視其东部为該国首都。\n</p>",
+     "normalizedtitle": "耶路撒冷"
+    }
+   ],
+   "year": 1099
+  }
+ ]
+}

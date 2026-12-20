@@ -1,0 +1,894 @@
+{
+ "selected": [
+  {
+   "text": "在南蘇丹獨立公投確認通過後，南蘇丹共和國宣布正式脫離蘇丹共和國獨立。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2011年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1994",
+     "titles": {
+      "canonical": "2011年",
+      "normalized": "2011年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年</span></span>"
+     },
+     "pageid": 186380,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94575341",
+     "tid": "61648850-f97e-11f1-8125-82452e2fd02e",
+     "timestamp": "2026-09-26T04:20:57Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2011%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4"
+      }
+     },
+     "extract": "2011年是一個平年，第一天是星期六。\n",
+     "extract_html": "<p><b>2011年</b>是一個平年，第一天是星期六。\n</p>",
+     "normalizedtitle": "2011年"
+    },
+    {
+     "type": "standard",
+     "title": "南苏丹独立公投",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南苏丹独立公投</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q207950",
+     "titles": {
+      "canonical": "南苏丹独立公投",
+      "normalized": "南苏丹独立公投",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南苏丹独立公投</span></span>"
+     },
+     "pageid": 1498036,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/South_Sudan_location_green_map.svg/langzh-330px-South_Sudan_location_green_map.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 249
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/South_Sudan_location_green_map.svg/langzh-1920px-South_Sudan_location_green_map.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1500,
+      "height": 1133
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94304433",
+     "tid": "f1abecf0-fb5e-11f1-87a6-ae9d4af62380",
+     "timestamp": "2026-09-11T19:49:39Z",
+     "description": "2011年的一次投票",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%8B%8F%E4%B8%B9%E7%8B%AC%E7%AB%8B%E5%85%AC%E6%8A%95",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%8B%8F%E4%B8%B9%E7%8B%AC%E7%AB%8B%E5%85%AC%E6%8A%95?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%8B%8F%E4%B8%B9%E7%8B%AC%E7%AB%8B%E5%85%AC%E6%8A%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E8%8B%8F%E4%B8%B9%E7%8B%AC%E7%AB%8B%E5%85%AC%E6%8A%95"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%8B%8F%E4%B8%B9%E7%8B%AC%E7%AB%8B%E5%85%AC%E6%8A%95",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%97%E8%8B%8F%E4%B8%B9%E7%8B%AC%E7%AB%8B%E5%85%AC%E6%8A%95",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%8B%8F%E4%B8%B9%E7%8B%AC%E7%AB%8B%E5%85%AC%E6%8A%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E8%8B%8F%E4%B8%B9%E7%8B%AC%E7%AB%8B%E5%85%AC%E6%8A%95"
+      }
+     },
+     "extract": "2011年南苏丹独立公投是南苏丹根据2005年签署的《全面和平协定》于2011年1月9日举行的一次公投，以决定是否从苏丹共和国独立。与此同时，位于北南分界线中段的阿卜耶伊地区也举行公投，以决定该地区属于南苏丹共和国还是苏丹共和国政府。选举于当地时间2011年1月9日早上8点正式开始。大约390多万苏丹南部登记选民在苏丹国内外3000个投票站进行投票。投票持续7天，每天早上8点开始，下午5点结束，直至1月15日。投票率约达98%，赞成独立的有效票占98.83%。如果没有异议，最终结果将于2月7日确定；若出现异议，最终结果则将于14日确定。主办单位回报指出，部分地区的投票率超过9成。結果選民幾乎壓倒性地支持南蘇丹獨立建國。建立独立国家的预定日期为2011年7月9日。\n",
+     "extract_html": "<p><b>2011年南苏丹独立公投</b>是南苏丹根据2005年签署的《全面和平协定》于2011年1月9日举行的一次公投，以决定是否从苏丹共和国独立。与此同时，位于北南分界线中段的阿卜耶伊地区也举行公投，以决定该地区属于南苏丹共和国还是苏丹共和国政府。选举于当地时间2011年1月9日早上8点正式开始。大约390多万苏丹南部登记选民在苏丹国内外3000个投票站进行投票。投票持续7天，每天早上8点开始，下午5点结束，直至1月15日。投票率约达98%，赞成独立的有效票占98.83%。如果没有异议，最终结果将于2月7日确定；若出现异议，最终结果则将于14日确定。主办单位回报指出，部分地区的投票率超过9成。結果選民幾乎壓倒性地支持南蘇丹獨立建國。建立独立国家的预定日期为2011年7月9日。\n</p>",
+     "normalizedtitle": "南苏丹独立公投"
+    },
+    {
+     "type": "standard",
+     "title": "南蘇丹",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南蘇丹</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q958",
+     "titles": {
+      "canonical": "南蘇丹",
+      "normalized": "南蘇丹",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南蘇丹</span></span>"
+     },
+     "pageid": 797786,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_South_Sudan.svg/langzh-330px-Flag_of_South_Sudan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_South_Sudan.svg/langzh-1280px-Flag_of_South_Sudan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1140,
+      "height": 570
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95527811",
+     "tid": "32df6820-fb30-11f1-816d-f77325f5da06",
+     "timestamp": "2026-11-11T09:32:56Z",
+     "description": "非洲國家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 7,
+      "lon": 30
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%98%87%E4%B8%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%98%87%E4%B8%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%98%87%E4%B8%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E8%98%87%E4%B8%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%98%87%E4%B8%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%97%E8%98%87%E4%B8%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%98%87%E4%B8%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E8%98%87%E4%B8%B9"
+      }
+     },
+     "extract": "南蘇丹共和國，通稱南蘇丹，是非洲東北部一個內陸國家，2011年從蘇丹獨立。東面是埃塞俄比亞，南面是剛果民主共和國、肯亞和烏干達，西面是中非共和國，北面是蘇丹。包含白尼羅河所形成廣闊的蘇德沼澤。目前首都是第一大城市朱巴，未來計畫將遷都到位置較居中的拉姆塞爾。\n",
+     "extract_html": "<p><b>南蘇丹共和國</b>，通稱<b>南蘇丹</b>，是非洲東北部一個內陸國家，2011年從蘇丹獨立。東面是埃塞俄比亞，南面是剛果民主共和國、肯亞和烏干達，西面是中非共和國，北面是蘇丹。包含白尼羅河所形成廣闊的蘇德沼澤。目前首都是第一大城市朱巴，未來計畫將遷都到位置較居中的拉姆塞爾。\n</p>",
+     "normalizedtitle": "南蘇丹"
+    },
+    {
+     "type": "standard",
+     "title": "苏丹",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏丹</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1049",
+     "titles": {
+      "canonical": "苏丹",
+      "normalized": "苏丹",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏丹</span></span>"
+     },
+     "pageid": 91555,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/langzh-330px-Flag_of_Sudan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/langzh-1280px-Flag_of_Sudan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95528251",
+     "tid": "20b98d90-f92a-11f1-8d43-570056261318",
+     "timestamp": "2026-11-11T10:06:08Z",
+     "description": "非洲國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%8F%E4%B8%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%8F%E4%B8%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%8F%E4%B8%B9"
+      }
+     },
+     "extract": "蘇丹共和國，通稱蘇丹，南蘇丹獨立後亦被稱為北蘇丹，是位於東北非的國家，東接厄立特里亞和埃塞俄比亞，南鄰南蘇丹，西連乍得和中非共和國，北毗埃及和利比亞，東北瀕臨紅海。根據2024年估計，蘇丹人口約5,000萬，國土面積1,886,068平方公里，為非洲面積第三大國，首都及最大城市為喀土穆。\n",
+     "extract_html": "<p><b>蘇丹共和國</b>，通稱<b>蘇丹</b>，南蘇丹獨立後亦被稱為<b>北蘇丹</b>，是位於東北非的國家，東接厄立特里亞和埃塞俄比亞，南鄰南蘇丹，西連乍得和中非共和國，北毗埃及和利比亞，東北瀕臨紅海。根據2024年估計，蘇丹人口約5,000萬，國土面積1,886,068平方公里，為非洲面積第三大國，首都及最大城市為喀土穆。\n</p>",
+     "normalizedtitle": "苏丹"
+    }
+   ],
+   "year": 2011
+  },
+  {
+   "text": "非洲經濟共同體和非洲統一組織合併成立非洲聯盟，南非總統塔博·姆貝基擔任首任主席。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2002年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2002年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1987",
+     "titles": {
+      "canonical": "2002年",
+      "normalized": "2002年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2002年</span></span>"
+     },
+     "pageid": 1388,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96151983",
+     "tid": "06f9e510-fb4d-11f1-97f1-341d6dcde476",
+     "timestamp": "2026-12-19T01:39:24Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2002%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2002%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2002%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2002%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2002%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2002%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2002%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2002%E5%B9%B4"
+      }
+     },
+     "extract": "2002年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>2002年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "2002年"
+    },
+    {
+     "type": "standard",
+     "title": "非洲经济共同体",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非洲经济共同体</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q386881",
+     "titles": {
+      "canonical": "非洲经济共同体",
+      "normalized": "非洲经济共同体",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非洲经济共同体</span></span>"
+     },
+     "pageid": 551928,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Map_of_the_African_Union.svg/langzh-330px-Map_of_the_African_Union.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Map_of_the_African_Union.svg/langzh-1280px-Map_of_the_African_Union.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 1000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94307924",
+     "tid": "e1c4a7b0-f85b-11f1-9d4a-29d5bedaf802",
+     "timestamp": "2026-09-12T02:04:34Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%8F%E6%B5%8E%E5%85%B1%E5%90%8C%E4%BD%93",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%8F%E6%B5%8E%E5%85%B1%E5%90%8C%E4%BD%93?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%8F%E6%B5%8E%E5%85%B1%E5%90%8C%E4%BD%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%B4%B2%E7%BB%8F%E6%B5%8E%E5%85%B1%E5%90%8C%E4%BD%93"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%8F%E6%B5%8E%E5%85%B1%E5%90%8C%E4%BD%93",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9D%9E%E6%B4%B2%E7%BB%8F%E6%B5%8E%E5%85%B1%E5%90%8C%E4%BD%93",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%8F%E6%B5%8E%E5%85%B1%E5%90%8C%E4%BD%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%B4%B2%E7%BB%8F%E6%B5%8E%E5%85%B1%E5%90%8C%E4%BD%93"
+      }
+     },
+     "extract": "非洲经济共同体 是非洲联盟各成员国为促进非洲大多数国家的经济发展和一体化而成立的国际组织。该组织成员国准备为在经济领域的合作而努力，但因在非洲部分地区爆发的大规模内战而被迫停止。该组织的定期目标包括建立一系列的自由贸易区和关税联盟、同一个单一市场、中央银行和货币同盟，因此才成立了这个经济和货币同盟。\n",
+     "extract_html": "<p><b>非洲经济共同体</b> 是非洲联盟各成员国为促进非洲大多数国家的经济发展和一体化而成立的国际组织。该组织成员国准备为在经济领域的合作而努力，但因在非洲部分地区爆发的大规模内战而被迫停止。该组织的定期目标包括建立一系列的<span class=\"mw-disambig\">自由贸易区</span>和关税联盟、同一个单一市场、中央银行和货币同盟，因此才成立了这个经济和货币同盟。\n</p>",
+     "normalizedtitle": "非洲经济共同体"
+    },
+    {
+     "type": "standard",
+     "title": "非洲统一组织",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非洲统一组织</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q191703",
+     "titles": {
+      "canonical": "非洲统一组织",
+      "normalized": "非洲统一组织",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非洲统一组织</span></span>"
+     },
+     "pageid": 198576,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Organization_of_African_Unity_%281970%E2%80%932002%29%3B_Flag_of_the_African_Union_%282004%E2%80%932010%29.svg/langzh-330px-Flag_of_the_Organization_of_African_Unity_%281970%E2%80%932002%29%3B_Flag_of_the_African_Union_%282004%E2%80%932010%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Organization_of_African_Unity_%281970%E2%80%932002%29%3B_Flag_of_the_African_Union_%282004%E2%80%932010%29.svg/langzh-330px-Flag_of_the_Organization_of_African_Unity_%281970%E2%80%932002%29%3B_Flag_of_the_African_Union_%282004%E2%80%932010%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 300,
+      "height": 200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92155570",
+     "tid": "1ec81f50-f7e1-11f1-96ed-66b193abc5de",
+     "timestamp": "2026-04-04T02:39:41Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%B4%B2%E7%BB%9F%E4%B8%80%E7%BB%84%E7%BB%87"
+      }
+     },
+     "extract": "非洲统一组织 成立于1963年5月25日，总部位于埃塞俄比亚首都亚的斯亚贝巴。\n",
+     "extract_html": "<p><b>非洲统一组织</b> 成立于1963年5月25日，总部位于埃塞俄比亚首都亚的斯亚贝巴。\n</p>",
+     "normalizedtitle": "非洲统一组织"
+    },
+    {
+     "type": "standard",
+     "title": "非洲联盟",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非洲联盟</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7159",
+     "titles": {
+      "canonical": "非洲联盟",
+      "normalized": "非洲联盟",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非洲联盟</span></span>"
+     },
+     "pageid": 133370,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Flag_of_the_African_Union.svg/langzh-330px-Flag_of_the_African_Union.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Flag_of_the_African_Union.svg/langzh-960px-Flag_of_the_African_Union.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96129280",
+     "tid": "d1aba2c0-fba8-11f1-801e-4a5d837b3f60",
+     "timestamp": "2026-12-17T05:58:02Z",
+     "description": "非洲國家創建的國際組織",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E8%81%94%E7%9B%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E8%81%94%E7%9B%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E8%81%94%E7%9B%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%B4%B2%E8%81%94%E7%9B%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E8%81%94%E7%9B%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9D%9E%E6%B4%B2%E8%81%94%E7%9B%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E8%81%94%E7%9B%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%B4%B2%E8%81%94%E7%9B%9F"
+      }
+     },
+     "extract": "非洲聯盟 是一個由55個非洲国家組成的區域性國際組織。此聯盟的主要目的是幫助發展及穩固非洲的民主、人權、以及建立永續發展的經濟，除此之外亦希望減少非洲內部的武裝戰亂及創造一個有效的共同市場，最終目標是建立「非洲合眾國」。前身是1963年在埃塞俄比亚首都亚的斯亚贝巴成立的「非洲統一組織」，之後於2002年7月9日在南非德班召開的會議上改組為現在的非洲聯盟。\n",
+     "extract_html": "<p><b>非洲聯盟</b> 是一個由55個非洲国家組成的區域性國際組織。此聯盟的主要目的是幫助發展及穩固非洲的民主、人權、以及建立永續發展的經濟，除此之外亦希望減少非洲內部的武裝戰亂及創造一個有效的共同市場，最終目標是建立「非洲合眾國」。前身是1963年在埃塞俄比亚首都亚的斯亚贝巴成立的「非洲統一組織」，之後於2002年7月9日在南非德班召開的會議上改組為現在的非洲聯盟。\n</p>",
+     "normalizedtitle": "非洲联盟"
+    },
+    {
+     "type": "standard",
+     "title": "塔博·姆贝基",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">塔博·姆贝基</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q101547",
+     "titles": {
+      "canonical": "塔博·姆贝基",
+      "normalized": "塔博·姆贝基",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">塔博·姆贝基</span></span>"
+     },
+     "pageid": 565006,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/SthAfrica.ThaboMbeki.01.jpg/330px-SthAfrica.ThaboMbeki.01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 514
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/SthAfrica.ThaboMbeki.01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 682,
+      "height": 1062
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95511274",
+     "tid": "65f77640-fae4-11f1-b19f-1df9369007e9",
+     "timestamp": "2026-11-10T14:10:35Z",
+     "description": "第2任南非总统",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A1%94%E5%8D%9A%C2%B7%E5%A7%86%E8%B4%9D%E5%9F%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A1%94%E5%8D%9A%C2%B7%E5%A7%86%E8%B4%9D%E5%9F%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A1%94%E5%8D%9A%C2%B7%E5%A7%86%E8%B4%9D%E5%9F%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A1%94%E5%8D%9A%C2%B7%E5%A7%86%E8%B4%9D%E5%9F%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A1%94%E5%8D%9A%C2%B7%E5%A7%86%E8%B4%9D%E5%9F%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A1%94%E5%8D%9A%C2%B7%E5%A7%86%E8%B4%9D%E5%9F%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A1%94%E5%8D%9A%C2%B7%E5%A7%86%E8%B4%9D%E5%9F%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A1%94%E5%8D%9A%C2%B7%E5%A7%86%E8%B4%9D%E5%9F%BA"
+      }
+     },
+     "extract": "塔博·姆武耶爾瓦·姆貝基，南非政治家，曾於1999年6月16日至2008年9月24日間擔任第2任南非總統。2008年9月20日，在姆貝基的第二任期還有約九個月的時候，他在被非洲人國民大會全國執行委員會召回後，宣布辭任南非總統一職。此前，法官C·R·尼科爾森裁定，姆貝基政府起訴雅各布·祖瑪涉嫌貪污等的行動均屬不當干預國家檢察機關。2009年1月12日，最高上訴法院一致推翻尼科爾森的判決，但辭職仍然生效。\n",
+     "extract_html": "<p><b>塔博·姆武耶爾瓦·姆貝基</b>，南非政治家，曾於1999年6月16日至2008年9月24日間擔任第2任南非總統。2008年9月20日，在姆貝基的第二任期還有約九個月的時候，他在被<span class=\"ilh-all\"><span class=\"ilh-page\">非洲人國民大會全國執行委員會</span></span>召回後，宣布辭任南非總統一職。此前，法官<span class=\"ilh-all\"><span class=\"ilh-page\">C·R·尼科爾森</span></span>裁定，姆貝基政府起訴雅各布·祖瑪涉嫌貪污等的行動均屬不當干預<span class=\"ilh-all\"><span class=\"ilh-page\">國家檢察機關</span></span>。2009年1月12日，最高上訴法院一致推翻尼科爾森的判決，但辭職仍然生效。\n</p>",
+     "normalizedtitle": "塔博·姆贝基"
+    },
+    {
+     "type": "standard",
+     "title": "非洲聯盟主席",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非洲聯盟主席</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q946339",
+     "titles": {
+      "canonical": "非洲聯盟主席",
+      "normalized": "非洲聯盟主席",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非洲聯盟主席</span></span>"
+     },
+     "pageid": 3718488,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Flag_of_the_African_Union.svg/langzh-330px-Flag_of_the_African_Union.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Flag_of_the_African_Union.svg/langzh-960px-Flag_of_the_African_Union.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91564026",
+     "tid": "d71ea060-f840-11f1-8149-52d7bb598fbb",
+     "timestamp": "2026-02-17T08:21:04Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E8%81%AF%E7%9B%9F%E4%B8%BB%E5%B8%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E8%81%AF%E7%9B%9F%E4%B8%BB%E5%B8%AD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E8%81%AF%E7%9B%9F%E4%B8%BB%E5%B8%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%B4%B2%E8%81%AF%E7%9B%9F%E4%B8%BB%E5%B8%AD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E8%81%AF%E7%9B%9F%E4%B8%BB%E5%B8%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9D%9E%E6%B4%B2%E8%81%AF%E7%9B%9F%E4%B8%BB%E5%B8%AD",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%B4%B2%E8%81%AF%E7%9B%9F%E4%B8%BB%E5%B8%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%B4%B2%E8%81%AF%E7%9B%9F%E4%B8%BB%E5%B8%AD"
+      }
+     },
+     "extract": "非洲联盟主席，由會員國所選派出來的代表透過投票的方式選出。\n",
+     "extract_html": "<p><b>非洲联盟主席</b>，由會員國所選派出來的代表透過投票的方式選出。\n</p>",
+     "normalizedtitle": "非洲聯盟主席"
+    }
+   ],
+   "year": 2002
+  },
+  {
+   "text": "·愛因斯坦、伯特蘭·羅素（圖）等人提出擔憂核戰爭的《羅素—愛因斯坦宣言》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1955年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1955年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18577",
+     "titles": {
+      "canonical": "1955年",
+      "normalized": "1955年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1955年</span></span>"
+     },
+     "pageid": 31219,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95986042",
+     "tid": "8586b9b0-f82a-11f1-96d8-f9200890812e",
+     "timestamp": "2026-12-05T02:50:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1955%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1955%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1955%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1955%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1955%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1955%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1955%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1955%E5%B9%B4"
+      }
+     },
+     "extract": "1955年是一個平年，第一天是星期六。\n",
+     "extract_html": "<p><b>1955年</b>是一個平年，第一天是星期六。\n</p>",
+     "normalizedtitle": "1955年"
+    },
+    {
+     "type": "standard",
+     "title": "阿尔伯特·爱因斯坦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿尔伯特·爱因斯坦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q937",
+     "titles": {
+      "canonical": "阿尔伯特·爱因斯坦",
+      "normalized": "阿尔伯特·爱因斯坦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿尔伯特·爱因斯坦</span></span>"
+     },
+     "pageid": 9507,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Einstein_1921_by_F_Schmutzer_-_restoration.jpg/330px-Einstein_1921_by_F_Schmutzer_-_restoration.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 433
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Einstein_1921_by_F_Schmutzer_-_restoration.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2523,
+      "height": 3313
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94726183",
+     "tid": "d19d0af0-f651-11f1-9fe5-b23cfe090b1b",
+     "timestamp": "2026-10-03T08:06:53Z",
+     "description": "猶太裔美國物理學家，相對論創立者",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%B0%94%E4%BC%AF%E7%89%B9%C2%B7%E7%88%B1%E5%9B%A0%E6%96%AF%E5%9D%A6"
+      }
+     },
+     "extract": "阿尔伯特·爱因斯坦，德国猶太裔理論物理學家，拥有瑞士和美国国籍。其创立了現代物理學的兩大支柱的相对论及量子力学，也是质能等价的發現者。他在科學哲學領域頗具影響力。因為“對理論物理的貢獻，特別是發現了光電效應的原理”，他榮獲1921年度的諾貝爾物理學獎。該發現為量子理論的建立踏出了關鍵性的一步。\n",
+     "extract_html": "<p><b>阿尔伯特·爱因斯坦</b>，德国猶太裔理論物理學家，拥有瑞士和美国国籍。其创立了現代物理學的兩大支柱的相对论及量子力学，也是质能等价的發現者。他在科學哲學領域頗具影響力。因為“對理論物理的貢獻，特別是發現了光電效應的原理”，他榮獲1921年度的諾貝爾物理學獎。該發現為量子理論的建立踏出了關鍵性的一步。\n</p>",
+     "normalizedtitle": "阿尔伯特·爱因斯坦"
+    },
+    {
+     "type": "standard",
+     "title": "伯特兰·罗素",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伯特兰·罗素</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q33760",
+     "titles": {
+      "canonical": "伯特兰·罗素",
+      "normalized": "伯特兰·罗素",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伯特兰·罗素</span></span>"
+     },
+     "pageid": 24258,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Bertrand_Russell_in_1936.jpg/330px-Bertrand_Russell_in_1936.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 413
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bertrand_Russell_in_1936.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 640,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95328587",
+     "tid": "11f5d460-fb43-11f1-8ea3-0684d162422f",
+     "timestamp": "2026-10-29T12:50:30Z",
+     "description": "英國哲學家，邏輯學家，數學家，歷史學家，作家，社會批評家，政治活動家和諾貝爾獎獲得者",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%AF%E7%89%B9%E5%85%B0%C2%B7%E7%BD%97%E7%B4%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%AF%E7%89%B9%E5%85%B0%C2%B7%E7%BD%97%E7%B4%A0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%AF%E7%89%B9%E5%85%B0%C2%B7%E7%BD%97%E7%B4%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%AF%E7%89%B9%E5%85%B0%C2%B7%E7%BD%97%E7%B4%A0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%AF%E7%89%B9%E5%85%B0%C2%B7%E7%BD%97%E7%B4%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%AF%E7%89%B9%E5%85%B0%C2%B7%E7%BD%97%E7%B4%A0",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%AF%E7%89%B9%E5%85%B0%C2%B7%E7%BD%97%E7%B4%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%AF%E7%89%B9%E5%85%B0%C2%B7%E7%BD%97%E7%B4%A0"
+      }
+     },
+     "extract": "第三代羅素伯爵伯特兰·亚瑟·威廉·罗素，英国哲学家、数学家和逻辑学家，致力于哲学的大众化、普及化。曾在剑桥大学三一学院担任哲学教授，他写了许多著作，其中包括经典著作《西方哲學史》。\n",
+     "extract_html": "<p><b>第三代羅素伯爵伯特兰·亚瑟·威廉·罗素</b>，英国哲学家、数学家和逻辑学家，致力于哲学的大众化、普及化。曾在剑桥大学三一学院担任哲学教授，他写了许多著作，其中包括经典著作《西方哲學史》。\n</p>",
+     "normalizedtitle": "伯特兰·罗素"
+    },
+    {
+     "type": "standard",
+     "title": "核战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">核战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q201424",
+     "titles": {
+      "canonical": "核战争",
+      "normalized": "核战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">核战争</span></span>"
+     },
+     "pageid": 477201,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/MK6_TITAN_II.jpg/330px-MK6_TITAN_II.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 425
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/36/MK6_TITAN_II.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 621,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96045901",
+     "tid": "735cdb70-f76c-11f1-82f5-1f253eefdb20",
+     "timestamp": "2026-12-10T03:41:27Z",
+     "description": "战争类型",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A0%B8%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%A0%B8%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A0%B8%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A0%B8%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "核子戰爭，简称核战，是指使用核子武器作戰的战争。\n",
+     "extract_html": "<p><b>核子戰爭</b>，简称<b>核战</b>，是指使用核子武器作戰的战争。\n</p>",
+     "normalizedtitle": "核战争"
+    }
+   ],
+   "year": 1955
+  },
+  {
+   "text": "全英草地網球和門球俱樂部創立，為網球運動中歷史最長的公開賽。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1877年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1877年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7773",
+     "titles": {
+      "canonical": "1877年",
+      "normalized": "1877年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1877年</span></span>"
+     },
+     "pageid": 15406,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93415857",
+     "tid": "cc853550-f7fb-11f1-aeec-c6007234a1c8",
+     "timestamp": "2026-07-11T10:28:48Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1877%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1877%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1877%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1877年"
+    },
+    {
+     "type": "standard",
+     "title": "温布尔登网球锦标赛",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">温布尔登网球锦标赛</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q41520",
+     "titles": {
+      "canonical": "温布尔登网球锦标赛",
+      "normalized": "温布尔登网球锦标赛",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">温布尔登网球锦标赛</span></span>"
+     },
+     "pageid": 121129,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/6/61/Wim_tennis.svg/langzh-330px-Wim_tennis.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/6/61/Wim_tennis.svg/langzh-330px-Wim_tennis.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 316,
+      "height": 316
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94710954",
+     "tid": "eee08930-f8f3-11f1-9fe4-b047ac7fc8a0",
+     "timestamp": "2026-10-02T14:33:53Z",
+     "description": "網球公開賽",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E5%B8%83%E5%B0%94%E7%99%BB%E7%BD%91%E7%90%83%E9%94%A6%E6%A0%87%E8%B5%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E5%B8%83%E5%B0%94%E7%99%BB%E7%BD%91%E7%90%83%E9%94%A6%E6%A0%87%E8%B5%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E5%B8%83%E5%B0%94%E7%99%BB%E7%BD%91%E7%90%83%E9%94%A6%E6%A0%87%E8%B5%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%A9%E5%B8%83%E5%B0%94%E7%99%BB%E7%BD%91%E7%90%83%E9%94%A6%E6%A0%87%E8%B5%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E5%B8%83%E5%B0%94%E7%99%BB%E7%BD%91%E7%90%83%E9%94%A6%E6%A0%87%E8%B5%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B8%A9%E5%B8%83%E5%B0%94%E7%99%BB%E7%BD%91%E7%90%83%E9%94%A6%E6%A0%87%E8%B5%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%A9%E5%B8%83%E5%B0%94%E7%99%BB%E7%BD%91%E7%90%83%E9%94%A6%E6%A0%87%E8%B5%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%A9%E5%B8%83%E5%B0%94%E7%99%BB%E7%BD%91%E7%90%83%E9%94%A6%E6%A0%87%E8%B5%9B"
+      }
+     },
+     "extract": "温布尔登网球锦标赛 常簡称作温布尔登或溫網，是网球运动中历史最长和最具声望的公開赛。為每年度第三場大满贯赛事，澳网、法网之后，美国公开赛之前。锦标赛通常于6月底至7月初在温布尔登的全英草地网球和门球俱乐部举办，是草地賽事的最高榮譽。\n",
+     "extract_html": "<p><b>温布尔登网球锦标赛</b> 常簡称作<b>温布尔登</b>或<b>溫網</b>，是网球运动中历史最长和最具声望的公開赛。為每年度第三場大满贯赛事，澳网、法网之后，美国公开赛之前。锦标赛通常于6月底至7月初在温布尔登的全英草地网球和门球俱乐部举办，是草地賽事的最高榮譽。\n</p>",
+     "normalizedtitle": "温布尔登网球锦标赛"
+    }
+   ],
+   "year": 1877
+  },
+  {
+   "text": "英軍指揮官布拉多克領導的遠征軍在莫農加希拉戰役被法國-印地安聯軍殲滅。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1755年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1755年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7627",
+     "titles": {
+      "canonical": "1755年",
+      "normalized": "1755年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1755年</span></span>"
+     },
+     "pageid": 15278,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/1755_Lisbon_earthquake.jpg/330px-1755_Lisbon_earthquake.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 196
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/ce/1755_Lisbon_earthquake.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 998,
+      "height": 593
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92476996",
+     "tid": "7f835bc0-f6d8-11f1-a0e7-330ededdcab1",
+     "timestamp": "2026-05-01T00:55:32Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1755%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1755%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1755%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1755%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1755%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1755%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1755%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1755%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1755年"
+    },
+    {
+     "type": "standard",
+     "title": "莫農加希拉戰役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">莫農加希拉戰役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q524828",
+     "titles": {
+      "canonical": "莫農加希拉戰役",
+      "normalized": "莫農加希拉戰役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">莫農加希拉戰役</span></span>"
+     },
+     "pageid": 7877108,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Washington_the_soldier.jpg/330px-Washington_the_soldier.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 227
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Washington_the_soldier.jpg/3840px-Washington_the_soldier.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 6917,
+      "height": 4759
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92996744",
+     "tid": "e0741000-f854-11f1-b924-86119551ce5e",
+     "timestamp": "2026-06-08T19:32:20Z",
+     "coordinates": {
+      "lat": 40.40361111,
+      "lon": -79.86861111
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E8%BE%B2%E5%8A%A0%E5%B8%8C%E6%8B%89%E6%88%B0%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E8%BE%B2%E5%8A%A0%E5%B8%8C%E6%8B%89%E6%88%B0%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E8%BE%B2%E5%8A%A0%E5%B8%8C%E6%8B%89%E6%88%B0%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8E%AB%E8%BE%B2%E5%8A%A0%E5%B8%8C%E6%8B%89%E6%88%B0%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E8%BE%B2%E5%8A%A0%E5%B8%8C%E6%8B%89%E6%88%B0%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8E%AB%E8%BE%B2%E5%8A%A0%E5%B8%8C%E6%8B%89%E6%88%B0%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E8%BE%B2%E5%8A%A0%E5%B8%8C%E6%8B%89%E6%88%B0%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8E%AB%E8%BE%B2%E5%8A%A0%E5%B8%8C%E6%8B%89%E6%88%B0%E5%BD%B9"
+      }
+     },
+     "extract": "莫農加希拉戰役發生於1755年7月9日，是七年戰爭北美戰場初期的一場戰役，戰場位於布拉多克戰場，匹茲堡以東16公里處。愛德華·布拉多克率領的英軍向杜肯堡進軍，但被丹尼爾·列納德·德·博耶上尉領導的法國印第安聯軍擊敗。\n",
+     "extract_html": "<p><b>莫農加希拉戰役</b>發生於1755年7月9日，是七年戰爭北美戰場初期的一場戰役，戰場位於<span class=\"ilh-all\"><span class=\"ilh-page\">布拉多克戰場</span></span>，匹茲堡以東16公里處。<span class=\"ilh-all\"><span class=\"ilh-page\">愛德華·布拉多克</span></span>率領的英軍向杜肯堡進軍，但被<span class=\"ilh-all\"><span class=\"ilh-page\">丹尼爾·列納德·德·博耶</span></span>上尉領導的法國印第安聯軍擊敗。\n</p>",
+     "normalizedtitle": "莫農加希拉戰役"
+    }
+   ],
+   "year": 1755
+  }
+ ]
+}

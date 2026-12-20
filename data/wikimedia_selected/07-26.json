@@ -1,0 +1,928 @@
+{
+ "selected": [
+  {
+   "text": "埃及總統宣布收回蘇伊士運河的主權，最終引發第二次爆發。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1956年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1956年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5221",
+     "titles": {
+      "canonical": "1956年",
+      "normalized": "1956年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1956年</span></span>"
+     },
+     "pageid": 5214,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95362527",
+     "tid": "57948ef0-f911-11f1-b7f9-b6ab7622f87d",
+     "timestamp": "2026-11-01T10:36:30Z",
+     "description": "1950年代的第7个年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1956%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1956%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1956%E5%B9%B4"
+      }
+     },
+     "extract": "1956年是一個閏年，第一天是星期日。\n",
+     "extract_html": "<p><b>1956年</b>是一個閏年，第一天是星期日。\n</p>",
+     "normalizedtitle": "1956年"
+    },
+    {
+     "type": "standard",
+     "title": "加麦尔·阿卜杜勒·纳赛尔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">加麦尔·阿卜杜勒·纳赛尔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q39524",
+     "titles": {
+      "canonical": "加麦尔·阿卜杜勒·纳赛尔",
+      "normalized": "加麦尔·阿卜杜勒·纳赛尔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">加麦尔·阿卜杜勒·纳赛尔</span></span>"
+     },
+     "pageid": 181551,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Nasser_in_1969.jpg/330px-Nasser_in_1969.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 418
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/38/Nasser_in_1969.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1157,
+      "height": 1464
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93950910",
+     "tid": "482e7ea0-fb53-11f1-98e4-cf2732ad260d",
+     "timestamp": "2026-08-19T08:49:52Z",
+     "description": "埃及第二任總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E9%BA%A6%E5%B0%94%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E5%8B%92%C2%B7%E7%BA%B3%E8%B5%9B%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E9%BA%A6%E5%B0%94%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E5%8B%92%C2%B7%E7%BA%B3%E8%B5%9B%E5%B0%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E9%BA%A6%E5%B0%94%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E5%8B%92%C2%B7%E7%BA%B3%E8%B5%9B%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8A%A0%E9%BA%A6%E5%B0%94%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E5%8B%92%C2%B7%E7%BA%B3%E8%B5%9B%E5%B0%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E9%BA%A6%E5%B0%94%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E5%8B%92%C2%B7%E7%BA%B3%E8%B5%9B%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8A%A0%E9%BA%A6%E5%B0%94%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E5%8B%92%C2%B7%E7%BA%B3%E8%B5%9B%E5%B0%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8A%A0%E9%BA%A6%E5%B0%94%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E5%8B%92%C2%B7%E7%BA%B3%E8%B5%9B%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8A%A0%E9%BA%A6%E5%B0%94%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E5%8B%92%C2%B7%E7%BA%B3%E8%B5%9B%E5%B0%94"
+      }
+     },
+     "extract": "加麦尔·阿卜杜勒·纳赛尔·侯赛因，阿拉伯埃及共和国的第二任总统，1952至1970年之间埃及实际上的最高領導人。纳赛尔視為是近代历史上最重要的阿拉伯领导人之一。在他執政期間，曾热心倡导泛阿拉伯主義。他的政治思想被称为纳赛尔主义。\n",
+     "extract_html": "<p><b>加麦尔·阿卜杜勒·纳赛尔·侯赛因</b>，阿拉伯埃及共和国的第二任总统，1952至1970年之间埃及实际上的最高領導人。纳赛尔視為是近代历史上最重要的<span class=\"mw-disambig\">阿拉伯</span>领导人之一。在他執政期間，曾热心倡导泛阿拉伯主義。他的政治思想被称为纳赛尔主义。\n</p>",
+     "normalizedtitle": "加麦尔·阿卜杜勒·纳赛尔"
+    },
+    {
+     "type": "standard",
+     "title": "苏伊士运河",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏伊士运河</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q899",
+     "titles": {
+      "canonical": "苏伊士运河",
+      "normalized": "苏伊士运河",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏伊士运河</span></span>"
+     },
+     "pageid": 28020,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Iss016e019375.jpg/330px-Iss016e019375.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 500
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Iss016e019375.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2000,
+      "height": 3032
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94675242",
+     "tid": "4ca19320-f985-11f1-8db9-8ecb6b653704",
+     "timestamp": "2026-09-30T21:08:00Z",
+     "description": "位於亞洲及非洲交界處的運河",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 30.705,
+      "lon": 32.34416667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%BC%8A%E5%A3%AB%E8%BF%90%E6%B2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%BC%8A%E5%A3%AB%E8%BF%90%E6%B2%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%BC%8A%E5%A3%AB%E8%BF%90%E6%B2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%8F%E4%BC%8A%E5%A3%AB%E8%BF%90%E6%B2%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%BC%8A%E5%A3%AB%E8%BF%90%E6%B2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%8F%E4%BC%8A%E5%A3%AB%E8%BF%90%E6%B2%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%BC%8A%E5%A3%AB%E8%BF%90%E6%B2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%8F%E4%BC%8A%E5%A3%AB%E8%BF%90%E6%B2%B3"
+      }
+     },
+     "extract": "蘇伊士運河，处于埃及西奈半岛西侧，横跨在亞洲、非洲交界處的苏伊士地峡，頭尾則在地中海侧的塞德港和红海苏伊士湾侧的苏伊士两座城市之间，全长约164公里，是全球少數具備大型商船通行能力的無船閘運河。\n",
+     "extract_html": "<p><b>蘇伊士運河</b>，处于埃及西奈半岛西侧，横跨在亞洲、非洲交界處的苏伊士地峡，頭尾則在地中海侧的塞德港和红海苏伊士湾侧的苏伊士两座城市之间，全长约164公里，是全球少數具備大型商船通行能力的無船閘運河。\n</p>",
+     "normalizedtitle": "苏伊士运河"
+    },
+    {
+     "type": "standard",
+     "title": "第二次中东战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第二次中东战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q49101",
+     "titles": {
+      "canonical": "第二次中东战争",
+      "normalized": "第二次中东战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第二次中东战争</span></span>"
+     },
+     "pageid": 33507,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Tanks_Destroyed_Sinai.jpg/330px-Tanks_Destroyed_Sinai.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 211
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Tanks_Destroyed_Sinai.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1566,
+      "height": 1000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95950173",
+     "tid": "2c266ff0-f898-11f1-b107-168aa3308a32",
+     "timestamp": "2026-12-02T09:04:18Z",
+     "description": "1956年军事冲突",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%AD%E4%B8%9C%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%AD%E4%B8%9C%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%AD%E4%B8%9C%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%AD%E4%B8%9C%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%AD%E4%B8%9C%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%AD%E4%B8%9C%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%AD%E4%B8%9C%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%AD%E4%B8%9C%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "第二次中东战争，又称苏伊士运河危机、西奈戰爭，是1956年埃及地區發生的大規模衝突，交戰雙方分別為英国、法国、以色列組成的聯軍，及控制苏伊士运河的埃及。10月29日，以色列入侵埃及，試圖重新打開蒂朗海峽及亚喀巴湾，突破埃及長達八年且日益增強的封鎖；10月31日，英法聯軍在發布最後通牒後進攻埃及，試圖推翻埃及總統加麦尔·阿卜杜勒·纳赛尔，以重新掌控後者早些時候收歸國有的苏伊士运河。\n",
+     "extract_html": "<p><b>第二次中东战争</b>，又称<b>苏伊士运河危机</b>、<b>西奈戰爭</b>，是1956年埃及地區發生的大規模衝突，交戰雙方分別為英国、法国、以色列組成的聯軍，及控制苏伊士运河的埃及。10月29日，以色列入侵埃及，試圖重新打開蒂朗海峽及亚喀巴湾，突破埃及長達八年且日益增強的封鎖；10月31日，英法聯軍在發布最後通牒後進攻埃及，試圖推翻埃及總統加麦尔·阿卜杜勒·纳赛尔，以重新掌控後者早些時候收歸國有的苏伊士运河。\n</p>",
+     "normalizedtitle": "第二次中东战争"
+    }
+   ],
+   "year": 1956
+  },
+  {
+   "text": "德國作曲家創作的歌劇《帕西法爾》（圖）在巴伐利亞王國拜律特節日劇院首次演出。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1882年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1882年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7812",
+     "titles": {
+      "canonical": "1882年",
+      "normalized": "1882年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1882年</span></span>"
+     },
+     "pageid": 9778,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860406",
+     "tid": "a83e14d0-fbd6-11f1-af38-487f2645b2a8",
+     "timestamp": "2026-05-31T01:11:23Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1882%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1882%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1882%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1882%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1882%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1882%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1882%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1882%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1882年"
+    },
+    {
+     "type": "standard",
+     "title": "理查德·瓦格纳",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">理查德·瓦格纳</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1511",
+     "titles": {
+      "canonical": "理查德·瓦格纳",
+      "normalized": "理查德·瓦格纳",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">理查德·瓦格纳</span></span>"
+     },
+     "pageid": 2550,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/RichardWagner.jpg/330px-RichardWagner.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 457
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/RichardWagner.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1369,
+      "height": 1897
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96088819",
+     "tid": "73fcd2b0-f771-11f1-adb5-71ce657c511a",
+     "timestamp": "2026-12-13T16:48:38Z",
+     "description": "德國浪漫主義時期作曲家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%90%86%E6%9F%A5%E5%BE%B7%C2%B7%E7%93%A6%E6%A0%BC%E7%BA%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%90%86%E6%9F%A5%E5%BE%B7%C2%B7%E7%93%A6%E6%A0%BC%E7%BA%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%90%86%E6%9F%A5%E5%BE%B7%C2%B7%E7%93%A6%E6%A0%BC%E7%BA%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%90%86%E6%9F%A5%E5%BE%B7%C2%B7%E7%93%A6%E6%A0%BC%E7%BA%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%90%86%E6%9F%A5%E5%BE%B7%C2%B7%E7%93%A6%E6%A0%BC%E7%BA%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%90%86%E6%9F%A5%E5%BE%B7%C2%B7%E7%93%A6%E6%A0%BC%E7%BA%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%90%86%E6%9F%A5%E5%BE%B7%C2%B7%E7%93%A6%E6%A0%BC%E7%BA%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%90%86%E6%9F%A5%E5%BE%B7%C2%B7%E7%93%A6%E6%A0%BC%E7%BA%B3"
+      }
+     },
+     "extract": "威廉·理查德·瓦格纳，德国作曲家、剧院导演、散文家、指挥家，以歌剧闻名，不过他的成熟作品通常被称为乐剧。与大多数作曲家不同，瓦格纳舞台作品的剧本全部由自己撰写。他起初凭借卡尔·马利亚·冯·韦伯和贾科莫·梅耶贝尔式浪漫主义传统下的作品获得认可，后来却以整體藝術的观念革新了歌剧体裁，力求将诗歌、音乐、视觉、戏剧元素融为一体。在这种创作方式中，戏剧以连续演唱的叙事展开，音乐从文本中自然生发，而不是在詠嘆調与宣敘調之间交替。瓦格纳在1849至1852年间发表的一系列文章中阐述了这些思想，并在四联歌剧《尼伯龙根的指环》的前半部分最为充分地付诸实践。\n",
+     "extract_html": "<p><b>威廉·理查德·瓦格纳</b>，德国作曲家、剧院导演、散文家、指挥家，以歌剧闻名，不过他的成熟作品通常被称为<span class=\"ilh-all\"><span class=\"ilh-page\">乐剧</span></span>。与大多数作曲家不同，瓦格纳舞台作品的剧本全部由自己撰写。他起初凭借卡尔·马利亚·冯·韦伯和贾科莫·梅耶贝尔式浪漫主义传统下的作品获得认可，后来却以整體藝術的观念革新了歌剧体裁，力求将诗歌、音乐、视觉、戏剧元素融为一体。在这种创作方式中，戏剧以连续演唱的叙事展开，音乐从文本中自然生发，而不是在詠嘆調与宣敘調之间交替。瓦格纳在1849至1852年间发表的<span class=\"ilh-all\"><span class=\"ilh-page\">一系列文章</span></span>中阐述了这些思想，并在四联歌剧《尼伯龙根的指环》的前半部分最为充分地付诸实践。\n</p>",
+     "normalizedtitle": "理查德·瓦格纳"
+    },
+    {
+     "type": "standard",
+     "title": "巴伐利亞王國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴伐利亞王國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q154195",
+     "titles": {
+      "canonical": "巴伐利亞王國",
+      "normalized": "巴伐利亞王國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴伐利亞王國</span></span>"
+     },
+     "pageid": 268091,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flag_of_Bavaria_%28striped%29.svg/langzh-330px-Flag_of_Bavaria_%28striped%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Flag_of_Bavaria_%28striped%29.svg/langzh-1280px-Flag_of_Bavaria_%28striped%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96121488",
+     "tid": "86be8e00-f949-11f1-ad72-f49ba42141e8",
+     "timestamp": "2026-12-16T12:09:12Z",
+     "description": "德意志地区曾经存在的一个王国",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9E%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9E%E7%8E%8B%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9E%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9E%E7%8E%8B%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9E%E7%8E%8B%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9E%E7%8E%8B%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9E%E7%8E%8B%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E4%BC%90%E5%88%A9%E4%BA%9E%E7%8E%8B%E5%9C%8B"
+      }
+     },
+     "extract": "巴伐利亞王國 是德意志地區曾經存在的一個王國，也曾是萊茵邦聯，德意志邦聯以及德意志帝國的組成國。\n",
+     "extract_html": "<p><b>巴伐利亞王國</b> 是德意志地區曾經存在的一個王國，也曾是萊茵邦聯，德意志邦聯以及德意志帝國的組成國。\n</p>",
+     "normalizedtitle": "巴伐利亞王國"
+    },
+    {
+     "type": "standard",
+     "title": "拜罗伊特",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拜罗伊特</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3923",
+     "titles": {
+      "canonical": "拜罗伊特",
+      "normalized": "拜罗伊特",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拜罗伊特</span></span>"
+     },
+     "pageid": 428546,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Marktplatz_Bayreuth.JPG/330px-Marktplatz_Bayreuth.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Marktplatz_Bayreuth.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1600,
+      "height": 1200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93489786",
+     "tid": "3ba715d0-f756-11f1-b306-68a649cf97ff",
+     "timestamp": "2026-07-15T16:40:44Z",
+     "description": "德国巴伐利亚州非县辖城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9"
+      }
+     },
+     "extract": "拜罗伊特 是德国巴伐利亚州上弗兰肯行政区的非县辖城市，也是上弗兰肯行政区的行政中心和拜罗伊特县的县治，面积66.89平方千米，2025年12月31日人口为72,919人，是上弗兰肯行政区继班贝格之后的第二大城市，也是弗兰肯地区第六大城市。\n",
+     "extract_html": "<p><b>拜罗伊特</b> 是德国巴伐利亚州上弗兰肯行政区的非县辖城市，也是上弗兰肯行政区的行政中心和拜罗伊特县的县治，面积66.89平方千米，2025年12月31日人口为72,919人，是上弗兰肯行政区继班贝格之后的第二大城市，也是弗兰肯地区第六大城市。\n</p>",
+     "normalizedtitle": "拜罗伊特"
+    },
+    {
+     "type": "standard",
+     "title": "拜罗伊特节日剧院",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拜罗伊特节日剧院</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q329133",
+     "titles": {
+      "canonical": "拜罗伊特节日剧院",
+      "normalized": "拜罗伊特节日剧院",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拜罗伊特节日剧院</span></span>"
+     },
+     "pageid": 400981,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bayr_Festspielhaus_1995_Frontansicht.jpg/330px-Bayr_Festspielhaus_1995_Frontansicht.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bayr_Festspielhaus_1995_Frontansicht.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1625,
+      "height": 1082
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94508406",
+     "tid": "b2b48b10-f898-11f1-89dd-4e95e0a8ceca",
+     "timestamp": "2026-09-23T02:28:54Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9%E8%8A%82%E6%97%A5%E5%89%A7%E9%99%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9%E8%8A%82%E6%97%A5%E5%89%A7%E9%99%A2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9%E8%8A%82%E6%97%A5%E5%89%A7%E9%99%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9%E8%8A%82%E6%97%A5%E5%89%A7%E9%99%A2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9%E8%8A%82%E6%97%A5%E5%89%A7%E9%99%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9%E8%8A%82%E6%97%A5%E5%89%A7%E9%99%A2",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9%E8%8A%82%E6%97%A5%E5%89%A7%E9%99%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%9C%E7%BD%97%E4%BC%8A%E7%89%B9%E8%8A%82%E6%97%A5%E5%89%A7%E9%99%A2"
+      }
+     },
+     "extract": "拜罗伊特节日剧院 为1871年理查德·瓦格纳为了上演其作品《尼伯龙根的指环》全剧，开始在德国南部小城拜罗伊特筹建专为该剧设计的歌剧院。在其保护人巴伐利亚国王路德维希二世的资助下，剧院于1876年建成。同年8月，上演揭幕剧《尼伯龙根的指环》的前夜剧《莱茵的黄金》，德皇威廉一世、巴西皇帝佩德罗二世、巴伐利亚国王路德维希二世、音乐家布鲁克纳、格里格、柴可夫斯基、李斯特均受邀观赏该剧。当时该剧获得空前成功，剧院也名声大噪。\n",
+     "extract_html": "<p><b>拜罗伊特节日剧院</b> 为1871年理查德·瓦格纳为了上演其作品《尼伯龙根的指环》全剧，开始在德国南部小城拜罗伊特筹建专为该剧设计的歌剧院。在其保护人巴伐利亚国王路德维希二世的资助下，剧院于1876年建成。同年8月，上演揭幕剧《尼伯龙根的指环》的前夜剧《莱茵的黄金》，德皇威廉一世、巴西皇帝佩德罗二世、巴伐利亚国王路德维希二世、音乐家布鲁克纳、格里格、柴可夫斯基、李斯特均受邀观赏该剧。当时该剧获得空前成功，剧院也名声大噪。\n</p>",
+     "normalizedtitle": "拜罗伊特节日剧院"
+    }
+   ],
+   "year": 1882
+  },
+  {
+   "text": "賴比瑞亞成為第一個獲得獨立國家地位的非洲殖民地，擔任首任總統。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1847年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1847年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7644",
+     "titles": {
+      "canonical": "1847年",
+      "normalized": "1847年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1847年</span></span>"
+     },
+     "pageid": 15373,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860259",
+     "tid": "6b7ac980-f82a-11f1-81c6-e58fcda50087",
+     "timestamp": "2026-05-31T00:52:06Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1847%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1847%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1847%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1847%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1847%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1847%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1847%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1847%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1847年"
+    },
+    {
+     "type": "standard",
+     "title": "利比里亚",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">利比里亚</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1014",
+     "titles": {
+      "canonical": "利比里亚",
+      "normalized": "利比里亚",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">利比里亚</span></span>"
+     },
+     "pageid": 3295,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flag_of_Liberia.svg/langzh-330px-Flag_of_Liberia.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 174
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Flag_of_Liberia.svg/langzh-1280px-Flag_of_Liberia.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1140,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997574",
+     "tid": "fa378270-f939-11f1-bcca-c41031af4b83",
+     "timestamp": "2026-12-06T04:27:54Z",
+     "description": "西非國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%A9%E6%AF%94%E9%87%8C%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%88%A9%E6%AF%94%E9%87%8C%E4%BA%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%A9%E6%AF%94%E9%87%8C%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%A9%E6%AF%94%E9%87%8C%E4%BA%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%A9%E6%AF%94%E9%87%8C%E4%BA%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%88%A9%E6%AF%94%E9%87%8C%E4%BA%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%A9%E6%AF%94%E9%87%8C%E4%BA%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%A9%E6%AF%94%E9%87%8C%E4%BA%9A"
+      }
+     },
+     "extract": "利比里亞共和國，通稱賴比瑞亞，是位於西非海岸的国家，北接几内亚，西北接塞拉利昂，东邻象牙海岸，西南濒大西洋的總統制共和國家。该国大约有543.7萬人口，国土面积为43,000平方英里（11万1,369平方公里）。其法定官方语言为英语，但同时该国有超过20种本土语言，反映了该国的种族和文化多样性。该国的首都和最大的城市是蒙罗维亚。\n",
+     "extract_html": "<p><b>利比里亞共和國</b>，通稱<b>賴比瑞亞</b>，是位於西非海岸的国家，北接几内亚，西北接塞拉利昂，东邻象牙海岸，西南濒大西洋的總統制共和國家。该国大约有543.7萬人口，国土面积为43,000平方英里（11万1,369平方公里）。其法定官方语言为英语，但同时该国有超过20种本土语言，反映了该国的种族和文化多样性。该国的首都和最大的城市是蒙罗维亚。\n</p>",
+     "normalizedtitle": "利比里亚"
+    },
+    {
+     "type": "standard",
+     "title": "約瑟·詹金斯·羅拔斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">約瑟·詹金斯·羅拔斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q360164",
+     "titles": {
+      "canonical": "約瑟·詹金斯·羅拔斯",
+      "normalized": "約瑟·詹金斯·羅拔斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">約瑟·詹金斯·羅拔斯</span></span>"
+     },
+     "pageid": 1057242,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Joseph_Jenkins_Roberts.jpg/330px-Joseph_Jenkins_Roberts.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 396
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Joseph_Jenkins_Roberts.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2533,
+      "height": 3042
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88097964",
+     "tid": "95c3a200-f859-11f1-9236-e048236ce71a",
+     "timestamp": "2025-07-05T01:01:57Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B4%84%E7%91%9F%C2%B7%E8%A9%B9%E9%87%91%E6%96%AF%C2%B7%E7%BE%85%E6%8B%94%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%B4%84%E7%91%9F%C2%B7%E8%A9%B9%E9%87%91%E6%96%AF%C2%B7%E7%BE%85%E6%8B%94%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B4%84%E7%91%9F%C2%B7%E8%A9%B9%E9%87%91%E6%96%AF%C2%B7%E7%BE%85%E6%8B%94%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B4%84%E7%91%9F%C2%B7%E8%A9%B9%E9%87%91%E6%96%AF%C2%B7%E7%BE%85%E6%8B%94%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B4%84%E7%91%9F%C2%B7%E8%A9%B9%E9%87%91%E6%96%AF%C2%B7%E7%BE%85%E6%8B%94%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%B4%84%E7%91%9F%C2%B7%E8%A9%B9%E9%87%91%E6%96%AF%C2%B7%E7%BE%85%E6%8B%94%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B4%84%E7%91%9F%C2%B7%E8%A9%B9%E9%87%91%E6%96%AF%C2%B7%E7%BE%85%E6%8B%94%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B4%84%E7%91%9F%C2%B7%E8%A9%B9%E9%87%91%E6%96%AF%C2%B7%E7%BE%85%E6%8B%94%E6%96%AF"
+      }
+     },
+     "extract": "約瑟·詹金斯·羅拔斯 是利比里亞的第一任（1848年1月3日－1856年1月7日）和第七任（1872年1月1日－1876年1月3日）總統。\n",
+     "extract_html": "<p><b>約瑟·詹金斯·羅拔斯</b> 是利比里亞的第一任（1848年1月3日－1856年1月7日）和第七任（1872年1月1日－1876年1月3日）總統。\n</p>",
+     "normalizedtitle": "約瑟·詹金斯·羅拔斯"
+    }
+   ],
+   "year": 1847
+  },
+  {
+   "text": "由西屬尼德蘭北部省份組成的發表獨立宣言，宣布荷蘭共和國脫離西班牙獨立。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1581年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1581年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6717",
+     "titles": {
+      "canonical": "1581年",
+      "normalized": "1581年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1581年</span></span>"
+     },
+     "pageid": 15105,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856004",
+     "tid": "55f081e0-f8cf-11f1-803b-eebfccc75107",
+     "timestamp": "2026-05-30T13:53:12Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1581%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1581%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1581%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1581%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1581%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1581%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1581%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1581%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1581年"
+    },
+    {
+     "type": "standard",
+     "title": "西屬尼德蘭",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西屬尼德蘭</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q622783",
+     "titles": {
+      "canonical": "西屬尼德蘭",
+      "normalized": "西屬尼德蘭",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西屬尼德蘭</span></span>"
+     },
+     "pageid": 1575320,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Flag_of_the_Low_Countries.svg/langzh-330px-Flag_of_the_Low_Countries.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Flag_of_the_Low_Countries.svg/langzh-960px-Flag_of_the_Low_Countries.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94811344",
+     "tid": "af5b2470-f928-11f1-bb30-8121d19614d3",
+     "timestamp": "2026-10-07T03:49:34Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%B1%AC%E5%B0%BC%E5%BE%B7%E8%98%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%B1%AC%E5%B0%BC%E5%BE%B7%E8%98%AD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%B1%AC%E5%B0%BC%E5%BE%B7%E8%98%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E5%B1%AC%E5%B0%BC%E5%BE%B7%E8%98%AD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%B1%AC%E5%B0%BC%E5%BE%B7%E8%98%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E5%B1%AC%E5%B0%BC%E5%BE%B7%E8%98%AD",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%B1%AC%E5%B0%BC%E5%BE%B7%E8%98%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E5%B1%AC%E5%B0%BC%E5%BE%B7%E8%98%AD"
+      }
+     },
+     "extract": "西属尼德兰 是低地国家中的一部分神圣罗马帝国领地的统称，于1556年至1714年与西班牙（哈布斯堡王朝）为共主邦联关系。这一区域包括今日的比利时和卢森堡的全部，以及法国和德国北部的部分地区。\n",
+     "extract_html": "<p><b>西属尼德兰</b> 是低地国家中的一部分神圣罗马帝国领地的统称，于1556年至1714年与西班牙（哈布斯堡王朝）为共主邦联关系。这一区域包括今日的比利时和卢森堡的全部，以及法国和德国北部的部分地区。\n</p>",
+     "normalizedtitle": "西屬尼德蘭"
+    },
+    {
+     "type": "standard",
+     "title": "乌得勒支同盟",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乌得勒支同盟</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q216165",
+     "titles": {
+      "canonical": "乌得勒支同盟",
+      "normalized": "乌得勒支同盟",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乌得勒支同盟</span></span>"
+     },
+     "pageid": 1305492,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Map_Union_of_Arras_and_Utrecht_1579-en.svg/langzh-330px-Map_Union_of_Arras_and_Utrecht_1579-en.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 384
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Map_Union_of_Arras_and_Utrecht_1579-en.svg/langzh-960px-Map_Union_of_Arras_and_Utrecht_1579-en.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 749,
+      "height": 872
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94763719",
+     "tid": "81d48fc0-f77d-11f1-a307-c091d1b61269",
+     "timestamp": "2026-10-05T02:34:11Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%BE%97%E5%8B%92%E6%94%AF%E5%90%8C%E7%9B%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%BE%97%E5%8B%92%E6%94%AF%E5%90%8C%E7%9B%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%BE%97%E5%8B%92%E6%94%AF%E5%90%8C%E7%9B%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%8C%E5%BE%97%E5%8B%92%E6%94%AF%E5%90%8C%E7%9B%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%BE%97%E5%8B%92%E6%94%AF%E5%90%8C%E7%9B%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B9%8C%E5%BE%97%E5%8B%92%E6%94%AF%E5%90%8C%E7%9B%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E5%BE%97%E5%8B%92%E6%94%AF%E5%90%8C%E7%9B%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%8C%E5%BE%97%E5%8B%92%E6%94%AF%E5%90%8C%E7%9B%9F"
+      }
+     },
+     "extract": "乌得勒支同盟 是在西班牙哈布斯堡王朝统治下的荷兰北方诸行省于1579年1月23日在乌得勒支的牧师会大礼堂缔结的同盟条约。\n",
+     "extract_html": "<p><b>乌得勒支同盟</b> 是在西班牙哈布斯堡王朝统治下的荷兰北方诸行省于1579年1月23日在乌得勒支的牧师会大礼堂缔结的同盟条约。\n</p>",
+     "normalizedtitle": "乌得勒支同盟"
+    },
+    {
+     "type": "standard",
+     "title": "荷蘭共和國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷蘭共和國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q170072",
+     "titles": {
+      "canonical": "荷蘭共和國",
+      "normalized": "荷蘭共和國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷蘭共和國</span></span>"
+     },
+     "pageid": 904543,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Statenvlag.svg/langzh-330px-Statenvlag.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Statenvlag.svg/langzh-960px-Statenvlag.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95822117",
+     "tid": "b8694f20-fb2f-11f1-87f8-5fe198eb27d1",
+     "timestamp": "2026-11-25T14:56:51Z",
+     "description": "尼德蘭的前身",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E8%98%AD%E5%85%B1%E5%92%8C%E5%9C%8B"
+      }
+     },
+     "extract": "尼德蘭七省联合共和國，又稱聯省，史称荷蘭共和國，是於1581年至1795年間位於現在的荷蘭及比利時北部地區（佛兰德地區）的國家。其前身是1579年成立的乌得勒支同盟。1794年9月，法兰西革命军入侵荷蘭，荷蘭共和國滅亡。1795年1月，法蘭西第一共和國在荷蘭共和國的領土上建立了一個名為巴達維亞共和國的傀儡政權。\n",
+     "extract_html": "<p><b>尼德蘭七省联合共和國</b>，又稱<b>聯省</b>，史称<b>荷蘭共和國</b>，是於1581年至1795年間位於現在的荷蘭及比利時北部地區（佛兰德地區）的國家。其前身是1579年成立的乌得勒支同盟。1794年9月，法兰西革命军入侵荷蘭，荷蘭共和國滅亡。1795年1月，法蘭西第一共和國在荷蘭共和國的領土上建立了一個名為巴達維亞共和國的傀儡政權。\n</p>",
+     "normalizedtitle": "荷蘭共和國"
+    }
+   ],
+   "year": 1581
+  },
+  {
+   "text": "克魯姆率領保加利亞第一帝國軍隊在普利斯卡戰役擊敗尼基弗魯斯一世的東羅馬帝國軍隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "811年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">811年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q29946",
+     "titles": {
+      "canonical": "811年",
+      "normalized": "811年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">811年</span></span>"
+     },
+     "pageid": 14336,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92773202",
+     "tid": "53f5ae60-fb63-11f1-9a90-ebb60eaf4ae3",
+     "timestamp": "2026-05-24T05:04:28Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/811%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/811%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/811%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:811%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/811%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/811%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/811%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:811%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "811年"
+    },
+    {
+     "type": "standard",
+     "title": "克鲁姆",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克鲁姆</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q192104",
+     "titles": {
+      "canonical": "克鲁姆",
+      "normalized": "克鲁姆",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克鲁姆</span></span>"
+     },
+     "pageid": 68821,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Krum33.jpg/330px-Krum33.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 463
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/67/Krum33.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 577,
+      "height": 810
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89949419",
+     "tid": "dea677b0-f6ae-11f1-b559-a82810e9311c",
+     "timestamp": "2025-11-12T16:55:26Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%B2%81%E5%A7%86",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%B2%81%E5%A7%86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%B2%81%E5%A7%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E9%B2%81%E5%A7%86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%B2%81%E5%A7%86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%8B%E9%B2%81%E5%A7%86",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%B2%81%E5%A7%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E9%B2%81%E5%A7%86"
+      }
+     },
+     "extract": "克鲁姆 保加尔汗（803年—814年）。他巩固保加尔人与斯拉夫人的联合，并颁布一部旨在确立封建制度的法典。克鲁姆大大地扩展了保加利亚的版图。他在805年打败阿瓦尔人，吞并蒂薩河与德涅斯特河之间原阿瓦尔人的居住地。克鲁姆与拜占庭帝国交战达5年之久。809年，他夺取了拜占庭城市塞尔提卡（即今日之保加利亚首都索非亚）。自811年起率兵与拜占庭帝国交战。811年，皇帝尼基弗鲁斯一世亲自率领的一支拜占庭军队，於普利斯卡战役被克鲁姆歼灭，连自己都死于乱军之中。同年占领亚得里亚堡。814年克鲁姆围攻帝都君士坦丁堡。他在米山布里亚战役中被拜占庭皇帝利奥五世击败。克鲁姆在这次战斗中死去，保加利亚人被迫与拜占庭讲和。克鲁姆死后，王位由其子奥莫尔塔格继承。\n",
+     "extract_html": "<p><b>克鲁姆</b> 保加尔汗（803年—814年）。他巩固保加尔人与斯拉夫人的联合，并颁布一部旨在确立封建制度的法典。克鲁姆大大地扩展了保加利亚的版图。他在805年打败阿瓦尔人，吞并蒂薩河与德涅斯特河之间原阿瓦尔人的居住地。克鲁姆与拜占庭帝国交战达5年之久。809年，他夺取了拜占庭城市塞尔提卡（即今日之保加利亚首都索非亚）。自811年起率兵与拜占庭帝国交战。811年，皇帝尼基弗鲁斯一世亲自率领的一支拜占庭军队，於普利斯卡战役被克鲁姆歼灭，连自己都死于乱军之中。同年占领亚得里亚堡。814年克鲁姆围攻帝都君士坦丁堡。他在米山布里亚战役中被拜占庭皇帝利奥五世击败。克鲁姆在这次战斗中死去，保加利亚人被迫与拜占庭讲和。克鲁姆死后，王位由其子奥莫尔塔格继承。\n</p>",
+     "normalizedtitle": "克鲁姆"
+    },
+    {
+     "type": "standard",
+     "title": "東羅馬帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東羅馬帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12544",
+     "titles": {
+      "canonical": "東羅馬帝國",
+      "normalized": "東羅馬帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東羅馬帝國</span></span>"
+     },
+     "pageid": 16037,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Byzantine_imperial_flag%2C_14th_century.svg/langzh-330px-Byzantine_imperial_flag%2C_14th_century.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 238
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Byzantine_imperial_flag%2C_14th_century.svg/langzh-960px-Byzantine_imperial_flag%2C_14th_century.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 648
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927084",
+     "tid": "44c4ff90-fb2c-11f1-a5ee-4d216ff3fbfb",
+     "timestamp": "2026-11-30T15:00:31Z",
+     "description": "古代後期和中世紀的帝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E7%BE%85%E9%A6%AC%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "東羅馬帝國，後世又稱拜占庭帝国，正式名稱為罗马帝国，中國古代隋、唐時期則稱拂菻（lǐn），是羅馬帝國於公元286年實行東西分治後，於原帝國東部（相對於西部的西羅馬帝國）分離出的政權。東羅馬帝國主要領土位于欧洲东南部，疆域曾包括歐亞非三大洲的亚洲西部和非洲北部，是古典時代和中世纪欧洲历史上最悠久的君主制国家。\n",
+     "extract_html": "<p><b>東羅馬帝國</b>，後世又稱<b>拜占庭帝国</b>，正式名稱為<b>罗马帝国</b>，中國古代隋、唐時期則稱<b>拂菻（lǐn）</b>，是羅馬帝國於公元286年實行東西分治後，於原帝國東部（相對於西部的西羅馬帝國）分離出的政權。東羅馬帝國主要領土位于欧洲东南部，疆域曾包括歐亞非三大洲的亚洲西部和非洲北部，是古典時代和中世纪欧洲历史上最悠久的君主制国家。\n</p>",
+     "normalizedtitle": "東羅馬帝國"
+    }
+   ],
+   "year": 811
+  }
+ ]
+}
