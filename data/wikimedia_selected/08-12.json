@@ -1,0 +1,1380 @@
+{
+ "selected": [
+  {
+   "text": "中国天津市滨海新区天津港一危化品仓库发生爆炸事故，共造成165人遇难、8人失踪，798人受伤。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2015年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2015年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2002",
+     "titles": {
+      "canonical": "2015年",
+      "normalized": "2015年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2015年</span></span>"
+     },
+     "pageid": 186383,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96028519",
+     "tid": "e67475b0-fb30-11f1-ac98-74dcd97ff729",
+     "timestamp": "2026-12-08T14:14:08Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2015%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2015%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2015%E5%B9%B4"
+      }
+     },
+     "extract": "2015年是一個平年，第一天是星期四。\n",
+     "extract_html": "<p><b>2015年</b>是一個平年，第一天是星期四。\n</p>",
+     "normalizedtitle": "2015年"
+    },
+    {
+     "type": "standard",
+     "title": "中國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q29520",
+     "titles": {
+      "canonical": "中國",
+      "normalized": "中國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中國</span></span>"
+     },
+     "pageid": 263,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chinaimg.png/330px-Chinaimg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chinaimg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96118432",
+     "tid": "e59f7a00-fb52-11f1-8134-79cf2ebad0d5",
+     "timestamp": "2026-12-16T06:48:17Z",
+     "description": "具有歷史、文化意義。現今政治上通常指稱中華人民共和國，少數情形會指涉中華民國",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 34.207,
+      "lon": 113.829
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9C%8B"
+      }
+     },
+     "extract": "中國是涵蓋亞歐大陸東部廣大面積的地域、以及在此建立的國家，以汉族為主體民族、在傳統觀念下，其指位於天下正中的國家。\n",
+     "extract_html": "<p><b>中國</b>是涵蓋亞歐大陸東部廣大面積的地域、以及在此建立的國家，以汉族為主體民族、在傳統觀念下，其指位於天下正中的國家。\n</p>",
+     "normalizedtitle": "中國"
+    },
+    {
+     "type": "standard",
+     "title": "天津市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天津市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11736",
+     "titles": {
+      "canonical": "天津市",
+      "normalized": "天津市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天津市</span></span>"
+     },
+     "pageid": 467,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Tianjin_Eye_and_Tianjin.jpg/330px-Tianjin_Eye_and_Tianjin.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 209
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/81/Tianjin_Eye_and_Tianjin.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1454,
+      "height": 921
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96179723",
+     "tid": "40436c20-fcfa-11f1-b8fe-6cee06d1cff5",
+     "timestamp": "2026-12-21T04:51:45Z",
+     "description": "中华人民共和国的一个直辖市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E6%B4%A5%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A9%E6%B4%A5%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E6%B4%A5%E5%B8%82"
+      }
+     },
+     "extract": "天津市，简称津，是中华人民共和国直辖市、国家中心城市和中国北方最大沿海开放城市。天津位于华北平原的海河各支流交汇处，东临渤海，北依燕山，毗邻首都北京市和河北省；有海河在城中蜿蜒而过，跨越海河的各式桥梁形成“一桥一景”的景致。\n",
+     "extract_html": "<p><b>天津市</b>，简称<b>津</b>，是中华人民共和国直辖市、国家中心城市和中国北方最大沿海开放城市。天津位于华北平原的海河各支流交汇处，东临渤海，北依燕山，毗邻首都北京市和河北省；有海河在城中蜿蜒而过，跨越海河的各式桥梁形成“一桥一景”的景致。\n</p>",
+     "normalizedtitle": "天津市"
+    },
+    {
+     "type": "standard",
+     "title": "滨海新区",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">滨海新区</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q708605",
+     "titles": {
+      "canonical": "滨海新区",
+      "normalized": "滨海新区",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">滨海新区</span></span>"
+     },
+     "pageid": 611758,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%E5%A4%A9%E6%B4%A5%E5%A1%98%E6%B2%BD%E5%A4%96%E6%BB%A9.jpg/330px-%E5%A4%A9%E6%B4%A5%E5%A1%98%E6%B2%BD%E5%A4%96%E6%BB%A9.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/%E5%A4%A9%E6%B4%A5%E5%A1%98%E6%B2%BD%E5%A4%96%E6%BB%A9.jpg/3840px-%E5%A4%A9%E6%B4%A5%E5%A1%98%E6%B2%BD%E5%A4%96%E6%BB%A9.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4624,
+      "height": 3082
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95653243",
+     "tid": "e7b6e350-f918-11f1-af99-bba101a82988",
+     "timestamp": "2026-11-17T09:25:03Z",
+     "description": "中國天津市的市轄區",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 39.00333333,
+      "lon": 117.71083333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BB%A8%E6%B5%B7%E6%96%B0%E5%8C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%BB%A8%E6%B5%B7%E6%96%B0%E5%8C%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BB%A8%E6%B5%B7%E6%96%B0%E5%8C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BB%A8%E6%B5%B7%E6%96%B0%E5%8C%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%BB%A8%E6%B5%B7%E6%96%B0%E5%8C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%BB%A8%E6%B5%B7%E6%96%B0%E5%8C%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%BB%A8%E6%B5%B7%E6%96%B0%E5%8C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%BB%A8%E6%B5%B7%E6%96%B0%E5%8C%BA"
+      }
+     },
+     "extract": "滨海新区，简称滨海或滨城，是中华人民共和国天津市下辖的市辖区，同时为国家级新区和国家综合配套改革试验区。\n",
+     "extract_html": "<p><b>滨海新区</b>，简称<b>滨海</b>或<b>滨城</b>，是中华人民共和国天津市下辖的市辖区，同时为国家级新区和国家综合配套改革试验区。\n</p>",
+     "normalizedtitle": "滨海新区"
+    },
+    {
+     "type": "standard",
+     "title": "天津港",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天津港</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1523501",
+     "titles": {
+      "canonical": "天津港",
+      "normalized": "天津港",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天津港</span></span>"
+     },
+     "pageid": 758835,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%E5%A4%A9%E6%B4%A5%E6%B8%AF%E2%80%94%E2%80%94%E5%AE%A2%E8%BF%90%E9%82%AE%E8%BD%AE.png/330px-%E5%A4%A9%E6%B4%A5%E6%B8%AF%E2%80%94%E2%80%94%E5%AE%A2%E8%BF%90%E9%82%AE%E8%BD%AE.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 186
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3b/%E5%A4%A9%E6%B4%A5%E6%B8%AF%E2%80%94%E2%80%94%E5%AE%A2%E8%BF%90%E9%82%AE%E8%BD%AE.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3840,
+      "height": 2160
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94590035",
+     "tid": "d0c344a0-f831-11f1-97af-c4dd0f996868",
+     "timestamp": "2026-09-26T14:37:34Z",
+     "description": "位於中國天津的綜合性海港",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 39,
+      "lon": 117.8
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E6%B8%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E6%B8%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E6%B8%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E6%B4%A5%E6%B8%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E6%B8%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A9%E6%B4%A5%E6%B8%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B4%A5%E6%B8%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E6%B4%A5%E6%B8%AF"
+      }
+     },
+     "extract": "天津港，也称天津新港，位于中华人民共和国天津市滨海新区，地处海河入海口与渤海湾西端。天津港是世界等级最高的人工深水港，也是京津冀及“三北”地区的主要出海口。\n",
+     "extract_html": "<p><b>天津港</b>，也称<b>天津新港</b>，位于中华人民共和国天津市滨海新区，地处海河入海口与渤海湾西端。天津港是世界等级最高的人工深水港，也是京津冀及“三北”地区的主要出海口。\n</p>",
+     "normalizedtitle": "天津港"
+    },
+    {
+     "type": "standard",
+     "title": "2015年天津港危化品倉庫爆炸事故",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2015年天津港危化品倉庫爆炸事故</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q20816071",
+     "titles": {
+      "canonical": "2015年天津港危化品倉庫爆炸事故",
+      "normalized": "2015年天津港危化品倉庫爆炸事故",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2015年天津港危化品倉庫爆炸事故</span></span>"
+     },
+     "pageid": 4977384,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2015_Tianjin_explosion_-_Crop.jpg/330px-2015_Tianjin_explosion_-_Crop.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 297
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/74/2015_Tianjin_explosion_-_Crop.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 400,
+      "height": 360
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95510432",
+     "tid": "a5d0bd10-fc80-11f1-bce2-028d5336033b",
+     "timestamp": "2026-11-10T13:43:19Z",
+     "description": "2015年8月12日天津濱海新區爆炸事件",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 39.03971667,
+      "lon": 117.73656667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4%E5%A4%A9%E6%B4%A5%E6%B8%AF%E5%8D%B1%E5%8C%96%E5%93%81%E5%80%89%E5%BA%AB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85",
+       "revisions": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4%E5%A4%A9%E6%B4%A5%E6%B8%AF%E5%8D%B1%E5%8C%96%E5%93%81%E5%80%89%E5%BA%AB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4%E5%A4%A9%E6%B4%A5%E6%B8%AF%E5%8D%B1%E5%8C%96%E5%93%81%E5%80%89%E5%BA%AB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2015%E5%B9%B4%E5%A4%A9%E6%B4%A5%E6%B8%AF%E5%8D%B1%E5%8C%96%E5%93%81%E5%80%89%E5%BA%AB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4%E5%A4%A9%E6%B4%A5%E6%B8%AF%E5%8D%B1%E5%8C%96%E5%93%81%E5%80%89%E5%BA%AB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2015%E5%B9%B4%E5%A4%A9%E6%B4%A5%E6%B8%AF%E5%8D%B1%E5%8C%96%E5%93%81%E5%80%89%E5%BA%AB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85",
+       "edit": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4%E5%A4%A9%E6%B4%A5%E6%B8%AF%E5%8D%B1%E5%8C%96%E5%93%81%E5%80%89%E5%BA%AB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2015%E5%B9%B4%E5%A4%A9%E6%B4%A5%E6%B8%AF%E5%8D%B1%E5%8C%96%E5%93%81%E5%80%89%E5%BA%AB%E7%88%86%E7%82%B8%E4%BA%8B%E6%95%85"
+      }
+     },
+     "extract": "2015年8月12日23时34分左右，位于天津市滨海新区天津港的瑞海国际物流中心内，存放于集装箱的易燃易爆品发生两次连续爆炸，两次爆炸的当量总和相当于445吨TNT炸药。中华人民共和国国务院称之为天津港“8·12”瑞海公司危险品仓库特别重大火灾爆炸事故。爆炸现场出现了蘑菇云，产生的冲击波使天津市、沧州市、衡水市和石家庄市均有震感。北京地震台网监测显示，两次爆炸分别引发了2.3级和2.9级微型地震。\n",
+     "extract_html": "<p>2015年8月12日23时34分左右，位于天津市滨海新区天津港的瑞海国际物流中心内，存放于集装箱的易燃易爆品发生两次连续爆炸，两次爆炸的当量总和相当于445吨TNT炸药。中华人民共和国国务院称之为<b>天津港“8·12”瑞海公司危险品仓库特别重大火灾爆炸事故</b>。爆炸现场出现了蘑菇云，产生的冲击波使天津市、沧州市、衡水市和石家庄市均有震感。北京地震台网监测显示，两次爆炸分别引发了2.3级和2.9级微型地震。\n</p>",
+     "normalizedtitle": "2015年天津港危化品倉庫爆炸事故"
+    }
+   ],
+   "year": 2015
+  },
+  {
+   "text": "俄羅斯海軍949型「」在巴倫支海發生爆炸沉沒，造成艦上118人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2000年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2000年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1985",
+     "titles": {
+      "canonical": "2000年",
+      "normalized": "2000年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2000年</span></span>"
+     },
+     "pageid": 5136,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96059074",
+     "tid": "b4d70770-fabd-11f1-a878-2f16c977ca4a",
+     "timestamp": "2026-12-11T05:33:20Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2000%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2000%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2000%E5%B9%B4"
+      }
+     },
+     "extract": "2000年是一個閏年，第一天是星期六。\n",
+     "extract_html": "<p><b>2000年</b>是一個閏年，第一天是星期六。\n</p>",
+     "normalizedtitle": "2000年"
+    },
+    {
+     "type": "standard",
+     "title": "俄罗斯海军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">俄罗斯海军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q465283",
+     "titles": {
+      "canonical": "俄罗斯海军",
+      "normalized": "俄罗斯海军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">俄罗斯海军</span></span>"
+     },
+     "pageid": 274130,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Middle_emblem_of_the_Armed_Forces_of_the_Russian_Federation_%2827.01.1997-present%29.svg/langzh-330px-Middle_emblem_of_the_Armed_Forces_of_the_Russian_Federation_%2827.01.1997-present%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 224
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Middle_emblem_of_the_Armed_Forces_of_the_Russian_Federation_%2827.01.1997-present%29.svg/langzh-960px-Middle_emblem_of_the_Armed_Forces_of_the_Russian_Federation_%2827.01.1997-present%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 661,
+      "height": 448
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95892762",
+     "tid": "d5011520-fb41-11f1-b4e7-43a790b5c2ba",
+     "timestamp": "2026-11-29T03:03:29Z",
+     "description": "俄羅斯聯邦的海上作戰部隊",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%B5%B7%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%B5%B7%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%B5%B7%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BF%84%E7%BD%97%E6%96%AF%E6%B5%B7%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%B5%B7%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BF%84%E7%BD%97%E6%96%AF%E6%B5%B7%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%B5%B7%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BF%84%E7%BD%97%E6%96%AF%E6%B5%B7%E5%86%9B"
+      }
+     },
+     "extract": "俄罗斯海军 是俄罗斯联邦軍中的海军。俄罗斯海军艦艇的国际编号为RFS。\n",
+     "extract_html": "<p><b>俄罗斯海军</b> 是俄罗斯联邦軍中的海军。俄罗斯海军艦艇的国际编号为RFS。\n</p>",
+     "normalizedtitle": "俄罗斯海军"
+    },
+    {
+     "type": "standard",
+     "title": "949型核潜艇",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">949型核潜艇</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q513869",
+     "titles": {
+      "canonical": "949型核潜艇",
+      "normalized": "949型核潜艇",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">949型核潜艇</span></span>"
+     },
+     "pageid": 508661,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Oscar_class_submarine_2.JPG/330px-Oscar_class_submarine_2.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 157
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Oscar_class_submarine_2.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 640,
+      "height": 304
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95218631",
+     "tid": "4c037bd0-f92c-11f1-9abb-30f8f11b43df",
+     "timestamp": "2026-10-23T03:53:30Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/949%E5%9E%8B%E6%A0%B8%E6%BD%9C%E8%89%87",
+       "revisions": "https://zh.wikipedia.org/wiki/949%E5%9E%8B%E6%A0%B8%E6%BD%9C%E8%89%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/949%E5%9E%8B%E6%A0%B8%E6%BD%9C%E8%89%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:949%E5%9E%8B%E6%A0%B8%E6%BD%9C%E8%89%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/949%E5%9E%8B%E6%A0%B8%E6%BD%9C%E8%89%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/949%E5%9E%8B%E6%A0%B8%E6%BD%9C%E8%89%87",
+       "edit": "https://zh.wikipedia.org/wiki/949%E5%9E%8B%E6%A0%B8%E6%BD%9C%E8%89%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:949%E5%9E%8B%E6%A0%B8%E6%BD%9C%E8%89%87"
+      }
+     },
+     "extract": "奥斯卡级核动力巡航导弹潜艇。是目前俄罗斯海军主力巡航导弹潜艇。\n",
+     "extract_html": "<p><b>奥斯卡级核动力巡航导弹潜艇</b>。是目前俄罗斯海军主力巡航导弹潜艇。\n</p>",
+     "normalizedtitle": "949型核潜艇"
+    },
+    {
+     "type": "standard",
+     "title": "库尔斯克号核潜艇",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">库尔斯克号核潜艇</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q217463",
+     "titles": {
+      "canonical": "库尔斯克号核潜艇",
+      "normalized": "库尔斯克号核潜艇",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">库尔斯克号核潜艇</span></span>"
+     },
+     "pageid": 142147,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Submarine_Oscar_class.jpg/330px-Submarine_Oscar_class.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 221
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/39/Submarine_Oscar_class.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2780,
+      "height": 1860
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95410788",
+     "tid": "0f4947d0-f91b-11f1-8bfb-a5e38da089f3",
+     "timestamp": "2026-11-05T05:03:13Z",
+     "description": "俄罗斯核潜艇",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B%E5%8F%B7%E6%A0%B8%E6%BD%9C%E8%89%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B%E5%8F%B7%E6%A0%B8%E6%BD%9C%E8%89%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B%E5%8F%B7%E6%A0%B8%E6%BD%9C%E8%89%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B%E5%8F%B7%E6%A0%B8%E6%BD%9C%E8%89%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B%E5%8F%B7%E6%A0%B8%E6%BD%9C%E8%89%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B%E5%8F%B7%E6%A0%B8%E6%BD%9C%E8%89%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B%E5%8F%B7%E6%A0%B8%E6%BD%9C%E8%89%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BA%93%E5%B0%94%E6%96%AF%E5%85%8B%E5%8F%B7%E6%A0%B8%E6%BD%9C%E8%89%87"
+      }
+     },
+     "extract": "K-141庫斯克號 是一艘奥斯卡级导弹核動力潛艇，以城市库尔斯克來命名。它入編俄罗斯海军北方舰队。2000年8月12日庫爾斯克號發生爆炸沉没，118名艦員全數罹難。\n",
+     "extract_html": "<p><b>K-141庫斯克號</b> 是一艘奥斯卡级导弹核動力潛艇，以城市库尔斯克來命名。它入編俄罗斯海军北方舰队。2000年8月12日庫爾斯克號發生爆炸沉没，118名艦員全數罹難。\n</p>",
+     "normalizedtitle": "库尔斯克号核潜艇"
+    },
+    {
+     "type": "standard",
+     "title": "巴倫支海",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴倫支海</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q45823",
+     "titles": {
+      "canonical": "巴倫支海",
+      "normalized": "巴倫支海",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴倫支海</span></span>"
+     },
+     "pageid": 293841,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Barents_Sea_map.png/330px-Barents_Sea_map.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 301
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Barents_Sea_map.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1187,
+      "height": 1084
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "87610772",
+     "tid": "f437dd40-fb85-11f1-8946-00af9c9d35b8",
+     "timestamp": "2025-06-06T03:01:38Z",
+     "description": "海",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 75,
+      "lon": 40
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%80%AB%E6%94%AF%E6%B5%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%80%AB%E6%94%AF%E6%B5%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%80%AB%E6%94%AF%E6%B5%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E5%80%AB%E6%94%AF%E6%B5%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%80%AB%E6%94%AF%E6%B5%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E5%80%AB%E6%94%AF%E6%B5%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%80%AB%E6%94%AF%E6%B5%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E5%80%AB%E6%94%AF%E6%B5%B7"
+      }
+     },
+     "extract": "巴倫支海，位於挪威與俄羅斯北方，是北冰洋的陸緣海之一。名字取自於在該海域病逝的荷蘭航海家威廉·巴倫支。海域沿岸地區被稱為巴倫支地區。由於海流關係，南部海面終年不結冰。9月更是全面解凍。巴倫支海是重要漁場，也是俄羅斯北方艦隊的佈防區，2000年8月12日，俄羅斯核子潛艇庫爾斯克號沉沒於此海域，造成了核污染的環境隱憂。\n",
+     "extract_html": "<p><b>巴倫支海</b>，位於挪威與俄羅斯北方，是北冰洋的陸緣海之一。名字取自於在該海域病逝的荷蘭航海家威廉·巴倫支。海域沿岸地區被稱為巴倫支地區。由於海流關係，南部海面終年不結冰。9月更是全面解凍。巴倫支海是重要漁場，也是俄羅斯北方艦隊的佈防區，2000年8月12日，俄羅斯核子潛艇庫爾斯克號沉沒於此海域，造成了核污染的環境隱憂。\n</p>",
+     "normalizedtitle": "巴倫支海"
+    }
+   ],
+   "year": 2000
+  },
+  {
+   "text": "美國科技公司IBM推出首部搭載MS-DOS的個人電腦IBM PC，也是IBM PC相容機的原型。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1981年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1981年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2437",
+     "titles": {
+      "canonical": "1981年",
+      "normalized": "1981年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1981年</span></span>"
+     },
+     "pageid": 22651,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92940733",
+     "tid": "d576bb90-fd08-11f1-ba79-06b61535c23c",
+     "timestamp": "2026-06-04T01:06:30Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1981%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1981%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1981%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1981%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1981年"
+    },
+    {
+     "type": "standard",
+     "title": "IBM",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">IBM</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q37156",
+     "titles": {
+      "canonical": "IBM",
+      "normalized": "IBM",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">IBM</span></span>"
+     },
+     "pageid": 3860,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/IBM_CHQ_-_Oct_2014.jpg/330px-IBM_CHQ_-_Oct_2014.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b5/IBM_CHQ_-_Oct_2014.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3264,
+      "height": 2448
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96157020",
+     "tid": "e11261c0-fd08-11f1-96c1-5dff5bcf8c92",
+     "timestamp": "2026-12-19T08:04:30Z",
+     "description": "美国跨国科技公司",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/IBM",
+       "revisions": "https://zh.wikipedia.org/wiki/IBM?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/IBM?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:IBM"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/IBM",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/IBM",
+       "edit": "https://zh.wikipedia.org/wiki/IBM?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:IBM"
+      }
+     },
+     "extract": "国际商业机器公司，以英文简称IBM名义经营，绰号Big Blue（蓝色巨人），是一家美国跨国科技公司，总部设在纽约州阿蒙克，业务遍及175个以上国家。公司公开上市，是道琼斯工业平均指数30家成分股公司之一。IBM是全球最大的工业研究机构，在十几个国家设有19处研究设施；1993年至2021年连续29年保持企业年度美国专利数量最高的纪录。\n",
+     "extract_html": "<p><b>国际商业机器公司</b>，以英文简称<b>IBM</b>名义经营，绰号<b>Big Blue（蓝色巨人）</b>，是一家美国跨国科技公司，总部设在纽约州阿蒙克，业务遍及175个以上国家。公司公开上市，是道琼斯工业平均指数30家成分股公司之一。IBM是全球最大的工业研究机构，在十几个国家设有19处研究设施；1993年至2021年连续29年保持企业年度美国专利数量最高的纪录。\n</p>",
+     "normalizedtitle": "IBM"
+    },
+    {
+     "type": "standard",
+     "title": "MS-DOS",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">MS-DOS</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q47604",
+     "titles": {
+      "canonical": "MS-DOS",
+      "normalized": "MS-DOS",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">MS-DOS</span></span>"
+     },
+     "pageid": 13472,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b6/StartingMsdos.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 178,
+      "height": 66
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b6/StartingMsdos.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 178,
+      "height": 66
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93667843",
+     "tid": "4c514db0-f92c-11f1-8c53-f758f8286ded",
+     "timestamp": "2026-07-27T11:32:18Z",
+     "description": "微软为 x86 开发的操作系统",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/MS-DOS",
+       "revisions": "https://zh.wikipedia.org/wiki/MS-DOS?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/MS-DOS?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:MS-DOS"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/MS-DOS",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/MS-DOS",
+       "edit": "https://zh.wikipedia.org/wiki/MS-DOS?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:MS-DOS"
+      }
+     },
+     "extract": "微軟磁碟作業系統，MS-DOS，英語：Microsoft Disk Operating System的縮寫，一個由美国微软公司發展的作業系統，運行在Intel x86個人電腦上。它是DOS作業系統家族中最著名的一個，在Windows 95以前，DOS是IBM PC及兼容机中的最基本配备，而MS-DOS则是个人电脑中最普遍使用的DOS操作系统。\n",
+     "extract_html": "<p><b>微軟磁碟作業系統</b>，<b>MS-DOS</b>，英語：<span><b>M</b>icro<b>s</b>oft <b>D</b>isk <b>O</b>perating <b>S</b>ystem</span>的縮寫，一個由美国微软公司發展的作業系統，運行在Intel x86個人電腦上。它是DOS作業系統家族中最著名的一個，在Windows 95以前，DOS是IBM PC及兼容机中的最基本配备，而MS-DOS则是个人电脑中最普遍使用的DOS操作系统。\n</p>",
+     "normalizedtitle": "MS-DOS"
+    },
+    {
+     "type": "standard",
+     "title": "IBM_PC",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">IBM PC</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q202712",
+     "titles": {
+      "canonical": "IBM_PC",
+      "normalized": "IBM PC",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">IBM PC</span></span>"
+     },
+     "pageid": 467359,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/IBM_PC-IMG_7271_%28transparent%29.png/330px-IBM_PC-IMG_7271_%28transparent%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/IBM_PC-IMG_7271_%28transparent%29.png/3840px-IBM_PC-IMG_7271_%28transparent%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5616,
+      "height": 3744
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95143807",
+     "tid": "4bafdd90-f92c-11f1-b8b4-74ebc3edf930",
+     "timestamp": "2026-10-18T09:59:32Z",
+     "description": "1981年發布的個人計算機模型",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/IBM_PC",
+       "revisions": "https://zh.wikipedia.org/wiki/IBM_PC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/IBM_PC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:IBM_PC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/IBM_PC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/IBM_PC",
+       "edit": "https://zh.wikipedia.org/wiki/IBM_PC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:IBM_PC"
+      }
+     },
+     "extract": "IBM PC是IBM个人电脑 的缩写，是IBM PC兼容机硬件平台的原型和前身，其型号为5150，1981年8月12日推出，是IBM佛罗里达州博卡拉頓 的一组工程师和设计师在唐·埃斯特利奇 的领导下设计的。\n",
+     "extract_html": "<p><b>IBM PC</b>是<b>IBM个人电脑</b> 的缩写，是IBM PC兼容机硬件平台的原型和前身，其型号为5150，1981年8月12日推出，是IBM佛罗里达州博卡拉頓 的一组工程师和设计师在唐·埃斯特利奇 的领导下设计的。\n</p>",
+     "normalizedtitle": "IBM PC"
+    },
+    {
+     "type": "standard",
+     "title": "IBM_PC兼容机",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">IBM PC兼容机</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q751046",
+     "titles": {
+      "canonical": "IBM_PC兼容机",
+      "normalized": "IBM PC兼容机",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">IBM PC兼容机</span></span>"
+     },
+     "pageid": 53281,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/IBM_PC_5150.jpg/330px-IBM_PC_5150.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 243
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/69/IBM_PC_5150.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 962,
+      "height": 708
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93512351",
+     "tid": "d8a59060-fc23-11f1-8165-0a06a0e4e893",
+     "timestamp": "2026-07-17T06:27:26Z",
+     "description": "個人計算機或微型計算機，其模仿1981年IBM PC的技術設計及其後續模型，如IBM PC / AT",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/IBM_PC%E5%85%BC%E5%AE%B9%E6%9C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/IBM_PC%E5%85%BC%E5%AE%B9%E6%9C%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/IBM_PC%E5%85%BC%E5%AE%B9%E6%9C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:IBM_PC%E5%85%BC%E5%AE%B9%E6%9C%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/IBM_PC%E5%85%BC%E5%AE%B9%E6%9C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/IBM_PC%E5%85%BC%E5%AE%B9%E6%9C%BA",
+       "edit": "https://zh.wikipedia.org/wiki/IBM_PC%E5%85%BC%E5%AE%B9%E6%9C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:IBM_PC%E5%85%BC%E5%AE%B9%E6%9C%BA"
+      }
+     },
+     "extract": "IBM PC兼容机 是指与IBM的PC机兼容的个人电脑。早期的IBM兼容机主要是基于x86系列CPU，使用ISA总线，能够运行PC-DOS／MS-DOS系统。\n",
+     "extract_html": "<p><b>IBM PC兼容机</b> 是指与IBM的PC机兼容的个人电脑。早期的IBM兼容机主要是基于x86系列CPU，使用ISA总线，能够运行PC-DOS／MS-DOS系统。\n</p>",
+     "normalizedtitle": "IBM PC兼容机"
+    },
+    {
+     "type": "standard",
+     "title": "X86",
+     "displaytitle": "x86",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q182933",
+     "titles": {
+      "canonical": "X86",
+      "normalized": "X86",
+      "display": "x86"
+     },
+     "pageid": 105794,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94674877",
+     "tid": "4c2ef8a0-f92c-11f1-bf2f-303057f6ee88",
+     "timestamp": "2026-09-30T20:32:46Z",
+     "description": "中央處理器指令集架構",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/X86",
+       "revisions": "https://zh.wikipedia.org/wiki/X86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/X86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:X86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/X86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/X86",
+       "edit": "https://zh.wikipedia.org/wiki/X86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:X86"
+      }
+     },
+     "extract": "x86泛指一系列基于Intel 8086且向后兼容的中央处理器指令集架构。最早的8086处理器于1978年由Intel推出，为16位微处理器。\n",
+     "extract_html": "<p><b>x86</b>泛指一系列基于Intel 8086且向后兼容的中央处理器指令集架构。最早的8086处理器于1978年由Intel推出，为16位微处理器。\n</p>",
+     "normalizedtitle": "X86"
+    }
+   ],
+   "year": 1981
+  },
+  {
+   "text": "美國天文學家阿薩夫·霍爾在美國海軍天文臺發現火星較小的衛星「火衛二」。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1877年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1877年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7773",
+     "titles": {
+      "canonical": "1877年",
+      "normalized": "1877年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1877年</span></span>"
+     },
+     "pageid": 15406,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93415857",
+     "tid": "cc853550-f7fb-11f1-aeec-c6007234a1c8",
+     "timestamp": "2026-07-11T10:28:48Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1877%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1877%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1877%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1877年"
+    },
+    {
+     "type": "standard",
+     "title": "阿萨夫·霍尔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿萨夫·霍尔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q106559",
+     "titles": {
+      "canonical": "阿萨夫·霍尔",
+      "normalized": "阿萨夫·霍尔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿萨夫·霍尔</span></span>"
+     },
+     "pageid": 541807,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Asaph_Hall_Sr.png/330px-Asaph_Hall_Sr.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 421
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Asaph_Hall_Sr.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 356,
+      "height": 454
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90427351",
+     "tid": "1882afe0-f96f-11f1-ac41-68a6a6e078e5",
+     "timestamp": "2025-12-02T10:20:56Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94"
+      }
+     },
+     "extract": "阿萨夫·霍尔，美国天文学家，火星的两颗卫星的发现者。\n",
+     "extract_html": "<p><b>阿萨夫·霍尔</b>，美国天文学家，火星的两颗卫星的发现者。\n</p>",
+     "normalizedtitle": "阿萨夫·霍尔"
+    },
+    {
+     "type": "standard",
+     "title": "火星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q111",
+     "titles": {
+      "canonical": "火星",
+      "normalized": "火星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星</span></span>"
+     },
+     "pageid": 2227,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/330px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1558,
+      "height": 1558
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95240438",
+     "tid": "8250bf50-f917-11f1-994b-2557e59514ae",
+     "timestamp": "2026-10-24T15:31:46Z",
+     "description": "距离太阳第四近的行星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%81%AB%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F"
+      }
+     },
+     "extract": "火星，古名熒惑，是離太陽第四近的行星，也是太阳系中仅次于水星的第二小的行星，为太陽系里四顆類地行星之一。由于火星地表廣泛的分佈著氧化鐵，其主要呈現為橘紅色，因此亦被称为“红色星球”。\n",
+     "extract_html": "<p><b>火星</b>，古名<b>熒惑</b>，是離太陽第四近的行星，也是太阳系中仅次于水星的第二小的行星，为太陽系里四顆類地行星之一。由于火星地表廣泛的分佈著氧化鐵，其主要呈現為橘紅色，因此亦被称为“<b>红色星球</b>”。\n</p>",
+     "normalizedtitle": "火星"
+    },
+    {
+     "type": "standard",
+     "title": "火星的衛星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星的衛星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q177268",
+     "titles": {
+      "canonical": "火星的衛星",
+      "normalized": "火星的衛星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星的衛星</span></span>"
+     },
+     "pageid": 964364,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Phobos_colour_2008.jpg/330px-Phobos_colour_2008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 311
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Phobos_colour_2008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3500,
+      "height": 3300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94753660",
+     "tid": "17bafe20-f832-11f1-8351-4a672bcc7e48",
+     "timestamp": "2026-10-04T13:36:16Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F"
+      }
+     },
+     "extract": "火星目前已知擁有2顆衛星，分別是火衛一與火衛二，都是火星從小行星帶中捕獲的天體。這2顆衛星都是在1877年由美國天文學家阿薩夫·霍爾所發現的，後來分別以希臘神話神祇福波斯及得摩斯，它們都是戰神阿瑞斯之子。除了上述兩顆衛星外，火星可能還有直徑小於50-100米的衛星，以及一個位於火衛一與火衛二之間的行星環。但是，上述天體還沒有被發現。\n",
+     "extract_html": "<p>火星目前已知擁有2顆衛星，分別是火衛一與火衛二，都是火星從小行星帶中捕獲的天體。這2顆衛星都是在1877年由美國天文學家阿薩夫·霍爾所發現的，後來分別以希臘神話神祇福波斯及得摩斯，它們都是戰神阿瑞斯之子。除了上述兩顆衛星外，火星可能還有直徑小於50-100米的衛星，以及一個位於火衛一與火衛二之間的行星環。但是，上述天體還沒有被發現。\n</p>",
+     "normalizedtitle": "火星的衛星"
+    },
+    {
+     "type": "standard",
+     "title": "火卫二",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火卫二</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7548",
+     "titles": {
+      "canonical": "火卫二",
+      "normalized": "火卫二",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火卫二</span></span>"
+     },
+     "pageid": 33887,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/NASA-Deimos-MarsMoon-20090221.jpg/330px-NASA-Deimos-MarsMoon-20090221.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/NASA-Deimos-MarsMoon-20090221.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 630,
+      "height": 630
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95240412",
+     "tid": "d3257140-f9d6-11f1-99f4-be2c6bfa0e87",
+     "timestamp": "2026-10-24T15:30:51Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%8D%AB%E4%BA%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%8D%AB%E4%BA%8C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%8D%AB%E4%BA%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E5%8D%AB%E4%BA%8C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%8D%AB%E4%BA%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%81%AB%E5%8D%AB%E4%BA%8C",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%8D%AB%E4%BA%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E5%8D%AB%E4%BA%8C"
+      }
+     },
+     "extract": "火衛二又稱為「得摩斯」 是火星較小和較外側的已知衛星，另一顆是火衛一（福波斯），它们在整个太阳系中也是相当小的存在甚至小于诸多小行星。火衛二的平均半徑為6.2公里（3.9英里），逃逸速度為5.6 m/s（20 km/h）。與火星的距離是23,460公里（14,580英里），以30.3小時的週期環繞火星，軌道速度為每秒1.35公里。它的系統名稱是Mars II。\n",
+     "extract_html": "<p><b>火衛二</b>又稱為「得摩斯」 是火星較小和較外側的已知衛星，另一顆是火衛一（福波斯），它们在整个太阳系中也是相当小的存在甚至小于诸多小行星。火衛二的平均半徑為6.2公里（3.9英里），逃逸速度為5.6 m/s（20 km/h）。與火星的距離是23,460公里（14,580英里），以30.3小時的週期環繞火星，軌道速度為每秒1.35公里。它的系統名稱是<b><span class=\"nowrap\">Mars II</span></b>。\n</p>",
+     "normalizedtitle": "火卫二"
+    }
+   ],
+   "year": 1877
+  },
+  {
+   "text": "古埃及末代法老（圖）在羅馬共和國佔領後自殺身亡，托勒密王朝滅亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "前30年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">前30年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q4123",
+     "titles": {
+      "canonical": "前30年",
+      "normalized": "前30年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">前30年</span></span>"
+     },
+     "pageid": 37007,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92624613",
+     "tid": "5f840450-f985-11f1-8e1d-f5e99d70b824",
+     "timestamp": "2026-05-11T22:34:26Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%89%8D30%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%89%8D30%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%89%8D30%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%89%8D30%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%89%8D30%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%89%8D30%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%89%8D30%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%89%8D30%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "前30年"
+    },
+    {
+     "type": "standard",
+     "title": "古埃及",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">古埃及</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11768",
+     "titles": {
+      "canonical": "古埃及",
+      "normalized": "古埃及",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">古埃及</span></span>"
+     },
+     "pageid": 233006,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ancient_Egypt_map-zh-hans.svg/langzh-330px-Ancient_Egypt_map-zh-hans.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 674
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ancient_Egypt_map-zh-hans.svg/langzh-1920px-Ancient_Egypt_map-zh-hans.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1577,
+      "height": 3219
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92616809",
+     "tid": "c18e2850-f913-11f1-a8d6-ec89fde273c6",
+     "timestamp": "2026-05-11T07:39:26Z",
+     "description": "人類古代文明",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%9F%83%E5%8F%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%9F%83%E5%8F%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%9F%83%E5%8F%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%A4%E5%9F%83%E5%8F%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%9F%83%E5%8F%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8F%A4%E5%9F%83%E5%8F%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E5%9F%83%E5%8F%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%A4%E5%9F%83%E5%8F%8A"
+      }
+     },
+     "extract": "古埃及是位於非洲东北部尼罗河中下游地区的古代文明，开始于公元前3100年左右时美尼斯统一上下埃及建立第一王朝，终止于公元前343年波斯再次征服埃及。雖然之後古埃及文化還有少量延續，但到公元以後的時代，古埃及已經徹底被異族文明所取代。在連象形文字也被人們遺忘後，古代史前社會留給後人的是宏偉的建築與無數謎團。1798年，拿破仑远征埃及，发现罗塞塔石碑，1822年法国学者商博良解读象形文字成功，埃及学才诞生，古埃及文明才重见天日。其文明成果直到今日都還不斷被挖掘出來。\n",
+     "extract_html": "<p><b>古埃及</b>是位於非洲东北部尼罗河中下游地区的古代文明，开始于公元前3100年左右时美尼斯统一上下埃及建立第一王朝，终止于公元前343年波斯再次征服埃及。雖然之後古埃及文化還有少量延續，但到公元以後的時代，古埃及已經徹底被異族文明所取代。在連象形文字也被人們遺忘後，古代史前社會留給後人的是宏偉的建築與無數謎團。1798年，拿破仑远征埃及，发现罗塞塔石碑，1822年法国学者商博良解读象形文字成功，埃及学才诞生，古埃及文明才重见天日。其文明成果直到今日都還不斷被挖掘出來。\n</p>",
+     "normalizedtitle": "古埃及"
+    },
+    {
+     "type": "standard",
+     "title": "克娄巴特拉七世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克娄巴特拉七世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q635",
+     "titles": {
+      "canonical": "克娄巴特拉七世",
+      "normalized": "克娄巴特拉七世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克娄巴特拉七世</span></span>"
+     },
+     "pageid": 13742,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cleopatra_VII%2C_dalla_via_appia_tra_ariccia_e_genzano%2C_40-30_ac_ca._02.JPG/330px-Cleopatra_VII%2C_dalla_via_appia_tra_ariccia_e_genzano%2C_40-30_ac_ca._02.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 479
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cleopatra_VII%2C_dalla_via_appia_tra_ariccia_e_genzano%2C_40-30_ac_ca._02.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1880,
+      "height": 2728
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94058724",
+     "tid": "34f9e400-f9cd-11f1-bfbf-ba6eaa1f5a0f",
+     "timestamp": "2026-08-26T23:19:45Z",
+     "description": "埃及托勒密王國末代法老",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96"
+      }
+     },
+     "extract": "克麗奧佩脫拉七世，又译克娄帕特拉七世、克里奥帕特拉七世、克莱奥巴特拉七世、克利奥巴特拉七世、克利歐佩特拉七世、克麗奧佩特拉七世、克婁奧巴特七世，是希臘化時代埃及托勒密王國末代女王。\n",
+     "extract_html": "<p><b>克麗奧佩脫拉七世</b>，又译<b>克娄帕特拉七世</b>、<b>克里奥帕特拉七世</b>、<b>克莱奥巴特拉七世</b>、<b>克利奥巴特拉七世</b>、<b>克利歐佩特拉七世</b>、<b>克麗奧佩特拉七世</b>、<b>克婁奧巴特七世</b>，是希臘化時代埃及托勒密王國末代女王。\n</p>",
+     "normalizedtitle": "克娄巴特拉七世"
+    },
+    {
+     "type": "standard",
+     "title": "罗马共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">罗马共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17167",
+     "titles": {
+      "canonical": "罗马共和国",
+      "normalized": "罗马共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">罗马共和国</span></span>"
+     },
+     "pageid": 119960,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Roman_Empire.svg/langzh-330px-Flag_of_the_Roman_Empire.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 298
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Roman_Empire.svg/langzh-250px-Flag_of_the_Roman_Empire.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 245,
+      "height": 221
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94168564",
+     "tid": "02503740-f728-11f1-b160-38099c87db1f",
+     "timestamp": "2026-09-03T03:27:02Z",
+     "description": "古羅馬的共和時期",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "羅馬共和國，又稱元老院與羅馬人民，是公元前509年—公元前27年存在的羅馬文明國家，前接羅馬王政時期、後接羅馬帝國。公元前44年尤利烏斯·凱撒擔任終身獨裁官時，共和國面積達到鼎盛，但共和體制名存實亡；至公元前27年屋大維成爲奧古斯都後，羅馬文明進入帝政時期。\n",
+     "extract_html": "<p><b>羅馬共和國</b>，又稱<b>元老院與羅馬人民</b>，是公元前509年—公元前27年存在的羅馬文明國家，前接羅馬王政時期、後接羅馬帝國。公元前44年尤利烏斯·凱撒擔任終身獨裁官時，共和國面積達到鼎盛，但共和體制名存實亡；至公元前27年屋大維成爲奧古斯都後，羅馬文明進入帝政時期。\n</p>",
+     "normalizedtitle": "罗马共和国"
+    },
+    {
+     "type": "standard",
+     "title": "亚历山大_(埃及)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚历山大 (埃及)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q87",
+     "titles": {
+      "canonical": "亚历山大_(埃及)",
+      "normalized": "亚历山大 (埃及)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚历山大 (埃及)</span></span>"
+     },
+     "pageid": 145276,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Alexandria_skyline.jpg/330px-Alexandria_skyline.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 190
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/06/Alexandria_skyline.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2048,
+      "height": 1182
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96042445",
+     "tid": "8da10fd0-fb34-11f1-bd0d-70e8b9b74f5a",
+     "timestamp": "2026-12-09T17:21:58Z",
+     "description": "埃及第二大城市、亞歷山大省省會",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 31.198,
+      "lon": 29.9192
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7_(%E5%9F%83%E5%8F%8A)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7_(%E5%9F%83%E5%8F%8A)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7_(%E5%9F%83%E5%8F%8A)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7_(%E5%9F%83%E5%8F%8A)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7_(%E5%9F%83%E5%8F%8A)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7_(%E5%9F%83%E5%8F%8A)",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7_(%E5%9F%83%E5%8F%8A)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7_(%E5%9F%83%E5%8F%8A)"
+      }
+     },
+     "extract": "亚历山大，又譯亞歷山太、亚历山大里亚等，汉时称为乌迟散，是埃及第二大城市、亚历山大省省会，也是地中海沿岸最大城市，阿拉伯世界第四大城市及非洲第九大城市。其地理位置为北纬31度、东经29度，离开罗西北208千米。今天亚历山大有约334万居民。\n",
+     "extract_html": "<p><b>亚历山大</b>，又譯<b>亞歷山太</b>、<b>亚历山大里亚</b>等，汉时称为<b>乌迟散</b>，是埃及第二大城市、亚历山大省省会，也是地中海沿岸最大城市，阿拉伯世界第四大城市及非洲第九大城市。其地理位置为北纬31度、东经29度，离开罗西北208千米。今天亚历山大有约334万居民。\n</p>",
+     "normalizedtitle": "亚历山大 (埃及)"
+    },
+    {
+     "type": "standard",
+     "title": "托勒密王朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">托勒密王朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q131976",
+     "titles": {
+      "canonical": "托勒密王朝",
+      "normalized": "托勒密王朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">托勒密王朝</span></span>"
+     },
+     "pageid": 80769,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94225613",
+     "tid": "df5d6210-f913-11f1-93be-7f5260990f37",
+     "timestamp": "2026-09-07T03:11:56Z",
+     "description": "繼業者國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%89%98%E5%8B%92%E5%AF%86%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%89%98%E5%8B%92%E5%AF%86%E7%8E%8B%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%89%98%E5%8B%92%E5%AF%86%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%89%98%E5%8B%92%E5%AF%86%E7%8E%8B%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%89%98%E5%8B%92%E5%AF%86%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%89%98%E5%8B%92%E5%AF%86%E7%8E%8B%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%89%98%E5%8B%92%E5%AF%86%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%89%98%E5%8B%92%E5%AF%86%E7%8E%8B%E6%9C%9D"
+      }
+     },
+     "extract": "托勒密王朝 （公元前305-公元前30年），是马其顿君主亞歷山大大帝死後，由其部將托勒密一世所開創的王朝，主要統治埃及，首都亚历山大港。第一代君主是亞歷山大大帝的將領托勒密一世，最後一任君主是女王克利奥帕特拉七世和其兒子托勒密十五世·小凱撒。\n",
+     "extract_html": "<p><b>托勒密王朝</b> （公元前305-公元前30年），是<span class=\"mw-disambig\">马其顿</span>君主亞歷山大大帝死後，由其部將托勒密一世所開創的王朝，主要統治埃及，首都亚历山大港。第一代君主是亞歷山大大帝的將領托勒密一世，最後一任君主是女王克利奥帕特拉七世和其兒子托勒密十五世·小凱撒。\n</p>",
+     "normalizedtitle": "托勒密王朝"
+    }
+   ],
+   "year": -30
+  }
+ ]
+}

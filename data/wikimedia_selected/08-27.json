@@ -1,0 +1,924 @@
+{
+ "selected": [
+  {
+   "text": "火星到達近60,000年以來距離地球的最近位置，距離地球僅55,758,005公里。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2003年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2003年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1986",
+     "titles": {
+      "canonical": "2003年",
+      "normalized": "2003年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2003年</span></span>"
+     },
+     "pageid": 4178,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728420",
+     "tid": "c3336e30-f7f2-11f1-a47c-da3712d15120",
+     "timestamp": "2026-11-20T22:53:54Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2003%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2003%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2003%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2003%E5%B9%B4"
+      }
+     },
+     "extract": "2003年是一個平年，第一天是星期三。\n",
+     "extract_html": "<p><b>2003年</b>是一個平年，第一天是星期三。\n</p>",
+     "normalizedtitle": "2003年"
+    },
+    {
+     "type": "standard",
+     "title": "火星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q111",
+     "titles": {
+      "canonical": "火星",
+      "normalized": "火星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星</span></span>"
+     },
+     "pageid": 2227,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/330px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1558,
+      "height": 1558
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95240438",
+     "tid": "8250bf50-f917-11f1-994b-2557e59514ae",
+     "timestamp": "2026-10-24T15:31:46Z",
+     "description": "距离太阳第四近的行星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%81%AB%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F"
+      }
+     },
+     "extract": "火星，古名熒惑，是離太陽第四近的行星，也是太阳系中仅次于水星的第二小的行星，为太陽系里四顆類地行星之一。由于火星地表廣泛的分佈著氧化鐵，其主要呈現為橘紅色，因此亦被称为“红色星球”。\n",
+     "extract_html": "<p><b>火星</b>，古名<b>熒惑</b>，是離太陽第四近的行星，也是太阳系中仅次于水星的第二小的行星，为太陽系里四顆類地行星之一。由于火星地表廣泛的分佈著氧化鐵，其主要呈現為橘紅色，因此亦被称为“<b>红色星球</b>”。\n</p>",
+     "normalizedtitle": "火星"
+    },
+    {
+     "type": "standard",
+     "title": "地球",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">地球</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2",
+     "titles": {
+      "canonical": "地球",
+      "normalized": "地球",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">地球</span></span>"
+     },
+     "pageid": 5414300,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Earth_in_True_Color_from_Himawari_9.png/330px-Earth_in_True_Color_from_Himawari_9.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Earth_in_True_Color_from_Himawari_9.png/3840px-Earth_in_True_Color_from_Himawari_9.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 11000,
+      "height": 11000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95770539",
+     "tid": "e4066340-fb2d-11f1-8dc5-5fa0328b3699",
+     "timestamp": "2026-11-23T03:45:41Z",
+     "description": "太陽系中距離太陽第三近的行星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%B0%E7%90%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%B0%E7%90%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%B0%E7%90%83"
+      }
+     },
+     "extract": "地球是太阳系中由內向外的第三顆行星，与太阳平均距离149,597,870公里（1天文單位），位于太阳系宜居带正中位置。地球质量约为5.972×1024公斤，平均半径约6,371公里，平均密度5.52g/cm3，是太阳系最大的一个岩石行星，也是太阳系所有天体中密度最高的。地球同时进行自转和公转运动，每自转一次为一太阳日（即一昼夜），每公转一周为一太阳年；地球自转的轨道面称为赤道面，公转轨道面称为黄道面，两者之间因转轴倾角产生的夹角称为黄赤交角，由此造成太阳直射点的纬度变化产生了四季的变化更替。作为标准行星，地球已完全独占邻近的轨道，在整个地球轨道上只在L4拉格朗日点的位置留有两个同轨道共振的地球特洛伊（2010 TK7和2020 XL5），但仍有大量近地天体可能会受地球引力影响而靠近甚至穿越地球轨道。地球仅有一顆真正意义上的天然卫星——月球，在其形成后不久就已被潮汐锁定；另外还有七个已知的越地小行星因公转周期与地球相近而被视作准卫星。\n",
+     "extract_html": "<p><b>地球</b>是太阳系中由內向外的第三顆行星，与太阳平均距离149,597,870公里（1天文單位），位于太阳系宜居带正中位置。地球质量约为5.972×10<sup>24</sup>公斤，平均半径约6,371公里，平均密度5.52<span>g/cm<sup>3</sup></span>，是太阳系最大的一个岩石行星，也是太阳系所有天体中密度最高的。地球同时进行自转和公转运动，每自转一次为一太阳日（即一昼夜），每公转一周为一太阳年；地球自转的轨道面称为赤道面，公转轨道面称为黄道面，两者之间因转轴倾角产生的夹角称为黄赤交角，由此造成太阳直射点的纬度变化产生了四季的变化更替。作为标准行星，地球已完全独占邻近的轨道，在整个地球轨道上只在<span>L<sub>4</sub>拉格朗日点</span>的位置留有两个同轨道共振的地球特洛伊（<span>2010 TK<sub>7</sub></span>和2020 XL5），但仍有大量近地天体可能会受地球引力影响而靠近甚至穿越地球轨道。地球仅有一顆真正意义上的天然卫星——月球，在其形成后不久就已被潮汐锁定；另外还有七个已知的越地小行星因公转周期与地球相近而被视作准卫星。\n</p>",
+     "normalizedtitle": "地球"
+    },
+    {
+     "type": "standard",
+     "title": "火星衝日",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星衝日</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q15936743",
+     "titles": {
+      "canonical": "火星衝日",
+      "normalized": "火星衝日",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星衝日</span></span>"
+     },
+     "pageid": 1552987,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "86614321",
+     "tid": "974558a0-f85c-11f1-a7c8-166ac8661a1c",
+     "timestamp": "2025-03-29T10:33:28Z",
+     "description": "天文學術語",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E8%A1%9D%E6%97%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E8%A1%9D%E6%97%A5?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E8%A1%9D%E6%97%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F%E8%A1%9D%E6%97%A5"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E8%A1%9D%E6%97%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%81%AB%E6%98%9F%E8%A1%9D%E6%97%A5",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E8%A1%9D%E6%97%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F%E8%A1%9D%E6%97%A5"
+      }
+     },
+     "extract": "火星衝日是指火星、地球和太陽幾乎排列成一線，地球位於太陽與火星之間。此時火星和地球之間距離最近，而且被太陽照亮的一面完全朝向地球，所以明亮而易於觀察。火星相鄰兩次衝日的時間間隔約為779天，最近一次出現在2025年1月16日，下一次火星衝日將出現在2027年2月19日。\n",
+     "extract_html": "<p><b>火星衝日</b>是指火星、地球和太陽幾乎排列成一線，地球位於太陽與火星之間。此時火星和地球之間距離最近，而且被太陽照亮的一面完全朝向地球，所以明亮而易於觀察。火星相鄰兩次衝日的時間間隔約為779天，最近一次出現在2025年1月16日，下一次火星衝日將出現在2027年2月19日。\n</p>",
+     "normalizedtitle": "火星衝日"
+    }
+   ],
+   "year": 2003
+  },
+  {
+   "text": "韩国国军控制下的统一主体国民会议举行总统选举，唯一候选人全斗焕当选韩国第11任总统。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1980年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1980年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2439",
+     "titles": {
+      "canonical": "1980年",
+      "normalized": "1980年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1980年</span></span>"
+     },
+     "pageid": 22652,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95123442",
+     "tid": "fcd48610-f829-11f1-be48-3b0264f887a1",
+     "timestamp": "2026-10-17T17:00:15Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1980%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1980%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1980%E5%B9%B4"
+      }
+     },
+     "extract": "1980年是一個閏年，第一天是星期二。\n",
+     "extract_html": "<p><b>1980年</b>是一個閏年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1980年"
+    },
+    {
+     "type": "standard",
+     "title": "大韓民國國軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大韓民國國軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q495345",
+     "titles": {
+      "canonical": "大韓民國國軍",
+      "normalized": "大韓民國國軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大韓民國國軍</span></span>"
+     },
+     "pageid": 658016,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Flag_of_the_Republic_of_Korea_Armed_Forces.svg/langzh-330px-Flag_of_the_Republic_of_Korea_Armed_Forces.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Flag_of_the_Republic_of_Korea_Armed_Forces.svg/langzh-960px-Flag_of_the_Republic_of_Korea_Armed_Forces.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 960,
+      "height": 640
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95099485",
+     "tid": "2c1b1620-f918-11f1-a1bd-0b2ec38f2c17",
+     "timestamp": "2026-10-16T20:50:32Z",
+     "description": "大韓民國武裝部隊",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D"
+      }
+     },
+     "extract": "大韓民國國軍，通稱韓國國軍，簡稱為韓軍、韓國軍，是大韩民国的國家武裝部隊，由陸軍、海軍、海軍陸戰隊、空軍所构成，亦設有預備軍。\n",
+     "extract_html": "<p><b>大韓民國國軍</b>，通稱<b>韓國國軍</b>，簡稱為<b>韓軍</b>、<b>韓國軍</b>，是大韩民国的國家武裝部隊，由陸軍、海軍、海軍陸戰隊、空軍所构成，亦設有預備軍。\n</p>",
+     "normalizedtitle": "大韓民國國軍"
+    },
+    {
+     "type": "standard",
+     "title": "全斗煥",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">全斗煥</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q14362",
+     "titles": {
+      "canonical": "全斗煥",
+      "normalized": "全斗煥",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">全斗煥</span></span>"
+     },
+     "pageid": 17319,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Chun_Doo-hwan_%28%EC%A0%84%EB%91%90%ED%99%98%29_Presidential_Portrait.jpg/330px-Chun_Doo-hwan_%28%EC%A0%84%EB%91%90%ED%99%98%29_Presidential_Portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 442
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Chun_Doo-hwan_%28%EC%A0%84%EB%91%90%ED%99%98%29_Presidential_Portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 583,
+      "height": 781
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94298451",
+     "tid": "112ba340-f7e5-11f1-8199-9305053008a0",
+     "timestamp": "2026-09-11T12:28:36Z",
+     "description": "第11-12任大韩民国总统",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%96%97%E7%85%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%96%97%E7%85%A5?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%96%97%E7%85%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%A8%E6%96%97%E7%85%A5"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%96%97%E7%85%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%A8%E6%96%97%E7%85%A5",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%96%97%E7%85%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%A8%E6%96%97%E7%85%A5"
+      }
+     },
+     "extract": "全斗煥，号日海（일해），本贯完山全氏，大韓民國第11、12任總統，韓國陸軍退役軍官（上將军衔）。\n",
+     "extract_html": "<p><b>全斗煥</b>，号<b>日海</b>（일해），本贯<span class=\"ilh-all\"><span class=\"ilh-page\">完山全氏</span></span>，大韓民國第11、12任總統，韓國陸軍退役軍官（上將军衔）。\n</p>",
+     "normalizedtitle": "全斗煥"
+    },
+    {
+     "type": "standard",
+     "title": "韓國總統",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">韓國總統</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6296418",
+     "titles": {
+      "canonical": "韓國總統",
+      "normalized": "韓國總統",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">韓國總統</span></span>"
+     },
+     "pageid": 34439,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Seal_of_the_President_of_the_Republic_of_Korea.svg/langzh-330px-Seal_of_the_President_of_the_Republic_of_Korea.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Seal_of_the_President_of_the_Republic_of_Korea.svg/langzh-500px-Seal_of_the_President_of_the_Republic_of_Korea.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 350,
+      "height": 350
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96079814",
+     "tid": "37083080-f7de-11f1-b454-106923cba754",
+     "timestamp": "2026-12-13T00:29:34Z",
+     "description": "大韓民國國家元首",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%9C%8B%E7%B8%BD%E7%B5%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%9C%8B%E7%B8%BD%E7%B5%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%9C%8B%E7%B8%BD%E7%B5%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9F%93%E5%9C%8B%E7%B8%BD%E7%B5%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%9C%8B%E7%B8%BD%E7%B5%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9F%93%E5%9C%8B%E7%B8%BD%E7%B5%B1",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%9C%8B%E7%B8%BD%E7%B5%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9F%93%E5%9C%8B%E7%B8%BD%E7%B5%B1"
+      }
+     },
+     "extract": "大韓民國總統，亦稱大韓民國大統領，通稱韓國總統 或南韓總統，是大韓民國國家元首、政府首腦、國軍統帥。現時韓國政治制度採總統制，是三权分立的核心体制；韩国总统由韓國國民直接选举选出，任期5年。为防止任何个人长期掌握国家权力，現行《大韓民國憲法》规定總統不得连任。\n",
+     "extract_html": "<p><b>大韓民國總統</b>，亦稱<b>大韓民國大統領</b>，通稱<b>韓國總統</b> 或<b>南韓總統</b>，是大韓民國國家元首、政府首腦、國軍統帥。現時韓國政治制度採總統制，是三权分立的核心体制；韩国总统由韓國國民直接选举选出，任期5年。为防止任何个人长期掌握国家权力，現行《大韓民國憲法》规定總統不得连任。\n</p>",
+     "normalizedtitle": "韓國總統"
+    }
+   ],
+   "year": 1980
+  },
+  {
+   "text": "在法國和美國牵头下，15個國家在巴黎簽署《非戰公約》，放棄以戰爭作為國家政策手段。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1928年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1928年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19715",
+     "titles": {
+      "canonical": "1928年",
+      "normalized": "1928年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1928年</span></span>"
+     },
+     "pageid": 21694,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93864519",
+     "tid": "691b55b0-f82a-11f1-baad-8288d698d8f3",
+     "timestamp": "2026-08-12T11:08:09Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1928%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1928%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1928%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1928%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1928%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1928%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1928%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1928%E5%B9%B4"
+      }
+     },
+     "extract": "1928年是一個閏年，第一天從星期日開始。\n",
+     "extract_html": "<p><b>1928年</b>是一個閏年，第一天從星期日開始。\n</p>",
+     "normalizedtitle": "1928年"
+    },
+    {
+     "type": "standard",
+     "title": "巴黎",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q90",
+     "titles": {
+      "canonical": "巴黎",
+      "normalized": "巴黎",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎</span></span>"
+     },
+     "pageid": 2740,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/3840px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4592,
+      "height": 2870
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96119476",
+     "tid": "e0b95ba0-fc60-11f1-a3bf-f6b728426e08",
+     "timestamp": "2026-12-16T08:39:43Z",
+     "description": "法國首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.856613,
+      "lon": 2.352222
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E9%BB%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E"
+      }
+     },
+     "extract": "巴黎 是法國的首都及最大都市，同時是法蘭西島大區首府，為法國的政治、经济與文化中心，隸屬法蘭西島大區之下的巴黎省（編號第75省），市與省的轄域重疊相同。目前的巴黎市轄區範圍大致為舊巴黎城牆內（環城大道內側），依照發展歷史共分成20個區，自從1860年代開始就沒有重大變化。截至2019年為止，巴黎市内人口超過216萬，巴黎都會區的人口則逾1,300萬，是歐洲最大的都會區之一。\n",
+     "extract_html": "<p><b>巴黎</b> 是法國的首都及最大都市，同時是法蘭西島大區首府，為法國的政治、经济與文化中心，隸屬法蘭西島大區之下的<b>巴黎省</b>（編號第75省），市與省的轄域重疊相同。目前的巴黎市轄區範圍大致為舊巴黎城牆內（環城大道內側），依照發展歷史共分成20個區，自從1860年代開始就沒有重大變化。截至2019年為止，巴黎市内人口超過216萬，巴黎都會區的人口則逾1,300萬，是歐洲最大的都會區之一。\n</p>",
+     "normalizedtitle": "巴黎"
+    },
+    {
+     "type": "standard",
+     "title": "非战公约",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非战公约</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q205073",
+     "titles": {
+      "canonical": "非战公约",
+      "normalized": "非战公约",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">非战公约</span></span>"
+     },
+     "pageid": 227703,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Kellogg%E2%80%93Briand_Pact_%281928%29.jpg/330px-Kellogg%E2%80%93Briand_Pact_%281928%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 263
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Kellogg%E2%80%93Briand_Pact_%281928%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3370,
+      "height": 2688
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93130535",
+     "tid": "dc437a30-f79a-11f1-8e65-b30b7bb64c4f",
+     "timestamp": "2026-06-19T14:44:55Z",
+     "description": "废弃战争作为国家政策工具的公约",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%88%98%E5%85%AC%E7%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%88%98%E5%85%AC%E7%BA%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%88%98%E5%85%AC%E7%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%88%98%E5%85%AC%E7%BA%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%88%98%E5%85%AC%E7%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9D%9E%E6%88%98%E5%85%AC%E7%BA%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E6%88%98%E5%85%AC%E7%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9D%9E%E6%88%98%E5%85%AC%E7%BA%A6"
+      }
+     },
+     "extract": "《非战公约》，全称《关于废弃战争作为国家政策工具的普遍公约》，亦称《巴黎非战公约》 或《凯洛格–白里安公约》，是1928年8月27日在巴黎签署一项国际公约，该公约规定放弃以战争作为国家政策的手段和只能以和平方法解决国际争端，雖然在條約簽署後在第二次義大利衣索比亞戰爭、第二次世界大戰等大型戰爭中公约並没有起到遏止效果，但是该项公约是人类第一次放弃战争作为国家的外交政策。\n",
+     "extract_html": "<p>《<b>非战公约</b>》，全称《<b>关于废弃战争作为国家政策工具的普遍公约</b>》，亦称《<b>巴黎非战公约</b>》 或《<b>凯洛格–白里安公约</b>》，是1928年8月27日在巴黎签署一项国际公约，该公约规定放弃以战争作为国家政策的手段和只能以和平方法解决国际争端，雖然在條約簽署後在第二次義大利衣索比亞戰爭、第二次世界大戰等大型戰爭中公约並没有起到遏止效果，但是该项公约是人类第一次放弃战争作为国家的外交政策。\n</p>",
+     "normalizedtitle": "非战公约"
+    }
+   ],
+   "year": 1928
+  },
+  {
+   "text": "英國軍隊炮轟蘇丹國皇宮並迫使蘇丹哈立德·本·巴伽什退位，戰爭（圖）爆發。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1896年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1896年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7846",
+     "titles": {
+      "canonical": "1896年",
+      "normalized": "1896年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1896年</span></span>"
+     },
+     "pageid": 9484,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95973130",
+     "tid": "cd55cbc0-f7fb-11f1-b3ef-17c819f4b704",
+     "timestamp": "2026-12-04T05:57:17Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1896%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1896%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1896%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1896%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1896%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1896%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1896%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1896%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1896年"
+    },
+    {
+     "type": "standard",
+     "title": "桑给巴尔苏丹国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">桑给巴尔苏丹国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q157904",
+     "titles": {
+      "canonical": "桑给巴尔苏丹国",
+      "normalized": "桑给巴尔苏丹国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">桑给巴尔苏丹国</span></span>"
+     },
+     "pageid": 5537729,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flag_of_the_Sultanate_of_Zanzibar_%281963%29.svg/langzh-330px-Flag_of_the_Sultanate_of_Zanzibar_%281963%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Flag_of_the_Sultanate_of_Zanzibar_%281963%29.svg/langzh-960px-Flag_of_the_Sultanate_of_Zanzibar_%281963%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 600,
+      "height": 400
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96063531",
+     "tid": "bf111be0-fa3b-11f1-800c-41a1e6896f5f",
+     "timestamp": "2026-12-11T12:50:20Z",
+     "description": "已不存在的非洲君主國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A1%91%E7%BB%99%E5%B7%B4%E5%B0%94%E8%8B%8F%E4%B8%B9%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%A1%91%E7%BB%99%E5%B7%B4%E5%B0%94%E8%8B%8F%E4%B8%B9%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A1%91%E7%BB%99%E5%B7%B4%E5%B0%94%E8%8B%8F%E4%B8%B9%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A1%91%E7%BB%99%E5%B7%B4%E5%B0%94%E8%8B%8F%E4%B8%B9%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A1%91%E7%BB%99%E5%B7%B4%E5%B0%94%E8%8B%8F%E4%B8%B9%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%A1%91%E7%BB%99%E5%B7%B4%E5%B0%94%E8%8B%8F%E4%B8%B9%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A1%91%E7%BB%99%E5%B7%B4%E5%B0%94%E8%8B%8F%E4%B8%B9%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A1%91%E7%BB%99%E5%B7%B4%E5%B0%94%E8%8B%8F%E4%B8%B9%E5%9B%BD"
+      }
+     },
+     "extract": "桑给巴尔苏丹国 为桑给巴尔苏丹所統治的國家，存在於1856年至1964年。领土范围在历史上发生过一系列变更，曾包括今肯尼亚全部及斯瓦希里海岸外的桑给巴尔群岛，日后则仅包括桑给巴尔和肯尼亚海岸十英里宽的区域，而肯尼亚內陸為英屬殖民地，沿海地帶實際上也成為英國殖民地的一部分。\n",
+     "extract_html": "<p><b>桑给巴尔苏丹国</b> 为桑给巴尔苏丹所統治的國家，存在於1856年至1964年。领土范围在历史上发生过一系列变更，曾包括今肯尼亚全部及斯瓦希里海岸外的桑给巴尔群岛，日后则仅包括桑给巴尔和肯尼亚海岸十英里宽的区域，而肯尼亚內陸為<span class=\"ilh-all\"><span class=\"ilh-page\">英屬殖民地</span></span>，沿海地帶實際上也成為英國殖民地的一部分。\n</p>",
+     "normalizedtitle": "桑给巴尔苏丹国"
+    },
+    {
+     "type": "standard",
+     "title": "哈立德·本·巴尔加什",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈立德·本·巴尔加什</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q470598",
+     "titles": {
+      "canonical": "哈立德·本·巴尔加什",
+      "normalized": "哈立德·本·巴尔加什",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈立德·本·巴尔加什</span></span>"
+     },
+     "pageid": 1501784,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Bundesarchiv_Bild_105-DOA0295%2C_Deutsch-Ostafrika%2C_Sultan.jpg/330px-Bundesarchiv_Bild_105-DOA0295%2C_Deutsch-Ostafrika%2C_Sultan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 437
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Bundesarchiv_Bild_105-DOA0295%2C_Deutsch-Ostafrika%2C_Sultan.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 597,
+      "height": 791
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93515093",
+     "tid": "beedb560-fa3b-11f1-9f5b-57c17c4831db",
+     "timestamp": "2026-07-17T08:51:01Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%AB%8B%E5%BE%B7%C2%B7%E6%9C%AC%C2%B7%E5%B7%B4%E5%B0%94%E5%8A%A0%E4%BB%80",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%AB%8B%E5%BE%B7%C2%B7%E6%9C%AC%C2%B7%E5%B7%B4%E5%B0%94%E5%8A%A0%E4%BB%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%AB%8B%E5%BE%B7%C2%B7%E6%9C%AC%C2%B7%E5%B7%B4%E5%B0%94%E5%8A%A0%E4%BB%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E7%AB%8B%E5%BE%B7%C2%B7%E6%9C%AC%C2%B7%E5%B7%B4%E5%B0%94%E5%8A%A0%E4%BB%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%AB%8B%E5%BE%B7%C2%B7%E6%9C%AC%C2%B7%E5%B7%B4%E5%B0%94%E5%8A%A0%E4%BB%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%93%88%E7%AB%8B%E5%BE%B7%C2%B7%E6%9C%AC%C2%B7%E5%B7%B4%E5%B0%94%E5%8A%A0%E4%BB%80",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%AB%8B%E5%BE%B7%C2%B7%E6%9C%AC%C2%B7%E5%B7%B4%E5%B0%94%E5%8A%A0%E4%BB%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E7%AB%8B%E5%BE%B7%C2%B7%E6%9C%AC%C2%B7%E5%B7%B4%E5%B0%94%E5%8A%A0%E4%BB%80"
+      }
+     },
+     "extract": "哈立德·本·巴爾加什·布賽義迪 是桑给巴尔苏丹。他父亲为桑给巴尔第二位苏丹巴爾加什·本·賽義德。1896年8月25日，桑给巴尔苏丹哈马德·本·苏韦尼病故，他在德国的支持下自立为苏丹。但是英国支持另一位继承人哈穆德·本·穆罕默德，因此英国要求哈立德·本·巴爾加什立即退位。巴爾加什拒绝退位，组织起一支约2800人的军队，打算抵抗英军。同时英国皇家海军围困了桑给巴尔，并派出陆战队登陆。当地时间8月27日上午9时，在最后通牒没有得到答复后，英军炮轰桑给巴尔，由于实力悬殊，在9时40分时，巴爾加什就宣布投降。这就是持续仅仅约40分钟的英桑战争。巴爾加什躲入德国领事馆并获得庇护，并于同年10月2日从海路逃到了德属东非，获得政治庇护。1916年他在达累斯萨拉姆被英军逮捕，被流放到塞舌尔和圣赫勒拿岛。1925年回到东非。1927年于蒙巴萨去世。\n",
+     "extract_html": "<p><b>哈立德·本·巴爾加什·布賽義迪</b> 是桑给巴尔苏丹。他父亲为桑给巴尔第二位苏丹巴爾加什·本·賽義德。1896年8月25日，桑给巴尔苏丹哈马德·本·苏韦尼病故，他在德国的支持下自立为苏丹。但是英国支持另一位继承人哈穆德·本·穆罕默德，因此英国要求哈立德·本·巴爾加什立即退位。巴爾加什拒绝退位，组织起一支约2800人的军队，打算抵抗英军。同时英国皇家海军围困了桑给巴尔，并派出陆战队登陆。当地时间8月27日上午9时，在最后通牒没有得到答复后，英军炮轰桑给巴尔，由于实力悬殊，在9时40分时，巴爾加什就宣布投降。这就是持续仅仅约40分钟的英桑战争。巴爾加什躲入德国领事馆并获得庇护，并于同年10月2日从海路逃到了德属东非，获得政治庇护。1916年他在达累斯萨拉姆被英军逮捕，被流放到塞舌尔和圣赫勒拿岛。1925年回到东非。1927年于蒙巴萨去世。\n</p>",
+     "normalizedtitle": "哈立德·本·巴尔加什"
+    },
+    {
+     "type": "standard",
+     "title": "英桑战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英桑战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q170850",
+     "titles": {
+      "canonical": "英桑战争",
+      "normalized": "英桑战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英桑战争</span></span>"
+     },
+     "pageid": 105836,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/AngloZanzibarWar.jpg/330px-AngloZanzibarWar.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 231
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b7/AngloZanzibarWar.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 572,
+      "height": 401
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94004635",
+     "tid": "96eed430-f85c-11f1-8229-de64ab95934b",
+     "timestamp": "2026-08-23T02:19:32Z",
+     "description": "1896年战争",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A1%91%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A1%91%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A1%91%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A1%91%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A1%91%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E6%A1%91%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A1%91%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A1%91%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "英桑战争 是于1896年8月27日发生于英国和桑给巴尔苏丹国之间的战争。战事总共持续了38至45分钟，为史上有记载的最短战争。\n",
+     "extract_html": "<p><b>英桑战争</b> 是于1896年8月27日发生于英国和桑给巴尔苏丹国之间的战争。战事总共持续了38至45分钟，为史上有记载的最短战争。\n</p>",
+     "normalizedtitle": "英桑战争"
+    }
+   ],
+   "year": 1896
+  },
+  {
+   "text": "威廉·豪率领的英国军队在长岛会战中击败乔治·华盛顿领导的大陆军。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1776年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1776年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7703",
+     "titles": {
+      "canonical": "1776年",
+      "normalized": "1776年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1776年</span></span>"
+     },
+     "pageid": 15297,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860027",
+     "tid": "d4d34fa0-fd08-11f1-8c5b-07f2c4a013a6",
+     "timestamp": "2026-05-31T00:13:32Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1776%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1776%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1776%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1776%E5%B9%B4"
+      }
+     },
+     "extract": "\n1776年是閏年；開始的第一天在格里曆是星期一；在儒略曆是星期五。截至1776年，格里曆比儒略曆提前11天，直到1923年。\n",
+     "extract_html": "<p><br />\n<b>1776年</b>是閏年；開始的第一天在格里曆是星期一；在儒略曆是星期五。截至1776年，格里曆比儒略曆提前11天，直到1923年。\n</p>",
+     "normalizedtitle": "1776年"
+    },
+    {
+     "type": "standard",
+     "title": "第五代何奧子爵威廉·何奧",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第五代何奧子爵威廉·何奧</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q333422",
+     "titles": {
+      "canonical": "第五代何奧子爵威廉·何奧",
+      "normalized": "第五代何奧子爵威廉·何奧",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第五代何奧子爵威廉·何奧</span></span>"
+     },
+     "pageid": 3186269,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Gen._Sir_William_Howe.jpg/330px-Gen._Sir_William_Howe.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 357
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Gen._Sir_William_Howe.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1266,
+      "height": 1370
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88128566",
+     "tid": "234dfdf0-fcb5-11f1-83bc-6f3041e3d6ee",
+     "timestamp": "2025-07-06T01:49:12Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%94%E4%BB%A3%E4%BD%95%E5%A5%A7%E5%AD%90%E7%88%B5%E5%A8%81%E5%BB%89%C2%B7%E4%BD%95%E5%A5%A7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%94%E4%BB%A3%E4%BD%95%E5%A5%A7%E5%AD%90%E7%88%B5%E5%A8%81%E5%BB%89%C2%B7%E4%BD%95%E5%A5%A7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%94%E4%BB%A3%E4%BD%95%E5%A5%A7%E5%AD%90%E7%88%B5%E5%A8%81%E5%BB%89%C2%B7%E4%BD%95%E5%A5%A7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%BA%94%E4%BB%A3%E4%BD%95%E5%A5%A7%E5%AD%90%E7%88%B5%E5%A8%81%E5%BB%89%C2%B7%E4%BD%95%E5%A5%A7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%94%E4%BB%A3%E4%BD%95%E5%A5%A7%E5%AD%90%E7%88%B5%E5%A8%81%E5%BB%89%C2%B7%E4%BD%95%E5%A5%A7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AC%AC%E4%BA%94%E4%BB%A3%E4%BD%95%E5%A5%A7%E5%AD%90%E7%88%B5%E5%A8%81%E5%BB%89%C2%B7%E4%BD%95%E5%A5%A7",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%94%E4%BB%A3%E4%BD%95%E5%A5%A7%E5%AD%90%E7%88%B5%E5%A8%81%E5%BB%89%C2%B7%E4%BD%95%E5%A5%A7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%BA%94%E4%BB%A3%E4%BD%95%E5%A5%A7%E5%AD%90%E7%88%B5%E5%A8%81%E5%BB%89%C2%B7%E4%BD%95%E5%A5%A7"
+      }
+     },
+     "extract": "第五代何奧子爵威廉·何奧，KB，PC，英國軍官及政治家，美國獨立戰爭期間曾任北美英軍總司令。\n",
+     "extract_html": "<p><b>第五代何奧子爵威廉·何奧</b>，KB，PC，英國軍官及政治家，美國獨立戰爭期間曾任北美英軍總司令。\n</p>",
+     "normalizedtitle": "第五代何奧子爵威廉·何奧"
+    },
+    {
+     "type": "standard",
+     "title": "乔治·华盛顿",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乔治·华盛顿</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q23",
+     "titles": {
+      "canonical": "乔治·华盛顿",
+      "normalized": "乔治·华盛顿",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乔治·华盛顿</span></span>"
+     },
+     "pageid": 3011,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Gilbert-Stuart_Williamstown_Portrait_of_George_Washington.jpg/330px-Gilbert-Stuart_Williamstown_Portrait_of_George_Washington.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 401
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Gilbert-Stuart_Williamstown_Portrait_of_George_Washington.jpg/3840px-Gilbert-Stuart_Williamstown_Portrait_of_George_Washington.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 12136,
+      "height": 14760
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96145954",
+     "tid": "c5acadf0-fd08-11f1-8b4f-98b9d4b4e477",
+     "timestamp": "2026-12-18T11:11:00Z",
+     "description": "第1任美國總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%C2%B7%E5%8D%8E%E7%9B%9B%E9%A1%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%C2%B7%E5%8D%8E%E7%9B%9B%E9%A1%BF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%C2%B7%E5%8D%8E%E7%9B%9B%E9%A1%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%94%E6%B2%BB%C2%B7%E5%8D%8E%E7%9B%9B%E9%A1%BF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%C2%B7%E5%8D%8E%E7%9B%9B%E9%A1%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B9%94%E6%B2%BB%C2%B7%E5%8D%8E%E7%9B%9B%E9%A1%BF",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%C2%B7%E5%8D%8E%E7%9B%9B%E9%A1%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%94%E6%B2%BB%C2%B7%E5%8D%8E%E7%9B%9B%E9%A1%BF"
+      }
+     },
+     "extract": "乔治·华盛顿，美国开国元勋，於1789年至1797年間擔任首任美国总统，曾在美國獨立戰爭中指揮大陆军擊敗大英帝国，帶領革命者獲得獨立，被後世美國人尊稱為「國父」。\n",
+     "extract_html": "<p><b>乔治·华盛顿</b>，美国开国元勋，於1789年至1797年間擔任首任美国总统，曾在美國獨立戰爭中指揮大陆军擊敗大英帝国，帶領革命者獲得獨立，被後世美國人尊稱為「國父」。\n</p>",
+     "normalizedtitle": "乔治·华盛顿"
+    },
+    {
+     "type": "standard",
+     "title": "大陆军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大陆军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q54122",
+     "titles": {
+      "canonical": "大陆军",
+      "normalized": "大陆军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大陆军</span></span>"
+     },
+     "pageid": 1444701,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Seal_of_the_United_States_Board_of_War_and_Ordnance.svg/langzh-330px-Seal_of_the_United_States_Board_of_War_and_Ordnance.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Seal_of_the_United_States_Board_of_War_and_Ordnance.svg/langzh-960px-Seal_of_the_United_States_Board_of_War_and_Ordnance.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 719,
+      "height": 719
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90259649",
+     "tid": "26746df0-f915-11f1-b100-219fedc9e9ce",
+     "timestamp": "2025-11-25T05:26:44Z",
+     "description": "1775年至1784年的美國陸軍",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%99%86%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%99%86%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%99%86%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E9%99%86%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%99%86%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E9%99%86%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%99%86%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E9%99%86%E5%86%9B"
+      }
+     },
+     "extract": "大陆军 是美国独立战争中的英属北美殖民地军事力量，于1775年6月14日根据第二次大陆议会的决议建立，使美國獨立運動有了革命武力對抗英國軍隊。在整个战争期间，乔治·华盛顿擔任大陸軍总司令。\n",
+     "extract_html": "<p><b>大陆军</b> 是美国独立战争中的英属北美殖民地军事力量，于1775年6月14日根据第二次大陆议会的决议建立，使美國獨立運動有了革命武力對抗英國軍隊。在整个战争期间，乔治·华盛顿擔任大陸軍总司令。\n</p>",
+     "normalizedtitle": "大陆军"
+    }
+   ],
+   "year": 1776
+  }
+ ]
+}

@@ -1,0 +1,1176 @@
+{
+ "selected": [
+  {
+   "text": "火星科學實驗室轄下的火星車「好奇號」成功降落火星蓋爾撞擊坑。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2012年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2012年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1990",
+     "titles": {
+      "canonical": "2012年",
+      "normalized": "2012年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2012年</span></span>"
+     },
+     "pageid": 167777,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96028488",
+     "tid": "e589eea0-fb30-11f1-9ccd-e035ee314e2b",
+     "timestamp": "2026-12-08T14:12:05Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2012%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2012%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2012%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2012%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2012%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2012%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2012%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2012%E5%B9%B4"
+      }
+     },
+     "extract": "2012年是一個閏年，第一天是星期日。\n",
+     "extract_html": "<p><b>2012年</b>是一個閏年，第一天是星期日。\n</p>",
+     "normalizedtitle": "2012年"
+    },
+    {
+     "type": "standard",
+     "title": "美国国家航空航天局",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国国家航空航天局</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q23548",
+     "titles": {
+      "canonical": "美国国家航空航天局",
+      "normalized": "美国国家航空航天局",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国国家航空航天局</span></span>"
+     },
+     "pageid": 5677,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/langzh-330px-NASA_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 276
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/NASA_logo.svg/langzh-120px-NASA_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 110,
+      "height": 92
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93512051",
+     "tid": "24327700-f882-11f1-a25b-306bebe56837",
+     "timestamp": "2026-07-17T06:10:12Z",
+     "description": "美國負責航空事業的政府機構",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 38.88305556,
+      "lon": -77.01638889
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%9B%BD%E5%AE%B6%E8%88%AA%E7%A9%BA%E8%88%AA%E5%A4%A9%E5%B1%80"
+      }
+     },
+     "extract": "美国国家航空航天局 是美国联邦政府的独立机构，负责制定執行美国的民用太空计划及進行航空科學和太空科學研究。\n",
+     "extract_html": "<p><b>美国国家航空航天局</b> 是美国联邦政府的独立机构，负责制定執行美国的民用太空计划及進行航空科學和太空科學研究。\n</p>",
+     "normalizedtitle": "美国国家航空航天局"
+    },
+    {
+     "type": "standard",
+     "title": "好奇號",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">好奇號</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q48485",
+     "titles": {
+      "canonical": "好奇號",
+      "normalized": "好奇號",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">好奇號</span></span>"
+     },
+     "pageid": 1199703,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/330px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 455
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/3840px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4483,
+      "height": 6180
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93344650",
+     "tid": "2f774200-f92f-11f1-90b7-e163ff7dc456",
+     "timestamp": "2026-07-06T17:13:35Z",
+     "description": "美國火星探測器",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A5%87%E8%99%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A5%87%E8%99%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A5%87%E8%99%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%BD%E5%A5%87%E8%99%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A5%87%E8%99%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%BD%E5%A5%87%E8%99%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A5%87%E8%99%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%BD%E5%A5%87%E8%99%9F"
+      }
+     },
+     "extract": "好奇號 是一輛美國太空總署火星科學實驗室轄下的火星探測車，主要任務是探索火星的蓋爾撞擊坑，為美國太空總署火星科學實驗室計劃的一部份。\n",
+     "extract_html": "<p><b>好奇號</b> 是一輛美國太空總署火星科學實驗室轄下的火星探測車，主要任務是探索火星的蓋爾撞擊坑，為美國太空總署火星科學實驗室計劃的一部份。\n</p>",
+     "normalizedtitle": "好奇號"
+    },
+    {
+     "type": "standard",
+     "title": "火星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q111",
+     "titles": {
+      "canonical": "火星",
+      "normalized": "火星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星</span></span>"
+     },
+     "pageid": 2227,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/330px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1558,
+      "height": 1558
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95240438",
+     "tid": "8250bf50-f917-11f1-994b-2557e59514ae",
+     "timestamp": "2026-10-24T15:31:46Z",
+     "description": "距离太阳第四近的行星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%81%AB%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F"
+      }
+     },
+     "extract": "火星，古名熒惑，是離太陽第四近的行星，也是太阳系中仅次于水星的第二小的行星，为太陽系里四顆類地行星之一。由于火星地表廣泛的分佈著氧化鐵，其主要呈現為橘紅色，因此亦被称为“红色星球”。\n",
+     "extract_html": "<p><b>火星</b>，古名<b>熒惑</b>，是離太陽第四近的行星，也是太阳系中仅次于水星的第二小的行星，为太陽系里四顆類地行星之一。由于火星地表廣泛的分佈著氧化鐵，其主要呈現為橘紅色，因此亦被称为“<b>红色星球</b>”。\n</p>",
+     "normalizedtitle": "火星"
+    },
+    {
+     "type": "standard",
+     "title": "蓋爾撞擊坑",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蓋爾撞擊坑</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q622221",
+     "titles": {
+      "canonical": "蓋爾撞擊坑",
+      "normalized": "蓋爾撞擊坑",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蓋爾撞擊坑</span></span>"
+     },
+     "pageid": 1623100,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Curiosity_Cradled_by_Gale_Crater.jpg/330px-Curiosity_Cradled_by_Gale_Crater.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Curiosity_Cradled_by_Gale_Crater.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2560,
+      "height": 1600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92760233",
+     "tid": "2f3d1f30-f92f-11f1-9f8b-e67031542d29",
+     "timestamp": "2026-05-23T04:05:11Z",
+     "description": "火星撞击坑",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%93%8B%E7%88%BE%E6%92%9E%E6%93%8A%E5%9D%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%93%8B%E7%88%BE%E6%92%9E%E6%93%8A%E5%9D%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%93%8B%E7%88%BE%E6%92%9E%E6%93%8A%E5%9D%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%93%8B%E7%88%BE%E6%92%9E%E6%93%8A%E5%9D%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%93%8B%E7%88%BE%E6%92%9E%E6%93%8A%E5%9D%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%93%8B%E7%88%BE%E6%92%9E%E6%93%8A%E5%9D%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%93%8B%E7%88%BE%E6%92%9E%E6%93%8A%E5%9D%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%93%8B%E7%88%BE%E6%92%9E%E6%93%8A%E5%9D%91"
+      }
+     },
+     "extract": "蓋爾撞擊坑 是火星上鄰近埃律西昂平原的低地邊緣，座標5.4°S 137.8°E的大撞擊坑。它的直徑154公里，並且已經存在了約35至38億年之久。這個坑的名字來自澳洲天文學家華特·弗雷德里克·蓋爾，他於19世紀後期觀測火星，並且描述火星存在著溝紋。\n",
+     "extract_html": "<p><b>蓋爾撞擊坑</b> 是火星上鄰近埃律西昂平原的低地邊緣，座標<span class=\"geo-inline\"><span class=\"plainlinks nourlexpansion\"><span class=\"external text\"><span class=\"geo-default\"><span class=\"geo-dec\">5.4°S 137.8°E</span></span></span></span></span>的大撞擊坑。它的直徑154公里，並且已經存在了約35至38億年之久。這個坑的名字來自澳洲天文學家華特·弗雷德里克·蓋爾，他於19世紀後期觀測火星，並且描述火星存在著溝紋。\n</p>",
+     "normalizedtitle": "蓋爾撞擊坑"
+    }
+   ],
+   "year": 2012
+  },
+  {
+   "text": "英國電腦科學家首次解釋網際網路的概念，又被稱作「」。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1991年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1991年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2062",
+     "titles": {
+      "canonical": "1991年",
+      "normalized": "1991年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1991年</span></span>"
+     },
+     "pageid": 5147,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95897298",
+     "tid": "7b063dd0-fc17-11f1-a0ad-662060512cd1",
+     "timestamp": "2026-11-29T07:42:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1991%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1991%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1991%E5%B9%B4"
+      }
+     },
+     "extract": "1991年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1991年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1991年"
+    },
+    {
+     "type": "standard",
+     "title": "蒂姆·伯纳斯-李",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蒂姆·伯纳斯-李</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q80",
+     "titles": {
+      "canonical": "蒂姆·伯纳斯-李",
+      "normalized": "蒂姆·伯纳斯-李",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蒂姆·伯纳斯-李</span></span>"
+     },
+     "pageid": 134970,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/LS3_4919_%28cropped%29.jpg/330px-LS3_4919_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 418
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8d/LS3_4919_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1310,
+      "height": 1660
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95564542",
+     "tid": "a7b0f0c0-f9f9-11f1-9ed2-72ee71ebacb5",
+     "timestamp": "2026-11-13T05:06:49Z",
+     "description": "英國電腦科學家，全球資訊網的發明者",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%92%82%E5%A7%86%C2%B7%E4%BC%AF%E7%BA%B3%E6%96%AF-%E6%9D%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%92%82%E5%A7%86%C2%B7%E4%BC%AF%E7%BA%B3%E6%96%AF-%E6%9D%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%92%82%E5%A7%86%C2%B7%E4%BC%AF%E7%BA%B3%E6%96%AF-%E6%9D%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%92%82%E5%A7%86%C2%B7%E4%BC%AF%E7%BA%B3%E6%96%AF-%E6%9D%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%92%82%E5%A7%86%C2%B7%E4%BC%AF%E7%BA%B3%E6%96%AF-%E6%9D%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%92%82%E5%A7%86%C2%B7%E4%BC%AF%E7%BA%B3%E6%96%AF-%E6%9D%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%92%82%E5%A7%86%C2%B7%E4%BC%AF%E7%BA%B3%E6%96%AF-%E6%9D%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%92%82%E5%A7%86%C2%B7%E4%BC%AF%E7%BA%B3%E6%96%AF-%E6%9D%8E"
+      }
+     },
+     "extract": "蒂莫西·约翰·伯纳斯-李爵士，OM KBE FRS FREng FRSA FBCS，暱稱為蒂姆·伯纳斯-李，英国计算机科学家。他是万维网的发明者，開發了世界上第一个网站和第一个网页浏览器，让普通用户能够访问和浏览网页。1990年12月25日，他成功利用網際網路实现了超文本传输协议客戶端与服务器的第一次通讯。\n",
+     "extract_html": "<p><b>蒂莫西·约翰·伯纳斯-李</b>爵士，<span style=\"font-size:85%\">OM KBE FRS FREng FRSA FBCS</span>，暱稱為<b>蒂姆·伯纳斯-李</b>，英国计算机科学家。他是万维网的发明者，開發了世界上第一个网站和第一个网页浏览器，让普通用户能够访问和浏览网页。1990年12月25日，他成功利用網際網路实现了超文本传输协议客戶端与服务器的第一次通讯。\n</p>",
+     "normalizedtitle": "蒂姆·伯纳斯-李"
+    },
+    {
+     "type": "standard",
+     "title": "超文本",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">超文本</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q93241",
+     "titles": {
+      "canonical": "超文本",
+      "normalized": "超文本",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">超文本</span></span>"
+     },
+     "pageid": 3498,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sistema_hipertextual.jpg/330px-Sistema_hipertextual.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 217
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/41/Sistema_hipertextual.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 497,
+      "height": 327
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93789385",
+     "tid": "de4c8eb0-f6ec-11f1-9bea-de778c828155",
+     "timestamp": "2026-08-06T07:58:20Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B6%85%E6%96%87%E6%9C%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B6%85%E6%96%87%E6%9C%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B6%85%E6%96%87%E6%9C%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B6%85%E6%96%87%E6%9C%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B6%85%E6%96%87%E6%9C%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B6%85%E6%96%87%E6%9C%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B6%85%E6%96%87%E6%9C%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B6%85%E6%96%87%E6%9C%AC"
+      }
+     },
+     "extract": "超文本 是一種可以顯示在電腦顯示器或其他電子裝置上的文本，普遍以电子文档的方式存在，其中的超文本包含有可以链接到其他文件/檔案頁面的超链接，允许从当前阅读的文字直接切换到超链接所指向的所有文字。\n",
+     "extract_html": "<p><b>超文本</b> 是一種可以顯示在電腦顯示器或其他電子裝置上的文本，普遍以电子文档的方式存在，其中的超文本包含有可以链接到其他文件/檔案頁面的超链接，允许从当前阅读的文字直接切换到超链接所指向的所有文字。\n</p>",
+     "normalizedtitle": "超文本"
+    },
+    {
+     "type": "standard",
+     "title": "互联网",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">互联网</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q75",
+     "titles": {
+      "canonical": "互联网",
+      "normalized": "互联网",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">互联网</span></span>"
+     },
+     "pageid": 172582,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Internet_map_1024_-_transparent%2C_inverted.png/330px-Internet_map_1024_-_transparent%2C_inverted.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Internet_map_1024_-_transparent%2C_inverted.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1280,
+      "height": 1280
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95486715",
+     "tid": "2ffaa150-fce9-11f1-abab-40772bd78b0b",
+     "timestamp": "2026-11-09T15:02:49Z",
+     "description": "全球性的計算機網絡",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%92%E8%81%94%E7%BD%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%92%E8%81%94%E7%BD%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%92%E8%81%94%E7%BD%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%92%E8%81%94%E7%BD%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%92%E8%81%94%E7%BD%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%92%E8%81%94%E7%BD%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%92%E8%81%94%E7%BD%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%92%E8%81%94%E7%BD%91"
+      }
+     },
+     "extract": "互联网 是20世紀末期興起電腦網路與電腦網路之間所串連成的龐大網路系統。這些網路以一些標準的網路協議相連。它是由從地方到全球範圍內幾百萬個私人、學術界、企業和政府的網路所構成，透過電子、無線和光纖網絡技術等等一系列廣泛的技術聯繫在一起。互聯網承載範圍廣泛的信息資源和服務，比方說相互關聯的超文本文件，還有萬維網（WWW）的應用、電子郵件、通話，以及文件共享等個人收發服務。\n",
+     "extract_html": "<p><b>互联网</b> 是20世紀末期興起電腦網路與電腦網路之間所串連成的龐大網路系統。這些網路以一些標準的網路協議相連。它是由從地方到全球範圍內幾百萬個私人、學術界、企業和政府的網路所構成，透過電子、無線和光纖網絡技術等等一系列廣泛的技術聯繫在一起。互聯網承載範圍廣泛的信息資源和服務，比方說相互關聯的超文本文件，還有萬維網（WWW）的應用、電子郵件、通話，以及文件共享等個人收發服務。\n</p>",
+     "normalizedtitle": "互联网"
+    },
+    {
+     "type": "standard",
+     "title": "万维网",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">万维网</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q466",
+     "titles": {
+      "canonical": "万维网",
+      "normalized": "万维网",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">万维网</span></span>"
+     },
+     "pageid": 10719,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Chrome_on_Linux.png/330px-Chrome_on_Linux.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 179
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Chrome_on_Linux.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1366,
+      "height": 739
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93925072",
+     "tid": "76e74010-fc61-11f1-9f84-b5ddc05003bf",
+     "timestamp": "2026-08-17T09:01:29Z",
+     "description": "通過因特網訪問的相互關連的超文本文檔系統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%87%E7%BB%B4%E7%BD%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%87%E7%BB%B4%E7%BD%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%87%E7%BB%B4%E7%BD%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%87%E7%BB%B4%E7%BD%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%87%E7%BB%B4%E7%BD%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%87%E7%BB%B4%E7%BD%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%87%E7%BB%B4%E7%BD%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%87%E7%BB%B4%E7%BD%91"
+      }
+     },
+     "extract": "万维网 亦作WWW、Web、全球广域网，是一個公共的互連資訊系統，使內容得以透過網際網路共享。其根據超文本传输协议（HTTP）的特定規則，提供對文件及其他網路資源的存取。\n",
+     "extract_html": "<p><b>万维网</b> 亦作<b>WWW</b>、<b>Web</b>、<b>全球广域网</b>，是一個公共的互連資訊系統，使內容得以透過網際網路共享。其根據超文本传输协议（HTTP）的特定規則，提供對文件及其他網路資源的存取。\n</p>",
+     "normalizedtitle": "万维网"
+    }
+   ],
+   "year": 1991
+  },
+  {
+   "text": "美國艾諾拉·蓋號轟炸機在日本廣島市投下小男孩原子彈，造成14萬人死亡（圖）。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1945年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1945年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5240",
+     "titles": {
+      "canonical": "1945年",
+      "normalized": "1945年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1945年</span></span>"
+     },
+     "pageid": 18474,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95861647",
+     "tid": "072dca50-f8b0-11f1-8800-14136cfc66be",
+     "timestamp": "2026-11-27T12:52:57Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1945%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1945%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1945%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1945年"
+    },
+    {
+     "type": "standard",
+     "title": "美國陸軍航空軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國陸軍航空軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q741723",
+     "titles": {
+      "canonical": "美國陸軍航空軍",
+      "normalized": "美國陸軍航空軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國陸軍航空軍</span></span>"
+     },
+     "pageid": 795466,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/US_Army_Air_Corps_Hap_Arnold_Wings.svg/langzh-330px-US_Army_Air_Corps_Hap_Arnold_Wings.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/US_Army_Air_Corps_Hap_Arnold_Wings.svg/langzh-330px-US_Army_Air_Corps_Hap_Arnold_Wings.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 320,
+      "height": 320
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95033696",
+     "tid": "a467d490-f91a-11f1-aaca-9317bfd889de",
+     "timestamp": "2026-10-14T14:13:07Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E9%99%B8%E8%BB%8D%E8%88%AA%E7%A9%BA%E8%BB%8D"
+      }
+     },
+     "extract": "美國陸軍航空軍 是美國空軍的前身，1941年由美國陸軍航空兵團改組而成。第二次世界大戰期間，為世界上規模最大的軍事航空部隊。在1944年的全盛時期，擁有編制240萬員、近8萬架飛機及783個常設基地。\n",
+     "extract_html": "<p><b>美國陸軍航空軍</b> 是美國空軍的前身，1941年由美國陸軍航空兵團改組而成。第二次世界大戰期間，為世界上規模最大的軍事航空部隊。在1944年的全盛時期，擁有編制240萬員、近8萬架飛機及783個常設基地。\n</p>",
+     "normalizedtitle": "美國陸軍航空軍"
+    },
+    {
+     "type": "standard",
+     "title": "艾諾拉·蓋號轟炸機",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾諾拉·蓋號轟炸機</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q204424",
+     "titles": {
+      "canonical": "艾諾拉·蓋號轟炸機",
+      "normalized": "艾諾拉·蓋號轟炸機",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾諾拉·蓋號轟炸機</span></span>"
+     },
+     "pageid": 99966,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/B-29_Enola_Gay_w_Crews.jpg/330px-B-29_Enola_Gay_w_Crews.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/70/B-29_Enola_Gay_w_Crews.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1280,
+      "height": 960
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94390341",
+     "tid": "2ee70ff0-f92f-11f1-b496-50eac6e004c9",
+     "timestamp": "2026-09-16T11:52:37Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%BE%E8%AB%BE%E6%8B%89%C2%B7%E8%93%8B%E8%99%9F%E8%BD%9F%E7%82%B8%E6%A9%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%89%BE%E8%AB%BE%E6%8B%89%C2%B7%E8%93%8B%E8%99%9F%E8%BD%9F%E7%82%B8%E6%A9%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%BE%E8%AB%BE%E6%8B%89%C2%B7%E8%93%8B%E8%99%9F%E8%BD%9F%E7%82%B8%E6%A9%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%BE%E8%AB%BE%E6%8B%89%C2%B7%E8%93%8B%E8%99%9F%E8%BD%9F%E7%82%B8%E6%A9%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%BE%E8%AB%BE%E6%8B%89%C2%B7%E8%93%8B%E8%99%9F%E8%BD%9F%E7%82%B8%E6%A9%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%89%BE%E8%AB%BE%E6%8B%89%C2%B7%E8%93%8B%E8%99%9F%E8%BD%9F%E7%82%B8%E6%A9%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%BE%E8%AB%BE%E6%8B%89%C2%B7%E8%93%8B%E8%99%9F%E8%BD%9F%E7%82%B8%E6%A9%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%BE%E8%AB%BE%E6%8B%89%C2%B7%E8%93%8B%E8%99%9F%E8%BD%9F%E7%82%B8%E6%A9%9F"
+      }
+     },
+     "extract": "艾諾拉·蓋 是一架隸屬於美國陸軍航空軍第509混合飛行大隊的B-29超級堡壘轟炸機。該機名源自機長保羅·蒂貝茨的母親伊諾拉·蓋伊·蒂貝茲之名。1945年8月6日，在第二次世界大戰的最後階段，「艾諾拉·蓋」成為廣島與長崎原子彈爆炸中首架投下原子彈的飛機。當天，它將代號「小男孩」的原子彈投向日本廣島市，摧毀了該市約四分之三的區域。隨後，「艾諾拉·蓋」亦參與了第二次核攻擊行動，擔任小倉市主要目標的天氣偵察機，但因雲層和煙霧影響，改為轟炸次要目標長崎市。\n",
+     "extract_html": "<p><b>艾諾拉·蓋</b> 是一架隸屬於美國陸軍航空軍第509混合飛行大隊的B-29超級堡壘轟炸機。該機名源自機長保羅·蒂貝茨的母親<span class=\"ilh-all\"><span class=\"ilh-page\">伊諾拉·蓋伊·蒂貝茲</span></span>之名。1945年8月6日，在第二次世界大戰的最後階段，「艾諾拉·蓋」成為廣島與長崎原子彈爆炸中首架投下原子彈的飛機。當天，它將代號「小男孩」的原子彈投向日本廣島市，摧毀了該市約四分之三的區域。隨後，「艾諾拉·蓋」亦參與了第二次核攻擊行動，擔任小倉市主要目標的天氣偵察機，但因雲層和煙霧影響，改為轟炸次要目標長崎市。\n</p>",
+     "normalizedtitle": "艾諾拉·蓋號轟炸機"
+    },
+    {
+     "type": "standard",
+     "title": "廣島市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">廣島市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q34664",
+     "titles": {
+      "canonical": "廣島市",
+      "normalized": "廣島市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">廣島市</span></span>"
+     },
+     "pageid": 142829,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Atomic_Bomb_Dome_and_Motoyaso_River%2C_Hiroshima%2C_Northwest_view_20190417_1.jpg/330px-Atomic_Bomb_Dome_and_Motoyaso_River%2C_Hiroshima%2C_Northwest_view_20190417_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 212
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Atomic_Bomb_Dome_and_Motoyaso_River%2C_Hiroshima%2C_Northwest_view_20190417_1.jpg/3840px-Atomic_Bomb_Dome_and_Motoyaso_River%2C_Hiroshima%2C_Northwest_view_20190417_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 7964,
+      "height": 5119
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95959818",
+     "tid": "2f5b0770-f92f-11f1-906d-a2e352027617",
+     "timestamp": "2026-12-03T06:06:53Z",
+     "description": "日本廣島縣的市、首府",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BB%A3%E5%B3%B6%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BB%A3%E5%B3%B6%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BB%A3%E5%B3%B6%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BB%A3%E5%B3%B6%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BB%A3%E5%B3%B6%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BB%A3%E5%B3%B6%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BB%A3%E5%B3%B6%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BB%A3%E5%B3%B6%E5%B8%82"
+      }
+     },
+     "extract": "廣島市 是位於日本廣島縣西部的都市，為廣島縣縣廳所在地，也是本州西部最大都市，人口約119萬。原本只是太田川入海口的一個三角洲，自16世紀時毛利氏在此建城並作為政權根據地後，迅速發展成為中國、瀨戶內兩大地方的中心都市，現今為中國地方僅有的兩個政令指定都市之一。由於其重要的政治经济军事地位，二战末期受到原子弹的军事攻击，成為全世界第一個遭受核彈轟炸的都市；為此，戰後重建後，廣島市致力打造為「和平都市」。\n",
+     "extract_html": "<p><b>廣島市</b> 是位於日本廣島縣西部的都市，為廣島縣縣廳所在地，也是本州西部最大都市，人口約119萬。原本只是太田川入海口的一個三角洲，自16世紀時毛利氏在此建城並作為政權根據地後，迅速發展成為中國、瀨戶內兩大地方的中心都市，現今為中國地方僅有的兩個政令指定都市之一。由於其重要的政治经济军事地位，二战末期受到原子弹的军事攻击，成為全世界第一個遭受核彈轟炸的都市；為此，戰後重建後，廣島市致力打造為「和平都市」。\n</p>",
+     "normalizedtitle": "廣島市"
+    },
+    {
+     "type": "standard",
+     "title": "小男孩原子彈",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">小男孩原子彈</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q181013",
+     "titles": {
+      "canonical": "小男孩原子彈",
+      "normalized": "小男孩原子彈",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">小男孩原子彈</span></span>"
+     },
+     "pageid": 89033,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Little_Boy_bomb.jpg/330px-Little_Boy_bomb.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 218
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Little_Boy_bomb.jpg/3840px-Little_Boy_bomb.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5900,
+      "height": 3900
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95476414",
+     "tid": "301d1ef0-f92f-11f1-9b18-2816ae23e66e",
+     "timestamp": "2026-11-09T06:03:14Z",
+     "description": "轟炸廣島的原子彈代號",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%94%B7%E5%AD%A9%E5%8E%9F%E5%AD%90%E5%BD%88",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%94%B7%E5%AD%A9%E5%8E%9F%E5%AD%90%E5%BD%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%94%B7%E5%AD%A9%E5%8E%9F%E5%AD%90%E5%BD%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%8F%E7%94%B7%E5%AD%A9%E5%8E%9F%E5%AD%90%E5%BD%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%94%B7%E5%AD%A9%E5%8E%9F%E5%AD%90%E5%BD%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%8F%E7%94%B7%E5%AD%A9%E5%8E%9F%E5%AD%90%E5%BD%88",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E7%94%B7%E5%AD%A9%E5%8E%9F%E5%AD%90%E5%BD%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%8F%E7%94%B7%E5%AD%A9%E5%8E%9F%E5%AD%90%E5%BD%88"
+      }
+     },
+     "extract": "小男孩 是一顆原子彈，它於1945年8月6日投放在日本廣島市，成為第二次世界大戰期間人類首次使用核武器的事件。該原子彈由B-29超級堡壘轟炸機「艾諾拉·蓋」運載，機上由第509混合飞行大队的指揮官保罗·蒂贝茨上校和機長羅伯特·A·路易斯上尉駕駛。這顆原子彈的爆炸能量約相當於15千噸爆炸当量，造成廣泛的傷亡和廣島市區毀滅性的破壞。成為人類歷史上第二次人造核爆炸，僅次於三位一體核試驗。\n",
+     "extract_html": "<p><b>小男孩</b> 是一顆原子彈，它於1945年8月6日投放在日本廣島市，成為第二次世界大戰期間人類首次使用核武器的事件。該原子彈由B-29超級堡壘轟炸機「艾諾拉·蓋」運載，機上由第509混合飞行大队的指揮官保罗·蒂贝茨上校和機長<span class=\"ilh-all\"><span class=\"ilh-page\">羅伯特·A·路易斯</span></span>上尉駕駛。這顆原子彈的爆炸能量約相當於15千噸爆炸当量，造成廣泛的傷亡和廣島市區毀滅性的破壞。成為人類歷史上第二次人造核爆炸，僅次於三位一體核試驗。\n</p>",
+     "normalizedtitle": "小男孩原子彈"
+    },
+    {
+     "type": "standard",
+     "title": "广岛市原子弹爆炸",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">广岛市原子弹爆炸</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q703203",
+     "titles": {
+      "canonical": "广岛市原子弹爆炸",
+      "normalized": "广岛市原子弹爆炸",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">广岛市原子弹爆炸</span></span>"
+     },
+     "pageid": 338794,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Atomic_cloud_over_Hiroshima_-_NARA_542192_-_Edit.jpg/330px-Atomic_cloud_over_Hiroshima_-_NARA_542192_-_Edit.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 389
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Atomic_cloud_over_Hiroshima_-_NARA_542192_-_Edit.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2498,
+      "height": 2943
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95866081",
+     "tid": "dbc80250-fbb0-11f1-9f7e-092cbdacd52a",
+     "timestamp": "2026-11-27T20:29:08Z",
+     "description": "在日本广岛市投下原子弹“小男孩”的历史事件",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E5%B2%9B%E5%B8%82%E5%8E%9F%E5%AD%90%E5%BC%B9%E7%88%86%E7%82%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E5%B2%9B%E5%B8%82%E5%8E%9F%E5%AD%90%E5%BC%B9%E7%88%86%E7%82%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E5%B2%9B%E5%B8%82%E5%8E%9F%E5%AD%90%E5%BC%B9%E7%88%86%E7%82%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B9%BF%E5%B2%9B%E5%B8%82%E5%8E%9F%E5%AD%90%E5%BC%B9%E7%88%86%E7%82%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E5%B2%9B%E5%B8%82%E5%8E%9F%E5%AD%90%E5%BC%B9%E7%88%86%E7%82%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B9%BF%E5%B2%9B%E5%B8%82%E5%8E%9F%E5%AD%90%E5%BC%B9%E7%88%86%E7%82%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E5%B2%9B%E5%B8%82%E5%8E%9F%E5%AD%90%E5%BC%B9%E7%88%86%E7%82%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B9%BF%E5%B2%9B%E5%B8%82%E5%8E%9F%E5%AD%90%E5%BC%B9%E7%88%86%E7%82%B8"
+      }
+     },
+     "extract": "广岛市原子弹爆炸，簡稱廣島原爆，是在第二次世界大战末期，由美國總統哈里·S·杜魯門下令發動，美國陸軍航空軍於1945年8月6日上午8時15分（當地時間）在日本广岛市投下原子弹“小男孩”的空袭。这是人类历史上第一場核武器攻擊行動，造成广岛市近15万名居民死亡，城市遭到毁灭性打击，而之後的火災與輻射造成更多傷亡。\n",
+     "extract_html": "<p><b>广岛市原子弹爆炸</b>，簡稱<b>廣島原爆</b>，是在第二次世界大战末期，由美國總統哈里·S·杜魯門下令發動，美國陸軍航空軍於1945年8月6日上午8時15分（當地時間）在日本广岛市投下原子弹“小男孩”的空袭。这是人类历史上第一場核武器攻擊行動，造成广岛市近15万名居民死亡，城市遭到毁灭性打击，而之後的火災與輻射造成更多傷亡。\n</p>",
+     "normalizedtitle": "广岛市原子弹爆炸"
+    }
+   ],
+   "year": 1945
+  },
+  {
+   "text": "在上訴失敗之後，美國紐約州政府針對奧本監獄的殺人犯威廉·凱姆勒執行首例電椅死刑。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1890年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1890年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7832",
+     "titles": {
+      "canonical": "1890年",
+      "normalized": "1890年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1890年</span></span>"
+     },
+     "pageid": 7081,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92254254",
+     "tid": "46a64110-fb8c-11f1-abe3-d23550e09612",
+     "timestamp": "2026-04-12T07:19:37Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1890%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1890%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1890%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1890%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1890%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1890%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1890%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1890%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1890年"
+    },
+    {
+     "type": "standard",
+     "title": "纽约州",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">纽约州</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1384",
+     "titles": {
+      "canonical": "纽约州",
+      "normalized": "纽约州",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">纽约州</span></span>"
+     },
+     "pageid": 26262,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_New_York.svg/langzh-330px-Flag_of_New_York.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_New_York.svg/langzh-960px-Flag_of_New_York.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 450
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94869630",
+     "tid": "65eac620-f7f1-11f1-90d7-19d02e4c8732",
+     "timestamp": "2026-10-09T03:50:18Z",
+     "description": "美国东北部的州",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E7%BA%A6%E5%B7%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E7%BA%A6%E5%B7%9E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E7%BA%A6%E5%B7%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%BD%E7%BA%A6%E5%B7%9E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E7%BA%A6%E5%B7%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%BD%E7%BA%A6%E5%B7%9E",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E7%BA%A6%E5%B7%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%BD%E7%BA%A6%E5%B7%9E"
+      }
+     },
+     "extract": "纽约州，別稱帝國州，是位於美国东北部的一个州，首府為奧爾巴尼，最大城市纽约市。纽约州西部及北部与加拿大魁北克省和安大略省接壤，东邻马萨诸塞州、康涅狄格州、佛蒙特州和大西洋，南接宾夕法尼亚州、新泽西州，西北部連接五大湖之一的安大略湖。\n",
+     "extract_html": "<p><b>纽约州</b>，別稱<b>帝國州</b>，是位於美国东北部的一个州，首府為奧爾巴尼，最大城市纽约市。纽约州西部及北部与加拿大魁北克省和安大略省接壤，东邻马萨诸塞州、康涅狄格州、佛蒙特州和大西洋，南接宾夕法尼亚州、新泽西州，西北部連接五大湖之一的安大略湖。\n</p>",
+     "normalizedtitle": "纽约州"
+    },
+    {
+     "type": "standard",
+     "title": "奧本_(紐約州)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奧本 (紐約州)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q225519",
+     "titles": {
+      "canonical": "奧本_(紐約州)",
+      "normalized": "奧本 (紐約州)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奧本 (紐約州)</span></span>"
+     },
+     "pageid": 766276,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Auburn_City_Hall_Auburn.jpg/330px-Auburn_City_Hall_Auburn.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 237
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Auburn_City_Hall_Auburn.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2151,
+      "height": 1546
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95003602",
+     "tid": "2f355700-f92f-11f1-8ff1-3f55a99f617b",
+     "timestamp": "2026-10-13T13:21:57Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9C%AC_(%E7%B4%90%E7%B4%84%E5%B7%9E)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9C%AC_(%E7%B4%90%E7%B4%84%E5%B7%9E)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9C%AC_(%E7%B4%90%E7%B4%84%E5%B7%9E)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A7%E6%9C%AC_(%E7%B4%90%E7%B4%84%E5%B7%9E)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9C%AC_(%E7%B4%90%E7%B4%84%E5%B7%9E)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A7%E6%9C%AC_(%E7%B4%90%E7%B4%84%E5%B7%9E)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9C%AC_(%E7%B4%90%E7%B4%84%E5%B7%9E)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A7%E6%9C%AC_(%E7%B4%90%E7%B4%84%E5%B7%9E)"
+      }
+     },
+     "extract": "奧本（Auburn）是美國紐約州的一個城市，是卡尤加縣縣治。面積21.8平方公里。根據美國2000年人口普查，共有人口28,574人。\n",
+     "extract_html": "<p><b>奧本</b>（Auburn）是美國紐約州的一個城市，是卡尤加縣縣治。面積21.8平方公里。根據美國2000年人口普查，共有人口28,574人。\n</p>",
+     "normalizedtitle": "奧本 (紐約州)"
+    },
+    {
+     "type": "standard",
+     "title": "電椅",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">電椅</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q185639",
+     "titles": {
+      "canonical": "電椅",
+      "normalized": "電椅",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">電椅</span></span>"
+     },
+     "pageid": 42324,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Map_of_US_electric_chair_usage.svg/langzh-330px-Map_of_US_electric_chair_usage.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 204
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Map_of_US_electric_chair_usage.svg/langzh-960px-Map_of_US_electric_chair_usage.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 959,
+      "height": 593
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94737853",
+     "tid": "b830e720-f918-11f1-acfe-4415c0a02084",
+     "timestamp": "2026-10-03T18:58:11Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E6%A4%85",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E6%A4%85?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E6%A4%85?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9B%BB%E6%A4%85"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E6%A4%85",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9B%BB%E6%A4%85",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E6%A4%85?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9B%BB%E6%A4%85"
+      }
+     },
+     "extract": "電椅 是美國於20世紀常用的一項死刑執行工具。死刑犯会被绑在特制的木椅上，处决通过连接在头部和腿部的电极连通电流实施电击。\n",
+     "extract_html": "<p><b>電椅</b> 是美國於20世紀常用的一項死刑執行工具。死刑犯会被绑在特制的木椅上，处决通过连接在头部和腿部的电极连通电流实施电击。\n</p>",
+     "normalizedtitle": "電椅"
+    }
+   ],
+   "year": 1890
+  },
+  {
+   "text": "神聖羅馬皇帝二世放棄帝號，神聖羅馬帝國正式滅亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1806年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1806年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6903",
+     "titles": {
+      "canonical": "1806年",
+      "normalized": "1806年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1806年</span></span>"
+     },
+     "pageid": 15328,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92341498",
+     "tid": "29a20e90-fb83-11f1-b1ab-8df1e3201e9f",
+     "timestamp": "2026-04-19T13:52:24Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1806%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1806%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1806%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1806%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1806%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1806%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1806%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1806%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1806年"
+    },
+    {
+     "type": "standard",
+     "title": "弗朗茨二世_(神圣罗马帝国)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">弗朗茨二世 (神圣罗马帝国)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q130834",
+     "titles": {
+      "canonical": "弗朗茨二世_(神圣罗马帝国)",
+      "normalized": "弗朗茨二世 (神圣罗马帝国)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">弗朗茨二世 (神圣罗马帝国)</span></span>"
+     },
+     "pageid": 55883,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Francis_II%2C_Holy_Roman_Emperor_by_Friedrich_von_Amerling_003.jpg/330px-Francis_II%2C_Holy_Roman_Emperor_by_Friedrich_von_Amerling_003.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 480
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/Francis_II%2C_Holy_Roman_Emperor_by_Friedrich_von_Amerling_003.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1409,
+      "height": 2048
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95435623",
+     "tid": "d9bfcfa0-f9d6-11f1-b098-1b9036725c9f",
+     "timestamp": "2026-11-07T02:19:05Z",
+     "description": "奧地利皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9C%97%E8%8C%A8%E4%BA%8C%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9C%97%E8%8C%A8%E4%BA%8C%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9C%97%E8%8C%A8%E4%BA%8C%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BC%97%E6%9C%97%E8%8C%A8%E4%BA%8C%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9C%97%E8%8C%A8%E4%BA%8C%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BC%97%E6%9C%97%E8%8C%A8%E4%BA%8C%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9C%97%E8%8C%A8%E4%BA%8C%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BC%97%E6%9C%97%E8%8C%A8%E4%BA%8C%E4%B8%96_(%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD)"
+      }
+     },
+     "extract": "弗朗茨二世及一世 是1792年至1806年間在位的末任神聖羅馬皇帝弗朗茨二世，以及1804年至1835年間在位的首任奧地利皇帝弗朗茨一世。他也是匈牙利、克羅地亞及波希米亞國王，並於1815年隨著德意志邦聯的成立擔任其首任主席。\n",
+     "extract_html": "<p><b>弗朗茨二世及一世</b> 是1792年至1806年間在位的末任神聖羅馬皇帝<b>弗朗茨二世</b>，以及1804年至1835年間在位的首任奧地利皇帝<b>弗朗茨一世</b>。他也是匈牙利、克羅地亞及波希米亞國王，並於1815年隨著德意志邦聯的成立擔任其首任主席。\n</p>",
+     "normalizedtitle": "弗朗茨二世 (神圣罗马帝国)"
+    },
+    {
+     "type": "standard",
+     "title": "神圣罗马帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神圣罗马帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12548",
+     "titles": {
+      "canonical": "神圣罗马帝国",
+      "normalized": "神圣罗马帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神圣罗马帝国</span></span>"
+     },
+     "pageid": 7980,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg/langzh-330px-Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg/langzh-960px-Banner_of_the_Holy_Roman_Emperor_with_haloes_%281430-1806%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997612",
+     "tid": "08064970-faf4-11f1-a336-3f6665be78ba",
+     "timestamp": "2026-12-06T04:29:51Z",
+     "description": "歐洲歷史國家（962－1806），在公元800年查理大帝到羅馬被教宗良三世加冕後正式成立",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "神聖羅馬帝國 是位于欧洲中西部的一个政治實體，萌芽於800年或962年，直至1806年拿破崙戰爭期間解體。帝國起初在皇帝的宗主權下，由「德意志王國」（位於今德国、捷克及荷蘭部分地區）、「意大利王国」以及1032年併入的「勃艮第王國」組成。15世紀，皇帝對義大利與勃艮第的有效統治基本喪失，行政重心遂向阿尔卑斯山以北轉移。\n",
+     "extract_html": "<p><b>神聖羅馬帝國</b> 是位于欧洲中西部的一个政治實體，萌芽於800年或962年，直至1806年拿破崙戰爭期間解體。帝國起初在皇帝的宗主權下，由「德意志王國」（位於今德国、捷克及荷蘭部分地區）、「意大利王国」以及1032年併入的「勃艮第王國」組成。15世紀，皇帝對義大利與勃艮第的有效統治基本喪失，行政重心遂向阿尔卑斯山以北轉移。\n</p>",
+     "normalizedtitle": "神圣罗马帝国"
+    },
+    {
+     "type": "standard",
+     "title": "神圣罗马帝国解体",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神圣罗马帝国解体</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19902208",
+     "titles": {
+      "canonical": "神圣罗马帝国解体",
+      "normalized": "神圣罗马帝国解体",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神圣罗马帝国解体</span></span>"
+     },
+     "pageid": 8256584,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Niederlegung_Reichskrone_Seite_1.jpg/330px-Niederlegung_Reichskrone_Seite_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 560
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/91/Niederlegung_Reichskrone_Seite_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 603,
+      "height": 1023
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93108911",
+     "tid": "10968930-fd09-11f1-9a7a-5ffc2c975f16",
+     "timestamp": "2026-06-18T00:50:54Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD%E8%A7%A3%E4%BD%93",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD%E8%A7%A3%E4%BD%93?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD%E8%A7%A3%E4%BD%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD%E8%A7%A3%E4%BD%93"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD%E8%A7%A3%E4%BD%93",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD%E8%A7%A3%E4%BD%93",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD%E8%A7%A3%E4%BD%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E5%9C%A3%E7%BD%97%E9%A9%AC%E5%B8%9D%E5%9B%BD%E8%A7%A3%E4%BD%93"
+      }
+     },
+     "extract": "神圣罗马帝国解体，指的是一個發生在1806年8月6日，最後一位神圣罗马皇帝哈布斯堡-洛林家族的弗朗茨二世公開宣佈放弃其皇帝头衔，允許帝國內的全部德意志邦國獨立，並讓帝國臣民、官員、貴族的义务、责任、爵位和誓言即刻作廢的歷史事件。\n",
+     "extract_html": "<p><b>神圣罗马帝国解体</b>，指的是一個發生在1806年8月6日，最後一位神圣罗马皇帝哈布斯堡-洛林家族的弗朗茨二世公開宣佈放弃其皇帝头衔，允許帝國內的全部德意志邦國獨立，並讓帝國臣民、官員、貴族的义务、责任、爵位和誓言即刻作廢的歷史事件。\n</p>",
+     "normalizedtitle": "神圣罗马帝国解体"
+    }
+   ],
+   "year": 1806
+  }
+ ]
+}

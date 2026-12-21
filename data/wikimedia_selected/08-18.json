@@ -1,0 +1,958 @@
+{
+ "selected": [
+  {
+   "text": "軍人在板門店非軍事區的殺害兩名美國軍隊軍人，爆發韓戰休戰以來最嚴重的衝突。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1979年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1979年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2484",
+     "titles": {
+      "canonical": "1979年",
+      "normalized": "1979年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1979年</span></span>"
+     },
+     "pageid": 26283,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95437383",
+     "tid": "ee441470-f82a-11f1-a5b9-5bb2f81dda3b",
+     "timestamp": "2026-11-07T05:24:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1979%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1979%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1979%E5%B9%B4"
+      }
+     },
+     "extract": "1979年是一個平年，第一天是星期一。联合国教科文组织将本年定为国际儿童年。\n",
+     "extract_html": "<p><b>1979年</b>是一個平年，第一天是星期一。联合国教科文组织将本年定为国际儿童年。\n</p>",
+     "normalizedtitle": "1979年"
+    },
+    {
+     "type": "standard",
+     "title": "板門店",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">板門店</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q495167",
+     "titles": {
+      "canonical": "板門店",
+      "normalized": "板門店",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">板門店</span></span>"
+     },
+     "pageid": 137184,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96012323",
+     "tid": "92425fc0-f833-11f1-b62f-2fc86980211b",
+     "timestamp": "2026-12-07T08:10:23Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%BF%E9%96%80%E5%BA%97",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%BF%E9%96%80%E5%BA%97?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%BF%E9%96%80%E5%BA%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%BF%E9%96%80%E5%BA%97"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%BF%E9%96%80%E5%BA%97",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%BF%E9%96%80%E5%BA%97",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%BF%E9%96%80%E5%BA%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%BF%E9%96%80%E5%BA%97"
+      }
+     },
+     "extract": "板門店 是位於朝鮮民主主義人民共和國與大韓民國之間的朝韓非軍事區（DMZ），為包括主要舉行會談的建築物在內的其周邊之場所。\n",
+     "extract_html": "<p><b>板門店</b> 是位於朝鮮民主主義人民共和國與大韓民國之間的朝韓非軍事區（DMZ），為包括主要舉行會談的建築物在內的其周邊之場所。\n</p>",
+     "normalizedtitle": "板門店"
+    },
+    {
+     "type": "standard",
+     "title": "朝韩非军事区",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">朝韩非军事区</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q331990",
+     "titles": {
+      "canonical": "朝韩非军事区",
+      "normalized": "朝韩非军事区",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">朝韩非军事区</span></span>"
+     },
+     "pageid": 721301,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Korea_DMZ_sentry.jpg/330px-Korea_DMZ_sentry.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Korea_DMZ_sentry.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2272,
+      "height": 1704
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95921689",
+     "tid": "2b9c29b0-f6c9-11f1-97dc-8ce7ace1b741",
+     "timestamp": "2026-11-30T09:26:37Z",
+     "description": "朝鮮半島上的非軍事區",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%9F%A9%E9%9D%9E%E5%86%9B%E4%BA%8B%E5%8C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%9F%A9%E9%9D%9E%E5%86%9B%E4%BA%8B%E5%8C%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%9F%A9%E9%9D%9E%E5%86%9B%E4%BA%8B%E5%8C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%9D%E9%9F%A9%E9%9D%9E%E5%86%9B%E4%BA%8B%E5%8C%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%9F%A9%E9%9D%9E%E5%86%9B%E4%BA%8B%E5%8C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%9D%E9%9F%A9%E9%9D%9E%E5%86%9B%E4%BA%8B%E5%8C%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%9F%A9%E9%9D%9E%E5%86%9B%E4%BA%8B%E5%8C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%9D%E9%9F%A9%E9%9D%9E%E5%86%9B%E4%BA%8B%E5%8C%BA"
+      }
+     },
+     "extract": "朝韩非军事区，是指朝鲜战争停戰後所建立橫越朝鮮半島、作為朝鲜民主主义人民共和国及大韩民国之邊界基準的緩衝區地帶，又常稱朝鲜半岛非军事区、韓國非軍事區、朝鮮非軍事區等。1953年7月27日，朝鲜战争参战方三边——中国人民志愿军、朝鲜人民军、联合国军——決定於板门店签署《朝鮮停戰協定》，重新確立南北韓雙方由三八线及其周圍地區所組成的非军事区為事實上的分界線。\n",
+     "extract_html": "<p><b>朝韩非军事区</b>，是指朝鲜战争停戰後所建立橫越朝鮮半島、作為朝鲜民主主义人民共和国及大韩民国之邊界基準的緩衝區地帶，又常稱<b>朝鲜半岛非军事区</b>、<b>韓國非軍事區</b>、<b>朝鮮非軍事區</b>等。1953年7月27日，朝鲜战争参战方三边——中国人民志愿军、朝鲜人民军、联合国军——決定於板门店签署《朝鮮停戰協定》，重新確立南北韓雙方由三八线及其周圍地區所組成的非军事区為事實上的分界線。\n</p>",
+     "normalizedtitle": "朝韩非军事区"
+    },
+    {
+     "type": "standard",
+     "title": "美国武装部队",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国武装部队</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11211",
+     "titles": {
+      "canonical": "美国武装部队",
+      "normalized": "美国武装部队",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国武装部队</span></span>"
+     },
+     "pageid": 114627,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96131172",
+     "tid": "cdba5bc0-fa31-11f1-8ae0-2c702cd91c52",
+     "timestamp": "2026-12-17T08:48:54Z",
+     "description": "由多個軍種組成，以全球部署的志願役武裝部隊為核心，負責國防、全球軍事行動與威懾任務",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F"
+      }
+     },
+     "extract": "美國武裝部隊是美国的军事力量。美国法典确立了六大军种：美国陆军、美国海军陆战队、美国海军、美国空军、美国太空军和美国海岸警卫队，各军种均有其特定职责和作战领域。除海岸警卫队在和平时期隶属于美国国土安全部外，其余军种均隶属于美国国防部。\n",
+     "extract_html": "<p><b>美國武裝部隊</b>是美国的军事力量。美国法典确立了六大军种：美国陆军、美国海军陆战队、美国海军、美国空军、美国太空军和美国海岸警卫队，各军种均有其特定职责和作战领域。除海岸警卫队在和平时期隶属于美国国土安全部外，其余军种均隶属于美国国防部。\n</p>",
+     "normalizedtitle": "美国武装部队"
+    },
+    {
+     "type": "standard",
+     "title": "朝鲜战争",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">朝鲜战争</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8663",
+     "titles": {
+      "canonical": "朝鲜战争",
+      "normalized": "朝鲜战争",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">朝鲜战争</span></span>"
+     },
+     "pageid": 3074,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Korean_War_Montage_2.png/330px-Korean_War_Montage_2.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 490
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Korean_War_Montage_2.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1144,
+      "height": 1700
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96033466",
+     "tid": "57dab500-fd09-11f1-80c5-94a4bf283dc1",
+     "timestamp": "2026-12-09T02:05:34Z",
+     "description": "1950-1953年朝鮮半島內戰",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89"
+      }
+     },
+     "extract": "朝鲜战争是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。\n",
+     "extract_html": "<p><b>朝鲜战争</b>是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。\n</p>",
+     "normalizedtitle": "朝鲜战争"
+    }
+   ],
+   "year": 1979
+  },
+  {
+   "text": "美國足夠數量的州份批准《美國憲法》第十九修正案，進而確保美國婦女選舉權。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1920年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1920年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2155",
+     "titles": {
+      "canonical": "1920年",
+      "normalized": "1920年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1920年</span></span>"
+     },
+     "pageid": 20732,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95544462",
+     "tid": "c4347080-f910-11f1-9e61-4b9282fec9d2",
+     "timestamp": "2026-11-12T06:48:52Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1920%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1920%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1920%E5%B9%B4"
+      }
+     },
+     "extract": "1920年是一個閏年，第一天從星期四開始。\n",
+     "extract_html": "<p><b>1920年</b>是一個閏年，第一天從星期四開始。\n</p>",
+     "normalizedtitle": "1920年"
+    },
+    {
+     "type": "standard",
+     "title": "美国宪法",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国宪法</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11698",
+     "titles": {
+      "canonical": "美国宪法",
+      "normalized": "美国宪法",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国宪法</span></span>"
+     },
+     "pageid": 134197,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg/330px-Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 399
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg/3840px-Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 7258,
+      "height": 8785
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927158",
+     "tid": "86c933b0-f849-11f1-aba1-a9f67a137964",
+     "timestamp": "2026-11-30T15:04:15Z",
+     "description": "美國的根本大法",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95"
+      }
+     },
+     "extract": "《美利坚合众国宪法》，简称《美国宪法》或《合眾國憲法》，是美利坚合众国的最高法律，自1789年3月4日起生效，取代了之前的《邦联条例》。这部宪法由七篇正文构成，确立了联邦政府的基本框架，是当今世界上最早、持续运作时间最长的成文国家宪法，亦为日后许多国家成文宪法的制定提供了成功的典范。\n",
+     "extract_html": "<p><b>《美利坚合众国宪法》</b>，简称<b>《美国宪法》</b>或<b>《合眾國憲法》</b>，是美利坚合众国的最高法律，自1789年3月4日起生效，取代了之前的《邦联条例》。这部宪法由七篇正文构成，确立了联邦政府的基本框架，是当今世界上最早、持续运作时间最长的成文国家宪法，亦为日后许多国家成文宪法的制定提供了成功的典范。\n</p>",
+     "normalizedtitle": "美国宪法"
+    },
+    {
+     "type": "standard",
+     "title": "美國憲法第十九修正案",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國憲法第十九修正案</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q205304",
+     "titles": {
+      "canonical": "美國憲法第十九修正案",
+      "normalized": "美國憲法第十九修正案",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國憲法第十九修正案</span></span>"
+     },
+     "pageid": 932576,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Greater_coat_of_arms_of_the_United_States.svg/langzh-330px-Greater_coat_of_arms_of_the_United_States.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 348
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Greater_coat_of_arms_of_the_United_States.svg/langzh-500px-Greater_coat_of_arms_of_the_United_States.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 451,
+      "height": 476
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89068027",
+     "tid": "5b429720-f832-11f1-8874-0fad31122108",
+     "timestamp": "2025-09-08T18:59:13Z",
+     "description": "赋予女性选举权的美国宪法修正案",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E6%86%B2%E6%B3%95%E7%AC%AC%E5%8D%81%E4%B9%9D%E4%BF%AE%E6%AD%A3%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E6%86%B2%E6%B3%95%E7%AC%AC%E5%8D%81%E4%B9%9D%E4%BF%AE%E6%AD%A3%E6%A1%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E6%86%B2%E6%B3%95%E7%AC%AC%E5%8D%81%E4%B9%9D%E4%BF%AE%E6%AD%A3%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E6%86%B2%E6%B3%95%E7%AC%AC%E5%8D%81%E4%B9%9D%E4%BF%AE%E6%AD%A3%E6%A1%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E6%86%B2%E6%B3%95%E7%AC%AC%E5%8D%81%E4%B9%9D%E4%BF%AE%E6%AD%A3%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9C%8B%E6%86%B2%E6%B3%95%E7%AC%AC%E5%8D%81%E4%B9%9D%E4%BF%AE%E6%AD%A3%E6%A1%88",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E6%86%B2%E6%B3%95%E7%AC%AC%E5%8D%81%E4%B9%9D%E4%BF%AE%E6%AD%A3%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E6%86%B2%E6%B3%95%E7%AC%AC%E5%8D%81%E4%B9%9D%E4%BF%AE%E6%AD%A3%E6%A1%88"
+      }
+     },
+     "extract": "《美利堅合眾國憲法》第十九修正案 簡稱「第十九修正案」，禁止任何美國公民因性別因素被剝奪選舉權。修正案於1920年8月18日達到足夠數量的州認可後生效。起因是憲法原文把選舉資格的認定交給了各州，但直到1910年代多數州仍剝奪女性的選舉權。第十九修正案是美國女性選舉權運動的頂點，其支持者在此之前多次在地方和國家層級爭取這項權力。修正案實質上推翻了美國最高法院的曼勒訴哈波瑟特案，在後者的案件中無異議地裁決了第十四修正案並不賦予女性選舉權。\n",
+     "extract_html": "<p><b>《美利堅合眾國憲法》第十九修正案</b> 簡稱「<b>第十九修正案</b>」，禁止任何美國公民因性別因素被剝奪選舉權。修正案於1920年8月18日達到足夠數量的州認可後生效。起因是憲法原文把選舉資格的認定交給了各州，但直到1910年代多數州仍剝奪女性的選舉權。第十九修正案是美國女性選舉權運動的頂點，其支持者在此之前多次在地方和國家層級爭取這項權力。修正案實質上推翻了美國最高法院的<span class=\"ilh-all\"><span class=\"ilh-page\">曼勒訴哈波瑟特案</span></span>，在後者的案件中無異議地裁決了第十四修正案並不賦予女性選舉權。\n</p>",
+     "normalizedtitle": "美國憲法第十九修正案"
+    }
+   ],
+   "year": 1920
+  },
+  {
+   "text": "美國天文學家阿薩夫·霍爾在美國海軍天文臺發現火星較大的衛星「火衛一」。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1877年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1877年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7773",
+     "titles": {
+      "canonical": "1877年",
+      "normalized": "1877年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1877年</span></span>"
+     },
+     "pageid": 15406,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93415857",
+     "tid": "cc853550-f7fb-11f1-aeec-c6007234a1c8",
+     "timestamp": "2026-07-11T10:28:48Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1877%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1877%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1877%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1877%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1877年"
+    },
+    {
+     "type": "standard",
+     "title": "阿萨夫·霍尔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿萨夫·霍尔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q106559",
+     "titles": {
+      "canonical": "阿萨夫·霍尔",
+      "normalized": "阿萨夫·霍尔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿萨夫·霍尔</span></span>"
+     },
+     "pageid": 541807,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Asaph_Hall_Sr.png/330px-Asaph_Hall_Sr.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 421
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Asaph_Hall_Sr.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 356,
+      "height": 454
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90427351",
+     "tid": "1882afe0-f96f-11f1-ac41-68a6a6e078e5",
+     "timestamp": "2025-12-02T10:20:56Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E8%90%A8%E5%A4%AB%C2%B7%E9%9C%8D%E5%B0%94"
+      }
+     },
+     "extract": "阿萨夫·霍尔，美国天文学家，火星的两颗卫星的发现者。\n",
+     "extract_html": "<p><b>阿萨夫·霍尔</b>，美国天文学家，火星的两颗卫星的发现者。\n</p>",
+     "normalizedtitle": "阿萨夫·霍尔"
+    },
+    {
+     "type": "standard",
+     "title": "火星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q111",
+     "titles": {
+      "canonical": "火星",
+      "normalized": "火星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星</span></span>"
+     },
+     "pageid": 2227,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png/330px-Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1558,
+      "height": 1558
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95240438",
+     "tid": "8250bf50-f917-11f1-994b-2557e59514ae",
+     "timestamp": "2026-10-24T15:31:46Z",
+     "description": "距离太阳第四近的行星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%81%AB%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F"
+      }
+     },
+     "extract": "火星，古名熒惑，是離太陽第四近的行星，也是太阳系中仅次于水星的第二小的行星，为太陽系里四顆類地行星之一。由于火星地表廣泛的分佈著氧化鐵，其主要呈現為橘紅色，因此亦被称为“红色星球”。\n",
+     "extract_html": "<p><b>火星</b>，古名<b>熒惑</b>，是離太陽第四近的行星，也是太阳系中仅次于水星的第二小的行星，为太陽系里四顆類地行星之一。由于火星地表廣泛的分佈著氧化鐵，其主要呈現為橘紅色，因此亦被称为“<b>红色星球</b>”。\n</p>",
+     "normalizedtitle": "火星"
+    },
+    {
+     "type": "standard",
+     "title": "火星的衛星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星的衛星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q177268",
+     "titles": {
+      "canonical": "火星的衛星",
+      "normalized": "火星的衛星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火星的衛星</span></span>"
+     },
+     "pageid": 964364,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Phobos_colour_2008.jpg/330px-Phobos_colour_2008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 311
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Phobos_colour_2008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3500,
+      "height": 3300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94753660",
+     "tid": "17bafe20-f832-11f1-8351-4a672bcc7e48",
+     "timestamp": "2026-10-04T13:36:16Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E6%98%9F%E7%9A%84%E8%A1%9B%E6%98%9F"
+      }
+     },
+     "extract": "火星目前已知擁有2顆衛星，分別是火衛一與火衛二，都是火星從小行星帶中捕獲的天體。這2顆衛星都是在1877年由美國天文學家阿薩夫·霍爾所發現的，後來分別以希臘神話神祇福波斯及得摩斯，它們都是戰神阿瑞斯之子。除了上述兩顆衛星外，火星可能還有直徑小於50-100米的衛星，以及一個位於火衛一與火衛二之間的行星環。但是，上述天體還沒有被發現。\n",
+     "extract_html": "<p>火星目前已知擁有2顆衛星，分別是火衛一與火衛二，都是火星從小行星帶中捕獲的天體。這2顆衛星都是在1877年由美國天文學家阿薩夫·霍爾所發現的，後來分別以希臘神話神祇福波斯及得摩斯，它們都是戰神阿瑞斯之子。除了上述兩顆衛星外，火星可能還有直徑小於50-100米的衛星，以及一個位於火衛一與火衛二之間的行星環。但是，上述天體還沒有被發現。\n</p>",
+     "normalizedtitle": "火星的衛星"
+    },
+    {
+     "type": "standard",
+     "title": "火卫一",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火卫一</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7547",
+     "titles": {
+      "canonical": "火卫一",
+      "normalized": "火卫一",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">火卫一</span></span>"
+     },
+     "pageid": 33886,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Phobos_colour_2008.jpg/330px-Phobos_colour_2008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 311
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Phobos_colour_2008.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3500,
+      "height": 3300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95210242",
+     "tid": "f3c6d980-f8f4-11f1-8f3c-8cd2b71908c2",
+     "timestamp": "2026-10-22T08:16:08Z",
+     "description": "卫星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%8D%AB%E4%B8%80",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%8D%AB%E4%B8%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%8D%AB%E4%B8%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E5%8D%AB%E4%B8%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%8D%AB%E4%B8%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%81%AB%E5%8D%AB%E4%B8%80",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%81%AB%E5%8D%AB%E4%B8%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%81%AB%E5%8D%AB%E4%B8%80"
+      }
+     },
+     "extract": "火卫一，又稱為「福波斯」，是火星的两颗自然卫星中，距离火星较近且较大的一颗，平均半径为11.1公里，是另一颗卫星火卫二的1.8倍。火卫一的名字是福波斯（意思是害怕），是希腊神话中的战神阿瑞斯（在罗马神话中名叫玛尔斯）之子。\n",
+     "extract_html": "<p><b>火卫一</b>，又稱為「<b>福波斯</b>」，是火星的两颗自然卫星中，距离火星较近且较大的一颗，平均半径为11.1公里，是另一颗卫星火卫二的1.8倍。火卫一的名字是福波斯（意思是害怕），是希腊神话中的战神阿瑞斯（在罗马神话中名叫玛尔斯）之子。\n</p>",
+     "normalizedtitle": "火卫一"
+    }
+   ],
+   "year": 1877
+  },
+  {
+   "text": "法國天文學家皮埃爾·讓森在印度貢土爾對日全食的色球光譜進行觀測時首次發現氦元素。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1868年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1868年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7717",
+     "titles": {
+      "canonical": "1868年",
+      "normalized": "1868年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1868年</span></span>"
+     },
+     "pageid": 15396,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860368",
+     "tid": "cc50dee0-f7fb-11f1-9ec9-dc07d4e0135a",
+     "timestamp": "2026-05-31T01:08:12Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1868%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1868%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1868%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1868%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1868%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1868%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1868%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1868%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1868年"
+    },
+    {
+     "type": "standard",
+     "title": "皮埃尔·让森",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">皮埃尔·让森</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q298581",
+     "titles": {
+      "canonical": "皮埃尔·让森",
+      "normalized": "皮埃尔·让森",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">皮埃尔·让森</span></span>"
+     },
+     "pageid": 607508,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Jules_Janssen_3.jpg/330px-Jules_Janssen_3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 444
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Jules_Janssen_3.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 692,
+      "height": 931
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93107457",
+     "tid": "39c6da00-fbbd-11f1-918c-75d7f393cf2c",
+     "timestamp": "2026-06-17T21:11:36Z",
+     "description": "法国天文学家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E8%AE%A9%E6%A3%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E8%AE%A9%E6%A3%AE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E8%AE%A9%E6%A3%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E8%AE%A9%E6%A3%AE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E8%AE%A9%E6%A3%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E8%AE%A9%E6%A3%AE",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E8%AE%A9%E6%A3%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9A%AE%E5%9F%83%E5%B0%94%C2%B7%E8%AE%A9%E6%A3%AE"
+      }
+     },
+     "extract": "皮埃爾·朱爾·塞薩爾·讓森 是一位法國天文學家，他和英國科學家約瑟夫·諾曼·洛克耶一起被認為是發現太陽色球層的氣態性質，並且發現氦這種元素。\n",
+     "extract_html": "<p><b>皮埃爾·朱爾·塞薩爾·讓森</b> 是一位法國天文學家，他和英國科學家約瑟夫·諾曼·洛克耶一起被認為是發現太陽色球層的氣態性質，並且發現氦這種元素。\n</p>",
+     "normalizedtitle": "皮埃尔·让森"
+    },
+    {
+     "type": "standard",
+     "title": "貢土爾",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">貢土爾</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3120966",
+     "titles": {
+      "canonical": "貢土爾",
+      "normalized": "貢土爾",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">貢土爾</span></span>"
+     },
+     "pageid": 2932428,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/GunturCollage06022017.jpg/330px-GunturCollage06022017.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/GunturCollage06022017.jpg/3840px-GunturCollage06022017.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94347528",
+     "tid": "2699e030-f929-11f1-8d2a-67d673095ce7",
+     "timestamp": "2026-09-14T01:26:08Z",
+     "description": "印度安得拉邦貢土爾縣的城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 16.3008,
+      "lon": 80.4428
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B2%A2%E5%9C%9F%E7%88%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B2%A2%E5%9C%9F%E7%88%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B2%A2%E5%9C%9F%E7%88%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B2%A2%E5%9C%9F%E7%88%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B2%A2%E5%9C%9F%E7%88%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B2%A2%E5%9C%9F%E7%88%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B2%A2%E5%9C%9F%E7%88%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B2%A2%E5%9C%9F%E7%88%BE"
+      }
+     },
+     "extract": "貢土爾是印度的城市，由安得拉邦負責管轄，位於該國東部，距離首府海得拉巴266公里，面積63平方公里，海拔高度30米，主要農產品有棉花、辣椒和煙草，2011年人口651,382。\n",
+     "extract_html": "<p><b>貢土爾</b>是印度的城市，由安得拉邦負責管轄，位於該國東部，距離首府海得拉巴266公里，面積63平方公里，海拔高度30米，主要農產品有棉花、辣椒和煙草，2011年人口651,382。\n</p>",
+     "normalizedtitle": "貢土爾"
+    },
+    {
+     "type": "standard",
+     "title": "日全食",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日全食</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11086064",
+     "titles": {
+      "canonical": "日全食",
+      "normalized": "日全食",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日全食</span></span>"
+     },
+     "pageid": 161449,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Solar_eclipse_1999_4.jpg/330px-Solar_eclipse_1999_4.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 325
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Solar_eclipse_1999_4.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3543,
+      "height": 3489
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95810315",
+     "tid": "8b7395d0-f831-11f1-b8a7-727e01db6481",
+     "timestamp": "2026-11-25T02:15:18Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%85%A8%E9%A3%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%85%A8%E9%A3%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%85%A8%E9%A3%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E5%85%A8%E9%A3%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%85%A8%E9%A3%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%97%A5%E5%85%A8%E9%A3%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%85%A8%E9%A3%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E5%85%A8%E9%A3%9F"
+      }
+     },
+     "extract": "日全蝕，是四種日食中的其中一種，當太陽光球完全被月亮遮住，原本明亮的太陽圓盤被黑色的月球陰影遮蓋。然而，也只有在日全食發生時才可能用肉眼觀測到模糊的日冕。日全食只在月球位於近地點時發生，此時月球的本影錐長度較月地之間距離長，本影錐才能掃到地球表面。由於太陽的實際體積比月球大很多，所以日全食通常只能在地球上一塊非常小的區域見到，因為月亮的本影對太陽來說只是一個小點。最近一次日全食發生於2026年8月12日，下一次的日全蝕將發生於2027年8月2日。日全蝕的特別之處，就是會出現鑽石環以及倍里珠。\n",
+     "extract_html": "<p><b>日全蝕</b>，是四種日食中的其中一種，當太陽光球完全被月亮遮住，原本明亮的太陽圓盤被黑色的月球陰影遮蓋。然而，也只有在日全食發生時才可能用肉眼觀測到模糊的日冕。日全食只在月球位於近地點時發生，此時月球的本影錐長度較月地之間距離長，本影錐才能掃到地球表面。由於太陽的實際體積比月球大很多，所以日全食通常只能在地球上一塊非常小的區域見到，因為月亮的本影對太陽來說只是一個小點。最近一次日全食發生於2026年8月12日，下一次的日全蝕將發生於2027年8月2日。日全蝕的特別之處，就是會出現鑽石環以及倍里珠。\n</p>",
+     "normalizedtitle": "日全食"
+    },
+    {
+     "type": "standard",
+     "title": "色球",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">色球</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q190003",
+     "titles": {
+      "canonical": "色球",
+      "normalized": "色球",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">色球</span></span>"
+     },
+     "pageid": 24549,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/HI6563_fulldisk.jpg/330px-HI6563_fulldisk.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/HI6563_fulldisk.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 482,
+      "height": 482
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88243936",
+     "tid": "0d82f800-f921-11f1-bdba-3db5d82f8000",
+     "timestamp": "2025-07-13T10:50:12Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%B2%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%89%B2%E7%90%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%B2%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%B2%E7%90%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%B2%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%89%B2%E7%90%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%B2%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%B2%E7%90%83"
+      }
+     },
+     "extract": "色球或色球層 是太陽大氣層主要三層中的第二層，厚度大約2,000公里，位於光球層的上方和過渡區的下方。\n",
+     "extract_html": "<p><b>色球</b>或<b>色球層</b> 是太陽大氣層主要三層中的第二層，厚度大約2,000公里，位於光球層的上方和過渡區的下方。\n</p>",
+     "normalizedtitle": "色球"
+    },
+    {
+     "type": "standard",
+     "title": "氦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">氦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q560",
+     "titles": {
+      "canonical": "氦",
+      "normalized": "氦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">氦</span></span>"
+     },
+     "pageid": 1240,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Helium_discharge_tube.jpg/330px-Helium_discharge_tube.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/82/Helium_discharge_tube.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3008,
+      "height": 2008
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96138846",
+     "tid": "df4234f0-fbb0-11f1-983b-e6ed5eee98c2",
+     "timestamp": "2026-12-17T20:05:44Z",
+     "description": "原子序为2的化学元素",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B0%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B0%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B0%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B0%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B0%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B0%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B0%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B0%A6"
+      }
+     },
+     "extract": "氦（hài） 是一種化學元素，化學符號为He，原子序數为2，原子量為4.002602 u。是一種無色、無臭、無味、无毒的惰性單原子氣體。它也是稀有气体族的第一個元素。其单质熔点和沸點為所有元素中最低的。繼氫原子之後，氦是可觀宇宙中第二輕且含量第二高的元素，在全宇宙的元素質量中大約佔了24%，超过其它原子（除了氫）总和的12倍。它的總含量和太陽或木星內的比例十分相似。這是因為和接下來三個元素比較起來，氦-4有非常高的核結合能（每個核子中）。而它的高結合能也能解釋為何它是核融合與核衰變的產物。氦-4是宇宙中氦最主要的同位素，最廣泛的來源形成於大霹靂時期。而新的氦形成於恒星內部的核融合反應。\n",
+     "extract_html": "<p><b>氦（hài）</b> 是一種化學元素，化學符號为<b>He</b>，原子序數为2，原子量為<span class=\"nowrap\">4.002<span>602</span> u</span>。是一種無色、無臭、無味、无毒的惰性單原子氣體。它也是稀有气体族的第一個元素。其单质熔点和沸點為所有元素中最低的。繼氫原子之後，氦是可觀宇宙中第二輕且含量第二高的元素，在全宇宙的元素質量中大約佔了24%，超过其它原子（除了氫）总和的12倍。它的總含量和太陽或木星內的比例十分相似。這是因為和接下來三個元素比較起來，氦-4有非常高的核結合能（每個核子中）。而它的高結合能也能解釋為何它是核融合與核衰變的產物。氦-4是宇宙中氦最主要的同位素，最廣泛的來源形成於大霹靂時期。而新的氦形成於恒星內部的核融合反應。\n</p>",
+     "normalizedtitle": "氦"
+    }
+   ],
+   "year": 1868
+  },
+  {
+   "text": "法國國王查理九世的妹妹瑪格麗特（圖）與國王亨利四世結婚，試圖緩解宗教戰爭。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1572年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1572年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6670",
+     "titles": {
+      "canonical": "1572年",
+      "normalized": "1572年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1572年</span></span>"
+     },
+     "pageid": 15096,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855958",
+     "tid": "151eedc0-fa67-11f1-ad03-d7b2e7e3c2e0",
+     "timestamp": "2026-05-30T13:49:38Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1572%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1572%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1572%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1572%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1572%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1572%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1572%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1572%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1572年"
+    }
+   ],
+   "year": 1572
+  }
+ ]
+}
