@@ -1,0 +1,884 @@
+{
+ "selected": [
+  {
+   "text": "物理學家透過干涉天文台和處女座干涉儀而第一次觀測到現象。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2015年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2015年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2002",
+     "titles": {
+      "canonical": "2015年",
+      "normalized": "2015年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2015年</span></span>"
+     },
+     "pageid": 186383,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96028519",
+     "tid": "e67475b0-fb30-11f1-ac98-74dcd97ff729",
+     "timestamp": "2026-12-08T14:14:08Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2015%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2015%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2015%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2015%E5%B9%B4"
+      }
+     },
+     "extract": "2015年是一個平年，第一天是星期四。\n",
+     "extract_html": "<p><b>2015年</b>是一個平年，第一天是星期四。\n</p>",
+     "normalizedtitle": "2015年"
+    },
+    {
+     "type": "standard",
+     "title": "室女座干涉儀",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">室女座干涉儀</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2063130",
+     "titles": {
+      "canonical": "室女座干涉儀",
+      "normalized": "室女座干涉儀",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">室女座干涉儀</span></span>"
+     },
+     "pageid": 5232303,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Countries_involved_in_the_Virgo_experiment.jpg/330px-Countries_involved_in_the_Virgo_experiment.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 241
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Countries_involved_in_the_Virgo_experiment.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 705,
+      "height": 515
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95193763",
+     "tid": "ebf441c0-fcf0-11f1-a74c-1d5fb0f3aa74",
+     "timestamp": "2026-10-20T18:50:10Z",
+     "coordinates": {
+      "lat": 43.6313,
+      "lon": 10.5045
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%A4%E5%A5%B3%E5%BA%A7%E5%B9%B2%E6%B6%89%E5%84%80",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AE%A4%E5%A5%B3%E5%BA%A7%E5%B9%B2%E6%B6%89%E5%84%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%A4%E5%A5%B3%E5%BA%A7%E5%B9%B2%E6%B6%89%E5%84%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%A4%E5%A5%B3%E5%BA%A7%E5%B9%B2%E6%B6%89%E5%84%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%A4%E5%A5%B3%E5%BA%A7%E5%B9%B2%E6%B6%89%E5%84%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AE%A4%E5%A5%B3%E5%BA%A7%E5%B9%B2%E6%B6%89%E5%84%80",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%A4%E5%A5%B3%E5%BA%A7%E5%B9%B2%E6%B6%89%E5%84%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%A4%E5%A5%B3%E5%BA%A7%E5%B9%B2%E6%B6%89%E5%84%80"
+      }
+     },
+     "extract": "室女座干涉儀 是探測重力波的一個大型干涉儀，位於義大利比薩附近。室女座干涉儀是一個隔離外部干擾迈克耳孙干涉仪：它的反射鏡和儀器被懸掛，和激光束被在真空中運作。室女座干涉儀主要部分是兩個互相垂直的長臂，長度皆為3公里。\n",
+     "extract_html": "<p><b>室女座干涉儀</b> 是探測重力波的一個大型干涉儀，位於義大利比薩附近。室女座干涉儀是一個隔離外部干擾迈克耳孙干涉仪：它的反射鏡和儀器被懸掛，和激光束被在真空中運作。室女座干涉儀主要部分是兩個互相垂直的長臂，長度皆為3公里。\n</p>",
+     "normalizedtitle": "室女座干涉儀"
+    },
+    {
+     "type": "standard",
+     "title": "GW150914",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">GW150914</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q22683173",
+     "titles": {
+      "canonical": "GW150914",
+      "normalized": "GW150914",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">GW150914</span></span>"
+     },
+     "pageid": 5230148,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/LIGO_measurement_of_gravitational_waves%28zh-hans%29.png/330px-LIGO_measurement_of_gravitational_waves%28zh-hans%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 266
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6d/LIGO_measurement_of_gravitational_waves%28zh-hans%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 644
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94598142",
+     "tid": "012986a0-f94e-11f1-abd3-96328895bf9e",
+     "timestamp": "2026-09-27T03:05:16Z",
+     "description": "人类首次直接探测到的引力波现象",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/GW150914",
+       "revisions": "https://zh.wikipedia.org/wiki/GW150914?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/GW150914?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:GW150914"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/GW150914",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/GW150914",
+       "edit": "https://zh.wikipedia.org/wiki/GW150914?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:GW150914"
+      }
+     },
+     "extract": "GW150914是由激光干涉引力波天文台（LIGO）于2015年9月14日探测到的引力波现象，是人类首次直接探测到的引力波。相关探测结果由LIGO、處女座干涉儀研究团队于2016年2月11日共同宣布。这束产生于双黑洞的引力波信号与广义相对论中对双黑洞旋近、併合以及併合后的黑洞会发生衰荡 的理论预测相符。同时GW150914也是人类对双黑洞併合的首度观测，展示了双黑洞系统确实存在，且其併合在宇宙的目前阶段仍能发生。信號名稱GW150914的意義為「重力波2015年9月14日」，GW是重力波\"Gravitational Wave\"，150914是發現日期。\n",
+     "extract_html": "<p><b>GW150914</b>是由激光干涉引力波天文台（LIGO）于2015年9月14日探测到的引力波现象，是人类首次直接探测到的引力波。相关探测结果由LIGO、處女座干涉儀研究团队于2016年2月11日共同宣布。这束产生于双黑洞的引力波信号与广义相对论中对双黑洞旋近、併合以及併合后的黑洞会发生衰荡 的理论预测相符。同时GW150914也是人类对双黑洞併合的首度观测，展示了双黑洞系统确实存在，且其併合在宇宙的目前阶段仍能发生。信號名稱<b>GW150914</b>的意義為「重力波2015年9月14日」，GW是重力波\"Gravitational Wave\"，150914是發現日期。\n</p>",
+     "normalizedtitle": "GW150914"
+    }
+   ],
+   "year": 2015
+  },
+  {
+   "text": "阿富汗人民民主黨總書記努爾·穆罕默德·塔拉基在與部長會議主席哈菲佐拉·阿明有所衝突後，因為軍事政變而遭處死。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1979年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1979年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2484",
+     "titles": {
+      "canonical": "1979年",
+      "normalized": "1979年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1979年</span></span>"
+     },
+     "pageid": 26283,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95437383",
+     "tid": "29a61f50-fdca-11f1-99a2-53d1c0ad43f3",
+     "timestamp": "2026-11-07T05:24:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1979%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1979%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1979%E5%B9%B4"
+      }
+     },
+     "extract": "1979年是一個平年，第一天是星期一。联合国教科文组织将本年定为国际儿童年。\n",
+     "extract_html": "<p><b>1979年</b>是一個平年，第一天是星期一。联合国教科文组织将本年定为国际儿童年。\n</p>",
+     "normalizedtitle": "1979年"
+    },
+    {
+     "type": "standard",
+     "title": "阿富汗人民民主黨",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿富汗人民民主黨</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1186355",
+     "titles": {
+      "canonical": "阿富汗人民民主黨",
+      "normalized": "阿富汗人民民主黨",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿富汗人民民主黨</span></span>"
+     },
+     "pageid": 4050196,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Emblem_of_the_People%27s_Democratic_Party_of_Afghanistan.svg/langzh-330px-Emblem_of_the_People%27s_Democratic_Party_of_Afghanistan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 336
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Emblem_of_the_People%27s_Democratic_Party_of_Afghanistan.svg/langzh-960px-Emblem_of_the_People%27s_Democratic_Party_of_Afghanistan.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 522
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94658283",
+     "tid": "7c7da460-f91e-11f1-b59d-75d2b6e83485",
+     "timestamp": "2026-09-30T04:03:23Z",
+     "description": "阿富汗歷史政黨",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB%E9%BB%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB%E9%BB%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB%E9%BB%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB%E9%BB%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB%E9%BB%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB%E9%BB%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB%E9%BB%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E5%AF%8C%E6%B1%97%E4%BA%BA%E6%B0%91%E6%B0%91%E4%B8%BB%E9%BB%A8"
+      }
+     },
+     "extract": "阿富汗人民民主黨 是阿富汗历史上的一个政黨。\n",
+     "extract_html": "<p><b>阿富汗人民民主黨</b> 是阿富汗历史上的一个政黨。\n</p>",
+     "normalizedtitle": "阿富汗人民民主黨"
+    },
+    {
+     "type": "standard",
+     "title": "哈菲佐拉·阿明",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈菲佐拉·阿明</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q63831",
+     "titles": {
+      "canonical": "哈菲佐拉·阿明",
+      "normalized": "哈菲佐拉·阿明",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈菲佐拉·阿明</span></span>"
+     },
+     "pageid": 64608,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Hafizulla_Amin_%28cropped%29.jpg/330px-Hafizulla_Amin_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 467
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Hafizulla_Amin_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 614,
+      "height": 869
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94544393",
+     "tid": "76924760-f831-11f1-abb4-64a6d3321f29",
+     "timestamp": "2026-09-25T01:35:21Z",
+     "description": "第2任阿富汗人民民主黨總書記",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E8%8F%B2%E4%BD%90%E6%8B%89%C2%B7%E9%98%BF%E6%98%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%93%88%E8%8F%B2%E4%BD%90%E6%8B%89%C2%B7%E9%98%BF%E6%98%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E8%8F%B2%E4%BD%90%E6%8B%89%C2%B7%E9%98%BF%E6%98%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E8%8F%B2%E4%BD%90%E6%8B%89%C2%B7%E9%98%BF%E6%98%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E8%8F%B2%E4%BD%90%E6%8B%89%C2%B7%E9%98%BF%E6%98%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%93%88%E8%8F%B2%E4%BD%90%E6%8B%89%C2%B7%E9%98%BF%E6%98%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E8%8F%B2%E4%BD%90%E6%8B%89%C2%B7%E9%98%BF%E6%98%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E8%8F%B2%E4%BD%90%E6%8B%89%C2%B7%E9%98%BF%E6%98%8E"
+      }
+     },
+     "extract": "哈菲佐拉·阿明，阿富汗民主共和国领导人。他是阿富汗共产主义革命家和政治家，并且组织了1978年的四月革命，参与创立了阿富汗民主共和国。1979年9月又将前领导人塔拉基赶下台，自己担任阿富汗人民民主党总书记。三个月后的1979年12月在苏联发动的政变中被枪杀。\n",
+     "extract_html": "<p><b>哈菲佐拉·阿明</b>，阿富汗民主共和国领导人。他是阿富汗共产主义革命家和政治家，并且组织了1978年的四月革命，参与创立了阿富汗民主共和国。1979年9月又将前领导人塔拉基赶下台，自己担任阿富汗人民民主党总书记。三个月后的1979年12月在苏联发动的政变中被枪杀。\n</p>",
+     "normalizedtitle": "哈菲佐拉·阿明"
+    }
+   ],
+   "year": 1979
+  },
+  {
+   "text": "伊朗、伊拉克、科威特、沙烏地阿拉伯、委內瑞拉等五國於巴格達召開的會議上決議成立石油输出国组织。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1960年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1960年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3754",
+     "titles": {
+      "canonical": "1960年",
+      "normalized": "1960年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1960年</span></span>"
+     },
+     "pageid": 1380,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96071082",
+     "tid": "04c025b0-f8b0-11f1-bfac-2773234d4667",
+     "timestamp": "2026-12-12T07:08:13Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1960%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1960%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1960%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1960%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1960年"
+    },
+    {
+     "type": "standard",
+     "title": "巴格达",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴格达</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1530",
+     "titles": {
+      "canonical": "巴格达",
+      "normalized": "巴格达",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴格达</span></span>"
+     },
+     "pageid": 22037,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/5628442718_b10fc2c47f_o.jpg/330px-5628442718_b10fc2c47f_o.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 216
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4b/5628442718_b10fc2c47f_o.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2000,
+      "height": 1312
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95367441",
+     "tid": "bd35b2d0-fb04-11f1-a281-58f9e18623c3",
+     "timestamp": "2026-11-01T19:40:00Z",
+     "description": "伊拉克共和國首都",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E6%A0%BC%E8%BE%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E6%A0%BC%E8%BE%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E6%A0%BC%E8%BE%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E6%A0%BC%E8%BE%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E6%A0%BC%E8%BE%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E6%A0%BC%E8%BE%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E6%A0%BC%E8%BE%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E6%A0%BC%E8%BE%BE"
+      }
+     },
+     "extract": "巴格达，古称报达、博达城，《岭外代答》、《南海志》称报达，《元史》作八剌哈因，《西使记》、《諸蕃志》称白達，《四夷路程》作拔离，现为伊拉克首都，同时它也是伊拉克巴格達省的首府，為伊拉克最大城市及經濟文化中心。位於美索不達米亞平原中部地區，底格里斯河流過巴格達市區，而距幼發拉底河約30公里。巴格达人口约577万，在阿拉伯世界位于开罗之后列第二位。在历史上，巴格达曾是伊斯兰文明的政治、宗教、經濟、商業、學術、交通中心。\n",
+     "extract_html": "<p><b>巴格达</b>，古称<b>报达</b>、<b>博达城</b>，《岭外代答》、《南海志》称报达，《元史》作八剌哈因，《西使记》、《諸蕃志》称<b>白達</b>，《四夷路程》作拔离，现为伊拉克首都，同时它也是伊拉克巴格達省的首府，為伊拉克最大城市及經濟文化中心。位於美索不達米亞平原中部地區，底格里斯河流過巴格達市區，而距幼發拉底河約30公里。巴格达人口约577万，在阿拉伯世界位于开罗之后列第二位。在历史上，巴格达曾是伊斯兰文明的政治、宗教、經濟、商業、學術、交通中心。\n</p>",
+     "normalizedtitle": "巴格达"
+    },
+    {
+     "type": "standard",
+     "title": "石油输出国组织",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">石油输出国组织</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7795",
+     "titles": {
+      "canonical": "石油输出国组织",
+      "normalized": "石油输出国组织",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">石油输出国组织</span></span>"
+     },
+     "pageid": 7000959,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_OPEC.svg/langzh-330px-Flag_of_OPEC.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_OPEC.svg/langzh-500px-Flag_of_OPEC.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 500,
+      "height": 300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96157239",
+     "tid": "4b732180-fb83-11f1-96fa-1b6c2ebb846e",
+     "timestamp": "2026-12-19T08:07:45Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9F%B3%E6%B2%B9%E8%BE%93%E5%87%BA%E5%9B%BD%E7%BB%84%E7%BB%87"
+      }
+     },
+     "extract": "石油输出国组织 是一个由11个国家组成的政府间国际组织，于1960年9月14日由五个创始国（伊朗、伊拉克、科威特、沙特阿拉伯和委内瑞拉）在巴格达成立。如今其总部位于奥地利維也納（1965年迁入），目前有11个成员国。截至2026年，欧佩克的石油产量占全球产量的38%、全球探明石油储量的71.8%，可以对先前由“七姊妹”跨国石油公司主导的全球原油价格产生重大影响。\n",
+     "extract_html": "<p><b>石油输出国组织</b> 是一个由11个国家组成的政府间国际组织，于1960年9月14日由五个创始国（伊朗、伊拉克、科威特、沙特阿拉伯和委内瑞拉）在巴格达成立。如今其总部位于奥地利維也納（1965年迁入），目前有11个成员国。截至2026年，欧佩克的石油产量占全球产量的38%、全球探明石油储量的71.8%，可以对先前由“七姊妹”跨国石油公司主导的全球原油价格产生重大影响。\n</p>",
+     "normalizedtitle": "石油输出国组织"
+    }
+   ],
+   "year": 1960
+  },
+  {
+   "text": "美國舞蹈家（圖）於法國尼斯因長披肩遭車輪捲入，導致頸部骨折而身亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1927年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1927年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18110",
+     "titles": {
+      "canonical": "1927年",
+      "normalized": "1927年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1927年</span></span>"
+     },
+     "pageid": 16032,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96066272",
+     "tid": "89934140-f82a-11f1-83c1-3f2119a72606",
+     "timestamp": "2026-12-11T18:17:20Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1927%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1927%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1927%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1927%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1927%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1927%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1927%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1927%E5%B9%B4"
+      }
+     },
+     "extract": "1927年是一個平年，第一天從星期六開始。\n",
+     "extract_html": "<p><b>1927年</b>是一個平年，第一天從星期六開始。\n</p>",
+     "normalizedtitle": "1927年"
+    },
+    {
+     "type": "standard",
+     "title": "伊莎多拉·邓肯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊莎多拉·邓肯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q483512",
+     "titles": {
+      "canonical": "伊莎多拉·邓肯",
+      "normalized": "伊莎多拉·邓肯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊莎多拉·邓肯</span></span>"
+     },
+     "pageid": 49066,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Isadora_Duncan_portrait_cropped.jpg/330px-Isadora_Duncan_portrait_cropped.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 492
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Isadora_Duncan_portrait_cropped.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 860,
+      "height": 1283
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94357051",
+     "tid": "5c462580-fc45-11f1-a3dd-9a7df4ed180b",
+     "timestamp": "2026-09-14T12:43:58Z",
+     "description": "美国舞蹈家、编舞者（1877－1927）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%8E%8E%E5%A4%9A%E6%8B%89%C2%B7%E9%82%93%E8%82%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%8E%8E%E5%A4%9A%E6%8B%89%C2%B7%E9%82%93%E8%82%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%8E%8E%E5%A4%9A%E6%8B%89%C2%B7%E9%82%93%E8%82%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E8%8E%8E%E5%A4%9A%E6%8B%89%C2%B7%E9%82%93%E8%82%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%8E%8E%E5%A4%9A%E6%8B%89%C2%B7%E9%82%93%E8%82%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%8A%E8%8E%8E%E5%A4%9A%E6%8B%89%C2%B7%E9%82%93%E8%82%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%8E%8E%E5%A4%9A%E6%8B%89%C2%B7%E9%82%93%E8%82%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E8%8E%8E%E5%A4%9A%E6%8B%89%C2%B7%E9%82%93%E8%82%AF"
+      }
+     },
+     "extract": "安吉拉·伊莎多拉·邓肯，美国舞蹈家，现代舞的创始人，是世界上第一位披头赤脚在舞台上表演的舞者。\n",
+     "extract_html": "<p><b>安吉拉·伊莎多拉·邓肯</b>，美国舞蹈家，现代舞的创始人，是世界上第一位披头赤脚在舞台上表演的舞者。\n</p>",
+     "normalizedtitle": "伊莎多拉·邓肯"
+    },
+    {
+     "type": "standard",
+     "title": "尼斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q33959",
+     "titles": {
+      "canonical": "尼斯",
+      "normalized": "尼斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼斯</span></span>"
+     },
+     "pageid": 295717,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Nice_-_panoramio_%2812%29.jpg/330px-Nice_-_panoramio_%2812%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Nice_-_panoramio_%2812%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2816,
+      "height": 1872
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95957057",
+     "tid": "235868b0-fd7a-11f1-950f-785ee13de246",
+     "timestamp": "2026-12-03T01:01:24Z",
+     "description": "法国滨海阿尔卑斯省市镇与省会",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%BC%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E6%96%AF"
+      }
+     },
+     "extract": "尼斯，法国东南部城市，普罗旺斯-阿尔卑斯-蔚蓝海岸大区滨海阿尔卑斯省的一个市镇，隶属于尼斯区，其市镇面积为71.92平方公里，2025年1月1日时人口数量为360,751人，在法国市镇中排名第5位（2023年）。\n",
+     "extract_html": "<p><b>尼斯</b>，法国东南部城市，普罗旺斯-阿尔卑斯-蔚蓝海岸大区滨海阿尔卑斯省的一个市镇，隶属于尼斯区，其市镇面积为71.92平方公里，2025年1月1日时人口数量为360,751人，在法国市镇中排名第5位（2023年）。\n</p>",
+     "normalizedtitle": "尼斯"
+    }
+   ],
+   "year": 1927
+  },
+  {
+   "text": "羅馬元老院認可由圖密善繼任提圖斯帝位，為古羅馬弗拉維王朝最後一位羅馬皇帝。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "81年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">81年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q30190",
+     "titles": {
+      "canonical": "81年",
+      "normalized": "81年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">81年</span></span>"
+     },
+     "pageid": 12899,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92648337",
+     "tid": "d2f95fd0-fba5-11f1-bb61-75a5a258dedb",
+     "timestamp": "2026-05-13T21:56:19Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/81%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/81%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/81%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:81%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/81%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/81%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/81%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:81%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "81年"
+    },
+    {
+     "type": "standard",
+     "title": "羅馬元老院",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅馬元老院</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q130614",
+     "titles": {
+      "canonical": "羅馬元老院",
+      "normalized": "羅馬元老院",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅馬元老院</span></span>"
+     },
+     "pageid": 130520,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Cicer%C3%B3n_denuncia_a_Catilina%2C_por_Cesare_Maccari.jpg/330px-Cicer%C3%B3n_denuncia_a_Catilina%2C_por_Cesare_Maccari.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Cicer%C3%B3n_denuncia_a_Catilina%2C_por_Cesare_Maccari.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 614
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94545484",
+     "tid": "e28f4440-f917-11f1-8be7-9cef6ec360fe",
+     "timestamp": "2026-09-25T02:50:57Z",
+     "description": "现代国家立法机关的鼻祖",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E5%85%83%E8%80%81%E9%99%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E5%85%83%E8%80%81%E9%99%A2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E5%85%83%E8%80%81%E9%99%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E9%A6%AC%E5%85%83%E8%80%81%E9%99%A2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E5%85%83%E8%80%81%E9%99%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%85%E9%A6%AC%E5%85%83%E8%80%81%E9%99%A2",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E5%85%83%E8%80%81%E9%99%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E9%A6%AC%E5%85%83%E8%80%81%E9%99%A2"
+      }
+     },
+     "extract": "羅馬元老院 也稱作長老院，是古羅馬的一個審議團體、立法機關，它在羅馬共和国與羅馬帝國的政府中扮演着极其重要的角色，掌握统治权、否決權，拥有批准、认可、起草法案，批准当选的最高官吏，包括財務官、執政官、治安官、監察官、裁判官、獨裁官、市政官、保民官、司法官、大法官、大祭司，管理财務、內政、外交、军事等權利，為現代上議院的雛形。\n",
+     "extract_html": "<p><b>羅馬元老院</b> 也稱作<b>長老院</b>，是古羅馬的一個審議團體、立法機關，它在羅馬共和国與羅馬帝國的政府中扮演着极其重要的角色，掌握统治权、否決權，拥有批准、认可、起草法案，批准当选的最高官吏，包括財務官、執政官、治安官、監察官、裁判官、獨裁官、市政官、保民官、司法官、大法官、大祭司，管理财務、內政、外交、军事等權利，為現代上議院的雛形。\n</p>",
+     "normalizedtitle": "羅馬元老院"
+    },
+    {
+     "type": "standard",
+     "title": "图密善",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">图密善</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1423",
+     "titles": {
+      "canonical": "图密善",
+      "normalized": "图密善",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">图密善</span></span>"
+     },
+     "pageid": 10210,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Domiziano_da_collezione_albani%2C_fine_del_I_sec._dc._02.JPG/330px-Domiziano_da_collezione_albani%2C_fine_del_I_sec._dc._02.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 409
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Domiziano_da_collezione_albani%2C_fine_del_I_sec._dc._02.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1500,
+      "height": 1859
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95565270",
+     "tid": "95b353c0-fa19-11f1-86b5-6f6cb14ed592",
+     "timestamp": "2026-11-13T05:54:24Z",
+     "description": "君主",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%AF%86%E5%96%84",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%AF%86%E5%96%84?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%AF%86%E5%96%84?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%BE%E5%AF%86%E5%96%84"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%AF%86%E5%96%84",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9B%BE%E5%AF%86%E5%96%84",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%AF%86%E5%96%84?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%BE%E5%AF%86%E5%96%84"
+      }
+     },
+     "extract": "提圖斯·弗拉維烏斯·多米提安努斯，羅馬皇帝，81年至96年在位，是韦斯巴芗之子與提圖斯之弟，為弗拉維王朝的最後一位皇帝。圖密善在位期間大幅削弱羅馬元老院的權利，使其與元老院產生尖銳對立。歷史學家布萊恩·W·瓊斯形容他為「冷酷但高效的專制統治者」。\n",
+     "extract_html": "<p><b>提圖斯·弗拉維烏斯·多米提安努斯</b>，羅馬皇帝，81年至96年在位，是韦斯巴芗之子與提圖斯之弟，為弗拉維王朝的最後一位皇帝。圖密善在位期間大幅削弱羅馬元老院的權利，使其與元老院產生尖銳對立。歷史學家布萊恩·W·瓊斯形容他為「冷酷但高效的專制統治者」。\n</p>",
+     "normalizedtitle": "图密善"
+    },
+    {
+     "type": "standard",
+     "title": "提圖斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">提圖斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1421",
+     "titles": {
+      "canonical": "提圖斯",
+      "normalized": "提圖斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">提圖斯</span></span>"
+     },
+     "pageid": 556577,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Titus_Ny_Carlsberg_Glyptotek_IN3159.jpg/330px-Titus_Ny_Carlsberg_Glyptotek_IN3159.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 495
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Titus_Ny_Carlsberg_Glyptotek_IN3159.jpg/3840px-Titus_Ny_Carlsberg_Glyptotek_IN3159.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4000,
+      "height": 6000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93668665",
+     "tid": "9dcb4670-fd03-11f1-8457-6898328fff8b",
+     "timestamp": "2026-07-27T12:52:44Z",
+     "description": "罗马帝国皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8F%90%E5%9C%96%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8F%90%E5%9C%96%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8F%90%E5%9C%96%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8F%90%E5%9C%96%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8F%90%E5%9C%96%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8F%90%E5%9C%96%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8F%90%E5%9C%96%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8F%90%E5%9C%96%E6%96%AF"
+      }
+     },
+     "extract": "提圖斯·弗拉維烏斯·維斯帕西亞努斯，史學家通稱為提圖斯，教會中文作提多王，羅馬皇帝，79年至81年在位，是弗拉维王朝的第二位皇帝，亦為羅馬史上首位繼承生父皇位的皇帝。\n",
+     "extract_html": "<p><b>提圖斯·弗拉維烏斯·維斯帕西亞努斯</b>，史學家通稱為<b>提圖斯</b>，教會中文作<b>提多王</b>，羅馬皇帝，79年至81年在位，是弗拉维王朝的第二位皇帝，亦為羅馬史上首位繼承生父皇位的皇帝。\n</p>",
+     "normalizedtitle": "提圖斯"
+    },
+    {
+     "type": "standard",
+     "title": "古罗马",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">古罗马</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1747689",
+     "titles": {
+      "canonical": "古罗马",
+      "normalized": "古罗马",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">古罗马</span></span>"
+     },
+     "pageid": 10309,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Roman_SPQR_banner.svg/langzh-330px-Roman_SPQR_banner.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 261
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Roman_SPQR_banner.svg/langzh-330px-Roman_SPQR_banner.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 289,
+      "height": 229
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94028272",
+     "tid": "bbbbaf80-fcd1-11f1-82fb-a7589582d7ec",
+     "timestamp": "2026-08-24T13:53:01Z",
+     "description": "起源於意大利半島的古文明",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%BD%97%E9%A9%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%BD%97%E9%A9%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%BD%97%E9%A9%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%A4%E7%BD%97%E9%A9%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%BD%97%E9%A9%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8F%A4%E7%BD%97%E9%A9%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%BD%97%E9%A9%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%A4%E7%BD%97%E9%A9%AC"
+      }
+     },
+     "extract": "古羅馬或羅馬文明，是指從公元前8世紀初在意大利半島中部興起的文明，罗马共和国与罗马帝国（前期）的正式名称为“元老院与罗马人民”，缩写为SPQR。傳說在公元前754年－753年，羅穆盧斯在台伯河畔建羅馬城，開創了王政時代。\n",
+     "extract_html": "<p><b>古羅馬</b>或<b>羅馬文明</b>，是指從公元前8世紀初在意大利半島中部興起的文明，罗马共和国与罗马帝国（前期）的正式名称为“元老院与罗马人民”，缩写为<b>SPQR</b>。傳說在公元前754年－753年，羅穆盧斯在台伯河畔建羅馬城，開創了王政時代。\n</p>",
+     "normalizedtitle": "古罗马"
+    },
+    {
+     "type": "standard",
+     "title": "羅馬皇帝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅馬皇帝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q842606",
+     "titles": {
+      "canonical": "羅馬皇帝",
+      "normalized": "羅馬皇帝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">羅馬皇帝</span></span>"
+     },
+     "pageid": 373253,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Augustus_Prima_Porta_Louvre_Ma1247_n2.jpg/330px-Augustus_Prima_Porta_Louvre_Ma1247_n2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 427
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Augustus_Prima_Porta_Louvre_Ma1247_n2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2433,
+      "height": 3150
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96179963",
+     "tid": "bc7bc730-fcfd-11f1-b5e4-ff00b1bc6cc0",
+     "timestamp": "2026-12-21T05:16:49Z",
+     "description": "罗马帝国帝国时期的统治者",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D"
+      }
+     },
+     "extract": "羅馬皇帝是羅馬帝國時期的最高頭銜，是身兼國家元首和政府首腦的最高領導人。在歐洲歷史中，皇帝 源自于古罗马时期，音譯為“英白拉多”，原意是统帅，源自拉丁語：Imperium（意為權威、權力、統治）。\n",
+     "extract_html": "<p><b>羅馬皇帝</b>是羅馬帝國時期的最高頭銜，是身兼國家元首和政府首腦的最高領導人。在歐洲歷史中，皇帝 源自于古罗马时期，音譯為“英白拉多”，原意是统帅，源自拉丁語：Imperium（意為權威、權力、統治）。\n</p>",
+     "normalizedtitle": "羅馬皇帝"
+    }
+   ],
+   "year": 81
+  }
+ ]
+}

@@ -1,0 +1,1238 @@
+{
+ "selected": [
+  {
+   "text": "網頁瀏覽器Google Chrome的首個測試版本正式發布，隨後逐漸成為全球使用率最高的網頁瀏覽器。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2008年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2004",
+     "titles": {
+      "canonical": "2008年",
+      "normalized": "2008年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2008年</span></span>"
+     },
+     "pageid": 54055,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Fissure.jpg/330px-Fissure.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 496
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Fissure.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 532,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728418",
+     "tid": "36757670-fdbd-11f1-8c11-bc1867d637ce",
+     "timestamp": "2026-11-20T22:53:53Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2008%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2008%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2008%E5%B9%B4"
+      }
+     },
+     "extract": "2008年是一個閏年，第一天是星期二。\n",
+     "extract_html": "<p><b>2008年</b>是一個閏年，第一天是星期二。\n</p>",
+     "normalizedtitle": "2008年"
+    },
+    {
+     "type": "standard",
+     "title": "网页浏览器",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">网页浏览器</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6368",
+     "titles": {
+      "canonical": "网页浏览器",
+      "normalized": "网页浏览器",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">网页浏览器</span></span>"
+     },
+     "pageid": 56379,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Chromium_%28web_browser%29.png/330px-Chromium_%28web_browser%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/13/Chromium_%28web_browser%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1187,
+      "height": 713
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95018021",
+     "tid": "96c22340-faeb-11f1-9170-c42bea3883c8",
+     "timestamp": "2026-10-14T01:59:31Z",
+     "description": "用於檢索、呈現、瀏覽、遍歷、存取、資訊全球萬維網信息資源的軟體應用程序",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%91%E9%A1%B5%E6%B5%8F%E8%A7%88%E5%99%A8"
+      }
+     },
+     "extract": "網頁瀏覽器 是一種用於檢索並展示全球資訊網資訊資源的應用程式。這些資訊資源可為網頁、圖片、影音或其他內容，它們由統一資源標誌符標识。資訊資源中的超連結可使使用者方便地瀏覽相關資訊。\n",
+     "extract_html": "<p><b>網頁瀏覽器</b> 是一種用於檢索並展示全球資訊網資訊資源的應用程式。這些資訊資源可為網頁、圖片、影音或其他內容，它們由統一資源標誌符標识。資訊資源中的超連結可使使用者方便地瀏覽相關資訊。\n</p>",
+     "normalizedtitle": "网页浏览器"
+    },
+    {
+     "type": "standard",
+     "title": "Google_Chrome",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">Google Chrome</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q777",
+     "titles": {
+      "canonical": "Google_Chrome",
+      "normalized": "Google Chrome",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">Google Chrome</span></span>"
+     },
+     "pageid": 878536,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/langzh-330px-Google_Chrome_icon_%28February_2022%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Google_Chrome_icon_%28February_2022%29.svg/langzh-60px-Google_Chrome_icon_%28February_2022%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 48,
+      "height": 48
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95484535",
+     "tid": "7f6e5360-fd4a-11f1-904d-361dbefc5952",
+     "timestamp": "2026-11-09T12:45:10Z",
+     "description": "由Google公司開發的網頁瀏覽器",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/Google_Chrome",
+       "revisions": "https://zh.wikipedia.org/wiki/Google_Chrome?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/Google_Chrome?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:Google_Chrome"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/Google_Chrome",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/Google_Chrome",
+       "edit": "https://zh.wikipedia.org/wiki/Google_Chrome?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:Google_Chrome"
+      }
+     },
+     "extract": "Google Chrome是一款由Google開發的跨平台網頁瀏覽器。它於2008年9月針對Microsoft Windows推出，並使用來自Apple WebKit與Mozilla Firefox的自由軟體組件構建。隨後，Google陸續發布了適用於Linux、macOS、iOS、iPadOS以及Android的版本，而在Android上為預設瀏覽器。該瀏覽器也是ChromeOS的主要組成部分，並在該作業系統中作為網路應用程式的平台。\n",
+     "extract_html": "<p><b>Google Chrome</b>是一款由Google開發的跨平台網頁瀏覽器。它於2008年9月針對Microsoft Windows推出，並使用來自Apple WebKit與Mozilla Firefox的自由軟體組件構建。隨後，Google陸續發布了適用於Linux、macOS、iOS、iPadOS以及Android的版本，而在Android上為預設瀏覽器。該瀏覽器也是ChromeOS的主要組成部分，並在該作業系統中作為網路應用程式的平台。\n</p>",
+     "normalizedtitle": "Google Chrome"
+    },
+    {
+     "type": "standard",
+     "title": "網頁瀏覽器的使用分佈",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">網頁瀏覽器的使用分佈</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1191189",
+     "titles": {
+      "canonical": "網頁瀏覽器的使用分佈",
+      "normalized": "網頁瀏覽器的使用分佈",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">網頁瀏覽器的使用分佈</span></span>"
+     },
+     "pageid": 698199,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89549267",
+     "tid": "a380d870-f9f5-11f1-9972-c0dae80cbeec",
+     "timestamp": "2025-10-16T09:38:08Z",
+     "description": "網頁瀏覽器的相對市場採用率",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E9%A0%81%E7%80%8F%E8%A6%BD%E5%99%A8%E7%9A%84%E4%BD%BF%E7%94%A8%E5%88%86%E4%BD%88",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E9%A0%81%E7%80%8F%E8%A6%BD%E5%99%A8%E7%9A%84%E4%BD%BF%E7%94%A8%E5%88%86%E4%BD%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E9%A0%81%E7%80%8F%E8%A6%BD%E5%99%A8%E7%9A%84%E4%BD%BF%E7%94%A8%E5%88%86%E4%BD%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B6%B2%E9%A0%81%E7%80%8F%E8%A6%BD%E5%99%A8%E7%9A%84%E4%BD%BF%E7%94%A8%E5%88%86%E4%BD%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E9%A0%81%E7%80%8F%E8%A6%BD%E5%99%A8%E7%9A%84%E4%BD%BF%E7%94%A8%E5%88%86%E4%BD%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%B6%B2%E9%A0%81%E7%80%8F%E8%A6%BD%E5%99%A8%E7%9A%84%E4%BD%BF%E7%94%A8%E5%88%86%E4%BD%88",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E9%A0%81%E7%80%8F%E8%A6%BD%E5%99%A8%E7%9A%84%E4%BD%BF%E7%94%A8%E5%88%86%E4%BD%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B6%B2%E9%A0%81%E7%80%8F%E8%A6%BD%E5%99%A8%E7%9A%84%E4%BD%BF%E7%94%A8%E5%88%86%E4%BD%88"
+      }
+     },
+     "extract": "瀏覽器使用率，係指在特定期間內或某個特定時間點，各個網頁瀏覽器使用者數量的比例。例如，當Chrome的使用率有40%，那就意味著該網站有40%的使用者正在使用Chrome。瀏覽器的使用率會因為統計時間和地區而有所差異。\n",
+     "extract_html": "<p><b>瀏覽器使用率</b>，係指在特定期間內或某個特定時間點，各個網頁瀏覽器使用者數量的比例。例如，當Chrome的使用率有40%，那就意味著該網站有40%的使用者正在使用Chrome。瀏覽器的使用率會因為統計時間和地區而有所差異。\n</p>",
+     "normalizedtitle": "網頁瀏覽器的使用分佈"
+    }
+   ],
+   "year": 2008
+  },
+  {
+   "text": "大日本帝國和同盟國代表在美國上簽署《》（圖），第二次世界大戰正式結束。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1945年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1945年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5240",
+     "titles": {
+      "canonical": "1945年",
+      "normalized": "1945年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1945年</span></span>"
+     },
+     "pageid": 18474,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95861647",
+     "tid": "072dca50-f8b0-11f1-8800-14136cfc66be",
+     "timestamp": "2026-11-27T12:52:57Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1945%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1945%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1945%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1945%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1945年"
+    },
+    {
+     "type": "standard",
+     "title": "大日本帝国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大日本帝国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q188712",
+     "titles": {
+      "canonical": "大日本帝国",
+      "normalized": "大日本帝国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大日本帝国</span></span>"
+     },
+     "pageid": 104197,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Japan_%281870%E2%80%931999%29.svg/langzh-330px-Flag_of_Japan_%281870%E2%80%931999%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 231
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Japan_%281870%E2%80%931999%29.svg/langzh-1280px-Flag_of_Japan_%281870%E2%80%931999%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 700
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96123762",
+     "tid": "1da8abb0-faf9-11f1-9633-e208d766bd72",
+     "timestamp": "2026-12-16T16:00:29Z",
+     "description": "自1868年到1947年間日本政权",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E6%97%A5%E6%9C%AC%E5%B8%9D%E5%9B%BD"
+      }
+     },
+     "extract": "大日本帝國，又稱日本帝國，是日本在1936年至1947年間所使用的國號，在法律上的使用最早出現於1889年公佈的《大日本帝國憲法》，在1936年後才成為日本官方文件上的通用國號。而在日本歷史分期中，此詞用來指稱1868年幕府倒臺至1947年《日本國憲法》施行之間，處於天皇掌握政治實權之「帝國」格局的日本，為期約79年。\n",
+     "extract_html": "<p><b>大日本帝國</b>，又稱<b>日本帝國</b>，是日本在1936年至1947年間所使用的國號，在法律上的使用最早出現於1889年公佈的《大日本帝國憲法》，在1936年後才成為日本官方文件上的通用國號。而在日本歷史分期中，此詞用來指稱1868年幕府倒臺至1947年《日本國憲法》施行之間，處於天皇掌握政治實權之「帝國」格局的日本，為期約79年。\n</p>",
+     "normalizedtitle": "大日本帝国"
+    },
+    {
+     "type": "standard",
+     "title": "同盟國_(第二次世界大戰)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">同盟國 (第二次世界大戰)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q329888",
+     "titles": {
+      "canonical": "同盟國_(第二次世界大戰)",
+      "normalized": "同盟國 (第二次世界大戰)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">同盟國 (第二次世界大戰)</span></span>"
+     },
+     "pageid": 248266,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Map_of_participants_in_World_War_II.png/330px-Map_of_participants_in_World_War_II.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 139
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/21/Map_of_participants_in_World_War_II.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1480,
+      "height": 625
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96163150",
+     "tid": "1cad4fa0-fd05-11f1-ae8b-abca7447025f",
+     "timestamp": "2026-12-19T14:18:08Z",
+     "description": "第二次世界大戰中的戰勝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%8C%E7%9B%9F%E5%9C%8B_(%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%B0)"
+      }
+     },
+     "extract": "同盟國 是第二次世界大戰期間為對抗軸心國而成立的國際军事同盟，其中「四警察」，即英國、蘇聯、美國和中華民國為主要成員國。此同盟在苏联、中国大陆等国又稱「反法西斯同盟」。\n",
+     "extract_html": "<p><b>同盟國</b> 是第二次世界大戰期間為對抗軸心國而成立的國際军事同盟，其中「四警察」，即英國、蘇聯、美國和中華民國為主要成員國。此同盟在苏联、中国大陆等国又稱「<b>反法西斯同盟</b>」。\n</p>",
+     "normalizedtitle": "同盟國 (第二次世界大戰)"
+    },
+    {
+     "type": "standard",
+     "title": "密蘇里號戰艦_(BB-63)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">密蘇里號戰艦 (BB-63)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q272560",
+     "titles": {
+      "canonical": "密蘇里號戰艦_(BB-63)",
+      "normalized": "密蘇里號戰艦 (BB-63)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">密蘇里號戰艦 (BB-63)</span></span>"
+     },
+     "pageid": 319279,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Missouri_post_refit.JPG/330px-Missouri_post_refit.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 238
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Missouri_post_refit.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 803,
+      "height": 578
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94732053",
+     "tid": "2d1e61d0-fc38-11f1-b87b-031ac73fef77",
+     "timestamp": "2026-10-03T13:08:44Z",
+     "description": "美国海军",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 21.36222222,
+      "lon": -157.95333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AF%86%E8%98%87%E9%87%8C%E8%99%9F%E6%88%B0%E8%89%A6_(BB-63)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AF%86%E8%98%87%E9%87%8C%E8%99%9F%E6%88%B0%E8%89%A6_(BB-63)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AF%86%E8%98%87%E9%87%8C%E8%99%9F%E6%88%B0%E8%89%A6_(BB-63)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AF%86%E8%98%87%E9%87%8C%E8%99%9F%E6%88%B0%E8%89%A6_(BB-63)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AF%86%E8%98%87%E9%87%8C%E8%99%9F%E6%88%B0%E8%89%A6_(BB-63)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AF%86%E8%98%87%E9%87%8C%E8%99%9F%E6%88%B0%E8%89%A6_(BB-63)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AF%86%E8%98%87%E9%87%8C%E8%99%9F%E6%88%B0%E8%89%A6_(BB-63)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AF%86%E8%98%87%E9%87%8C%E8%99%9F%E6%88%B0%E8%89%A6_(BB-63)"
+      }
+     },
+     "extract": "密蘇里號戰艦 是一艘隸屬於美國海軍的戰艦，為愛荷華級戰艦的三號艦。她是美軍第三艘以密蘇里州為名的軍艦，亦是美國海軍最後一艘建成的戰艦。是美國二戰最後一艘退役的戰艦，也因於二戰结束時被指派為受降艦而聞名於世。\n",
+     "extract_html": "<p><b>密蘇里號戰艦</b> 是一艘隸屬於美國海軍的戰艦，為愛荷華級戰艦的三號艦。她是美軍第三艘以密蘇里州為名的軍艦，亦是美國海軍最後一艘建成的戰艦。是美國二戰最後一艘退役的戰艦，也因於二戰结束時被指派為受降艦而聞名於世。\n</p>",
+     "normalizedtitle": "密蘇里號戰艦 (BB-63)"
+    },
+    {
+     "type": "standard",
+     "title": "降伏文書",
+     "displaytitle": "降伏文書",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q665554",
+     "titles": {
+      "canonical": "降伏文書",
+      "normalized": "降伏文書",
+      "display": "降伏文書"
+     },
+     "pageid": 132300,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Surrender_of_Japan_-_USS_Missouri.jpg/330px-Surrender_of_Japan_-_USS_Missouri.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 259
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Surrender_of_Japan_-_USS_Missouri.jpg/3840px-Surrender_of_Japan_-_USS_Missouri.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5748,
+      "height": 4504
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95697886",
+     "tid": "01aab470-fb86-11f1-8bfc-50b556fdd7b0",
+     "timestamp": "2026-11-19T10:22:30Z",
+     "description": "第二次世界大战末期日本向同盟國投降所互相簽署的文件",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%99%8D%E4%BC%8F%E6%96%87%E6%9B%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%99%8D%E4%BC%8F%E6%96%87%E6%9B%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%99%8D%E4%BC%8F%E6%96%87%E6%9B%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%99%8D%E4%BC%8F%E6%96%87%E6%9B%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%99%8D%E4%BC%8F%E6%96%87%E6%9B%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%99%8D%E4%BC%8F%E6%96%87%E6%9B%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%99%8D%E4%BC%8F%E6%96%87%E6%9B%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%99%8D%E4%BC%8F%E6%96%87%E6%9B%B8"
+      }
+     },
+     "extract": "《降伏文書》 全称《日本政府向同盟国投降降书》 是一份正式确认日本帝国投降的书面协议，标志着第二次世界大战敌对行动的结束。该投降书由日本帝国代表与同盟国代表共同签署。签署仪式于1945年9月2日在停泊于东京湾的美国战列舰“密苏里”号甲板上举行。签署协议的同盟国包括美利坚合众国、中华民国、大不列颠及北爱尔兰联合王国、苏维埃社会主义共和国联盟、澳大利亚联邦、加拿大自治领、法兰西共和国临时政府、荷兰王国以及新西兰自治领。\n",
+     "extract_html": "<p>《<b>降伏文書</b>》 全称《<b>日本政府向同盟国投降降书</b>》 是一份正式确认日本帝国投降的书面协议，标志着第二次世界大战敌对行动的结束。该投降书由日本帝国代表与同盟国代表共同签署。签署仪式于1945年9月2日在停泊于东京湾的美国战列舰“密苏里”号甲板上举行。签署协议的同盟国包括美利坚合众国、中华民国、大不列颠及北爱尔兰联合王国、苏维埃社会主义共和国联盟、澳大利亚联邦、加拿大自治领、法兰西共和国临时政府、荷兰王国以及新西兰自治领。\n</p>",
+     "normalizedtitle": "降伏文書"
+    },
+    {
+     "type": "standard",
+     "title": "第二次世界大战",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第二次世界大战</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q362",
+     "titles": {
+      "canonical": "第二次世界大战",
+      "normalized": "第二次世界大战",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第二次世界大战</span></span>"
+     },
+     "pageid": 305,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/World_War_II_Infobox_collage_%281%29.png/330px-World_War_II_Infobox_collage_%281%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 497
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d4/World_War_II_Infobox_collage_%281%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1447
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96148742",
+     "tid": "b08aef50-fdb1-11f1-a5e7-e4e04a161a70",
+     "timestamp": "2026-12-18T15:45:31Z",
+     "description": "1939年—1945年全球軍事衝突",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%98"
+      }
+     },
+     "extract": "第二次世界大戰是1939年至1945年發生的全球軍事衝突，交戰雙方分為同盟國和軸心國，涉及彼時大多數國家。這場戰爭是歷史上規模最大的戰爭，導致6,000萬至7,500萬人死亡，其中上千萬人死於屠殺、飢荒、疾病和種族滅絕。戰爭末期，同盟國佔領德國、奧地利、日本和朝鮮等地，德日軍政領導人因戰爭罪受審。\n",
+     "extract_html": "<p><b>第二次世界大戰</b>是1939年至1945年發生的全球軍事衝突，交戰雙方分為同盟國和軸心國，涉及彼時大多數國家。這場戰爭是歷史上規模最大的戰爭，導致6,000萬至7,500萬人死亡，其中上千萬人死於屠殺、飢荒、疾病和種族滅絕。戰爭末期，同盟國佔領德國、奧地利、日本和朝鮮等地，德日軍政領導人因戰爭罪受審。\n</p>",
+     "normalizedtitle": "第二次世界大战"
+    }
+   ],
+   "year": 1945
+  },
+  {
+   "text": "普魯士軍隊在色當會戰中俘虜法國皇帝，法蘭西第二帝國隨後遭到推翻。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1870年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1870年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7741",
+     "titles": {
+      "canonical": "1870年",
+      "normalized": "1870年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1870年</span></span>"
+     },
+     "pageid": 15399,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93369035",
+     "tid": "f8d5f5d0-fbda-11f1-b33f-7c0c45675d41",
+     "timestamp": "2026-07-08T14:04:07Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1870%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1870%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1870%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1870%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1870%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1870%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1870%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1870%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1870年"
+    },
+    {
+     "type": "standard",
+     "title": "色當之戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">色當之戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q156681",
+     "titles": {
+      "canonical": "色當之戰",
+      "normalized": "色當之戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">色當之戰</span></span>"
+     },
+     "pageid": 597864,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Battle_of_Sedan_Bd._14_1890_%28128642685%29.jpg/330px-Battle_of_Sedan_Bd._14_1890_%28128642685%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 256
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Battle_of_Sedan_Bd._14_1890_%28128642685%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2076,
+      "height": 1612
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94753407",
+     "tid": "a757fb50-f9f9-11f1-b4f0-ac010ab63467",
+     "timestamp": "2026-10-04T13:21:14Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%B2%E7%95%B6%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%89%B2%E7%95%B6%E4%B9%8B%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%B2%E7%95%B6%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%B2%E7%95%B6%E4%B9%8B%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%B2%E7%95%B6%E4%B9%8B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%89%B2%E7%95%B6%E4%B9%8B%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%B2%E7%95%B6%E4%B9%8B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%B2%E7%95%B6%E4%B9%8B%E6%88%B0"
+      }
+     },
+     "extract": "色当之戰 為普法战争之中最具決定性的一場會戰，发生于1870年9月1日，结果為法軍慘敗、德军大獲全勝，大量法軍被俘，連法皇拿破仑三世本人亦淪為階下囚。虽然德军仍需要与即時重組的法国政府作战，但此战实际上已经决定了在普法战争中普鲁士及其盟军的胜利。\n",
+     "extract_html": "<p><b>色当之戰</b> 為普法战争之中最具決定性的一場會戰，发生于1870年9月1日，结果為法軍慘敗、德军大獲全勝，大量法軍被俘，連法皇拿破仑三世本人亦淪為階下囚。虽然德军仍需要与即時重組的法国政府作战，但此战实际上已经决定了在普法战争中普鲁士及其盟军的胜利。\n</p>",
+     "normalizedtitle": "色當之戰"
+    },
+    {
+     "type": "standard",
+     "title": "拿破仑三世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拿破仑三世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7721",
+     "titles": {
+      "canonical": "拿破仑三世",
+      "normalized": "拿破仑三世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拿破仑三世</span></span>"
+     },
+     "pageid": 109153,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Napol%C3%A9on_III_par_Jean_Hippolyte_Flandrin.jpg/330px-Napol%C3%A9on_III_par_Jean_Hippolyte_Flandrin.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 479
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Napol%C3%A9on_III_par_Jean_Hippolyte_Flandrin.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1359,
+      "height": 1973
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96171563",
+     "tid": "43572670-fd97-11f1-a53a-ec842869ec86",
+     "timestamp": "2026-12-20T10:56:24Z",
+     "description": "法蘭西第二帝國皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%89%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%89%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%89%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%89%E4%B8%96"
+      }
+     },
+     "extract": "拿破崙三世，即夏尔·路易·拿破仑·波拿巴，法兰西第二共和国唯一一位总统及法兰西第二帝国唯一一位皇帝，荷兰国王路易·波拿巴与奥坦丝王后之子，亦是拿破仑一世的侄子和波拿巴家族继承人。1848年拿破仑三世当选成为法国第一位民选总统，在尝试修宪连任失败后，他于1851年发动政变夺取最高权力，并在次年，亦即拿破仑一世登基第48周年加冕为法国人的皇帝，建立法兰西第二帝国。\n",
+     "extract_html": "<p><b>拿破崙三世</b>，即<b>夏尔·路易·拿破仑·波拿巴</b>，法兰西第二共和国唯一一位总统及法兰西第二帝国唯一一位皇帝，荷兰国王路易·波拿巴与奥坦丝王后之子，亦是拿破仑一世的侄子和波拿巴家族继承人。1848年拿破仑三世当选成为法国第一位民选总统，在尝试修宪连任失败后，他于1851年发动政变夺取最高权力，并在次年，亦即拿破仑一世登基第48周年加冕为法国人的皇帝，建立法兰西第二帝国。\n</p>",
+     "normalizedtitle": "拿破仑三世"
+    },
+    {
+     "type": "standard",
+     "title": "法蘭西第二帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法蘭西第二帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q71092",
+     "titles": {
+      "canonical": "法蘭西第二帝國",
+      "normalized": "法蘭西第二帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">法蘭西第二帝國</span></span>"
+     },
+     "pageid": 209080,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-330px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/langzh-960px-Flag_of_France.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96145380",
+     "tid": "428fb3d0-fcff-11f1-8fa3-31060404702e",
+     "timestamp": "2026-12-18T09:56:30Z",
+     "description": "拿破崙三世時期的法國（1852年–1870年）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%AC%AC%E4%BA%8C%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%AC%AC%E4%BA%8C%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%AC%AC%E4%BA%8C%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E8%98%AD%E8%A5%BF%E7%AC%AC%E4%BA%8C%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%AC%AC%E4%BA%8C%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%AC%AC%E4%BA%8C%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%95%E8%98%AD%E8%A5%BF%E7%AC%AC%E4%BA%8C%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%95%E8%98%AD%E8%A5%BF%E7%AC%AC%E4%BA%8C%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "法蘭西第二帝國，正式名稱為法蘭西帝國，是法國於1852年至1870年的帝國政权，由法蘭西第二共和國總統路易-拿破崙·波拿巴建立。這段時期，法國在基礎建設和經濟發展方面取得了顯著成就，並重新確立了在歐洲的主導地位。\n",
+     "extract_html": "<p><b>法蘭西第二帝國</b>，正式名稱為<b>法蘭西帝國</b>，是法國於1852年至1870年的帝國政权，由法蘭西第二共和國總統路易-拿破崙·波拿巴建立。這段時期，法國在基礎建設和經濟發展方面取得了顯著成就，並重新確立了在歐洲的主導地位。\n</p>",
+     "normalizedtitle": "法蘭西第二帝國"
+    },
+    {
+     "type": "standard",
+     "title": "普法戰爭",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">普法戰爭</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q46083",
+     "titles": {
+      "canonical": "普法戰爭",
+      "normalized": "普法戰爭",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">普法戰爭</span></span>"
+     },
+     "pageid": 1519012,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alfred_Dehodencq_-_Le_d%C3%A9part_des_mobiles%2C_en_juillet_1870_-_P2834_-_Mus%C3%A9e_Carnavalet.jpg/330px-Alfred_Dehodencq_-_Le_d%C3%A9part_des_mobiles%2C_en_juillet_1870_-_P2834_-_Mus%C3%A9e_Carnavalet.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 228
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Alfred_Dehodencq_-_Le_d%C3%A9part_des_mobiles%2C_en_juillet_1870_-_P2834_-_Mus%C3%A9e_Carnavalet.jpg/3840px-Alfred_Dehodencq_-_Le_d%C3%A9part_des_mobiles%2C_en_juillet_1870_-_P2834_-_Mus%C3%A9e_Carnavalet.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5730,
+      "height": 3958
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95867818",
+     "tid": "61069080-fd05-11f1-8222-921df1f6370c",
+     "timestamp": "2026-11-27T23:22:41Z",
+     "description": "普魯士王國與法蘭西第二帝國於1870-1871年爆發的戰爭，也是德意志帝國統一前的最後一場戰爭",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%99%AE%E6%B3%95%E6%88%B0%E7%88%AD"
+      }
+     },
+     "extract": "普法戰爭，法国稱1870年法德戰爭，在德國稱德法戰爭，是一場在普魯士王國與法蘭西第二帝國之間爆發的戰爭，雙方的目标是爭奪歐洲西部的陸上霸權。这场战争是德國統一運動中的第三場也是最後一場戰爭，最終普魯士大獲全勝，以建立起統一的德意志帝國而告終。\n",
+     "extract_html": "<p><b>普法戰爭</b>，法国稱<b>1870年法德戰爭</b>，在德國稱<b>德法戰爭</b>，是一場在普魯士王國與法蘭西第二帝國之間爆發的戰爭，雙方的目标是爭奪歐洲西部的陸上霸權。这场战争是德國統一運動中的第三場也是最後一場戰爭，最終普魯士大獲全勝，以建立起統一的德意志帝國而告終。\n</p>",
+     "normalizedtitle": "普法戰爭"
+    }
+   ],
+   "year": 1870
+  },
+  {
+   "text": "英國首都倫敦發生該城市歷史上最為嚴重的火災，其中舊聖保羅座堂等大片建築遭到燒毀。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1666年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1666年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7585",
+     "titles": {
+      "canonical": "1666年",
+      "normalized": "1666年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1666年</span></span>"
+     },
+     "pageid": 15189,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856821",
+     "tid": "5fd57dc0-f8d7-11f1-b34e-a96fa077fe63",
+     "timestamp": "2026-05-30T15:18:00Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1666%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1666%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1666%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1666%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1666%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1666%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1666%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1666%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1666年"
+    },
+    {
+     "type": "standard",
+     "title": "伦敦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦敦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q84",
+     "titles": {
+      "canonical": "伦敦",
+      "normalized": "伦敦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦敦</span></span>"
+     },
+     "pageid": 3443,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/London_from_a_hot_air_balloon.jpg/330px-London_from_a_hot_air_balloon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 224
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/London_from_a_hot_air_balloon.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3816,
+      "height": 2592
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93999849",
+     "tid": "79a261c0-fdbc-11f1-8325-9a16fd4f2a85",
+     "timestamp": "2026-08-22T15:30:48Z",
+     "description": "英國的首都與最大城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%A6%E6%95%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%A6%E6%95%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%A6%E6%95%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%A6%E6%95%A6"
+      }
+     },
+     "extract": "伦敦 是英国首都，也是英國最大都市以及其構成國英格蘭的首府，總人口約8,866,180人。位于泰晤士河流域，于公元50年由罗马人建立，当名为「伦蒂尼恩」，在此后两个世纪内为这一地区最重要的定居点之一。伦敦的历史核心区——倫敦市一直维持其中世纪的界限，面积606.95平方英里（1,572.0平方公里）；自19世纪起，“伦敦”一称亦用于指稱围绕这一核心区发展的周围地带。这一城区集合自1965年起构成大倫敦行政区，由32個倫敦自治市鎮加上倫敦市組成，由倫敦市長（大倫敦市長）及伦敦议会管辖，為英格蘭的大區之一；其中僅有倫敦市、西敏市等2個市鎮擁有法定的城市地位。\n",
+     "extract_html": "<p><b>伦敦</b> 是英国首都，也是英國最大都市以及其構成國英格蘭的首府，總人口約8,866,180人。位于泰晤士河流域，于公元50年由罗马人建立，当名为「伦蒂尼恩」，在此后两个世纪内为这一地区最重要的定居点之一。伦敦的历史核心区——倫敦市一直维持其中世纪的界限，面积606.95平方英里（1,572.0平方公里）；自19世纪起，“伦敦”一称亦用于指稱围绕这一核心区发展的周围地带。这一城区集合自1965年起构成大倫敦行政区，由32個倫敦自治市鎮加上倫敦市組成，由倫敦市長（大倫敦市長）及伦敦议会管辖，為英格蘭的大區之一；其中僅有倫敦市、西敏市等2個市鎮擁有法定的城市地位。\n</p>",
+     "normalizedtitle": "伦敦"
+    },
+    {
+     "type": "standard",
+     "title": "倫敦大火",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">倫敦大火</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q164679",
+     "titles": {
+      "canonical": "倫敦大火",
+      "normalized": "倫敦大火",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">倫敦大火</span></span>"
+     },
+     "pageid": 434968,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Big_Ben_Clear_Skies.JPG/330px-Big_Ben_Clear_Skies.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 498
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Big_Ben_Clear_Skies.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3264,
+      "height": 4928
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94311555",
+     "tid": "b158d040-f817-11f1-95e3-857744b951f5",
+     "timestamp": "2026-09-12T06:44:35Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%A4%A7%E7%81%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%A4%A7%E7%81%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%A4%A7%E7%81%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%80%AB%E6%95%A6%E5%A4%A7%E7%81%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%A4%A7%E7%81%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%80%AB%E6%95%A6%E5%A4%A7%E7%81%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%80%AB%E6%95%A6%E5%A4%A7%E7%81%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%80%AB%E6%95%A6%E5%A4%A7%E7%81%AB"
+      }
+     },
+     "extract": "1666年倫敦大火 是英國倫敦歷史上最嚴重的火災，火勢自儒略曆9月2日（星期日）開始蔓延，至9月5日（星期三）才撲滅。火災燒毀了不列顛尼亞城牆內的中世紀倫敦市建築，並直逼貴族勢力範圍西敏市、查理二世的懷特霍爾宮和許多近郊貧民區，但幸及時獲得控制。火災損失包括13200戶住宅、87座教區教堂、聖保羅大教堂以及多數市政府建築，估計造成城市8萬人口之中的7萬居民無家可歸。火災的死亡人數已不可考，但傳統上推測傷亡甚少。然而，出現了挑戰此推想的觀點，認為貧民和中產階級的死亡人數並未列入紀錄，且火災可能焚毀了受害者的屍首，才沒有留下易於辨認的遺體。\n",
+     "extract_html": "<p><b>1666年倫敦大火</b> 是英國倫敦歷史上最嚴重的火災，火勢自儒略曆9月2日（星期日）開始蔓延，至9月5日（星期三）才撲滅。火災燒毀了不列顛尼亞城牆內的中世紀倫敦市建築，並直逼貴族勢力範圍西敏市、查理二世的懷特霍爾宮和許多近郊貧民區，但幸及時獲得控制。火災損失包括13200戶住宅、87座教區教堂、聖保羅大教堂以及多數市政府建築，估計造成城市8萬人口之中的7萬居民無家可歸。火災的死亡人數已不可考，但傳統上推測傷亡甚少。然而，出現了挑戰此推想的觀點，認為貧民和中產階級的死亡人數並未列入紀錄，且火災可能焚毀了受害者的屍首，才沒有留下易於辨認的遺體。\n</p>",
+     "normalizedtitle": "倫敦大火"
+    },
+    {
+     "type": "standard",
+     "title": "舊聖保羅座堂",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">舊聖保羅座堂</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2576524",
+     "titles": {
+      "canonical": "舊聖保羅座堂",
+      "normalized": "舊聖保羅座堂",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">舊聖保羅座堂</span></span>"
+     },
+     "pageid": 4479335,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Old_St_Paul%27s_Cathedral_photographic_reconstruction.jpg/330px-Old_St_Paul%27s_Cathedral_photographic_reconstruction.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 587
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/72/Old_St_Paul%27s_Cathedral_photographic_reconstruction.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1781,
+      "height": 3169
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92831184",
+     "tid": "46af0e20-f930-11f1-946f-ce9293705ffa",
+     "timestamp": "2026-05-28T17:48:11Z",
+     "coordinates": {
+      "lat": 51.51361111,
+      "lon": -0.09833333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%81%96%E4%BF%9D%E7%BE%85%E5%BA%A7%E5%A0%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%81%96%E4%BF%9D%E7%BE%85%E5%BA%A7%E5%A0%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%81%96%E4%BF%9D%E7%BE%85%E5%BA%A7%E5%A0%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%88%8A%E8%81%96%E4%BF%9D%E7%BE%85%E5%BA%A7%E5%A0%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%81%96%E4%BF%9D%E7%BE%85%E5%BA%A7%E5%A0%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%88%8A%E8%81%96%E4%BF%9D%E7%BE%85%E5%BA%A7%E5%A0%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%81%96%E4%BF%9D%E7%BE%85%E5%BA%A7%E5%A0%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%88%8A%E8%81%96%E4%BF%9D%E7%BE%85%E5%BA%A7%E5%A0%82"
+      }
+     },
+     "extract": "舊聖保羅座堂 是中世紀時期位於倫敦市的一座教堂，修建於1087年至1314年期間，是拉得蓋特山的第四座教堂。教堂的修建工作耗時200年以上，是當時世界最長的和最高的教堂之一。16世紀時期，教堂已經嚴重老化。1666年，教堂先被雷擊摧毀了中央尖塔，後毀於倫敦大火。之後倫敦修建了新的聖保羅座堂。\n",
+     "extract_html": "<p><b>舊聖保羅座堂</b> 是中世紀時期位於倫敦市的一座教堂，修建於1087年至1314年期間，是拉得蓋特山的第四座教堂。教堂的修建工作耗時200年以上，是當時世界最長的和最高的教堂之一。16世紀時期，教堂已經嚴重老化。1666年，教堂先被雷擊摧毀了中央尖塔，後毀於倫敦大火。之後倫敦修建了新的聖保羅座堂。\n</p>",
+     "normalizedtitle": "舊聖保羅座堂"
+    }
+   ],
+   "year": 1666
+  },
+  {
+   "text": "屋大維的羅馬共和國軍隊在亞克興戰役戰勝和埃及女王的聯軍。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "前31年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">前31年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q38170",
+     "titles": {
+      "canonical": "前31年",
+      "normalized": "前31年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">前31年</span></span>"
+     },
+     "pageid": 38203,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92624615",
+     "tid": "d7868c80-f899-11f1-9a0c-49319ec80468",
+     "timestamp": "2026-05-11T22:34:28Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%89%8D31%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%89%8D31%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%89%8D31%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%89%8D31%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%89%8D31%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%89%8D31%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%89%8D31%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%89%8D31%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "前31年"
+    },
+    {
+     "type": "standard",
+     "title": "奥古斯都",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥古斯都</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1405",
+     "titles": {
+      "canonical": "奥古斯都",
+      "normalized": "奥古斯都",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奥古斯都</span></span>"
+     },
+     "pageid": 25762,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Augustus_of_Prima_Porta.jpg/330px-Augustus_of_Prima_Porta.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 495
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Augustus_of_Prima_Porta.jpg/3840px-Augustus_of_Prima_Porta.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5437,
+      "height": 8156
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95734179",
+     "tid": "99e96470-f839-11f1-8097-be1d09acf9f1",
+     "timestamp": "2026-11-21T05:53:40Z",
+     "description": "尤利乌斯-克劳狄王朝的創始人和羅馬帝國的第一位皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8F%A4%E6%96%AF%E9%83%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8F%A4%E6%96%AF%E9%83%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8F%A4%E6%96%AF%E9%83%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E5%8F%A4%E6%96%AF%E9%83%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8F%A4%E6%96%AF%E9%83%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A5%E5%8F%A4%E6%96%AF%E9%83%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8F%A4%E6%96%AF%E9%83%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A5%E5%8F%A4%E6%96%AF%E9%83%BD"
+      }
+     },
+     "extract": "奥古斯都，本名盖乌斯·屋大維·圖里努斯，羅馬帝國開國皇帝，通稱奧古斯都或亞古士督。前8年，罗马历的Sextilis改以他的名字命名，是英语8月（August）名称的来源。14年他去世后，罗马元老院决定将他列入“神”的行列。\n",
+     "extract_html": "<p><b>奥古斯都</b>，本名<b>盖乌斯·屋大維·圖里努斯</b>，羅馬帝國開國皇帝，通稱奧古斯都或亞古士督。前8年，罗马历的Sextilis改以他的名字命名，是英语8月（August）名称的来源。14年他去世后，罗马元老院决定将他列入“神”的行列。\n</p>",
+     "normalizedtitle": "奥古斯都"
+    },
+    {
+     "type": "standard",
+     "title": "罗马共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">罗马共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17167",
+     "titles": {
+      "canonical": "罗马共和国",
+      "normalized": "罗马共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">罗马共和国</span></span>"
+     },
+     "pageid": 119960,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Roman_Empire.svg/langzh-330px-Flag_of_the_Roman_Empire.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 298
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Flag_of_the_Roman_Empire.svg/langzh-250px-Flag_of_the_Roman_Empire.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 245,
+      "height": 221
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94168564",
+     "tid": "ba520260-fd4a-11f1-9408-5afef0aec0f9",
+     "timestamp": "2026-09-03T03:27:02Z",
+     "description": "古羅馬的共和時期",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%97%E9%A9%AC%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "羅馬共和國，又稱元老院與羅馬人民，是公元前509年—公元前27年存在的羅馬文明國家，前接羅馬王政時期、後接羅馬帝國。公元前44年尤利烏斯·凱撒擔任終身獨裁官時，共和國面積達到鼎盛，但共和體制名存實亡；至公元前27年屋大維成爲奧古斯都後，羅馬文明進入帝政時期。\n",
+     "extract_html": "<p><b>羅馬共和國</b>，又稱<b>元老院與羅馬人民</b>，是公元前509年—公元前27年存在的羅馬文明國家，前接羅馬王政時期、後接羅馬帝國。公元前44年尤利烏斯·凱撒擔任終身獨裁官時，共和國面積達到鼎盛，但共和體制名存實亡；至公元前27年屋大維成爲奧古斯都後，羅馬文明進入帝政時期。\n</p>",
+     "normalizedtitle": "罗马共和国"
+    },
+    {
+     "type": "standard",
+     "title": "亚克兴海战",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚克兴海战</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q160387",
+     "titles": {
+      "canonical": "亚克兴海战",
+      "normalized": "亚克兴海战",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚克兴海战</span></span>"
+     },
+     "pageid": 772010,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Castro_Battle_of_Actium.jpg/330px-Castro_Battle_of_Actium.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 232
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/95/Castro_Battle_of_Actium.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1600,
+      "height": 1125
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94602025",
+     "tid": "277cdac0-fa69-11f1-a8c1-0b17b7776f7e",
+     "timestamp": "2026-09-27T07:39:34Z",
+     "coordinates": {
+      "lat": 38.93444444,
+      "lon": 20.73861111
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%85%8B%E5%85%B4%E6%B5%B7%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%85%8B%E5%85%B4%E6%B5%B7%E6%88%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%85%8B%E5%85%B4%E6%B5%B7%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E5%85%8B%E5%85%B4%E6%B5%B7%E6%88%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%85%8B%E5%85%B4%E6%B5%B7%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%9A%E5%85%8B%E5%85%B4%E6%B5%B7%E6%88%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%85%8B%E5%85%B4%E6%B5%B7%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E5%85%8B%E5%85%B4%E6%B5%B7%E6%88%98"
+      }
+     },
+     "extract": "亚克兴海战 是羅馬共和國的馬克·安東尼與埃及托勒密王朝法老克利奧帕特拉七世聯軍跟屋大維之間一場決定性戰役。\n",
+     "extract_html": "<p><b>亚克兴海战</b> 是羅馬共和國的馬克·安東尼與埃及托勒密王朝法老克利奧帕特拉七世聯軍跟屋大維之間一場決定性戰役。\n</p>",
+     "normalizedtitle": "亚克兴海战"
+    },
+    {
+     "type": "standard",
+     "title": "马克·安东尼",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">马克·安东尼</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q51673",
+     "titles": {
+      "canonical": "马克·安东尼",
+      "normalized": "马克·安东尼",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">马克·安东尼</span></span>"
+     },
+     "pageid": 109185,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Marble_bust_of_Mark_Antony_%28Vatican_Museums%29.jpg/330px-Marble_bust_of_Mark_Antony_%28Vatican_Museums%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 431
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/19/Marble_bust_of_Mark_Antony_%28Vatican_Museums%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 1046
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95433418",
+     "tid": "1db3dc40-f7f9-11f1-9ce5-5d77d7f146f9",
+     "timestamp": "2026-11-06T21:29:45Z",
+     "description": "羅馬政治家和將軍",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%C2%B7%E5%AE%89%E4%B8%9C%E5%B0%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%C2%B7%E5%AE%89%E4%B8%9C%E5%B0%BC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%C2%B7%E5%AE%89%E4%B8%9C%E5%B0%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A9%AC%E5%85%8B%C2%B7%E5%AE%89%E4%B8%9C%E5%B0%BC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%C2%B7%E5%AE%89%E4%B8%9C%E5%B0%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A9%AC%E5%85%8B%C2%B7%E5%AE%89%E4%B8%9C%E5%B0%BC",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%C2%B7%E5%AE%89%E4%B8%9C%E5%B0%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A9%AC%E5%85%8B%C2%B7%E5%AE%89%E4%B8%9C%E5%B0%BC"
+      }
+     },
+     "extract": "马克·安东尼，古罗马政治家和军事家，出生于罗马。他是凯撒最重要的军队指挥官和管理人员之一。凯撒被刺后，他与屋大维和雷必达一起组成了后三头同盟。前33年后三头同盟分裂，前30年马克·安东尼敗於屋大維，与埃及女王克麗奧佩脫拉七世先後自杀身亡。\n",
+     "extract_html": "<p><b>马克·安东尼</b>，古罗马政治家和军事家，出生于罗马。他是凯撒最重要的军队指挥官和管理人员之一。凯撒被刺后，他与屋大维和雷必达一起组成了后三头同盟。前33年后三头同盟分裂，前30年马克·安东尼敗於屋大維，与埃及女王克麗奧佩脫拉七世先後自杀身亡。\n</p>",
+     "normalizedtitle": "马克·安东尼"
+    },
+    {
+     "type": "standard",
+     "title": "克娄巴特拉七世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克娄巴特拉七世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q635",
+     "titles": {
+      "canonical": "克娄巴特拉七世",
+      "normalized": "克娄巴特拉七世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克娄巴特拉七世</span></span>"
+     },
+     "pageid": 13742,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Cleopatra_VII%2C_dalla_via_appia_tra_ariccia_e_genzano%2C_40-30_ac_ca._02.JPG/330px-Cleopatra_VII%2C_dalla_via_appia_tra_ariccia_e_genzano%2C_40-30_ac_ca._02.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 479
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cleopatra_VII%2C_dalla_via_appia_tra_ariccia_e_genzano%2C_40-30_ac_ca._02.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1880,
+      "height": 2728
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94058724",
+     "tid": "34f9e400-f9cd-11f1-bfbf-ba6eaa1f5a0f",
+     "timestamp": "2026-08-26T23:19:45Z",
+     "description": "埃及托勒密王國末代法老",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E5%A8%84%E5%B7%B4%E7%89%B9%E6%8B%89%E4%B8%83%E4%B8%96"
+      }
+     },
+     "extract": "克麗奧佩脫拉七世，又译克娄帕特拉七世、克里奥帕特拉七世、克莱奥巴特拉七世、克利奥巴特拉七世、克利歐佩特拉七世、克麗奧佩特拉七世、克婁奧巴特七世，是希臘化時代埃及托勒密王國末代女王。\n",
+     "extract_html": "<p><b>克麗奧佩脫拉七世</b>，又译<b>克娄帕特拉七世</b>、<b>克里奥帕特拉七世</b>、<b>克莱奥巴特拉七世</b>、<b>克利奥巴特拉七世</b>、<b>克利歐佩特拉七世</b>、<b>克麗奧佩特拉七世</b>、<b>克婁奧巴特七世</b>，是希臘化時代埃及托勒密王國末代女王。\n</p>",
+     "normalizedtitle": "克娄巴特拉七世"
+    }
+   ],
+   "year": -31
+  }
+ ]
+}
