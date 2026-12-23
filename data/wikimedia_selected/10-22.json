@@ -1,0 +1,986 @@
+{
+ "selected": [
+  {
+   "text": "諾貝爾委員會宣布法國哲學家獲得諾貝爾文學獎，但之後他主動回絕獎項。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1964年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1964年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2652",
+     "titles": {
+      "canonical": "1964年",
+      "normalized": "1964年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1964年</span></span>"
+     },
+     "pageid": 30787,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96071646",
+     "tid": "fda69c40-fe41-11f1-97a5-bdb4356f2807",
+     "timestamp": "2026-12-12T08:06:46Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1964%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1964%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1964%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1964年"
+    },
+    {
+     "type": "standard",
+     "title": "諾貝爾委員會",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">諾貝爾委員會</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q46446",
+     "titles": {
+      "canonical": "諾貝爾委員會",
+      "normalized": "諾貝爾委員會",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">諾貝爾委員會</span></span>"
+     },
+     "pageid": 1439281,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Main_building_of_the_Royal_Swedish_Academy_of_Sciences_%28Kungliga_Vetenskapsakademien%29%2C_Frescati%2C_Norra_Djurg%C3%A5rden%2C_Stockholm.jpg/330px-Main_building_of_the_Royal_Swedish_Academy_of_Sciences_%28Kungliga_Vetenskapsakademien%29%2C_Frescati%2C_Norra_Djurg%C3%A5rden%2C_Stockholm.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 184
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Main_building_of_the_Royal_Swedish_Academy_of_Sciences_%28Kungliga_Vetenskapsakademien%29%2C_Frescati%2C_Norra_Djurg%C3%A5rden%2C_Stockholm.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2303,
+      "height": 1287
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "82765150",
+     "tid": "6769e730-fdf3-11f1-81d0-8d7cbd0511d3",
+     "timestamp": "2024-05-24T13:19:31Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AB%BE%E8%B2%9D%E7%88%BE%E5%A7%94%E5%93%A1%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%AB%BE%E8%B2%9D%E7%88%BE%E5%A7%94%E5%93%A1%E6%9C%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AB%BE%E8%B2%9D%E7%88%BE%E5%A7%94%E5%93%A1%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AB%BE%E8%B2%9D%E7%88%BE%E5%A7%94%E5%93%A1%E6%9C%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AB%BE%E8%B2%9D%E7%88%BE%E5%A7%94%E5%93%A1%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%AB%BE%E8%B2%9D%E7%88%BE%E5%A7%94%E5%93%A1%E6%9C%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AB%BE%E8%B2%9D%E7%88%BE%E5%A7%94%E5%93%A1%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AB%BE%E8%B2%9D%E7%88%BE%E5%A7%94%E5%93%A1%E6%9C%83"
+      }
+     },
+     "extract": "諾貝爾委員會是負責評審諾貝爾獎得獎者大部分工作的工作單位。每個諾貝爾獎各有一個委員會負責，總共有五個。\n",
+     "extract_html": "<p><b>諾貝爾委員會</b>是負責評審諾貝爾獎得獎者大部分工作的工作單位。每個諾貝爾獎各有一個委員會負責，總共有五個。\n</p>",
+     "normalizedtitle": "諾貝爾委員會"
+    },
+    {
+     "type": "standard",
+     "title": "让-保罗·萨特",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">让-保罗·萨特</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9364",
+     "titles": {
+      "canonical": "让-保罗·萨特",
+      "normalized": "让-保罗·萨特",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">让-保罗·萨特</span></span>"
+     },
+     "pageid": 7423,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Jean_Paul_Sartre_1965.jpg/330px-Jean_Paul_Sartre_1965.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 432
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Jean_Paul_Sartre_1965.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1462,
+      "height": 1914
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95810169",
+     "tid": "0df7ee50-fa3c-11f1-b021-58b07c734904",
+     "timestamp": "2026-11-25T02:07:31Z",
+     "description": "法國哲學家（1905－1980）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E4%BF%9D%E7%BD%97%C2%B7%E8%90%A8%E7%89%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E4%BF%9D%E7%BD%97%C2%B7%E8%90%A8%E7%89%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E4%BF%9D%E7%BD%97%C2%B7%E8%90%A8%E7%89%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AE%A9-%E4%BF%9D%E7%BD%97%C2%B7%E8%90%A8%E7%89%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E4%BF%9D%E7%BD%97%C2%B7%E8%90%A8%E7%89%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%AE%A9-%E4%BF%9D%E7%BD%97%C2%B7%E8%90%A8%E7%89%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E4%BF%9D%E7%BD%97%C2%B7%E8%90%A8%E7%89%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AE%A9-%E4%BF%9D%E7%BD%97%C2%B7%E8%90%A8%E7%89%B9"
+      }
+     },
+     "extract": "让-保罗·夏尔·艾马尔·萨特，法國哲學家、劇作家、小說家、編劇、政治活動家、傳記作家、文學評論家。他是存在主義、現象學哲學的關鍵人物之一，也是20世紀法國哲學及馬克思主義哲學的領軍人物之一。他的思想、學說等也影響及社會學、批判理論、後殖民理論、文學研究。儘管試圖拒絕，他還是獲得1964年諾貝爾文學獎。他總是拒絕官方榮譽，並表示「作家不應該讓自己變成一個機構」。\n",
+     "extract_html": "<p><b>让-保罗·夏尔·艾马尔·萨特</b>，法國哲學家、劇作家、小說家、編劇、政治活動家、傳記作家、文學評論家。他是存在主義、現象學哲學的關鍵人物之一，也是20世紀法國哲學及馬克思主義哲學的領軍人物之一。他的思想、學說等也影響及社會學、批判理論、後殖民理論、文學研究。儘管試圖拒絕，他還是獲得1964年諾貝爾文學獎。他總是拒絕官方榮譽，並表示「作家不應該讓自己變成一個機構」。\n</p>",
+     "normalizedtitle": "让-保罗·萨特"
+    },
+    {
+     "type": "standard",
+     "title": "诺贝尔文学奖",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">诺贝尔文学奖</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q37922",
+     "titles": {
+      "canonical": "诺贝尔文学奖",
+      "normalized": "诺贝尔文学奖",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">诺贝尔文学奖</span></span>"
+     },
+     "pageid": 10739,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/b/bd/Nobel_in_Literature.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 200,
+      "height": 200
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/b/bd/Nobel_in_Literature.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 200,
+      "height": 200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94850485",
+     "tid": "12448590-fa0f-11f1-be68-87ce542f17f0",
+     "timestamp": "2026-10-08T11:08:09Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AF%BA%E8%B4%9D%E5%B0%94%E6%96%87%E5%AD%A6%E5%A5%96"
+      }
+     },
+     "extract": "諾貝爾文學獎 是瑞典學院頒發的諾貝爾獎之一，根據阿爾弗雷德·諾貝爾的遺囑，每年表彰「在文學領域創作出具理想傾向之最佳作品者」。首屆諾貝爾文學獎於1901年頒發，瑞典學院於每年十月公布得獎者，並于12月10日，即诺贝尔逝世周年纪念日，在斯德哥尔摩颁发。\n",
+     "extract_html": "<p><b>諾貝爾文學獎</b> 是瑞典學院頒發的諾貝爾獎之一，根據阿爾弗雷德·諾貝爾的遺囑，每年表彰「在文學領域創作出具理想傾向之最佳作品者」。首屆諾貝爾文學獎於1901年頒發，瑞典學院於每年十月公布得獎者，並于12月10日，即诺贝尔逝世周年纪念日，在斯德哥尔摩颁发。\n</p>",
+     "normalizedtitle": "诺贝尔文学奖"
+    }
+   ],
+   "year": 1964
+  },
+  {
+   "text": "由於美國民眾向貸款銀行的情況蔓延至其他銀行和信託公司，造成1907年恐慌爆發。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1907年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1907年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2048",
+     "titles": {
+      "canonical": "1907年",
+      "normalized": "1907年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1907年</span></span>"
+     },
+     "pageid": 25969,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860474",
+     "tid": "feee41d0-fbac-11f1-a39d-ac9398f0ee6a",
+     "timestamp": "2026-05-31T01:20:18Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1907%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1907%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1907%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1907%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1907%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1907%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1907%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1907%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1907年"
+    },
+    {
+     "type": "standard",
+     "title": "擠提",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">擠提</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q806663",
+     "titles": {
+      "canonical": "擠提",
+      "normalized": "擠提",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">擠提</span></span>"
+     },
+     "pageid": 358497,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bank_Run_on_American_Union_Bank.jpeg/330px-Bank_Run_on_American_Union_Bank.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 259
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Bank_Run_on_American_Union_Bank.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2840,
+      "height": 2226
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90002857",
+     "tid": "79624670-fc46-11f1-84c6-d26a88b04485",
+     "timestamp": "2025-11-15T08:08:35Z",
+     "description": "銀行遭遇集中且密集的提款",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%93%A0%E6%8F%90",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%93%A0%E6%8F%90?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%93%A0%E6%8F%90?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%93%A0%E6%8F%90"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%93%A0%E6%8F%90",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%93%A0%E6%8F%90",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%93%A0%E6%8F%90?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%93%A0%E6%8F%90"
+      }
+     },
+     "extract": "挤兑 指的是銀行或金融機構被大批的存款客戶要求提款領回自有的儲金，通常發生在銀行的營運上有重大負面傳聞之時，銀行遭遇集中且密集的提款，很可能支應不及而宣告營運困難，倘若未得到其他援助或讓擠提情況減緩，則該銀行極有可能因此宣告倒閉以及信用破產。\n",
+     "extract_html": "<p><b>挤兑</b> 指的是銀行或金融機構被大批的存款客戶要求提款領回自有的儲金，通常發生在銀行的營運上有重大負面傳聞之時，銀行遭遇集中且密集的提款，很可能支應不及而宣告營運困難，倘若未得到其他援助或讓擠提情況減緩，則該銀行極有可能因此宣告倒閉以及信用破產。\n</p>",
+     "normalizedtitle": "擠提"
+    },
+    {
+     "type": "standard",
+     "title": "1907年恐慌",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1907年恐慌</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q844449",
+     "titles": {
+      "canonical": "1907年恐慌",
+      "normalized": "1907年恐慌",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1907年恐慌</span></span>"
+     },
+     "pageid": 1000709,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/1907_Panic_crop.png/330px-1907_Panic_crop.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 278
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/72/1907_Panic_crop.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1245,
+      "height": 1048
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89626545",
+     "tid": "58d65520-fea0-11f1-96ff-50a2763408a4",
+     "timestamp": "2025-10-22T10:45:11Z",
+     "description": "金融危機",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1907%E5%B9%B4%E6%81%90%E6%85%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/1907%E5%B9%B4%E6%81%90%E6%85%8C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1907%E5%B9%B4%E6%81%90%E6%85%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1907%E5%B9%B4%E6%81%90%E6%85%8C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1907%E5%B9%B4%E6%81%90%E6%85%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1907%E5%B9%B4%E6%81%90%E6%85%8C",
+       "edit": "https://zh.wikipedia.org/wiki/1907%E5%B9%B4%E6%81%90%E6%85%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1907%E5%B9%B4%E6%81%90%E6%85%8C"
+      }
+     },
+     "extract": "1907美国的金融大恐慌，也被称为1907年美國银行危机或尼克伯克危机。这场金融危机持续了三周，十月中旬危机爆发时纽约证券交易所的股价相比去年峰值下跌了50%。经济衰退引发了恐慌，出现了很多对银行和信托公司的挤兑事件。随着大量州、地方银行和企业纷纷倒闭，恐慌蔓延到了整个国家。挤兑的主要原因是一些纽约银行的回收市场流动性以及存款人对存款丧失信心，而在投机商号不受监管的押注行为则使得形势进一步恶化。1907年10月，一次操纵“美国铜业公司”的行动失败并触发了危机。行动失败时，为操纵计划贷款的银行遭遇挤兑，此后挤兑蔓延到其他相关银行和信贷公司，一周后纽约第三大信托公司——“尼克伯克信托公司”倒闭。“尼克伯克信托公司”的分崩离析使全纽约的信贷公司都被恐惧所笼罩，因为地方银行的储备都是从纽约银行提取的。随着大量民众从地方银行提出存款，恐慌在全国范围蔓延开来。\n",
+     "extract_html": "<p><b>1907美国的金融大恐慌</b>，也被称为<b>1907年美國银行危机</b>或<b>尼克伯克危机</b>。这场金融危机持续了三周，十月中旬危机爆发时纽约证券交易所的股价相比去年峰值下跌了50%。经济衰退引发了恐慌，出现了很多对银行和信托公司的挤兑事件。随着大量州、地方银行和企业纷纷倒闭，恐慌蔓延到了整个国家。挤兑的主要原因是一些纽约银行的回收市场流动性以及存款人对存款丧失信心，而在投机商号不受监管的押注行为则使得形势进一步恶化。1907年10月，一次操纵“美国铜业公司”的行动失败并触发了危机。行动失败时，为操纵计划贷款的银行遭遇挤兑，此后挤兑蔓延到其他相关银行和信贷公司，一周后纽约第三大信托公司——“尼克伯克信托公司”倒闭。“尼克伯克信托公司”的分崩离析使全纽约的信贷公司都被恐惧所笼罩，因为地方银行的储备都是从纽约银行提取的。随着大量民众从地方银行提出存款，恐慌在全国范围蔓延开来。\n</p>",
+     "normalizedtitle": "1907年恐慌"
+    }
+   ],
+   "year": 1907
+  },
+  {
+   "text": "美國發明家發現使用碳絲的電燈泡（圖）能獲得最佳效果，時間長達13個小時。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1879年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1879年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7783",
+     "titles": {
+      "canonical": "1879年",
+      "normalized": "1879年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1879年</span></span>"
+     },
+     "pageid": 15408,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92341467",
+     "tid": "6efc5ac0-fc3e-11f1-b79b-9de849fa1624",
+     "timestamp": "2026-04-19T13:49:32Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1879%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1879%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1879%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1879%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1879%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1879%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1879%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1879%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1879年"
+    },
+    {
+     "type": "standard",
+     "title": "托马斯·爱迪生",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">托马斯·爱迪生</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8743",
+     "titles": {
+      "canonical": "托马斯·爱迪生",
+      "normalized": "托马斯·爱迪生",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">托马斯·爱迪生</span></span>"
+     },
+     "pageid": 5279,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/330px-Thomas_Edison2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 422
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Thomas_Edison2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2888,
+      "height": 3696
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96089285",
+     "tid": "f5b91e10-fbdd-11f1-8bae-04780075127e",
+     "timestamp": "2026-12-13T17:57:55Z",
+     "description": "美國科學家、企業家、發明家、工程師（Thomas Edison，1847—1931）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E7%88%B1%E8%BF%AA%E7%94%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E7%88%B1%E8%BF%AA%E7%94%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E7%88%B1%E8%BF%AA%E7%94%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E7%88%B1%E8%BF%AA%E7%94%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E7%88%B1%E8%BF%AA%E7%94%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E7%88%B1%E8%BF%AA%E7%94%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E7%88%B1%E8%BF%AA%E7%94%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%89%98%E9%A9%AC%E6%96%AF%C2%B7%E7%88%B1%E8%BF%AA%E7%94%9F"
+      }
+     },
+     "extract": "托马斯·阿尔瓦·爱迪生 是美国科学家、发明家、企业家和工程师，以在白炽灯、留声机、电力配送和早期电影方面的工作闻名。其创立的爱迪生通用电气公司与竞争对手汤姆森-休斯顿电气公司合并，组建了现今的通用电气公司。爱迪生在美国共登记了1093项专利。\n",
+     "extract_html": "<p><b>托马斯·阿尔瓦·爱迪生</b> 是美国科学家、发明家、企业家和工程师，以在白炽灯、留声机、电力配送和早期电影方面的工作闻名。其创立的爱迪生通用电气公司与竞争对手汤姆森-休斯顿电气公司合并，组建了现今的通用电气公司。爱迪生在美国共登记了1093项专利。\n</p>",
+     "normalizedtitle": "托马斯·爱迪生"
+    },
+    {
+     "type": "standard",
+     "title": "碳",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">碳</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q623",
+     "titles": {
+      "canonical": "碳",
+      "normalized": "碳",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">碳</span></span>"
+     },
+     "pageid": 1340,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Diamond-and-graphite-with-scale.jpg/330px-Diamond-and-graphite-with-scale.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Diamond-and-graphite-with-scale.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 360
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997804",
+     "tid": "53719fc0-fbaf-11f1-9a75-0e6943f11136",
+     "timestamp": "2026-12-06T04:39:15Z",
+     "description": "原子序為6的化學元素",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A2%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A2%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A2%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A2%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A2%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A2%B3"
+      }
+     },
+     "extract": "碳，是一種化學元素，化學符號为C，原子序數为6，原子量為12.011 u，位於元素週期表中的IV A族，屬於非金屬。每個碳原子有四顆能夠進行鍵合的電子，因此其化合價通常為4。自然產生的碳由三種同位素組成：12C和13C為穩定同位素，而14C則具放射性，其半衰期約為5730年。碳是少數幾個自遠古就被發現的元素之一（見化學元素發現年表）。\n",
+     "extract_html": "<p><b>碳</b>，是一種化學元素，化學符號为<b>C</b>，原子序數为6，原子量為<span class=\"nowrap\">12.011 u</span>，位於元素週期表中的IV A族，屬於非金屬。每個碳原子有四顆能夠進行鍵合的電子，因此其化合價通常為4。自然產生的碳由三種同位素組成：<span><sup>12</sup>C</span>和<span><sup>13</sup>C</span>為穩定同位素，而<span><sup>14</sup>C</span>則具放射性，其半衰期約為5730年。碳是少數幾個自遠古就被發現的元素之一（見化學元素發現年表）。\n</p>",
+     "normalizedtitle": "碳"
+    },
+    {
+     "type": "standard",
+     "title": "电灯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">电灯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1318740",
+     "titles": {
+      "canonical": "电灯",
+      "normalized": "电灯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">电灯</span></span>"
+     },
+     "pageid": 167031,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Classical_spectacular_laser_effects.jpg/330px-Classical_spectacular_laser_effects.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Classical_spectacular_laser_effects.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1600,
+      "height": 1067
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95214288",
+     "tid": "9ece20a0-fa07-11f1-9211-86df95e9def6",
+     "timestamp": "2026-10-22T15:22:06Z",
+     "description": "照明设备",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%94%B5%E7%81%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%94%B5%E7%81%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%94%B5%E7%81%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%94%B5%E7%81%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%94%B5%E7%81%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%94%B5%E7%81%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%94%B5%E7%81%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%94%B5%E7%81%AF"
+      }
+     },
+     "extract": "电灯或電火，是人造光源之一，是种将電能转化为光能的設備，用于指示或者照明。其中，用电流把常常以鎢製成的灯丝加热到白炽状态后用来发光的灯叫白炽灯。灯泡内填充了卤素和惰性气体的白炽灯称为卤素灯。\n",
+     "extract_html": "<p><b>电灯</b>或<b>電火</b>，是人造光源之一，是种将電能转化为光能的設備，用于指示或者照明。其中，用电流把常常以鎢製成的灯丝加热到白炽状态后用来发光的灯叫白炽灯。灯泡内填充了卤素和惰性气体的白炽灯称为卤素灯。\n</p>",
+     "normalizedtitle": "电灯"
+    }
+   ],
+   "year": 1879
+  },
+  {
+   "text": "荷屬東印度政府結束在雅加達歷時2個禮拜的紅溪慘案，共造成至少10,000人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1740年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1740年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7006",
+     "titles": {
+      "canonical": "1740年",
+      "normalized": "1740年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1740年</span></span>"
+     },
+     "pageid": 15261,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Chinezenmoord_van_stolk_%282%29.jpg/330px-Chinezenmoord_van_stolk_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 187
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chinezenmoord_van_stolk_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 576,
+      "height": 327
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93680535",
+     "tid": "2da33ce0-fc72-11f1-b73e-5061bcb75ed2",
+     "timestamp": "2026-07-28T13:40:32Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1740%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1740%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1740%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1740%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1740%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1740%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1740%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1740%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1740年"
+    },
+    {
+     "type": "standard",
+     "title": "荷屬東印度",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷屬東印度</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q188161",
+     "titles": {
+      "canonical": "荷屬東印度",
+      "normalized": "荷屬東印度",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷屬東印度</span></span>"
+     },
+     "pageid": 322756,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/langzh-330px-Flag_of_the_Netherlands.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/langzh-960px-Flag_of_the_Netherlands.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95418957",
+     "tid": "8ce298f0-fc80-11f1-9d2c-a14c0a2a823c",
+     "timestamp": "2026-11-05T14:22:15Z",
+     "description": "历史上统治印尼的政权（1800—1949）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E5%B1%AC%E6%9D%B1%E5%8D%B0%E5%BA%A6"
+      }
+     },
+     "extract": "荷屬東印度 是指1800年至1949年荷蘭人所統治的印度尼西亞。1596年，荷兰共和國航海家弗雷德里克·德·豪特曼率领的一支荷兰船队到达爪哇岛的万丹。1603年，荷兰在爪哇建商站；1605年，征服盛产香料的马鲁古群岛中的安汶岛、帝利岛。1619年，攻占爪哇岛上的雅加达，命名巴达维亚，作为荷兰东印度公司在东方的总部。在荷兰人到来之前，葡萄牙王國已经在印尼地区建立了一些商站。之后，英国人也登陆印尼，建立殖民地。而荷兰共和國变成了这些欧洲国家裡面占领最多领土的国家。荷兰最初通过荷兰东印度公司对这些地区实行殖民统治。\n",
+     "extract_html": "<p><b>荷屬東印度</b> 是指1800年至1949年荷蘭人所統治的印度尼西亞。1596年，荷兰共和國航海家弗雷德里克·德·豪特曼率领的一支荷兰船队到达爪哇岛的万丹。1603年，荷兰在爪哇建商站；1605年，征服盛产香料的马鲁古群岛中的安汶岛、帝利岛。1619年，攻占爪哇岛上的雅加达，命名<span class=\"ilh-all\"><span class=\"ilh-page\">巴达维亚</span></span>，作为荷兰东印度公司在东方的总部。在荷兰人到来之前，葡萄牙王國已经在印尼地区建立了一些商站。之后，英国人也登陆印尼，建立殖民地。而荷兰共和國变成了这些欧洲国家裡面占领最多领土的国家。荷兰最初通过荷兰东印度公司对这些地区实行殖民统治。\n</p>",
+     "normalizedtitle": "荷屬東印度"
+    },
+    {
+     "type": "standard",
+     "title": "雅加达",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">雅加达</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3630",
+     "titles": {
+      "canonical": "雅加达",
+      "normalized": "雅加达",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">雅加达</span></span>"
+     },
+     "pageid": 40013,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Busway_in_Bundaran_HI.jpg/330px-Busway_in_Bundaran_HI.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 197
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Busway_in_Bundaran_HI.jpg/3840px-Busway_in_Bundaran_HI.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4842,
+      "height": 2892
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997656",
+     "tid": "98d8c240-fde0-11f1-b5b1-7a5044e0d45c",
+     "timestamp": "2026-12-06T04:32:18Z",
+     "description": "印度尼西亞首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -6.18,
+      "lon": 106.83
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8A%A0%E8%BE%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8A%A0%E8%BE%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8A%A0%E8%BE%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9B%85%E5%8A%A0%E8%BE%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8A%A0%E8%BE%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9B%85%E5%8A%A0%E8%BE%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8A%A0%E8%BE%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9B%85%E5%8A%A0%E8%BE%BE"
+      }
+     },
+     "extract": "雅加達 、全稱雅加達首都特區，印尼華人又稱其為椰加达、椰城、巴城，是印度尼西亞首都及最大城市，位於爪哇島的西北海岸。雅加達是印尼的經濟、文化和政治中心，也是东南亚国家联盟的主要行政机构所在地。現人口有11,350,328人（截至2023年）；若擴大包含周圍城市形成的雅加達都會區，居住超過3千萬人，為世界第一大都市圈、南半球最大都會區。雅加达首都特区享有与省份同等的地位，东南接西爪哇省，西毗万丹省。其北部海岸线面向爪哇海，西部与楠榜省共享海上边界。雅加达都市区经济规模位居东盟第二，仅次于新加坡，2023年该市按购买力平价计算的GDP估计为7240.1亿美元。雅加達也是大城市中較早面臨海平面上升問題的城市，隨著地球氣候變化帶來的和過度開發，北雅加達的土地面臨嚴重的積水問題，2019年印尼總統佐科·維多多宣布著手遷移首都，待頒布總統令後，首都將遷移至努山塔拉。\n",
+     "extract_html": "<p><b>雅加達</b> 、全稱<b>雅加達首都特區</b>，印尼華人又稱其為<b>椰加达</b>、<b>椰城</b>、<b>巴城</b>，是印度尼西亞首都及最大城市，位於爪哇島的西北海岸。雅加達是印尼的經濟、文化和政治中心，也是东南亚国家联盟的主要行政机构所在地。現人口有11,350,328人（截至2023年）；若擴大包含周圍城市形成的雅加達都會區，居住超過3千萬人，為世界第一大都市圈、南半球最大都會區。雅加达首都特区享有与省份同等的地位，东南接西爪哇省，西毗万丹省。其北部海岸线面向爪哇海，西部与楠榜省共享海上边界。雅加达都市区经济规模位居东盟第二，仅次于新加坡，2023年该市按购买力平价计算的GDP估计为7240.1亿美元。雅加達也是大城市中較早面臨海平面上升問題的城市，隨著地球氣候變化帶來的和過度開發，北雅加達的土地面臨嚴重的積水問題，2019年印尼總統佐科·維多多宣布著手遷移首都，待頒布總統令後，首都將遷移至努山塔拉。\n</p>",
+     "normalizedtitle": "雅加达"
+    },
+    {
+     "type": "standard",
+     "title": "红溪惨案",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">红溪惨案</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1150578",
+     "titles": {
+      "canonical": "红溪惨案",
+      "normalized": "红溪惨案",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">红溪惨案</span></span>"
+     },
+     "pageid": 2998779,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Chinezenmoord_van_stolk_%282%29.jpg/330px-Chinezenmoord_van_stolk_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 187
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/Chinezenmoord_van_stolk_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 576,
+      "height": 327
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90417447",
+     "tid": "535b59d0-fbc9-11f1-b2fb-3619ce8ee448",
+     "timestamp": "2025-12-01T23:36:44Z",
+     "description": "1740年荷属东印度（今印尼）屠华事件",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -6.130825,
+      "lon": 106.799125
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E6%BA%AA%E6%83%A8%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E6%BA%AA%E6%83%A8%E6%A1%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E6%BA%AA%E6%83%A8%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A2%E6%BA%AA%E6%83%A8%E6%A1%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E6%BA%AA%E6%83%A8%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%A2%E6%BA%AA%E6%83%A8%E6%A1%88",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E6%BA%AA%E6%83%A8%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A2%E6%BA%AA%E6%83%A8%E6%A1%88"
+      }
+     },
+     "extract": "红溪惨案又称巴城大屠杀，是指1740年10月，荷属东印度当局在爪哇的巴达维亚（今雅加达）大规模屠杀华人的事件。因肇事地点之一为城西一条名为红溪的河，故以此命名。\n",
+     "extract_html": "<p><b>红溪惨案</b>又称<b>巴城大屠杀</b>，是指1740年10月，荷属东印度当局在爪哇的巴达维亚（今雅加达）大规模屠杀华人的事件。因肇事地点之一为城西一条名为红溪的河，故以此命名。\n</p>",
+     "normalizedtitle": "红溪惨案"
+    }
+   ],
+   "year": 1740
+  },
+  {
+   "text": "明朝水師在福建省沿海的崇禎明荷海戰中，擊敗展開掠劫和封鎖行動的荷蘭東印度公司艦隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1633年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1633年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6870",
+     "titles": {
+      "canonical": "1633年",
+      "normalized": "1633年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1633年</span></span>"
+     },
+     "pageid": 15158,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856367",
+     "tid": "de1638c0-fd08-11f1-97a2-7c9b1d53ac37",
+     "timestamp": "2026-05-30T14:27:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1633%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1633%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1633%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1633%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1633%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1633%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1633%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1633%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1633年"
+    },
+    {
+     "type": "standard",
+     "title": "明朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">明朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9903",
+     "titles": {
+      "canonical": "明朝",
+      "normalized": "明朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">明朝</span></span>"
+     },
+     "pageid": 428010,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/%E6%B0%B8%E4%B9%90%E5%B9%B4%E9%97%B4%E7%9A%84%E6%98%8E%E6%9C%9D%EF%BC%88%E7%AE%80%EF%BC%89.png/330px-%E6%B0%B8%E4%B9%90%E5%B9%B4%E9%97%B4%E7%9A%84%E6%98%8E%E6%9C%9D%EF%BC%88%E7%AE%80%EF%BC%89.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 285
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/89/%E6%B0%B8%E4%B9%90%E5%B9%B4%E9%97%B4%E7%9A%84%E6%98%8E%E6%9C%9D%EF%BC%88%E7%AE%80%EF%BC%89.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1343,
+      "height": 1158
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927041",
+     "tid": "aebf56d0-f96e-11f1-893c-1b686b198bcb",
+     "timestamp": "2026-11-30T14:58:46Z",
+     "description": "14世紀至17世紀的中國帝制朝代",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%8E%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%98%8E%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%8E%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%8E%E6%9C%9D"
+      }
+     },
+     "extract": "明朝（1368年1月23日—1644年4月25日）是中國歷史上繼元朝之後的帝制政權，也是最后一个由汉族建立的大一统朝代。历经12世、16位皇帝，国祚276年。\n",
+     "extract_html": "<p><b>明朝</b>（1368年1月23日—1644年4月25日）是中國歷史上繼元朝之後的帝制政權，也是最后一个由汉族建立的大一统朝代。历经12世、16位皇帝，国祚276年。\n</p>",
+     "normalizedtitle": "明朝"
+    },
+    {
+     "type": "standard",
+     "title": "福建省",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">福建省</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q41705",
+     "titles": {
+      "canonical": "福建省",
+      "normalized": "福建省",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">福建省</span></span>"
+     },
+     "pageid": 406,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg/330px-%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 246
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0f/%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2558,
+      "height": 1910
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96201382",
+     "tid": "8880dd00-fe63-11f1-aa76-821a5639924a",
+     "timestamp": "2026-12-22T23:58:01Z",
+     "description": "中华人民共和国省份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%BB%BA%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%BB%BA%E7%9C%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%BB%BA%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A6%8F%E5%BB%BA%E7%9C%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%BB%BA%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A6%8F%E5%BB%BA%E7%9C%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E5%BB%BA%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A6%8F%E5%BB%BA%E7%9C%81"
+      }
+     },
+     "extract": "福建省，简称闽，中国东南沿海省份，省会福州市，傳統方言使用福建語、閩語。东西最寬約480公里，南北最長約530公里，陆域面积約12.4万平方公里。北與浙江省毗邻，西與江西省相連，西南與廣東省接界，东隔臺灣海峽與臺灣相望。福建省下辖9个地级市和平潭综合实验区。\n",
+     "extract_html": "<p><b>福建省</b>，简称<b>闽</b>，中国东南沿海省份，省会福州市，傳統方言使用福建語、閩語。东西最寬約480公里，南北最長約530公里，陆域面积約12.4万平方公里。北與浙江省毗邻，西與江西省相連，西南與廣東省接界，东隔臺灣海峽與臺灣相望。福建省下辖9个地级市和平潭综合实验区。\n</p>",
+     "normalizedtitle": "福建省"
+    },
+    {
+     "type": "standard",
+     "title": "崇禎明荷海戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">崇禎明荷海戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2025874",
+     "titles": {
+      "canonical": "崇禎明荷海戰",
+      "normalized": "崇禎明荷海戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">崇禎明荷海戰</span></span>"
+     },
+     "pageid": 652834,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93139051",
+     "tid": "684e6080-fe03-11f1-a3da-7cd6c6d2c465",
+     "timestamp": "2026-06-20T09:36:10Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A6%8E%E6%98%8E%E8%8D%B7%E6%B5%B7%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A6%8E%E6%98%8E%E8%8D%B7%E6%B5%B7%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A6%8E%E6%98%8E%E8%8D%B7%E6%B5%B7%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B4%87%E7%A6%8E%E6%98%8E%E8%8D%B7%E6%B5%B7%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A6%8E%E6%98%8E%E8%8D%B7%E6%B5%B7%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B4%87%E7%A6%8E%E6%98%8E%E8%8D%B7%E6%B5%B7%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B4%87%E7%A6%8E%E6%98%8E%E8%8D%B7%E6%B5%B7%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B4%87%E7%A6%8E%E6%98%8E%E8%8D%B7%E6%B5%B7%E6%88%B0"
+      }
+     },
+     "extract": "崇禎明荷海戰（另名料羅灣海戰）發生於明朝崇禎六年六月初一（1633年7月6日）至九月二十（10月22日）荷蘭東印度公司對福建沿海進行的掠劫以及封鎖行為，在此段時間中福建沿海皆有零星掠劫及交戰行為，雙方規模最大的一次作戰為10月22日明朝與荷蘭和海盜聯軍於金門島料羅灣的作戰，明朝水師以鄭芝龍（鄭成功之父）為前鋒下擊敗荷蘭東印度公司與海盜聯軍。\n",
+     "extract_html": "<p><b>崇禎明荷海戰</b>（另名<b>料羅灣海戰</b>）發生於明朝崇禎六年六月初一（1633年7月6日）至九月二十（10月22日）荷蘭東印度公司對福建沿海進行的掠劫以及封鎖行為，在此段時間中福建沿海皆有零星掠劫及交戰行為，雙方規模最大的一次作戰為10月22日明朝與荷蘭和海盜聯軍於金門島料羅灣的作戰，明朝水師以鄭芝龍（鄭成功之父）為前鋒下擊敗荷蘭東印度公司與海盜聯軍。\n</p>",
+     "normalizedtitle": "崇禎明荷海戰"
+    },
+    {
+     "type": "standard",
+     "title": "荷兰东印度公司",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷兰东印度公司</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q159766",
+     "titles": {
+      "canonical": "荷兰东印度公司",
+      "normalized": "荷兰东印度公司",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷兰东印度公司</span></span>"
+     },
+     "pageid": 111987,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/VOC.svg/langzh-330px-VOC.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 277
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/VOC.svg/langzh-960px-VOC.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 429
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94725656",
+     "tid": "3d263f80-fa3a-11f1-a953-58c56c77df06",
+     "timestamp": "2026-10-03T07:41:24Z",
+     "description": "17世紀至18世紀的一個公司",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E5%85%B0%E4%B8%9C%E5%8D%B0%E5%BA%A6%E5%85%AC%E5%8F%B8"
+      }
+     },
+     "extract": "荷蘭東印度公司，正名為聯合東印度公司，是荷蘭歷史上為向亞洲發展而成立的特許公司，成立於1602年3月20日，1799年解散，是世界第一家跨國公司、股份有限公司（指公開而非特權股份），世界上第一間證券交易所也在阿姆斯特丹由荷蘭東印度公司創立。\n",
+     "extract_html": "<p><b>荷蘭東印度公司</b>，正名為<b>聯合東印度公司</b>，是荷蘭歷史上為向亞洲發展而成立的特許公司，成立於1602年3月20日，1799年解散，是世界第一家跨國公司、股份有限公司（指公開而非特權股份），世界上第一間證券交易所也在阿姆斯特丹由荷蘭東印度公司創立。\n</p>",
+     "normalizedtitle": "荷兰东印度公司"
+    }
+   ],
+   "year": 1633
+  }
+ ]
+}

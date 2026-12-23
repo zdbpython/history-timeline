@@ -1,0 +1,1060 @@
+{
+ "selected": [
+  {
+   "text": "澳大利亚记者朱利安·阿桑奇创立维基解密，该网站与维基百科无关。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2006年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2006年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2021",
+     "titles": {
+      "canonical": "2006年",
+      "normalized": "2006年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2006年</span></span>"
+     },
+     "pageid": 73278,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95728414",
+     "tid": "a692bfb0-fe50-11f1-86c4-49646572b48e",
+     "timestamp": "2026-11-20T22:53:51Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2006%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2006%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2006%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2006%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2006%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2006%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2006%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2006%E5%B9%B4"
+      }
+     },
+     "extract": "2006年是一個平年，第一天是星期日。\n",
+     "extract_html": "<p><b>2006年</b>是一個平年，第一天是星期日。\n</p>",
+     "normalizedtitle": "2006年"
+    },
+    {
+     "type": "standard",
+     "title": "朱利安·阿桑奇",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">朱利安·阿桑奇</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q360",
+     "titles": {
+      "canonical": "朱利安·阿桑奇",
+      "normalized": "朱利安·阿桑奇",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">朱利安·阿桑奇</span></span>"
+     },
+     "pageid": 1361135,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Julian_Assange_at_2025_Cannes_The_Six_Billion_Dollar_Man_Photocall_2.jpg/330px-Julian_Assange_at_2025_Cannes_The_Six_Billion_Dollar_Man_Photocall_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 495
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/84/Julian_Assange_at_2025_Cannes_The_Six_Billion_Dollar_Man_Photocall_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2560,
+      "height": 3840
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96109703",
+     "tid": "d7001ab0-fd08-11f1-9696-197f66782053",
+     "timestamp": "2026-12-15T10:05:40Z",
+     "description": "澳大利亞記者，維基解密創始人",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%88%A9%E5%AE%89%C2%B7%E9%98%BF%E6%A1%91%E5%A5%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%88%A9%E5%AE%89%C2%B7%E9%98%BF%E6%A1%91%E5%A5%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%88%A9%E5%AE%89%C2%B7%E9%98%BF%E6%A1%91%E5%A5%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%B1%E5%88%A9%E5%AE%89%C2%B7%E9%98%BF%E6%A1%91%E5%A5%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%88%A9%E5%AE%89%C2%B7%E9%98%BF%E6%A1%91%E5%A5%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%B1%E5%88%A9%E5%AE%89%C2%B7%E9%98%BF%E6%A1%91%E5%A5%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%B1%E5%88%A9%E5%AE%89%C2%B7%E9%98%BF%E6%A1%91%E5%A5%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%B1%E5%88%A9%E5%AE%89%C2%B7%E9%98%BF%E6%A1%91%E5%A5%87"
+      }
+     },
+     "extract": "朱利安·保羅·阿桑奇，澳大利亞記者和行动家，他于2006年创建揭密網站維基解密。維基解密在2010年發布了一系列由美國陸軍情報分析員切爾西·曼寧所提供的解密事件，引起國際關注。自創辦至今，維基解密公佈了相當數量的機密文件，其中包括关于美军空袭巴格达平民的視頻和在阿富汗戰爭的行徑，發生在肯尼亞法外處決、美國外交電報事件、在象牙海岸有毒废物傾倒事件的文件以及山达基教會內部通訊等。\n",
+     "extract_html": "<p><b>朱利安·保羅·阿桑奇</b>，澳大利亞記者和行动家，他于2006年创建揭密網站維基解密。維基解密在2010年發布了一系列由美國陸軍情報分析員切爾西·曼寧所提供的解密事件，引起國際關注。自創辦至今，維基解密公佈了相當數量的機密文件，其中包括关于美军空袭巴格达平民的視頻和在阿富汗戰爭的行徑，發生在肯尼亞法外處決、美國外交電報事件、在象牙海岸有毒废物傾倒事件的文件以及山达基教會內部通訊等。\n</p>",
+     "normalizedtitle": "朱利安·阿桑奇"
+    },
+    {
+     "type": "standard",
+     "title": "維基解密",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">維基解密</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q359",
+     "titles": {
+      "canonical": "維基解密",
+      "normalized": "維基解密",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">維基解密</span></span>"
+     },
+     "pageid": 721390,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wikileaks_logo.svg/langzh-330px-Wikileaks_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 762
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Wikileaks_logo.svg/langzh-250px-Wikileaks_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 237,
+      "height": 547
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96072234",
+     "tid": "d9d38600-fd08-11f1-ba3b-1a2a2bf87ba7",
+     "timestamp": "2026-12-12T09:07:31Z",
+     "description": "出版秘密訊息的國際組織",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E5%9F%BA%E8%A7%A3%E5%AF%86",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E5%9F%BA%E8%A7%A3%E5%AF%86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E5%9F%BA%E8%A7%A3%E5%AF%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B6%AD%E5%9F%BA%E8%A7%A3%E5%AF%86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E5%9F%BA%E8%A7%A3%E5%AF%86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%B6%AD%E5%9F%BA%E8%A7%A3%E5%AF%86",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E5%9F%BA%E8%A7%A3%E5%AF%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B6%AD%E5%9F%BA%E8%A7%A3%E5%AF%86"
+      }
+     },
+     "extract": "維基解密，又稱「維基洩密」或「維基揭祕」，是一个非营利性媒体组织，也是泄露文件的出版商，由朱利安·阿桑奇于2006年创立，目前克里斯汀·拉芬森是该网站的主编。维基解密由捐赠者和媒体合作伙伴提供资金，发布匿名人士提供的机密文件。维基解密最近一次发布内容的时间是2021年，此前它已经累计发布了1000多万份文件和相关分析。从2022年11月开始，该组织网站上的许多文件都无法访问。2023年，阿桑奇表示，由于他被监禁，美国政府监视维基解密，以及维基解密的资金限制可能对潜在举报人造成影响，维基解密不再能够发布内容。\n",
+     "extract_html": "<p><b>維基解密</b>，又稱「<b>維基洩密</b>」或「<b>維基揭祕</b>」，是一个非营利性媒体组织，也是泄露文件的出版商，由朱利安·阿桑奇于2006年创立，目前克里斯汀·拉芬森是该网站的主编。维基解密由捐赠者和媒体合作伙伴提供资金，发布匿名人士提供的机密文件。维基解密最近一次发布内容的时间是2021年，此前它已经累计发布了1000多万份文件和相关分析。从2022年11月开始，该组织网站上的许多文件都无法访问。2023年，阿桑奇表示，由于他被监禁，美国政府监视维基解密，以及维基解密的资金限制可能对潜在举报人造成影响，维基解密不再能够发布内容。\n</p>",
+     "normalizedtitle": "維基解密"
+    },
+    {
+     "type": "standard",
+     "title": "维基百科",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">维基百科</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q52",
+     "titles": {
+      "canonical": "维基百科",
+      "normalized": "维基百科",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">维基百科</span></span>"
+     },
+     "pageid": 541,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/langzh-330px-Wikipedia-logo-v2.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 301
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Wikipedia-logo-v2.svg/langzh-120px-Wikipedia-logo-v2.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 103,
+      "height": 94
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95320195",
+     "tid": "c39cbc90-fe6f-11f1-b776-92615185bc50",
+     "timestamp": "2026-10-28T20:02:08Z",
+     "description": "人人可編輯的自由線上百科全書，2001年於美國創立",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BB%B4%E5%9F%BA%E7%99%BE%E7%A7%91"
+      }
+     },
+     "extract": "維基百科 是维基媒体基金会运营的一个多语言的線上百科全書，并以创建和维护作为开放式协同合作项目，特点是自由內容、自由编辑、自由版权。是目前全球網絡上最大且最受大眾歡迎的参考工具书，名列全球二十大最受歡迎的網站，其在搜尋引擎中排名亦較為靠前。\n",
+     "extract_html": "<p><b>維基百科</b> 是维基媒体基金会运营的一个多语言的線上百科全書，并以创建和维护作为开放式协同合作项目，特点是自由內容、自由编辑、自由版权。是目前全球網絡上最大且最受大眾歡迎的参考工具书，名列全球二十大最受歡迎的網站，其在搜尋引擎中排名亦較為靠前。\n</p>",
+     "normalizedtitle": "维基百科"
+    }
+   ],
+   "year": 2006
+  },
+  {
+   "text": "蘇聯（圖）在發射升空，為首顆绕地球运行的人造星。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1957年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1957年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5311",
+     "titles": {
+      "canonical": "1957年",
+      "normalized": "1957年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1957年</span></span>"
+     },
+     "pageid": 26424,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95571917",
+     "tid": "9d90e340-fd08-11f1-87f5-d14f01170b4c",
+     "timestamp": "2026-11-13T13:05:48Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1957%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1957%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1957%E5%B9%B4"
+      }
+     },
+     "extract": "1957年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1957年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1957年"
+    },
+    {
+     "type": "standard",
+     "title": "史普尼克1號",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">史普尼克1號</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q80811",
+     "titles": {
+      "canonical": "史普尼克1號",
+      "normalized": "史普尼克1號",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">史普尼克1號</span></span>"
+     },
+     "pageid": 466823,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Sputnik_1.jpg/330px-Sputnik_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 444
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sputnik_1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1339,
+      "height": 1800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94867078",
+     "tid": "384cb450-fc45-11f1-9d9e-7f2b847874b1",
+     "timestamp": "2026-10-09T01:46:54Z",
+     "description": "蘇聯人造卫星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B1%E8%99%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B1%E8%99%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B1%E8%99%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B1%E8%99%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B1%E8%99%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B1%E8%99%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B1%E8%99%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B1%E8%99%9F"
+      }
+     },
+     "extract": "史普尼克1號，又譯史波尼克1號，是第一顆進入行星軌道的人造衛星。在蘇聯於1957年10月4日自拜科努爾航天中心發射升空。由於這時正值冷戰，史普尼克1號毫無先兆而成功的發射，震撼了整個西方，在美國國內引發了一連串事件，如史普尼克危機、華爾街發生小股災。同時亦激起美蘇兩國之後持續20多年的太空競賽，成為冷戰的一個兩強主要競爭點。 \n",
+     "extract_html": "<p><b>史普尼克1號</b>，又譯<b>史波尼克1號</b>，是第一顆進入行星軌道的人造衛星。在蘇聯於1957年10月4日自拜科努爾航天中心發射升空。由於這時正值冷戰，史普尼克1號毫無先兆而成功的發射，震撼了整個西方，在美國國內引發了一連串事件，如史普尼克危機、華爾街發生小股災。同時亦激起美蘇兩國之後持續20多年的太空競賽，成為冷戰的一個兩強主要競爭點。 \n</p>",
+     "normalizedtitle": "史普尼克1號"
+    },
+    {
+     "type": "standard",
+     "title": "拜科努尔航天发射场",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拜科努尔航天发射场</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q177477",
+     "titles": {
+      "canonical": "拜科努尔航天发射场",
+      "normalized": "拜科努尔航天发射场",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拜科努尔航天发射场</span></span>"
+     },
+     "pageid": 204060,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Soyuz_TMA-10M_spacecraft_at_the_Baikonur_Cosmodrome_launch_pad_%283%29.jpg/330px-Soyuz_TMA-10M_spacecraft_at_the_Baikonur_Cosmodrome_launch_pad_%283%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Soyuz_TMA-10M_spacecraft_at_the_Baikonur_Cosmodrome_launch_pad_%283%29.jpg/3840px-Soyuz_TMA-10M_spacecraft_at_the_Baikonur_Cosmodrome_launch_pad_%283%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4853,
+      "height": 3230
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95667228",
+     "tid": "5acc7120-fde2-11f1-b24d-1d9702dd8c64",
+     "timestamp": "2026-11-18T01:30:25Z",
+     "description": "位於哈薩克、由俄羅斯管理的太空發射中心",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%9C%E7%A7%91%E5%8A%AA%E5%B0%94%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84%E5%9C%BA"
+      }
+     },
+     "extract": "拜科努尔航天发射场，又譯貝科奴太空發射場，是位於哈萨克斯坦西南部克孜勒奥尔达州的航天发射中心，為世界第一座、也是規模最大的太空發射中心。啟用於1955年6月2日，最初是前苏联的航天器发射场和导弹试验基地，蘇聯解體後同時由俄羅斯航太（Roscosmos）與俄羅斯航空太空軍使用。其名「拜科努爾」原是卡拉干達州境內的礦業城鎮，蘇聯政府為對外人誤導該基地的正確位置，因而使用此名，而原来的拜科努尔村同样也建有仿制的航天发射中心，直到1970年代拆除。場內擁有13个发射台，可以发射载人航天器、大型运载火箭、航天飞机及多种导弹。拜科努爾航天發射場在建成後即成為蘇聯太空計畫的主要作業基地，世界第一顆人造衛星史普尼克1號、承擔史上首次載人太空任務的東方一號太空船、以及美國停止太空梭計畫後為國際太空站服務的載人太空船，均是從此發射的；此外，俄羅斯從蘇聯時期至今的所有載人太空船，也都是從此發射的。現在發射場土地由俄羅斯向哈薩克斯坦租借使用，雙方合約由1994年簽至2050年。俄羅斯也計劃將此部分的太空載具發射工作轉移至位於俄羅斯境內的东方航天发射场。\n",
+     "extract_html": "<p><b>拜科努尔航天发射场</b>，又譯<b>貝科奴太空發射場</b>，是位於哈萨克斯坦西南部克孜勒奥尔达州的航天发射中心，為世界第一座、也是規模最大的太空發射中心。啟用於1955年6月2日，最初是前苏联的航天器发射场和导弹试验基地，蘇聯解體後同時由俄羅斯航太（Roscosmos）與俄羅斯航空太空軍使用。其名「拜科努爾」原是卡拉干達州境內的礦業城鎮，蘇聯政府為對外人誤導該基地的正確位置，因而使用此名，而原来的拜科努尔村同样也建有仿制的航天发射中心，直到1970年代拆除。場內擁有13个发射台，可以发射载人航天器、大型运载火箭、航天飞机及多种导弹。拜科努爾航天發射場在建成後即成為蘇聯太空計畫的主要作業基地，世界第一顆人造衛星史普尼克1號、承擔史上首次載人太空任務的東方一號太空船、以及美國停止太空梭計畫後為國際太空站服務的載人太空船，均是從此發射的；此外，俄羅斯從蘇聯時期至今的所有載人太空船，也都是從此發射的。現在發射場土地由俄羅斯向哈薩克斯坦租借使用，雙方合約由1994年簽至2050年。俄羅斯也計劃將此部分的太空載具發射工作轉移至位於俄羅斯境內的东方航天发射场。\n</p>",
+     "normalizedtitle": "拜科努尔航天发射场"
+    },
+    {
+     "type": "standard",
+     "title": "地球",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">地球</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2",
+     "titles": {
+      "canonical": "地球",
+      "normalized": "地球",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">地球</span></span>"
+     },
+     "pageid": 5414300,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Earth_in_True_Color_from_Himawari_9.png/330px-Earth_in_True_Color_from_Himawari_9.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Earth_in_True_Color_from_Himawari_9.png/3840px-Earth_in_True_Color_from_Himawari_9.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 11000,
+      "height": 11000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95770539",
+     "tid": "e4066340-fb2d-11f1-8dc5-5fa0328b3699",
+     "timestamp": "2026-11-23T03:45:41Z",
+     "description": "太陽系中距離太陽第三近的行星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%B0%E7%90%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%B0%E7%90%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%B0%E7%90%83"
+      }
+     },
+     "extract": "地球是太阳系中由內向外的第三顆行星，与太阳平均距离149,597,870公里（1天文單位），位于太阳系宜居带正中位置。地球质量约为5.972×1024公斤，平均半径约6,371公里，平均密度5.52g/cm3，是太阳系最大的一个岩石行星，也是太阳系所有天体中密度最高的。地球同时进行自转和公转运动，每自转一次为一太阳日（即一昼夜），每公转一周为一太阳年；地球自转的轨道面称为赤道面，公转轨道面称为黄道面，两者之间因转轴倾角产生的夹角称为黄赤交角，由此造成太阳直射点的纬度变化产生了四季的变化更替。作为标准行星，地球已完全独占邻近的轨道，在整个地球轨道上只在L4拉格朗日点的位置留有两个同轨道共振的地球特洛伊（2010 TK7和2020 XL5），但仍有大量近地天体可能会受地球引力影响而靠近甚至穿越地球轨道。地球仅有一顆真正意义上的天然卫星——月球，在其形成后不久就已被潮汐锁定；另外还有七个已知的越地小行星因公转周期与地球相近而被视作准卫星。\n",
+     "extract_html": "<p><b>地球</b>是太阳系中由內向外的第三顆行星，与太阳平均距离149,597,870公里（1天文單位），位于太阳系宜居带正中位置。地球质量约为5.972×10<sup>24</sup>公斤，平均半径约6,371公里，平均密度5.52<span>g/cm<sup>3</sup></span>，是太阳系最大的一个岩石行星，也是太阳系所有天体中密度最高的。地球同时进行自转和公转运动，每自转一次为一太阳日（即一昼夜），每公转一周为一太阳年；地球自转的轨道面称为赤道面，公转轨道面称为黄道面，两者之间因转轴倾角产生的夹角称为黄赤交角，由此造成太阳直射点的纬度变化产生了四季的变化更替。作为标准行星，地球已完全独占邻近的轨道，在整个地球轨道上只在<span>L<sub>4</sub>拉格朗日点</span>的位置留有两个同轨道共振的地球特洛伊（<span>2010 TK<sub>7</sub></span>和2020 XL5），但仍有大量近地天体可能会受地球引力影响而靠近甚至穿越地球轨道。地球仅有一顆真正意义上的天然卫星——月球，在其形成后不久就已被潮汐锁定；另外还有七个已知的越地小行星因公转周期与地球相近而被视作准卫星。\n</p>",
+     "normalizedtitle": "地球"
+    },
+    {
+     "type": "standard",
+     "title": "人造衛星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">人造衛星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q26540",
+     "titles": {
+      "canonical": "人造衛星",
+      "normalized": "人造衛星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">人造衛星</span></span>"
+     },
+     "pageid": 51895,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94099540",
+     "tid": "e85e5690-fc3c-11f1-a758-cce53d6eb855",
+     "timestamp": "2026-08-30T02:10:00Z",
+     "description": "以地球为引力中心运行至少一圈的一类无人航天器",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%80%A0%E8%A1%9B%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%80%A0%E8%A1%9B%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%80%A0%E8%A1%9B%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%BA%E9%80%A0%E8%A1%9B%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%80%A0%E8%A1%9B%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%BA%E9%80%A0%E8%A1%9B%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%80%A0%E8%A1%9B%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%BA%E9%80%A0%E8%A1%9B%E6%98%9F"
+      }
+     },
+     "extract": "人造衛星，在不產生歧义的情況下亦稱衛星，是由人類建造的一种航天器，也是数量最多的一种。人造衛星以太空飛行載具如运载火箭、太空梭等發射到太空中，像天然衛星一樣環繞地球或其它行星运行。通訊衛星就是在地球軌道上，放置衛星，以作為地面微波與廣播站間的通信媒介。雖然通訊衛星的造價很高，但由於能傳輸大量的資訊，而且免除架設的費用，因此對於長距離的傳輸仍是最普遍與最經濟的方法；因為一個通訊衛星所傳播的地域相當的大，只要三個通訊衛星就能涵蓋地球上大部分的地域。目前人造卫星一词一般特指环绕地球的人造地球卫星；环绕其他天体飞行的人造卫星，一般称之为空间探测器绕某个天体的轨道器。人造衛星除了自身具備的功能以外，也衍伸出太空垃圾的隱憂。\n",
+     "extract_html": "<p><b>人造衛星</b>，在不產生歧义的情況下亦稱<b>衛星</b>，是由人類建造的一种航天器，也是数量最多的一种。人造衛星以太空飛行載具如运载火箭、太空梭等發射到太空中，像天然衛星一樣環繞地球或其它行星运行。通訊衛星就是在地球軌道上，放置衛星，以作為地面微波與廣播站間的通信媒介。雖然通訊衛星的造價很高，但由於能傳輸大量的資訊，而且免除架設的費用，因此對於長距離的傳輸仍是最普遍與最經濟的方法；因為一個通訊衛星所傳播的地域相當的大，只要三個通訊衛星就能涵蓋地球上大部分的地域。目前人造卫星一词一般特指环绕地球的<b>人造地球卫星</b>；环绕其他天体飞行的人造卫星，一般称之为空间探测器绕某个天体的<b>轨道器</b>。人造衛星除了自身具備的功能以外，也衍伸出太空垃圾的隱憂。\n</p>",
+     "normalizedtitle": "人造衛星"
+    }
+   ],
+   "year": 1957
+  },
+  {
+   "text": "葡萄牙共和黨發動革命並建立第一共和國，末代國王曼紐二世逃往英國直布羅陀。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1910年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1910年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2075",
+     "titles": {
+      "canonical": "1910年",
+      "normalized": "1910年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1910年</span></span>"
+     },
+     "pageid": 21212,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96068985",
+     "tid": "e31eb100-fe0f-11f1-be54-ff73bd7a4349",
+     "timestamp": "2026-12-12T02:20:18Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1910%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1910%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1910%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1910%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1910%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1910%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1910%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1910%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1910年"
+    },
+    {
+     "type": "standard",
+     "title": "1910年10月5日革命",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1910年10月5日革命</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q638903",
+     "titles": {
+      "canonical": "1910年10月5日革命",
+      "normalized": "1910年10月5日革命",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1910年10月5日革命</span></span>"
+     },
+     "pageid": 968839,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Estremoz13.jpg/330px-Estremoz13.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 270
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/20/Estremoz13.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 962,
+      "height": 786
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91357248",
+     "tid": "1adb15b0-fdcb-11f1-9a1d-f1c8931d5ef3",
+     "timestamp": "2026-02-01T16:43:15Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1910%E5%B9%B410%E6%9C%885%E6%97%A5%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/1910%E5%B9%B410%E6%9C%885%E6%97%A5%E9%9D%A9%E5%91%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1910%E5%B9%B410%E6%9C%885%E6%97%A5%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1910%E5%B9%B410%E6%9C%885%E6%97%A5%E9%9D%A9%E5%91%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1910%E5%B9%B410%E6%9C%885%E6%97%A5%E9%9D%A9%E5%91%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1910%E5%B9%B410%E6%9C%885%E6%97%A5%E9%9D%A9%E5%91%BD",
+       "edit": "https://zh.wikipedia.org/wiki/1910%E5%B9%B410%E6%9C%885%E6%97%A5%E9%9D%A9%E5%91%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1910%E5%B9%B410%E6%9C%885%E6%97%A5%E9%9D%A9%E5%91%BD"
+      }
+     },
+     "extract": "1910年10月5日革命 是一場發生在1910年的葡萄牙革命。革命推翻了君主制，國王曼努埃爾二世逃亡國外，葡萄牙建立第一共和國。\n",
+     "extract_html": "<p><b>1910年10月5日革命</b> 是一場發生在1910年的葡萄牙革命。革命推翻了君主制，國王曼努埃爾二世逃亡國外，葡萄牙建立第一共和國。\n</p>",
+     "normalizedtitle": "1910年10月5日革命"
+    },
+    {
+     "type": "standard",
+     "title": "葡萄牙第一共和國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">葡萄牙第一共和國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q167360",
+     "titles": {
+      "canonical": "葡萄牙第一共和國",
+      "normalized": "葡萄牙第一共和國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">葡萄牙第一共和國</span></span>"
+     },
+     "pageid": 1645298,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Portugal.svg/langzh-330px-Flag_of_Portugal.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Portugal.svg/langzh-960px-Flag_of_Portugal.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 600,
+      "height": 400
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90233676",
+     "tid": "a645a330-f944-11f1-810a-1b177840f914",
+     "timestamp": "2025-11-24T08:58:13Z",
+     "description": "1910年至1926年间曾短暂统治葡萄牙的共和政权",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 38.7,
+      "lon": -9.18333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%91%A1%E8%90%84%E7%89%99%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%91%A1%E8%90%84%E7%89%99%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%91%A1%E8%90%84%E7%89%99%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%91%A1%E8%90%84%E7%89%99%E7%AC%AC%E4%B8%80%E5%85%B1%E5%92%8C%E5%9C%8B"
+      }
+     },
+     "extract": "葡萄牙第一共和國 是1910年至1926年間曾短暫統治葡萄牙的共和政權。1910年，葡萄牙共和黨發動十月初五革命，推翻了自中世紀建國以來的君主政體，迫使布拉干薩王朝的曼努埃爾二世流亡海外。\n",
+     "extract_html": "<p><b>葡萄牙第一共和國</b> 是1910年至1926年間曾短暫統治葡萄牙的共和政權。1910年，葡萄牙共和黨發動十月初五革命，推翻了自中世紀建國以來的君主政體，迫使布拉干薩王朝的<span class=\"mw-disambig\">曼努埃爾二世</span>流亡海外。\n</p>",
+     "normalizedtitle": "葡萄牙第一共和國"
+    },
+    {
+     "type": "standard",
+     "title": "曼努埃尔二世_(葡萄牙)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">曼努埃尔二世 (葡萄牙)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q154308",
+     "titles": {
+      "canonical": "曼努埃尔二世_(葡萄牙)",
+      "normalized": "曼努埃尔二世 (葡萄牙)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">曼努埃尔二世 (葡萄牙)</span></span>"
+     },
+     "pageid": 142244,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Manoel_II%2C_King_of_Portugal_%28Nov_1909%29.png/330px-Manoel_II%2C_King_of_Portugal_%28Nov_1909%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 520
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/43/Manoel_II%2C_King_of_Portugal_%28Nov_1909%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1114,
+      "height": 1754
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96185596",
+     "tid": "0f637e40-fd47-11f1-931b-484c938846c5",
+     "timestamp": "2026-12-21T14:01:40Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%E4%BA%8C%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%E4%BA%8C%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%E4%BA%8C%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%E4%BA%8C%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%E4%BA%8C%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%E4%BA%8C%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%E4%BA%8C%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%E4%BA%8C%E4%B8%96_(%E8%91%A1%E8%90%84%E7%89%99)"
+      }
+     },
+     "extract": "曼努埃尔二世，葡萄牙王國末代国王（1908年—1910年在位），葡萄牙国王卡洛斯一世的次子，綽號為愛國者或不幸者。\n",
+     "extract_html": "<p><b>曼努埃尔二世</b>，葡萄牙王國末代国王（1908年—1910年在位），葡萄牙国王卡洛斯一世的次子，綽號為<b>愛國者</b>或<b>不幸者</b>。\n</p>",
+     "normalizedtitle": "曼努埃尔二世 (葡萄牙)"
+    },
+    {
+     "type": "standard",
+     "title": "直布罗陀",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">直布罗陀</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1410",
+     "titles": {
+      "canonical": "直布罗陀",
+      "normalized": "直布罗陀",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">直布罗陀</span></span>"
+     },
+     "pageid": 57864,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Flag_of_Gibraltar.svg/langzh-330px-Flag_of_Gibraltar.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Flag_of_Gibraltar.svg/langzh-1280px-Flag_of_Gibraltar.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 500
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96164224",
+     "tid": "01638700-fdaf-11f1-957b-67fe86e9dbd4",
+     "timestamp": "2026-12-19T16:22:16Z",
+     "description": "英國海外領地",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9B%B4%E5%B8%83%E7%BD%97%E9%99%80",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%9B%B4%E5%B8%83%E7%BD%97%E9%99%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9B%B4%E5%B8%83%E7%BD%97%E9%99%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9B%B4%E5%B8%83%E7%BD%97%E9%99%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9B%B4%E5%B8%83%E7%BD%97%E9%99%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%9B%B4%E5%B8%83%E7%BD%97%E9%99%80",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9B%B4%E5%B8%83%E7%BD%97%E9%99%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9B%B4%E5%B8%83%E7%BD%97%E9%99%80"
+      }
+     },
+     "extract": "直布罗陀 是英國官方承認的第14個英國海外領土，也是最小的一個，位于伊比利亚半岛的末端，是通往地中海的入口。\n",
+     "extract_html": "<p><b>直布罗陀</b> 是英國官方承認的第14個英國海外領土，也是最小的一個，位于伊比利亚半岛的末端，是通往地中海的入口。\n</p>",
+     "normalizedtitle": "直布罗陀"
+    }
+   ],
+   "year": 1910
+  },
+  {
+   "text": "首列歐洲長程列車東方快車從法國首都巴黎出發，開往首都。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1883年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1883年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7816",
+     "titles": {
+      "canonical": "1883年",
+      "normalized": "1883年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1883年</span></span>"
+     },
+     "pageid": 15412,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860426",
+     "tid": "87a4c6b0-fc67-11f1-8f61-779d1b7ec106",
+     "timestamp": "2026-05-31T01:14:14Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1883%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1883%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1883%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1883%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1883%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1883%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1883%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1883%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1883年"
+    },
+    {
+     "type": "standard",
+     "title": "東方快車",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東方快車</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q191985",
+     "titles": {
+      "canonical": "東方快車",
+      "normalized": "東方快車",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東方快車</span></span>"
+     },
+     "pageid": 622874,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Aff_ciwl_orient_express4_jw.jpg/330px-Aff_ciwl_orient_express4_jw.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 485
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Aff_ciwl_orient_express4_jw.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1394,
+      "height": 2048
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96004470",
+     "tid": "a63a5890-f944-11f1-8766-ca2b03ca1ac6",
+     "timestamp": "2026-12-06T15:10:50Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E5%BF%AB%E8%BB%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E5%BF%AB%E8%BB%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E5%BF%AB%E8%BB%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E6%96%B9%E5%BF%AB%E8%BB%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E5%BF%AB%E8%BB%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%B1%E6%96%B9%E5%BF%AB%E8%BB%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E6%96%B9%E5%BF%AB%E8%BB%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E6%96%B9%E5%BF%AB%E8%BB%8A"
+      }
+     },
+     "extract": "東方快車 是1883年起營運的歐洲長程列車，主要行駛巴黎至伊斯坦堡，以橫貫歐洲大陸，最初由比利時國際臥舖車公司 營運。歷史上東方快車曾有不同的路線，但大致不離最初東西貫向的起訖點。雖然東方快車最初是指通往近東的國際列車，但後來各種通俗文學中均已用以代指激情的異國旅行或豪華旅遊，如阿加莎·克里斯蒂的《東方快車謀殺案》及同名改編電影、1957年伊恩·佛萊明所著的小說《俄罗斯之恋》及改編電影第七號情報員續集。\n",
+     "extract_html": "<p><b>東方快車</b> 是1883年起營運的歐洲長程列車，主要行駛巴黎至伊斯坦堡，以橫貫歐洲大陸，最初由比利時國際臥舖車公司 營運。歷史上東方快車曾有不同的路線，但大致不離最初東西貫向的起訖點。雖然東方快車最初是指通往近東的國際列車，但後來各種通俗文學中均已用以代指激情的異國旅行或豪華旅遊，如阿加莎·克里斯蒂的《東方快車謀殺案》及同名改編電影、1957年伊恩·佛萊明所著的小說《俄罗斯之恋》及改編電影第七號情報員續集。\n</p>",
+     "normalizedtitle": "東方快車"
+    },
+    {
+     "type": "standard",
+     "title": "巴黎",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q90",
+     "titles": {
+      "canonical": "巴黎",
+      "normalized": "巴黎",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴黎</span></span>"
+     },
+     "pageid": 2740,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/330px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/3840px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4592,
+      "height": 2870
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96119476",
+     "tid": "af99bfa0-fe00-11f1-988f-d955bf319e80",
+     "timestamp": "2026-12-16T08:39:43Z",
+     "description": "法國首都",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.856613,
+      "lon": 2.352222
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E9%BB%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%BB%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E9%BB%8E"
+      }
+     },
+     "extract": "巴黎 是法國的首都及最大都市，同時是法蘭西島大區首府，為法國的政治、经济與文化中心，隸屬法蘭西島大區之下的巴黎省（編號第75省），市與省的轄域重疊相同。目前的巴黎市轄區範圍大致為舊巴黎城牆內（環城大道內側），依照發展歷史共分成20個區，自從1860年代開始就沒有重大變化。截至2019年為止，巴黎市内人口超過216萬，巴黎都會區的人口則逾1,300萬，是歐洲最大的都會區之一。\n",
+     "extract_html": "<p><b>巴黎</b> 是法國的首都及最大都市，同時是法蘭西島大區首府，為法國的政治、经济與文化中心，隸屬法蘭西島大區之下的<b>巴黎省</b>（編號第75省），市與省的轄域重疊相同。目前的巴黎市轄區範圍大致為舊巴黎城牆內（環城大道內側），依照發展歷史共分成20個區，自從1860年代開始就沒有重大變化。截至2019年為止，巴黎市内人口超過216萬，巴黎都會區的人口則逾1,300萬，是歐洲最大的都會區之一。\n</p>",
+     "normalizedtitle": "巴黎"
+    },
+    {
+     "type": "standard",
+     "title": "伊斯坦堡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊斯坦堡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q406",
+     "titles": {
+      "canonical": "伊斯坦堡",
+      "normalized": "伊斯坦堡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊斯坦堡</span></span>"
+     },
+     "pageid": 12135,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bosphorus_Bridge_%28235499411%29.jpeg/330px-Bosphorus_Bridge_%28235499411%29.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 170
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/53/Bosphorus_Bridge_%28235499411%29.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2048,
+      "height": 1053
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95339217",
+     "tid": "555770d0-fb2d-11f1-9417-f44bd758afab",
+     "timestamp": "2026-10-30T11:13:11Z",
+     "description": "土耳其第一大城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 41.01666667,
+      "lon": 28.96666667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%A0%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%A0%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%A0%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E6%96%AF%E5%9D%A6%E5%A0%A1"
+      }
+     },
+     "extract": "伊斯坦堡 是土耳其最大城市，亦是该国的经济、文化和历史中心。它坐落于土耳其西北部的博斯普鲁斯海峡之滨，位于马尔马拉海和黑海之间，横跨欧亚大陆，经济和历史中心位于欧洲一侧，有三分之一人口居住于亚洲一侧。其人口达到1440万，为全欧洲最大的城市群，亦是中东最大和全球第六大城市。全市辖区面积5,343平方公里（2,063平方英里），其覆盖范围和伊斯坦堡省相同，亦是该省的行政中心、以及世界上唯一横跨兩大洲的大都市。\n",
+     "extract_html": "<p><b>伊斯坦堡</b> 是土耳其最大城市，亦是该国的经济、文化和历史中心。它坐落于土耳其西北部的博斯普鲁斯海峡之滨，位于马尔马拉海和黑海之间，横跨欧亚大陆，经济和历史中心位于欧洲一侧，有三分之一人口居住于亚洲一侧。其人口达到1440万，为全欧洲最大的城市群，亦是中东最大和全球第六大城市。全市辖区面积5,343平方公里（2,063平方英里），其覆盖范围和伊斯坦堡省相同，亦是该省的行政中心、以及世界上唯一横跨兩大洲的大都市。\n</p>",
+     "normalizedtitle": "伊斯坦堡"
+    }
+   ],
+   "year": 1883
+  },
+  {
+   "text": "在教宗頒行教宗詔書，数个天主教国家依据诏书改用如今通用的曆，当天的日期变为10月15日。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1582年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1582年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6719",
+     "titles": {
+      "canonical": "1582年",
+      "normalized": "1582年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1582年</span></span>"
+     },
+     "pageid": 15106,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856006",
+     "tid": "7e9bc5a0-f96f-11f1-9d29-c9977a800e3f",
+     "timestamp": "2026-05-30T13:53:14Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1582%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1582%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1582%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1582%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1582%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1582%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1582%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1582%E5%B9%B4"
+      }
+     },
+     "extract": "1582年，根據儒略曆改變後格里高利曆的列表規則，由於最早期在10月4日（星期四）最後一個儒略曆，再加上最晚期在改新曆法，改為10月15日（星期五）格里曆，年分逢為每100年一次的修改400倍數之置閏法但是在並非每400年一次閏日的倍數改為平年，故1582年為是一個最後儒略曆的平年，第一天從星期一開始。\n",
+     "extract_html": "<p><b>1582年</b>，根據儒略曆改變後格里高利曆的列表規則，由於最早期在10月4日（星期四）最後一個儒略曆，再加上最晚期在改新曆法，改為10月15日（星期五）格里曆，年分逢為每100年一次的修改400倍數之置閏法但是在並非每400年一次閏日的倍數改為平年，故<b>1582年</b>為是一個最後儒略曆的平年，第一天從星期一開始。\n</p>",
+     "normalizedtitle": "1582年"
+    },
+    {
+     "type": "standard",
+     "title": "額我略十三世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">額我略十三世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q83029",
+     "titles": {
+      "canonical": "額我略十三世",
+      "normalized": "額我略十三世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">額我略十三世</span></span>"
+     },
+     "pageid": 154396,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg/330px-Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 396
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1689,
+      "height": 2026
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95816075",
+     "tid": "a63f3a90-f944-11f1-8165-f49e051ff38f",
+     "timestamp": "2026-11-25T08:27:15Z",
+     "description": "天主教會第226任教宗",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E5%8D%81%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E5%8D%81%E4%B8%89%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E5%8D%81%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A1%8D%E6%88%91%E7%95%A5%E5%8D%81%E4%B8%89%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E5%8D%81%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A1%8D%E6%88%91%E7%95%A5%E5%8D%81%E4%B8%89%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A1%8D%E6%88%91%E7%95%A5%E5%8D%81%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A1%8D%E6%88%91%E7%95%A5%E5%8D%81%E4%B8%89%E4%B8%96"
+      }
+     },
+     "extract": "額我略十三世，原名许格·邦孔帕尼，1572年5月13日當選教宗，同年5月25日即位至1585年4月10日為止。\n",
+     "extract_html": "<p><b>額我略十三世</b>，原名<b>许格·邦孔帕尼</b>，1572年5月13日當選教宗，同年5月25日即位至1585年4月10日為止。\n</p>",
+     "normalizedtitle": "額我略十三世"
+    },
+    {
+     "type": "standard",
+     "title": "公历",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">公历</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12138",
+     "titles": {
+      "canonical": "公历",
+      "normalized": "公历",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">公历</span></span>"
+     },
+     "pageid": 6440,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95330493",
+     "tid": "3b81fc40-f9b4-11f1-b3ad-c35c73d91073",
+     "timestamp": "2026-10-29T16:03:09Z",
+     "description": "國際上最廣為接受的曆法",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%AC%E5%8E%86",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%AC%E5%8E%86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%AC%E5%8E%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%AC%E5%8E%86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%AC%E5%8E%86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%AC%E5%8E%86",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%AC%E5%8E%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%AC%E5%8E%86"
+      }
+     },
+     "extract": "公曆，是國際通用的曆法。格里曆，又称格里高利历，是现行的公历，属于阳历的一种。它由教宗額我略十三世于1582年10月颁布，用以取代儒略曆。其主要改革在于重新定义了闰年规则，使得历法年的平均长度（365.2425日）更接近地球绕太阳公转的回归年（约365.2422日），以修正儒略历积累的误差并更准确地确定复活节的日期。\n",
+     "extract_html": "<p><b>公曆</b>，是國際通用的曆法。<b>格里曆</b>，又称<b>格里高利历</b>，是现行的公历，属于阳历的一种。它由教宗額我略十三世于1582年10月颁布，用以取代儒略曆。其主要改革在于重新定义了闰年规则，使得历法年的平均长度（365.2425日）更接近地球绕太阳公转的回归年（约365.2422日），以修正儒略历积累的误差并更准确地确定复活节的日期。\n</p>",
+     "normalizedtitle": "公历"
+    },
+    {
+     "type": "standard",
+     "title": "10月15日",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">10月15日</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2919",
+     "titles": {
+      "canonical": "10月15日",
+      "normalized": "10月15日",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">10月15日</span></span>"
+     },
+     "pageid": 5553,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95933858",
+     "tid": "a5e72f80-f944-11f1-9136-1088942893a0",
+     "timestamp": "2026-12-01T02:24:17Z",
+     "description": "日期",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/10%E6%9C%8815%E6%97%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/10%E6%9C%8815%E6%97%A5?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/10%E6%9C%8815%E6%97%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:10%E6%9C%8815%E6%97%A5"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/10%E6%9C%8815%E6%97%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/10%E6%9C%8815%E6%97%A5",
+       "edit": "https://zh.wikipedia.org/wiki/10%E6%9C%8815%E6%97%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:10%E6%9C%8815%E6%97%A5"
+      }
+     },
+     "extract": "10月15日是阳历一年中的第288天（闰年第289天），离全年的结束还有77天。\n",
+     "extract_html": "<p><b>10月15日</b>是阳历一年中的第288天（闰年第289天），离全年的结束还有77天。\n</p>",
+     "normalizedtitle": "10月15日"
+    }
+   ],
+   "year": 1582
+  }
+ ]
+}

@@ -1,0 +1,818 @@
+{
+ "selected": [
+  {
+   "text": "Windows 11發布以後，美國微軟公司宣布停止對长期服务版本以外的所有Windows 10版本提供版本支援。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2025年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2025年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q49616",
+     "titles": {
+      "canonical": "2025年",
+      "normalized": "2025年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2025年</span></span>"
+     },
+     "pageid": 480246,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95869666",
+     "tid": "54530310-f912-11f1-82c0-ddfa1123fd79",
+     "timestamp": "2026-11-28T01:40:02Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2025%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2025%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2025%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2025%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2025%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2025%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2025%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2025%E5%B9%B4"
+      }
+     },
+     "extract": "2025年是一個平年，第一天是星期三。\n",
+     "extract_html": "<p><b>2025年</b>是一個平年，第一天是星期三。\n</p>",
+     "normalizedtitle": "2025年"
+    },
+    {
+     "type": "standard",
+     "title": "Windows_11",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">Windows 11</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q107269746",
+     "titles": {
+      "canonical": "Windows_11",
+      "normalized": "Windows 11",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">Windows 11</span></span>"
+     },
+     "pageid": 7525687,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/9/92/Windows_11_Desktop.png/330px-Windows_11_Desktop.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 247
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/9/92/Windows_11_Desktop.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 365,
+      "height": 273
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96038416",
+     "tid": "17116d00-fe9b-11f1-8721-cf2e9fb00bd3",
+     "timestamp": "2026-12-09T10:13:43Z",
+     "description": "微軟的個人電腦作業系統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/Windows_11",
+       "revisions": "https://zh.wikipedia.org/wiki/Windows_11?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/Windows_11?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:Windows_11"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/Windows_11",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/Windows_11",
+       "edit": "https://zh.wikipedia.org/wiki/Windows_11?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:Windows_11"
+      }
+     },
+     "extract": "Windows 11是微軟於2021年推出的電腦作業系統，屬於Windows NT系列，為Windows 10的後繼者。正式版本於2021年10月5日發行，並開放給符合條件的Windows 10設備透過Windows Update免費升級。\n",
+     "extract_html": "<p><b>Windows 11</b>是微軟於2021年推出的電腦作業系統，屬於Windows NT系列，為Windows 10的後繼者。正式版本於2021年10月5日發行，並開放給符合條件的Windows 10設備透過Windows Update免費升級。\n</p>",
+     "normalizedtitle": "Windows 11"
+    },
+    {
+     "type": "standard",
+     "title": "微软",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">微软</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2283",
+     "titles": {
+      "canonical": "微软",
+      "normalized": "微软",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">微软</span></span>"
+     },
+     "pageid": 1178,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aerial_Microsoft_West_Campus_August_2009.jpg/330px-Aerial_Microsoft_West_Campus_August_2009.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Aerial_Microsoft_West_Campus_August_2009.jpg/3840px-Aerial_Microsoft_West_Campus_August_2009.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4752,
+      "height": 3168
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96119077",
+     "tid": "e90a6e50-fe5b-11f1-b282-805afff48fe3",
+     "timestamp": "2026-12-16T07:56:51Z",
+     "description": "美國的跨國電腦科技公司",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%AE%E8%BD%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%AE%E8%BD%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%AE%E8%BD%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%AE%E8%BD%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%AE%E8%BD%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%AE%E8%BD%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%AE%E8%BD%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%AE%E8%BD%AF"
+      }
+     },
+     "extract": "微軟 是源自美國的跨國科技公司，於1975年由比爾·蓋茲與保羅·艾倫創立，總部位於美國华盛顿州雷德蒙德，與亞馬遜、蘋果、谷歌、Meta並列為五大科技巨头，同時為北美4大雲端服務提供者（CSP）之一。其中為研發、製造、授權及提供廣泛的電腦軟體服務為主要業務，最為著名且暢銷的產品是Microsoft Windows作業系統及Microsoft Office辦公軟體，其它子公司如Xbox遊戲業務等也都十分的著名。\n",
+     "extract_html": "<p><b>微軟</b> 是源自美國的跨國科技公司，於1975年由比爾·蓋茲與保羅·艾倫創立，總部位於美國华盛顿州雷德蒙德，與亞馬遜、蘋果、谷歌、Meta並列為五大科技巨头，同時為北美4大雲端服務提供者（CSP）之一。其中為研發、製造、授權及提供廣泛的電腦軟體服務為主要業務，最為著名且暢銷的產品是Microsoft Windows作業系統及Microsoft Office辦公軟體，其它子公司如Xbox遊戲業務等也都十分的著名。\n</p>",
+     "normalizedtitle": "微软"
+    },
+    {
+     "type": "standard",
+     "title": "Windows_10",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">Windows 10</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18168774",
+     "titles": {
+      "canonical": "Windows_10",
+      "normalized": "Windows 10",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">Windows 10</span></span>"
+     },
+     "pageid": 4266240,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/b/bd/Windows_10_Desktop.png/330px-Windows_10_Desktop.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 247
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/b/bd/Windows_10_Desktop.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 365,
+      "height": 273
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96162311",
+     "tid": "7878cc10-fbde-11f1-a143-7b869112615f",
+     "timestamp": "2026-12-19T12:33:02Z",
+     "description": "微軟推出的電腦操作系統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/Windows_10",
+       "revisions": "https://zh.wikipedia.org/wiki/Windows_10?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/Windows_10?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:Windows_10"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/Windows_10",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/Windows_10",
+       "edit": "https://zh.wikipedia.org/wiki/Windows_10?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:Windows_10"
+      }
+     },
+     "extract": "Windows 10是微軟於2015年推出的Windows NT内核作業系統，為Windows 8.1的後繼者。設計目標是統一包括個人電腦、平板電腦、智能手机、嵌入式系統、Xbox、Surface Hub和HoloLens等设备的操作系统。\n",
+     "extract_html": "<p><b>Windows 10</b>是微軟於2015年推出的Windows NT内核作業系統，為Windows 8.1的後繼者。設計目標是統一包括個人電腦、平板電腦、智能手机、嵌入式系統、Xbox、Surface Hub和HoloLens等设备的操作系统。\n</p>",
+     "normalizedtitle": "Windows 10"
+    }
+   ],
+   "year": 2025
+  },
+  {
+   "text": "美國田徑運動員·海因斯於奧運會男子100決賽中以9.95秒成績奪得金牌，成為採用電子計時後首位突破10秒大關的選手。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1968年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1968年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2644",
+     "titles": {
+      "canonical": "1968年",
+      "normalized": "1968年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1968年</span></span>"
+     },
+     "pageid": 31080,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95635210",
+     "tid": "58229e20-f911-11f1-8bfd-93ef67dc16c3",
+     "timestamp": "2026-11-16T13:42:03Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1968%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1968%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1968%E5%B9%B4"
+      }
+     },
+     "extract": "1968年是一个闰年，第一天从星期一开始。\n",
+     "extract_html": "<p><b>1968年</b>是一个闰年，第一天从星期一开始。\n</p>",
+     "normalizedtitle": "1968年"
+    },
+    {
+     "type": "standard",
+     "title": "吉姆·海因斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">吉姆·海因斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q346602",
+     "titles": {
+      "canonical": "吉姆·海因斯",
+      "normalized": "吉姆·海因斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">吉姆·海因斯</span></span>"
+     },
+     "pageid": 6796652,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Jim_Hines_1968.jpg/330px-Jim_Hines_1968.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 489
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Jim_Hines_1968.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 770,
+      "height": 1142
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95504323",
+     "tid": "921b3540-fd00-11f1-bbc5-f5bfabadbf0d",
+     "timestamp": "2026-11-10T10:44:38Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%89%E5%A7%86%C2%B7%E6%B5%B7%E5%9B%A0%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%90%89%E5%A7%86%C2%B7%E6%B5%B7%E5%9B%A0%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%89%E5%A7%86%C2%B7%E6%B5%B7%E5%9B%A0%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%89%E5%A7%86%C2%B7%E6%B5%B7%E5%9B%A0%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%90%89%E5%A7%86%C2%B7%E6%B5%B7%E5%9B%A0%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%90%89%E5%A7%86%C2%B7%E6%B5%B7%E5%9B%A0%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%90%89%E5%A7%86%C2%B7%E6%B5%B7%E5%9B%A0%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%90%89%E5%A7%86%C2%B7%E6%B5%B7%E5%9B%A0%E6%96%AF"
+      }
+     },
+     "extract": "詹姆斯·雷·海因斯，美国男子田径运动员。他曾保持男子100米世界纪录达15年。1968年，他成为第一个正式打破100米10秒大关（含海拔1000公尺以上的成績）的人，并在墨西哥奥运会上获得100米和4×100米接力金牌。\n",
+     "extract_html": "<p><b>詹姆斯·雷·海因斯</b>，美国男子田径运动员。他曾保持男子100米世界纪录达15年。1968年，他成为第一个正式打破100米10秒大关（含海拔1000公尺以上的成績）的人，并在墨西哥奥运会上获得100米和4×100米接力金牌。\n</p>",
+     "normalizedtitle": "吉姆·海因斯"
+    },
+    {
+     "type": "standard",
+     "title": "1968年夏季奥林匹克运动会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1968年夏季奥林匹克运动会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8429",
+     "titles": {
+      "canonical": "1968年夏季奥林匹克运动会",
+      "normalized": "1968年夏季奥林匹克运动会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1968年夏季奥林匹克运动会</span></span>"
+     },
+     "pageid": 131136,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "87571963",
+     "tid": "bc9a76c0-fcd1-11f1-9893-23182e13d964",
+     "timestamp": "2025-06-03T18:55:19Z",
+     "description": "第十九屆夏季奧林匹克運動會",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1968%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1968%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1968%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B%E8%BF%90%E5%8A%A8%E4%BC%9A"
+      }
+     },
+     "extract": "第十九屆夏季奥林匹克运动会，於1968年10月12日至27日在墨西哥的墨西哥城舉行，为期15天。\n",
+     "extract_html": "<p><b>第十九屆夏季奥林匹克运动会</b>，於1968年10月12日至27日在墨西哥的墨西哥城舉行，为期15天。\n</p>",
+     "normalizedtitle": "1968年夏季奥林匹克运动会"
+    }
+   ],
+   "year": 1968
+  },
+  {
+   "text": "列昂尼德·在向發動政變後，繼任成為蘇聯共產黨中央委員會第一書記。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1964年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1964年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2652",
+     "titles": {
+      "canonical": "1964年",
+      "normalized": "1964年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1964年</span></span>"
+     },
+     "pageid": 30787,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96071646",
+     "tid": "fda69c40-fe41-11f1-97a5-bdb4356f2807",
+     "timestamp": "2026-12-12T08:06:46Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1964%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1964%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1964%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1964%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1964年"
+    },
+    {
+     "type": "standard",
+     "title": "列昂尼德·勃列日涅夫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">列昂尼德·勃列日涅夫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q765165",
+     "titles": {
+      "canonical": "列昂尼德·勃列日涅夫",
+      "normalized": "列昂尼德·勃列日涅夫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">列昂尼德·勃列日涅夫</span></span>"
+     },
+     "pageid": 16337,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Leonid_Brezjnev%2C_leider_van_de_Sovjet-Unie%2C_Bestanddeelnr_925-6564.jpg/330px-Leonid_Brezjnev%2C_leider_van_de_Sovjet-Unie%2C_Bestanddeelnr_925-6564.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 451
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Leonid_Brezjnev%2C_leider_van_de_Sovjet-Unie%2C_Bestanddeelnr_925-6564.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1653,
+      "height": 2260
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95858799",
+     "tid": "ce459490-fe3e-11f1-813b-79061ef9d29f",
+     "timestamp": "2026-11-27T09:59:19Z",
+     "description": "蘇聯共產黨中央委員會總書記",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%97%E6%98%82%E5%B0%BC%E5%BE%B7%C2%B7%E5%8B%83%E5%88%97%E6%97%A5%E6%B6%85%E5%A4%AB"
+      }
+     },
+     "extract": "列昂尼德·伊里奇·勃列日涅夫，苏联政治人物，為第五代最高领导人，曾任苏联共产党中央委员会总书记（1964年—1966年间任苏联共产党中央委员会第一书记），以及苏联最高苏维埃主席团主席（苏联国会议长）、苏联国防会议主席。1976年被授予苏联元帅军衔。\n",
+     "extract_html": "<p><b>列昂尼德·伊里奇·勃列日涅夫</b>，苏联政治人物，為第五代最高领导人，曾任苏联共产党中央委员会总书记（1964年—1966年间任苏联共产党中央委员会第一书记），以及苏联最高苏维埃主席团主席（苏联国会议长）、苏联国防会议主席。1976年被授予苏联元帅军衔。\n</p>",
+     "normalizedtitle": "列昂尼德·勃列日涅夫"
+    },
+    {
+     "type": "standard",
+     "title": "尼基塔·赫魯曉夫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼基塔·赫魯曉夫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q35314",
+     "titles": {
+      "canonical": "尼基塔·赫魯曉夫",
+      "normalized": "尼基塔·赫魯曉夫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼基塔·赫魯曉夫</span></span>"
+     },
+     "pageid": 6757,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Bundesarchiv_Bild_183-B0628-0015-035%2C_Nikita_S._Chruschtschow.jpg/330px-Bundesarchiv_Bild_183-B0628-0015-035%2C_Nikita_S._Chruschtschow.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 443
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Bundesarchiv_Bild_183-B0628-0015-035%2C_Nikita_S._Chruschtschow.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 596,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96112398",
+     "tid": "404567b0-fd99-11f1-9cc8-dc275601e732",
+     "timestamp": "2026-12-15T15:19:35Z",
+     "description": "蘇聯共產黨中央委員會第一書記",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E5%9F%BA%E5%A1%94%C2%B7%E8%B5%AB%E9%AD%AF%E6%9B%89%E5%A4%AB"
+      }
+     },
+     "extract": "尼基塔·谢尔盖耶维奇·赫鲁晓夫，曾任苏联最高领导人、苏共最高领导人、苏联共产党中央委员会第一书记及苏联部长会议主席（政府首脑）等重要职务。\n",
+     "extract_html": "<p><b>尼基塔·谢尔盖耶维奇·赫鲁晓夫</b>，曾任苏联最高领导人、苏共最高领导人、苏联共产党中央委员会第一书记及苏联部长会议主席（政府首脑）等重要职务。\n</p>",
+     "normalizedtitle": "尼基塔·赫魯曉夫"
+    }
+   ],
+   "year": 1964
+  },
+  {
+   "text": "受到暗殺元首阿道夫·的密謀案牽連，德國陸軍元帥埃爾溫·隆美爾（圖）選擇自殺身亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1944年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1944年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5268",
+     "titles": {
+      "canonical": "1944年",
+      "normalized": "1944年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1944年</span></span>"
+     },
+     "pageid": 13325,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95658047",
+     "tid": "edd8fa70-fe68-11f1-a46d-d36b92a9c0e0",
+     "timestamp": "2026-11-17T14:20:29Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1944%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1944%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1944%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1944年"
+    },
+    {
+     "type": "standard",
+     "title": "阿道夫·希特勒",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿道夫·希特勒</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q352",
+     "titles": {
+      "canonical": "阿道夫·希特勒",
+      "normalized": "阿道夫·希特勒",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿道夫·希特勒</span></span>"
+     },
+     "pageid": 2306,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Bundesarchiv_Bild_183-H1216-0500-002%2C_Adolf_Hitler.jpg/330px-Bundesarchiv_Bild_183-H1216-0500-002%2C_Adolf_Hitler.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 500
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bundesarchiv_Bild_183-H1216-0500-002%2C_Adolf_Hitler.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 528,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96185754",
+     "tid": "1d3fcc00-fd4f-11f1-b672-df7e92e58c01",
+     "timestamp": "2026-12-21T14:20:38Z",
+     "description": "前任德國元首",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E5%B8%8C%E7%89%B9%E5%8B%92"
+      }
+     },
+     "extract": "阿道夫·希特勒，德国政治家和纳粹党领袖，曾於1933年至1945年間任德国总理，於1934年至1945年兼任德国元首。他於1939年9月发动波兰战役，引發第二次世界大战，並在戰爭期間主導策劃德軍軍事行動及纳粹大屠杀，導致約600萬猶太人喪生和上千萬其他平民死亡。\n",
+     "extract_html": "<p><b>阿道夫·希特勒</b>，德国政治家和纳粹党领袖，曾於1933年至1945年間任德国总理，於1934年至1945年兼任德国元首。他於1939年9月发动波兰战役，引發第二次世界大战，並在戰爭期間主導策劃德軍軍事行動及纳粹大屠杀，導致約600萬猶太人喪生和上千萬其他平民死亡。\n</p>",
+     "normalizedtitle": "阿道夫·希特勒"
+    },
+    {
+     "type": "standard",
+     "title": "7月20日密谋案",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">7月20日密谋案</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q105570",
+     "titles": {
+      "canonical": "7月20日密谋案",
+      "normalized": "7月20日密谋案",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">7月20日密谋案</span></span>"
+     },
+     "pageid": 292084,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bundesarchiv_Bild_146-1972-025-10%2C_Hitler-Attentat%2C_20._Juli_1944.jpg/330px-Bundesarchiv_Bild_146-1972-025-10%2C_Hitler-Attentat%2C_20._Juli_1944.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 224
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/77/Bundesarchiv_Bild_146-1972-025-10%2C_Hitler-Attentat%2C_20._Juli_1944.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 787,
+      "height": 534
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95333267",
+     "tid": "467680f0-fafc-11f1-a0b2-16c33aaa649d",
+     "timestamp": "2026-10-30T00:51:02Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/7%E6%9C%8820%E6%97%A5%E5%AF%86%E8%B0%8B%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/7%E6%9C%8820%E6%97%A5%E5%AF%86%E8%B0%8B%E6%A1%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/7%E6%9C%8820%E6%97%A5%E5%AF%86%E8%B0%8B%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:7%E6%9C%8820%E6%97%A5%E5%AF%86%E8%B0%8B%E6%A1%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/7%E6%9C%8820%E6%97%A5%E5%AF%86%E8%B0%8B%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/7%E6%9C%8820%E6%97%A5%E5%AF%86%E8%B0%8B%E6%A1%88",
+       "edit": "https://zh.wikipedia.org/wiki/7%E6%9C%8820%E6%97%A5%E5%AF%86%E8%B0%8B%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:7%E6%9C%8820%E6%97%A5%E5%AF%86%E8%B0%8B%E6%A1%88"
+      }
+     },
+     "extract": "7月20日密謀案是在第二次世界大戰後期，由德國抵抗運動主導說服軍方並刺殺納粹德國元首阿道夫·希特勒與後續政變行動，密谋藉此推翻以納粹黨為首的德國政府、進而和西方的同盟國達成和平協議。此前各個抵抗運動成員曾多次嘗試推翻納粹德國政府，密謀案一開始便計畫以成功暗殺希特勒為前提，緊接著實施一連串德國政治、軍事乃至於親衛隊等權力移交計劃。經過後續調查，大約有近200多名納粹德國各界高層參與7月20日密謀案，其中包括陸軍元帥埃爾溫·馮·維茨萊本、19名將級軍官、26名上校、2名大使、7名外交官、1名部長、3名國務秘書與秩序警察局長，以及數名省長、警察局局長和區行政長官。\n",
+     "extract_html": "<p><b>7月20日密謀案</b>是在第二次世界大戰後期，由德國抵抗運動主導說服軍方並刺殺納粹德國元首阿道夫·希特勒與後續政變行動，密谋藉此推翻以納粹黨為首的德國政府、進而和西方的同盟國達成和平協議。此前各個抵抗運動成員曾多次嘗試推翻納粹德國政府，密謀案一開始便計畫以成功暗殺希特勒為前提，緊接著實施一連串德國政治、軍事乃至於親衛隊等權力移交計劃。經過後續調查，大約有近200多名納粹德國各界高層參與7月20日密謀案，其中包括陸軍元帥埃爾溫·馮·維茨萊本、19名將級軍官、26名上校、2名大使、7名外交官、1名部長、3名國務秘書與秩序警察局長，以及數名<span class=\"ilh-all\"><span class=\"ilh-page\">省長</span></span>、<span class=\"ilh-all\"><span class=\"ilh-page\">警察局局長</span></span>和<span class=\"ilh-all\"><span class=\"ilh-page\">區行政長官</span></span>。\n</p>",
+     "normalizedtitle": "7月20日密谋案"
+    },
+    {
+     "type": "standard",
+     "title": "元帥_(德國)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">元帥 (德國)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7820253",
+     "titles": {
+      "canonical": "元帥_(德國)",
+      "normalized": "元帥 (德國)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">元帥 (德國)</span></span>"
+     },
+     "pageid": 7739717,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Bundesarchiv_Bild_101I-705-0262-06%2C_Ukraine%2C_von_Manstein_und_Speidel.jpg/330px-Bundesarchiv_Bild_101I-705-0262-06%2C_Ukraine%2C_von_Manstein_und_Speidel.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 230
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Bundesarchiv_Bild_101I-705-0262-06%2C_Ukraine%2C_von_Manstein_und_Speidel.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 745,
+      "height": 519
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95967818",
+     "tid": "74d8f560-f933-11f1-80a4-1d6fdb28915e",
+     "timestamp": "2026-12-03T18:28:24Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%83%E5%B8%A5_(%E5%BE%B7%E5%9C%8B)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%83%E5%B8%A5_(%E5%BE%B7%E5%9C%8B)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%83%E5%B8%A5_(%E5%BE%B7%E5%9C%8B)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%83%E5%B8%A5_(%E5%BE%B7%E5%9C%8B)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%83%E5%B8%A5_(%E5%BE%B7%E5%9C%8B)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%83%E5%B8%A5_(%E5%BE%B7%E5%9C%8B)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%83%E5%B8%A5_(%E5%BE%B7%E5%9C%8B)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%83%E5%B8%A5_(%E5%BE%B7%E5%9C%8B)"
+      }
+     },
+     "extract": "元帥 是德意志地區的一個軍銜。在德意志邦國和神聖羅馬帝國的境內，稱帝國元帥，在哈布斯堡君主國、奧地利帝國和奧匈帝國，該頭銜為 Feldmarschall。 該軍銜相當於德意志帝國海軍第三帝國海軍的大上將，為五星軍階，與當今北約部隊的OF-10相當。\n",
+     "extract_html": "<p><b>元帥</b> 是德意志地區的一個軍銜。在德意志邦國和神聖羅馬帝國的境內，稱<b>帝國元帥</b>，在哈布斯堡君主國、奧地利帝國和奧匈帝國，該頭銜為 Feldmarschall。 該軍銜相當於德意志帝國海軍第三帝國海軍的<b>大上將</b>，為五星軍階，與當今北約部隊的OF-10相當。\n</p>",
+     "normalizedtitle": "元帥 (德國)"
+    }
+   ],
+   "year": 1944
+  },
+  {
+   "text": "法國諾曼第公爵威廉一世的部隊在之战擊敗哈羅德二世的英格蘭軍隊，象徵盎格魯-撒克遜英格蘭時代的結束。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1066年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1066年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19411",
+     "titles": {
+      "canonical": "1066年",
+      "normalized": "1066年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1066年</span></span>"
+     },
+     "pageid": 14592,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92792583",
+     "tid": "dbe410d0-fbe7-11f1-89c3-b31ca87f5986",
+     "timestamp": "2026-05-25T14:06:12Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1066%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1066%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1066%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1066%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1066%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1066%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1066%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1066%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1066年"
+    },
+    {
+     "type": "standard",
+     "title": "征服者威廉",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">征服者威廉</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q37594",
+     "titles": {
+      "canonical": "征服者威廉",
+      "normalized": "征服者威廉",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">征服者威廉</span></span>"
+     },
+     "pageid": 10263,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/William_the_Conqueror_Illumination.png/330px-William_the_Conqueror_Illumination.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9f/William_the_Conqueror_Illumination.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 667,
+      "height": 667
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95484461",
+     "tid": "af9349f0-fce2-11f1-bd6c-d529e5ba750d",
+     "timestamp": "2026-11-09T12:41:52Z",
+     "description": "第一個英格蘭的諾曼王",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%81%E6%9C%8D%E8%80%85%E5%A8%81%E5%BB%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%81%E6%9C%8D%E8%80%85%E5%A8%81%E5%BB%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%81%E6%9C%8D%E8%80%85%E5%A8%81%E5%BB%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%81%E6%9C%8D%E8%80%85%E5%A8%81%E5%BB%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%81%E6%9C%8D%E8%80%85%E5%A8%81%E5%BB%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%81%E6%9C%8D%E8%80%85%E5%A8%81%E5%BB%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%81%E6%9C%8D%E8%80%85%E5%A8%81%E5%BB%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%81%E6%9C%8D%E8%80%85%E5%A8%81%E5%BB%89"
+      }
+     },
+     "extract": "威廉一世，通常被称为征服者威廉，在之前通常被称为私生子威廉，是第一位诺曼英格兰国王，他从1066年开始统治英格兰，直到1087年去世为止。他是维京掠夺者羅洛的后裔，从1035年起成为法國诺曼底公爵紀堯姆二世。威廉是终身未婚的诺曼底公爵罗贝尔一世和情妇埃尔蕾瓦之子。威廉经过长期的努力而确立自己的权力，到了1060年，他稳固在诺曼底的统治，1066年，威廉要求成为英格兰国王。他率领一支由诺曼人、布列塔尼人、佛兰芒人等民族組成的法蘭西聯軍入侵英格兰，在黑斯廷斯战役中战胜哈罗德二世的英国军队，随后镇压英国人的反抗，这就是诺曼人征服英格兰，他也得名“征服者威廉”。威廉的余生则是巩固在英格兰的统治，以及解决其长子罗贝尔二世给他带来的麻烦。\n",
+     "extract_html": "<p><b>威廉一世</b>，通常被称为<b>征服者威廉</b>，在之前通常被称为<b>私生子威廉</b>，是第一位诺曼英格兰国王，他从1066年开始统治英格兰，直到1087年去世为止。他是维京掠夺者羅洛的后裔，从1035年起成为法國诺曼底公爵<b>紀堯姆二世</b>。威廉是终身未婚的诺曼底公爵罗贝尔一世和情妇<span class=\"ilh-all\"><span class=\"ilh-page\">埃尔蕾瓦</span></span>之子。威廉经过长期的努力而确立自己的权力，到了1060年，他稳固在诺曼底的统治，1066年，威廉要求成为英格兰国王。他率领一支由诺曼人、布列塔尼人、佛兰芒人等民族組成的法蘭西聯軍入侵英格兰，在黑斯廷斯战役中战胜哈罗德二世的英国军队，随后镇压英国人的反抗，这就是诺曼人征服英格兰，他也得名“征服者威廉”。威廉的余生则是巩固在英格兰的统治，以及解决其长子罗贝尔二世给他带来的麻烦。\n</p>",
+     "normalizedtitle": "征服者威廉"
+    },
+    {
+     "type": "standard",
+     "title": "黑斯廷斯之战",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">黑斯廷斯之战</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q83224",
+     "titles": {
+      "canonical": "黑斯廷斯之战",
+      "normalized": "黑斯廷斯之战",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">黑斯廷斯之战</span></span>"
+     },
+     "pageid": 216457,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bayeux_Tapestry_scene57_Harold_death.jpg/330px-Bayeux_Tapestry_scene57_Harold_death.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 287
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bayeux_Tapestry_scene57_Harold_death.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2948,
+      "height": 2568
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95029642",
+     "tid": "54a7be30-fd01-11f1-850c-e252d66d5392",
+     "timestamp": "2026-10-14T11:13:22Z",
+     "description": "發生在1066年10月14日的戰役",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BB%91%E6%96%AF%E5%BB%B7%E6%96%AF%E4%B9%8B%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%BB%91%E6%96%AF%E5%BB%B7%E6%96%AF%E4%B9%8B%E6%88%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BB%91%E6%96%AF%E5%BB%B7%E6%96%AF%E4%B9%8B%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BB%91%E6%96%AF%E5%BB%B7%E6%96%AF%E4%B9%8B%E6%88%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BB%91%E6%96%AF%E5%BB%B7%E6%96%AF%E4%B9%8B%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%BB%91%E6%96%AF%E5%BB%B7%E6%96%AF%E4%B9%8B%E6%88%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BB%91%E6%96%AF%E5%BB%B7%E6%96%AF%E4%B9%8B%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BB%91%E6%96%AF%E5%BB%B7%E6%96%AF%E4%B9%8B%E6%88%98"
+      }
+     },
+     "extract": "黑斯廷斯之战于1066年10月14日爆发，对阵双方为诺曼底公爵威廉率领的诺曼–法兰克军队与盎格鲁-撒克逊国王哈罗德·戈德温森率领的英格兰军队，开启了诺曼征服英格兰的序幕。战斗地点位于喜士定西北约11公里处，靠近今日东萨塞克斯郡的巴特尔镇，以諾曼人的决定性胜利告终。\n",
+     "extract_html": "<p><b>黑斯廷斯之战</b>于1066年10月14日爆发，对阵双方为诺曼底公爵威廉率领的诺曼–法兰克军队与盎格鲁-撒克逊国王哈罗德·戈德温森率领的英格兰军队，开启了诺曼征服英格兰的序幕。战斗地点位于喜士定西北约11公里处，靠近今日东萨塞克斯郡的巴特尔镇，以諾曼人的决定性胜利告终。\n</p>",
+     "normalizedtitle": "黑斯廷斯之战"
+    }
+   ],
+   "year": 1066
+  }
+ ]
+}

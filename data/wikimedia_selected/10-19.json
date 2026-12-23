@@ -1,0 +1,1156 @@
+{
+ "selected": [
+  {
+   "text": "美國股市遭遇黑色星期一，全球股市在美股帶動下全面下瀉，其中香港股市當月暴跌45.8%。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1987年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1987年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2429",
+     "titles": {
+      "canonical": "1987年",
+      "normalized": "1987年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1987年</span></span>"
+     },
+     "pageid": 910801,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96059992",
+     "tid": "cdf101a0-fd9e-11f1-b11d-6d4f525c7e21",
+     "timestamp": "2026-12-11T07:15:09Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1987%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1987%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1987%E5%B9%B4"
+      }
+     },
+     "extract": "1987年是一個平年，第一天是星期四。\n",
+     "extract_html": "<p><b>1987年</b>是一個平年，第一天是星期四。\n</p>",
+     "normalizedtitle": "1987年"
+    },
+    {
+     "type": "standard",
+     "title": "1987年黑色星期一",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1987年黑色星期一</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q868261",
+     "titles": {
+      "canonical": "1987年黑色星期一",
+      "normalized": "1987年黑色星期一",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1987年黑色星期一</span></span>"
+     },
+     "pageid": 408620,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Black_Monday_Dow_Jones.png/330px-Black_Monday_Dow_Jones.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Black_Monday_Dow_Jones.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 400,
+      "height": 400
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93181773",
+     "tid": "b50face0-fe9d-11f1-8be2-c04ba1fb2f39",
+     "timestamp": "2026-06-24T02:09:17Z",
+     "description": "股灾",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%B8%80",
+       "revisions": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%B8%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%B8%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1987%E5%B9%B4%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%B8%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%B8%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1987%E5%B9%B4%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%B8%80",
+       "edit": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%B8%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1987%E5%B9%B4%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%B8%80"
+      }
+     },
+     "extract": "1987年黑色星期一是指1987年10月19日星期一的全球股災。 道瓊斯工業平均指數（道瓊斯工業平均指數）下跌508點至1,738.74（22.61％）。當日全球股市在紐約道琼斯工业平均指数帶頭暴跌下全面下瀉，引發金融市場恐慌，及隨之而來1980年代末的經濟衰退。由於並沒有利空消息，該事件也被懷疑是當時尚未成熟的電腦，買賣程式設定錯誤導致，因此也隨之引入市場融斷機制。\n",
+     "extract_html": "<p><b>1987年黑色星期一</b>是指1987年10月19日星期一的全球股災。 道瓊斯工業平均指數（道瓊斯工業平均指數）下跌508點至1,738.74（22.61％）。當日全球股市在紐約道琼斯工业平均指数帶頭暴跌下全面下瀉，引發金融市場恐慌，及隨之而來1980年代末的經濟衰退。由於並沒有利空消息，該事件也被懷疑是當時尚未成熟的電腦，買賣程式設定錯誤導致，因此也隨之引入市場融斷機制。\n</p>",
+     "normalizedtitle": "1987年黑色星期一"
+    },
+    {
+     "type": "standard",
+     "title": "1987年香港股災",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1987年香港股災</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q10844003",
+     "titles": {
+      "canonical": "1987年香港股災",
+      "normalized": "1987年香港股災",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1987年香港股災</span></span>"
+     },
+     "pageid": 274005,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92396891",
+     "tid": "a10c1cb0-fdcb-11f1-baf5-17254abadf11",
+     "timestamp": "2026-04-24T07:49:23Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4%E9%A6%99%E6%B8%AF%E8%82%A1%E7%81%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4%E9%A6%99%E6%B8%AF%E8%82%A1%E7%81%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4%E9%A6%99%E6%B8%AF%E8%82%A1%E7%81%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1987%E5%B9%B4%E9%A6%99%E6%B8%AF%E8%82%A1%E7%81%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4%E9%A6%99%E6%B8%AF%E8%82%A1%E7%81%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1987%E5%B9%B4%E9%A6%99%E6%B8%AF%E8%82%A1%E7%81%BD",
+       "edit": "https://zh.wikipedia.org/wiki/1987%E5%B9%B4%E9%A6%99%E6%B8%AF%E8%82%A1%E7%81%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1987%E5%B9%B4%E9%A6%99%E6%B8%AF%E8%82%A1%E7%81%BD"
+      }
+     },
+     "extract": "1987年香港股災是1987年10月期間，由紐約華爾街引發的全球股災，導致香港股市下跌的事件，恆生指數在這次股災一共跌了四成。\n",
+     "extract_html": "<p><b>1987年香港股災</b>是1987年10月期間，由紐約華爾街引發的全球股災，導致香港股市下跌的事件，恆生指數在這次股災一共跌了四成。\n</p>",
+     "normalizedtitle": "1987年香港股災"
+    }
+   ],
+   "year": 1987
+  },
+  {
+   "text": "聯合國軍越過三八线佔領平壤，同日中華人民共和國佔領西藏昌都，並派遣中国人民志愿军支援。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1950年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1950年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18597",
+     "titles": {
+      "canonical": "1950年",
+      "normalized": "1950年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1950年</span></span>"
+     },
+     "pageid": 24170,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93150011",
+     "tid": "a7fe19e0-fe2c-11f1-b1c0-e28659a1e46d",
+     "timestamp": "2026-06-21T08:40:47Z",
+     "description": "1950年代的第1年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1950%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1950%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1950%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1950%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1950%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1950%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1950%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1950%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1950年"
+    },
+    {
+     "type": "standard",
+     "title": "联合国军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q482864",
+     "titles": {
+      "canonical": "联合国军",
+      "normalized": "联合国军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国军</span></span>"
+     },
+     "pageid": 326116,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/United_Nations_Command_logo.svg/langzh-330px-United_Nations_Command_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/United_Nations_Command_logo.svg/langzh-500px-United_Nations_Command_logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 400,
+      "height": 400
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96171290",
+     "tid": "960837d0-fd09-11f1-b2ee-c62792cd844e",
+     "timestamp": "2026-12-20T10:22:53Z",
+     "description": "支援韓國的多國聯合部隊",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%94%E5%90%88%E5%9B%BD%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD%E5%86%9B"
+      }
+     },
+     "extract": "联合国军，或称联合国军司令部，是朝鲜战争爆发后支援大韓民國政府的多國聯合部隊，是世界各國依据1950年7月7日通过的聯合國安理會84號決議，授權由美国、英国等16个国家的军队组成，并使用联合国旗帜的反擊力量；另有中華民國、瑞典、印度、丹麦、挪威、意大利等国家为联合国军提供軍醫或医疗船等支援。需要注意的是，其与1948年设立、在朝鲜战争期间仍为非武装组织的联合国维和部队无关，前者既不隶属于联合国也不受联合国指挥；两者在性质与指挥体系方面也存在显著差异。\n",
+     "extract_html": "<p><b>联合国军</b>，或称<b>联合国军司令部</b>，是朝鲜战争爆发后支援大韓民國政府的多國聯合部隊，是世界各國依据1950年7月7日通过的聯合國安理會84號決議，授權由美国、英国等16个国家的军队组成，并使用联合国旗帜的反擊力量；另有中華民國、瑞典、印度、丹麦、挪威、意大利等国家为联合国军提供軍醫或医疗船等支援。需要注意的是，其与1948年设立、在朝鲜战争期间仍为非武装组织的联合国维和部队无关，前者既不隶属于联合国也不受联合国指挥；两者在性质与指挥体系方面也存在显著差异。\n</p>",
+     "normalizedtitle": "联合国军"
+    },
+    {
+     "type": "standard",
+     "title": "三八线",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">三八线</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q588599",
+     "titles": {
+      "canonical": "三八线",
+      "normalized": "三八线",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">三八线</span></span>"
+     },
+     "pageid": 87851,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Korea_DMZ.svg/langzh-330px-Korea_DMZ.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Korea_DMZ.svg/langzh-960px-Korea_DMZ.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 800,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94793120",
+     "tid": "b69c1550-f923-11f1-864b-f442d6e3101f",
+     "timestamp": "2026-10-06T10:11:02Z",
+     "description": "朝鲜和韩国的陆地边界",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%85%AB%E7%BA%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%85%AB%E7%BA%BF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%85%AB%E7%BA%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%89%E5%85%AB%E7%BA%BF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%85%AB%E7%BA%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%89%E5%85%AB%E7%BA%BF",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%85%AB%E7%BA%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%89%E5%85%AB%E7%BA%BF"
+      }
+     },
+     "extract": "三八线，正式名稱為南北韓軍事分界線，又稱作停戰線，是朝鲜半岛南北分治的兩個政權——朝鲜民主主义人民共和国（北韓）及大韩民国（南韓），依据1953年《朝鲜停战协定》划设的分界線，也是雙方目前實際上的陸上邊界。此分界線最早是1945年朝鮮進入盟軍託管時期後，分別負責託管朝鲜半岛南北部的美国及苏联，按土地面积大致相等原则，沿北纬38度线在地图上划定的一条受降分界线，因而得名。之後經歷韓戰的爆發及停戰，確立現今的分界線。\n",
+     "extract_html": "<p><b>三八线</b>，正式名稱為<b>南北韓軍事分界線</b>，又稱作<b>停戰線</b>，是朝鲜半岛南北分治的兩個政權——朝鲜民主主义人民共和国（北韓）及大韩民国（南韓），依据1953年《朝鲜停战协定》划设的<span class=\"ilh-all\"><span class=\"ilh-page\">分界線</span></span>，也是雙方目前實際上的陸上邊界。此分界線最早是1945年朝鮮進入盟軍託管時期後，分別負責託管朝鲜半岛南北部的美国及苏联，按土地面积大致相等原则，沿北纬38度线在地图上划定的一条<b>受降分界线</b>，因而得名。之後經歷韓戰的爆發及停戰，確立現今的分界線。\n</p>",
+     "normalizedtitle": "三八线"
+    },
+    {
+     "type": "standard",
+     "title": "平壤戰役_(1950年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">平壤戰役 (1950年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6808488",
+     "titles": {
+      "canonical": "平壤戰役_(1950年)",
+      "normalized": "平壤戰役 (1950年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">平壤戰役 (1950年)</span></span>"
+     },
+     "pageid": 2925636,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91072185",
+     "tid": "f44879e0-f926-11f1-9d13-25c82124d316",
+     "timestamp": "2026-01-11T13:13:23Z",
+     "description": "朝鲜战争的一次战役",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%A3%A4%E6%88%B0%E5%BD%B9_(1950%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%A3%A4%E6%88%B0%E5%BD%B9_(1950%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%A3%A4%E6%88%B0%E5%BD%B9_(1950%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B9%B3%E5%A3%A4%E6%88%B0%E5%BD%B9_(1950%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%A3%A4%E6%88%B0%E5%BD%B9_(1950%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B9%B3%E5%A3%A4%E6%88%B0%E5%BD%B9_(1950%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%A3%A4%E6%88%B0%E5%BD%B9_(1950%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B9%B3%E5%A3%A4%E6%88%B0%E5%BD%B9_(1950%E5%B9%B4)"
+      }
+     },
+     "extract": "平壤戰役是韓戰中聯合國軍攻佔北韓首都平壤的戰役。為平壤-元山戰役的一部分。\n",
+     "extract_html": "<p><b>平壤戰役</b>是韓戰中聯合國軍攻佔北韓首都平壤的戰役。為平壤-元山戰役的一部分。\n</p>",
+     "normalizedtitle": "平壤戰役 (1950年)"
+    },
+    {
+     "type": "standard",
+     "title": "昌都战役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">昌都战役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1773984",
+     "titles": {
+      "canonical": "昌都战役",
+      "normalized": "昌都战役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">昌都战役</span></span>"
+     },
+     "pageid": 2928972,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/195104_%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9%E4%B9%8B%E5%89%8D%E8%A7%A3%E6%94%BE%E5%86%9B%E9%80%9A%E8%BF%87%E6%BE%9C%E6%B2%A7%E6%B1%9F.png/330px-195104_%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9%E4%B9%8B%E5%89%8D%E8%A7%A3%E6%94%BE%E5%86%9B%E9%80%9A%E8%BF%87%E6%BE%9C%E6%B2%A7%E6%B1%9F.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 228
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/195104_%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9%E4%B9%8B%E5%89%8D%E8%A7%A3%E6%94%BE%E5%86%9B%E9%80%9A%E8%BF%87%E6%BE%9C%E6%B2%A7%E6%B1%9F.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 700,
+      "height": 483
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95839998",
+     "tid": "90cd0a60-fd00-11f1-afe6-638b0fa578f2",
+     "timestamp": "2026-11-26T12:34:40Z",
+     "description": "中国人民解放军与西藏噶厦武装部队争夺西藏噶厦控制权的战争",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%8C%E9%83%BD%E6%88%98%E5%BD%B9"
+      }
+     },
+     "extract": "昌都战役，是中華人民共和國中央人民政府與實質上独立的西藏噶厦談判破裂後，中国人民解放军为了控制西藏而採取的军事行动。此次战役中解放軍在昌都城关镇打垮了藏軍主力，降低了西藏噶厦的抵抗士氣，從而迫使西藏噶厦承認中華人民共和國對西藏的主權。\n",
+     "extract_html": "<p><b>昌都战役</b>，是中華人民共和國中央人民政府與<span class=\"ilh-all\"><span class=\"ilh-page\">實質上</span></span>独立的西藏噶厦談判破裂後，中国人民解放军为了控制西藏而採取的军事行动。此次战役中解放軍在昌都城关镇打垮了藏軍主力，降低了西藏噶厦的抵抗士氣，從而迫使西藏噶厦承認中華人民共和國對西藏的主權。\n</p>",
+     "normalizedtitle": "昌都战役"
+    },
+    {
+     "type": "standard",
+     "title": "中国人民志愿军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国人民志愿军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q488945",
+     "titles": {
+      "canonical": "中国人民志愿军",
+      "normalized": "中国人民志愿军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国人民志愿军</span></span>"
+     },
+     "pageid": 19922,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B%E8%83%B8%E7%AB%A0.svg/langzh-330px-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B%E8%83%B8%E7%AB%A0.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 159
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B%E8%83%B8%E7%AB%A0.svg/langzh-1280px-%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B%E8%83%B8%E7%AB%A0.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1110,
+      "height": 534
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95238633",
+     "tid": "eed7b720-f915-11f1-b13a-e137888cdd90",
+     "timestamp": "2026-10-24T13:49:21Z",
+     "description": "历史部队",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E5%BF%97%E6%84%BF%E5%86%9B"
+      }
+     },
+     "extract": "中国人民志愿军，是中华人民共和国对在朝鲜战争（中國方面稱為“抗美援朝”）中参战的中国人民解放军外派部队的总称。\n",
+     "extract_html": "<p><b>中国人民志愿军</b>，是中华人民共和国对在朝鲜战争（中國方面稱為“抗美援朝”）中参战的中国人民解放军外派部队的总称。\n</p>",
+     "normalizedtitle": "中国人民志愿军"
+    },
+    {
+     "type": "standard",
+     "title": "朝鲜民主主义人民共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">朝鲜民主主义人民共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q423",
+     "titles": {
+      "canonical": "朝鲜民主主义人民共和国",
+      "normalized": "朝鲜民主主义人民共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">朝鲜民主主义人民共和国</span></span>"
+     },
+     "pageid": 1698,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Flag_of_North_Korea_%282026%E2%80%93present%29.svg/langzh-330px-Flag_of_North_Korea_%282026%E2%80%93present%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 200
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Flag_of_North_Korea_%282026%E2%80%93present%29.svg/langzh-1280px-Flag_of_North_Korea_%282026%E2%80%93present%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1188,
+      "height": 720
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96192311",
+     "tid": "a82a7910-fe84-11f1-a5bd-de46f37c2d82",
+     "timestamp": "2026-12-22T03:24:31Z",
+     "description": "東北亞國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%9D%E9%B2%9C%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9C%9D%E9%B2%9C%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9C%9D%E9%B2%9C%E6%B0%91%E4%B8%BB%E4%B8%BB%E4%B9%89%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "朝鮮民主主義人民共和國，簡稱朝鮮（조선／朝鮮）或北韓（북한／北韓），是位於東北亞朝鮮半島北部的非马列系统的社会主义国家，面積為123,138平方公里，法定首都與最大城市為平壤市，南部與大韓民國被以三八線为基准的朝韓非軍事區分隔，北疆以鴨綠江、圖們江（朝韓稱豆滿江）為界，與中华人民共和国及俄羅斯接壤。\n",
+     "extract_html": "<p><b>朝鮮民主主義人民共和國</b>，簡稱<b>朝鮮</b>（<span><span>조선<small>／</small>朝鮮</span></span>）或<b>北韓</b>（<span><span>북한<small>／</small>北韓</span></span>），是位於東北亞朝鮮半島北部的非马列系统的社会主义国家，面積為123,138平方公里，法定首都與最大城市為平壤市，南部與大韓民國被以三八線为基准的朝韓非軍事區分隔，北疆以鴨綠江、圖們江（朝韓稱豆滿江）為界，與中华人民共和国及俄羅斯接壤。\n</p>",
+     "normalizedtitle": "朝鲜民主主义人民共和国"
+    }
+   ],
+   "year": 1950
+  },
+  {
+   "text": "德國物理學家馬克斯·普朗克推論出，為現代物理學與量子力學先驅。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1900年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1900年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2034",
+     "titles": {
+      "canonical": "1900年",
+      "normalized": "1900年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1900年</span></span>"
+     },
+     "pageid": 8188,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860456",
+     "tid": "9991c930-fd08-11f1-a9f8-8b9f73c2bf3f",
+     "timestamp": "2026-05-31T01:18:09Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1900%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1900%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1900%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1900%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1900%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1900%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1900%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1900%E5%B9%B4"
+      }
+     },
+     "extract": "1900年，根據格里高利曆閏年的列表规则，由於年分逢為每100年一次的倍數但是在並非每400年一次閏日的倍數為平年，故1900年為是一个平年，第一天从星期一开始。\n",
+     "extract_html": "<p><b>1900年</b>，根據格里高利曆閏年的列表规则，由於年分逢為每100年一次的倍數但是在並非每400年一次閏日的倍數為平年，故<b>1900年</b>為是一个平年，第一天从星期一开始。\n</p>",
+     "normalizedtitle": "1900年"
+    },
+    {
+     "type": "standard",
+     "title": "马克斯·普朗克",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">马克斯·普朗克</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9021",
+     "titles": {
+      "canonical": "马克斯·普朗克",
+      "normalized": "马克斯·普朗克",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">马克斯·普朗克</span></span>"
+     },
+     "pageid": 83585,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg/330px-Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 417
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Max_Planck_by_Hugo_Erfurth_1938cr_-_restoration1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2544,
+      "height": 3216
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95023094",
+     "tid": "cd590130-fdbb-11f1-98e7-f4a4f1b94cf2",
+     "timestamp": "2026-10-14T06:10:40Z",
+     "description": "德國理論物理學家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%96%AF%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%96%AF%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%96%AF%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A9%AC%E5%85%8B%E6%96%AF%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%96%AF%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A9%AC%E5%85%8B%E6%96%AF%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%96%AF%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A9%AC%E5%85%8B%E6%96%AF%C2%B7%E6%99%AE%E6%9C%97%E5%85%8B"
+      }
+     },
+     "extract": "马克斯·卡尔·恩斯特·路德维希·普朗克，德国物理学家，量子力学创始人。以发现能量量子獲得1918年度的诺贝尔物理学奖（1919年頒發）。以之為名的普朗克常数於2019年被用於重新定義基本單位，此外還有以之為名的科學獎座、機構和學會。\n",
+     "extract_html": "<p><b>马克斯·卡尔·恩斯特·路德维希·普朗克</b>，德国物理学家，量子力学创始人。以发现能量量子獲得1918年度的诺贝尔物理学奖（1919年頒發）。以之為名的普朗克常数於2019年被用於重新定義基本單位，此外還有以之為名的科學獎座、機構和學會。\n</p>",
+     "normalizedtitle": "马克斯·普朗克"
+    },
+    {
+     "type": "standard",
+     "title": "近代物理學",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">近代物理學</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q658544",
+     "titles": {
+      "canonical": "近代物理學",
+      "normalized": "近代物理學",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">近代物理學</span></span>"
+     },
+     "pageid": 2939104,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Modernphysicsfields.svg/langzh-330px-Modernphysicsfields.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 149
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Modernphysicsfields.svg/langzh-960px-Modernphysicsfields.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 787,
+      "height": 355
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90665796",
+     "tid": "28f54c70-fb86-11f1-b563-2d483fb0326c",
+     "timestamp": "2025-12-13T10:40:14Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%BF%91%E4%BB%A3%E7%89%A9%E7%90%86%E5%AD%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%BF%91%E4%BB%A3%E7%89%A9%E7%90%86%E5%AD%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%BF%91%E4%BB%A3%E7%89%A9%E7%90%86%E5%AD%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%BF%91%E4%BB%A3%E7%89%A9%E7%90%86%E5%AD%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%BF%91%E4%BB%A3%E7%89%A9%E7%90%86%E5%AD%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%BF%91%E4%BB%A3%E7%89%A9%E7%90%86%E5%AD%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%BF%91%E4%BB%A3%E7%89%A9%E7%90%86%E5%AD%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%BF%91%E4%BB%A3%E7%89%A9%E7%90%86%E5%AD%B8"
+      }
+     },
+     "extract": "近代物理學 所涉及的物理學領域包括量子力學與相對論，與牛頓力學為核心的古典物理學相異。近代物理研究的對象有時小於原子或分子尺寸，用來描述微觀世界的物理現象。愛因斯坦創立的相對論經常被視為近代物理學的範疇。\n",
+     "extract_html": "<p><b>近代物理學</b> 所涉及的物理學領域包括量子力學與相對論，與牛頓力學為核心的古典物理學相異。近代物理研究的對象有時小於原子或分子尺寸，用來描述微觀世界的物理現象。愛因斯坦創立的相對論經常被視為近代物理學的範疇。\n</p>",
+     "normalizedtitle": "近代物理學"
+    },
+    {
+     "type": "standard",
+     "title": "量子力学",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">量子力学</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q944",
+     "titles": {
+      "canonical": "量子力学",
+      "normalized": "量子力学",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">量子力学</span></span>"
+     },
+     "pageid": 6217,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Hydrogen_Density_Plots.png/330px-Hydrogen_Density_Plots.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 300
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Hydrogen_Density_Plots.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2200,
+      "height": 2000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94583178",
+     "tid": "1132c670-fa1a-11f1-9c6f-039a2b557261",
+     "timestamp": "2026-09-26T09:49:23Z",
+     "description": "研究微观世界基本运动规律的物理学科，为当代物理最重要的基础理论之一",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%8F%E5%AD%90%E5%8A%9B%E5%AD%A6"
+      }
+     },
+     "extract": "量子力学 是物理學的分支學科。它描述原子尺度及原子尺度以下的自然行為和规律。 它是所有量子物理學的基礎，包括量子化學、量子場論、量子技術和量子信息科学。\n",
+     "extract_html": "<p><b>量子力学</b> 是物理學的分支學科。它描述原子尺度及原子尺度以下的自然行為和规律。 它是所有<b>量子物理學</b>的基礎，包括量子化學、量子場論、量子技術和量子信息科学。\n</p>",
+     "normalizedtitle": "量子力学"
+    }
+   ],
+   "year": 1900
+  },
+  {
+   "text": "法國皇帝拿破仑一世（圖）命令軍隊撤出已經被焚毀的俄國首都莫斯科，在北方的寒冬中向俄軍的補給基地卡盧加推進。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1812年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1812年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6933",
+     "titles": {
+      "canonical": "1812年",
+      "normalized": "1812年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1812年</span></span>"
+     },
+     "pageid": 15333,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92425014",
+     "tid": "086aa360-fb5e-11f1-84b1-8d83cff8bdef",
+     "timestamp": "2026-04-26T13:41:26Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1812%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1812%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1812%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1812%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1812年"
+    },
+    {
+     "type": "standard",
+     "title": "拿破仑一世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拿破仑一世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q517",
+     "titles": {
+      "canonical": "拿破仑一世",
+      "normalized": "拿破仑一世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">拿破仑一世</span></span>"
+     },
+     "pageid": 2458,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/330px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 550
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3079,
+      "height": 5135
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96199092",
+     "tid": "bca41ff0-fe1f-11f1-8c18-4bee08e1f6ce",
+     "timestamp": "2026-12-22T15:52:31Z",
+     "description": "法國軍事家與政治家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%8B%BF%E7%A0%B4%E4%BB%91%E4%B8%80%E4%B8%96"
+      }
+     },
+     "extract": "拿破崙·波拿巴，法國軍事家和政治家，曾任法兰西共和國第一執政與法国人的皇帝，號拿破崙一世。他於1796年至1815年在法国大革命战争與拿破崙戰爭期間，領導法軍征伐歐陸，除統治法國外還兼任意大利國王、萊茵邦聯護國主，並在其統治區域內推行多項改革。\n",
+     "extract_html": "<p><b>拿破崙·波拿巴</b>，法國軍事家和政治家，曾任法兰西共和國第一執政與法国人的皇帝，號<b>拿破崙一世</b>。他於1796年至1815年在法国大革命战争與拿破崙戰爭期間，領導法軍征伐歐陸，除統治法國外還兼任意大利國王、萊茵邦聯護國主，並在其統治區域內推行多項改革。\n</p>",
+     "normalizedtitle": "拿破仑一世"
+    },
+    {
+     "type": "standard",
+     "title": "莫斯科大火_(1812年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">莫斯科大火 (1812年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q897785",
+     "titles": {
+      "canonical": "莫斯科大火_(1812年)",
+      "normalized": "莫斯科大火 (1812年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">莫斯科大火 (1812年)</span></span>"
+     },
+     "pageid": 5680514,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Napoleon_in_burning_Moscow_-_Adam_Albrecht_%281841%29.jpg/330px-Napoleon_in_burning_Moscow_-_Adam_Albrecht_%281841%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 249
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/53/Napoleon_in_burning_Moscow_-_Adam_Albrecht_%281841%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2612,
+      "height": 1968
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "85108092",
+     "tid": "36bf55d1-fe6f-11f1-9570-d60f643dec89",
+     "timestamp": "2024-11-26T13:08:49Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%96%AF%E7%A7%91%E5%A4%A7%E7%81%AB_(1812%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%96%AF%E7%A7%91%E5%A4%A7%E7%81%AB_(1812%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%96%AF%E7%A7%91%E5%A4%A7%E7%81%AB_(1812%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8E%AB%E6%96%AF%E7%A7%91%E5%A4%A7%E7%81%AB_(1812%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%96%AF%E7%A7%91%E5%A4%A7%E7%81%AB_(1812%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8E%AB%E6%96%AF%E7%A7%91%E5%A4%A7%E7%81%AB_(1812%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%96%AF%E7%A7%91%E5%A4%A7%E7%81%AB_(1812%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8E%AB%E6%96%AF%E7%A7%91%E5%A4%A7%E7%81%AB_(1812%E5%B9%B4)"
+      }
+     },
+     "extract": "1812年莫斯科大火發生於當年9月14日俄国的莫斯科。当日俄国军队和莫斯科大部分居民放弃了城市，而拿破仑的先锋部队则在博罗金诺战役胜利后进入莫斯科。这场大火几乎摧毁了整个城市，而莫斯科大部分居民则在1812年8月份开始撤离。\n",
+     "extract_html": "<p><b>1812年莫斯科大火</b>發生於當年9月14日俄国的莫斯科。当日俄国军队和莫斯科大部分居民放弃了城市，而拿破仑的先锋部队则在博罗金诺战役胜利后进入莫斯科。这场大火几乎摧毁了整个城市，而莫斯科大部分居民则在1812年8月份开始撤离。\n</p>",
+     "normalizedtitle": "莫斯科大火 (1812年)"
+    },
+    {
+     "type": "standard",
+     "title": "莫斯科",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">莫斯科</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q649",
+     "titles": {
+      "canonical": "莫斯科",
+      "normalized": "莫斯科",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">莫斯科</span></span>"
+     },
+     "pageid": 2734,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg/330px-Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 186
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/Saint_Basil%27s_Cathedral_and_the_Red_Square.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2499,
+      "height": 1406
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95585834",
+     "tid": "ba26e170-fade-11f1-b4c9-fbacc65ccc54",
+     "timestamp": "2026-11-14T07:00:22Z",
+     "description": "俄羅斯聯邦的首都",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%96%AF%E7%A7%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%96%AF%E7%A7%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%96%AF%E7%A7%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8E%AB%E6%96%AF%E7%A7%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%96%AF%E7%A7%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8E%AB%E6%96%AF%E7%A7%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%96%AF%E7%A7%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8E%AB%E6%96%AF%E7%A7%91"
+      }
+     },
+     "extract": "莫斯科 是俄罗斯首都以及最大都市，為俄羅斯全國政治、经济、科技、文化及交通的中心。面積2,510平方公里，與莫斯科州和卡卢加州接壤。2022年城区人口超过1263万，都会区人口超过1700万，是欧洲最大的城市，佔俄羅斯總人口的1/10以上。莫斯科沿莫斯科河而建，由1147年的莫斯科大公時代開始，在俄罗斯帝国、苏联及今日的俄罗斯联邦時代，都一直擔任着國家首都的角色。它是歷史悠久的克里姆林宫所在地，並作為上述政權的總部，是俄羅斯數個被列入世界遗产的建築群之一。\n",
+     "extract_html": "<p><b>莫斯科</b> 是俄罗斯首都以及最大都市，為俄羅斯全國政治、经济、科技、文化及交通的中心。面積2,510平方公里，與莫斯科州和卡卢加州接壤。2022年城区人口超过1263万，都会区人口超过1700万，是欧洲最大的城市，佔俄羅斯總人口的1/10以上。莫斯科沿莫斯科河而建，由1147年的莫斯科大公時代開始，在俄罗斯帝国、苏联及今日的俄罗斯联邦時代，都一直擔任着國家首都的角色。它是歷史悠久的克里姆林宫所在地，並作為上述政權的總部，是俄羅斯數個被列入世界遗产的建築群之一。\n</p>",
+     "normalizedtitle": "莫斯科"
+    },
+    {
+     "type": "standard",
+     "title": "冬將軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">冬將軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2668539",
+     "titles": {
+      "canonical": "冬將軍",
+      "normalized": "冬將軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">冬將軍</span></span>"
+     },
+     "pageid": 8172979,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/General_Winter.jpg/330px-General_Winter.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 486
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/b4/General_Winter.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3435,
+      "height": 5064
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90223650",
+     "tid": "46b0f260-fea0-11f1-bb53-735f6973d319",
+     "timestamp": "2025-11-24T01:55:48Z",
+     "description": "因「西伯利亞冷氣團」而造成的嚴寒現象",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%86%AC%E5%B0%87%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%86%AC%E5%B0%87%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%86%AC%E5%B0%87%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%86%AC%E5%B0%87%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%86%AC%E5%B0%87%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%86%AC%E5%B0%87%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%86%AC%E5%B0%87%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%86%AC%E5%B0%87%E8%BB%8D"
+      }
+     },
+     "extract": "冬將軍，在俄羅斯及其他西方國家則以「霜將軍」 或「俄羅斯冬天」 較為人熟知，是對多次令外國入侵俄羅斯失敗的極寒氣候的擬人化描述。此外，泥濘對俄國和其他國家來說是一項影響軍事推進的重要變數，因此有時也會把這狀況稱為「泥濘將軍」。對於俄羅斯人來說，這種情況多發生在秋季降雨和冬春季融雪後，令在未加改善的道路進行的運輸變得異常困難，而在戰爭層面上，「冬將軍」和「泥濘將軍」的配合可加大軍隊推進或撤退的難度。\n",
+     "extract_html": "<p><b>冬將軍</b>，在俄羅斯及其他西方國家則以「<b>霜將軍</b>」 或「<b>俄羅斯冬天</b>」 較為人熟知，是對多次令外國入侵俄羅斯失敗的極寒氣候的擬人化描述。此外，泥濘對俄國和其他國家來說是一項影響軍事推進的重要變數，因此有時也會把這狀況稱為「泥濘將軍」。對於俄羅斯人來說，這種情況多發生在秋季降雨和冬春季融雪後，令在未加改善的道路進行的運輸變得異常困難，而在戰爭層面上，「冬將軍」和「泥濘將軍」的配合可加大軍隊推進或撤退的難度。\n</p>",
+     "normalizedtitle": "冬將軍"
+    },
+    {
+     "type": "standard",
+     "title": "卡盧加",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡盧加</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2837",
+     "titles": {
+      "canonical": "卡盧加",
+      "normalized": "卡盧加",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡盧加</span></span>"
+     },
+     "pageid": 538364,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Flag_of_Kaluga.svg/langzh-330px-Flag_of_Kaluga.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 218
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Flag_of_Kaluga.svg/langzh-960px-Flag_of_Kaluga.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 600,
+      "height": 396
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92103471",
+     "tid": "f452da20-f926-11f1-888a-f4643a9f0da1",
+     "timestamp": "2026-03-30T19:50:00Z",
+     "description": "俄罗斯联邦卡卢加州的首府",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%9B%A7%E5%8A%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%9B%A7%E5%8A%A0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%9B%A7%E5%8A%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E7%9B%A7%E5%8A%A0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%9B%A7%E5%8A%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%A1%E7%9B%A7%E5%8A%A0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%9B%A7%E5%8A%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E7%9B%A7%E5%8A%A0"
+      }
+     },
+     "extract": "卡卢加 是俄罗斯卡卢加州的首府。位於奥卡河畔，距离首都莫斯科188公里。人口331,842人（2021年）。\n",
+     "extract_html": "<p><b>卡卢加</b> 是俄罗斯卡卢加州的首府。位於奥卡河畔，距离首都莫斯科188公里。人口331,842人（2021年）。\n</p>",
+     "normalizedtitle": "卡盧加"
+    }
+   ],
+   "year": 1812
+  },
+  {
+   "text": "王儲二世與公主結婚，為後來西班牙統一的基礎。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1469年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1469年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6566",
+     "titles": {
+      "canonical": "1469年",
+      "normalized": "1469年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1469年</span></span>"
+     },
+     "pageid": 14989,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855044",
+     "tid": "e20bd2f0-fb05-11f1-b7dd-1f719eaf35f1",
+     "timestamp": "2026-05-30T12:32:52Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1469%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1469%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1469%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1469%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1469%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1469%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1469%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1469%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1469年"
+    },
+    {
+     "type": "standard",
+     "title": "阿拉贡王国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉贡王国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q199442",
+     "titles": {
+      "canonical": "阿拉贡王国",
+      "normalized": "阿拉贡王国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉贡王国</span></span>"
+     },
+     "pageid": 89429,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Kingdom_of_Aragon_1190.svg/langzh-330px-Kingdom_of_Aragon_1190.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 225
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Kingdom_of_Aragon_1190.svg/langzh-960px-Kingdom_of_Aragon_1190.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 550,
+      "height": 375
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94517784",
+     "tid": "d66ab150-fd30-11f1-97c4-0a7ecd21465e",
+     "timestamp": "2026-09-23T12:08:50Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E8%B4%A1%E7%8E%8B%E5%9B%BD"
+      }
+     },
+     "extract": "阿拉贡王国 是1035年至1707年間位于欧洲伊比利亚半岛东北部的君主制国家。阿拉贡王国因阿拉贡河而得名。與卡斯蒂利亚王国合併後，形成今日的西班牙。\n",
+     "extract_html": "<p><b>阿拉贡王国</b> 是1035年至1707年間位于欧洲伊比利亚半岛东北部的君主制国家。阿拉贡王国因阿拉贡河而得名。與卡斯蒂利亚王国合併後，形成今日的西班牙。\n</p>",
+     "normalizedtitle": "阿拉贡王国"
+    },
+    {
+     "type": "standard",
+     "title": "卡斯蒂利亚王国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡斯蒂利亚王国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q179293",
+     "titles": {
+      "canonical": "卡斯蒂利亚王国",
+      "normalized": "卡斯蒂利亚王国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡斯蒂利亚王国</span></span>"
+     },
+     "pageid": 586767,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Espa%C3%B1a1150.svg/langzh-330px-Espa%C3%B1a1150.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 267
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Espa%C3%B1a1150.svg/langzh-1920px-Espa%C3%B1a1150.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1703,
+      "height": 1378
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94696317",
+     "tid": "183a51f0-fdb1-11f1-adeb-d3a3b5006064",
+     "timestamp": "2026-10-01T22:10:52Z",
+     "description": "曾經存在的國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A%E7%8E%8B%E5%9B%BD"
+      }
+     },
+     "extract": "卡斯蒂利亚王國，明代《东西洋考》称干丝腊，《明史》称干系腊，《海岛逸志》称干丝蚋，是欧洲伊比利亚半岛历史上的一個君主制國家。与萊昂王國聯合后形成卡斯提亞聯合王國，其後再與亞拉岡聯合王國合併，成為稱霸歐洲的西班牙帝國。\n",
+     "extract_html": "<p><b>卡斯蒂利亚王國</b>，明代《东西洋考》称<b>干丝腊</b>，《明史》称<b>干系腊</b>，《海岛逸志》称<b>干丝蚋</b>，是欧洲伊比利亚半岛历史上的一個君主制國家。与萊昂王國聯合后形成卡斯提亞聯合王國，其後再與亞拉岡聯合王國合併，成為稱霸歐洲的西班牙帝國。\n</p>",
+     "normalizedtitle": "卡斯蒂利亚王国"
+    },
+    {
+     "type": "standard",
+     "title": "伊莎贝尔一世_(卡斯蒂利亚)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊莎贝尔一世 (卡斯蒂利亚)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q45859",
+     "titles": {
+      "canonical": "伊莎贝尔一世_(卡斯蒂利亚)",
+      "normalized": "伊莎贝尔一世 (卡斯蒂利亚)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">伊莎贝尔一世 (卡斯蒂利亚)</span></span>"
+     },
+     "pageid": 479599,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Juan_de_Flandes_-_Isabel_la_Cat%C3%B3lica_%28Palacio_Real%2C_Madrid%2C_1500-04._%C3%93leo_sobre_tabla%2C_63_x_55_cm%29.jpg/330px-Juan_de_Flandes_-_Isabel_la_Cat%C3%B3lica_%28Palacio_Real%2C_Madrid%2C_1500-04._%C3%93leo_sobre_tabla%2C_63_x_55_cm%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 416
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Juan_de_Flandes_-_Isabel_la_Cat%C3%B3lica_%28Palacio_Real%2C_Madrid%2C_1500-04._%C3%93leo_sobre_tabla%2C_63_x_55_cm%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1697,
+      "height": 2138
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94703886",
+     "tid": "185aab30-fdb1-11f1-b7d9-a2739aaee21e",
+     "timestamp": "2026-10-02T07:22:55Z",
+     "description": "卡斯蒂利亚女王",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%8E%8E%E8%B4%9D%E5%B0%94%E4%B8%80%E4%B8%96_(%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%8E%8E%E8%B4%9D%E5%B0%94%E4%B8%80%E4%B8%96_(%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%8E%8E%E8%B4%9D%E5%B0%94%E4%B8%80%E4%B8%96_(%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E8%8E%8E%E8%B4%9D%E5%B0%94%E4%B8%80%E4%B8%96_(%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%8E%8E%E8%B4%9D%E5%B0%94%E4%B8%80%E4%B8%96_(%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BC%8A%E8%8E%8E%E8%B4%9D%E5%B0%94%E4%B8%80%E4%B8%96_(%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A)",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BC%8A%E8%8E%8E%E8%B4%9D%E5%B0%94%E4%B8%80%E4%B8%96_(%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BC%8A%E8%8E%8E%E8%B4%9D%E5%B0%94%E4%B8%80%E4%B8%96_(%E5%8D%A1%E6%96%AF%E8%92%82%E5%88%A9%E4%BA%9A)"
+      }
+     },
+     "extract": "伊莎贝尔一世，1474年12月11日起為卡斯蒂利亚女王，1479年1月20日起為阿拉贡王后，1504年3月31日起為那不勒斯王后。她及丈夫兼堂弟费尔南多二世完成了收复失地运动，为日后他们的外孙卡洛斯一世统一西班牙奠定了基础。其支援克里斯托弗·哥伦布開拓新大陸，為發展西方世界作出重大的貢獻。另外她重用的弗朗西斯科·希梅内斯·德·西斯内罗斯樞機大力提升了王權並壓制了貴族的跋扈，讓王權藉由「宗教裁判所深入到基層民眾，讓人民成為教會的順民，以及王室的順民。」\n",
+     "extract_html": "<p><b>伊莎贝尔一世</b>，1474年12月11日起為卡斯蒂利亚女王，1479年1月20日起為阿拉贡王后，1504年3月31日起為那不勒斯王后。她及丈夫兼堂弟费尔南多二世完成了收复失地运动，为日后他们的外孙卡洛斯一世统一西班牙奠定了基础。其支援克里斯托弗·哥伦布開拓新大陸，為發展西方世界作出重大的貢獻。另外她重用的弗朗西斯科·希梅内斯·德·西斯内罗斯樞機大力提升了王權並壓制了貴族的跋扈，讓王權藉由「宗教裁判所深入到基層民眾，讓人民成為教會的順民，以及王室的順民。」\n</p>",
+     "normalizedtitle": "伊莎贝尔一世 (卡斯蒂利亚)"
+    }
+   ],
+   "year": 1469
+  }
+ ]
+}

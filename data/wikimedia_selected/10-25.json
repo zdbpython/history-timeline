@@ -1,0 +1,984 @@
+{
+ "selected": [
+  {
+   "text": "位於印度尼西亞中爪哇省的默拉皮火山（圖）開始一系列火山噴發，並持續1個月之久。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2010年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2010年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1995",
+     "titles": {
+      "canonical": "2010年",
+      "normalized": "2010年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2010年</span></span>"
+     },
+     "pageid": 153717,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94909050",
+     "tid": "2a0dc5a0-fc68-11f1-90c5-e7a6e3e1a736",
+     "timestamp": "2026-10-10T10:48:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2010%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2010%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2010%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2010%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2010%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2010%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2010%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2010%E5%B9%B4"
+      }
+     },
+     "extract": "2010年是一個平年，第一天是星期五。\n",
+     "extract_html": "<p><b>2010年</b>是一個平年，第一天是星期五。\n</p>",
+     "normalizedtitle": "2010年"
+    },
+    {
+     "type": "standard",
+     "title": "中爪哇省",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中爪哇省</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3557",
+     "titles": {
+      "canonical": "中爪哇省",
+      "normalized": "中爪哇省",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中爪哇省</span></span>"
+     },
+     "pageid": 295170,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Merbabu%26Merapi.JPG/330px-Merbabu%26Merapi.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Merbabu%26Merapi.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2592,
+      "height": 1944
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95602490",
+     "tid": "dd65c0b0-f927-11f1-8d22-14a91351e73e",
+     "timestamp": "2026-11-15T02:06:17Z",
+     "description": "印尼爪哇岛省份",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -7.5,
+      "lon": 110
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E7%88%AA%E5%93%87%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E7%88%AA%E5%93%87%E7%9C%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E7%88%AA%E5%93%87%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E7%88%AA%E5%93%87%E7%9C%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E7%88%AA%E5%93%87%E7%9C%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E7%88%AA%E5%93%87%E7%9C%81",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E7%88%AA%E5%93%87%E7%9C%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E7%88%AA%E5%93%87%E7%9C%81"
+      }
+     },
+     "extract": "中爪哇省 是印尼的一個省，位於爪哇島的中部，首府是三寶瓏。現任省長是甘查爾·普拉諾沃，由副省長代理。\n",
+     "extract_html": "<p><b>中爪哇省</b> 是印尼的一個省，位於爪哇島的中部，首府是三寶瓏。現任省長是甘查爾·普拉諾沃，由副省長代理。\n</p>",
+     "normalizedtitle": "中爪哇省"
+    },
+    {
+     "type": "standard",
+     "title": "默拉皮火山",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">默拉皮火山</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q134108",
+     "titles": {
+      "canonical": "默拉皮火山",
+      "normalized": "默拉皮火山",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">默拉皮火山</span></span>"
+     },
+     "pageid": 285834,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Blethrow_merapi1.jpg/330px-Blethrow_merapi1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 170
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Blethrow_merapi1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 527
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95004924",
+     "tid": "d4143190-f927-11f1-8d91-8a56aec78258",
+     "timestamp": "2026-10-13T14:17:26Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BB%98%E6%8B%89%E7%9A%AE%E7%81%AB%E5%B1%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%BB%98%E6%8B%89%E7%9A%AE%E7%81%AB%E5%B1%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BB%98%E6%8B%89%E7%9A%AE%E7%81%AB%E5%B1%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BB%98%E6%8B%89%E7%9A%AE%E7%81%AB%E5%B1%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BB%98%E6%8B%89%E7%9A%AE%E7%81%AB%E5%B1%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%BB%98%E6%8B%89%E7%9A%AE%E7%81%AB%E5%B1%B1",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BB%98%E6%8B%89%E7%9A%AE%E7%81%AB%E5%B1%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BB%98%E6%8B%89%E7%9A%AE%E7%81%AB%E5%B1%B1"
+      }
+     },
+     "extract": "默拉皮火山，位于印度尼西亚的爪哇岛，是一个锥形火山，為該國活动性最强的火山。自从1548年起，已经断续喷发了68次。“Gunung Merapi”在印度尼西亚语中的意思就是“火山”。火山距离日惹市相当近，山麓居住着几千人，有的村庄在海拔1700米的高处，由于其威胁人类居住地的安全，被國際火山學與地球內部化學協會（IAVCEI）列为应当加强监督与研究的全球16座火山（十年火山）之一。\n",
+     "extract_html": "<p><b>默拉皮火山</b>，位于印度尼西亚的爪哇岛，是一个锥形火山，為該國活动性最强的火山。自从1548年起，已经断续喷发了68次。“Gunung Merapi”在印度尼西亚语中的意思就是“火山”。火山距离日惹市相当近，山麓居住着几千人，有的村庄在海拔1700米的高处，由于其威胁人类居住地的安全，被國際火山學與地球內部化學協會（IAVCEI）列为应当加强监督与研究的全球16座火山（十年火山）之一。\n</p>",
+     "normalizedtitle": "默拉皮火山"
+    }
+   ],
+   "year": 2010
+  },
+  {
+   "text": "美國以軍政府發動政變、保護僑民及應東加勒比國家組織請求為由，對發起軍事入侵。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1983年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1983年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2434",
+     "titles": {
+      "canonical": "1983年",
+      "normalized": "1983年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1983年</span></span>"
+     },
+     "pageid": 1585,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95345171",
+     "tid": "d4e780a0-faa7-11f1-a95e-ebd8173979a6",
+     "timestamp": "2026-10-31T01:56:45Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1983%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1983%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1983%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1983%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1983年"
+    },
+    {
+     "type": "standard",
+     "title": "東加勒比國家組織",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東加勒比國家組織</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q392770",
+     "titles": {
+      "canonical": "東加勒比國家組織",
+      "normalized": "東加勒比國家組織",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東加勒比國家組織</span></span>"
+     },
+     "pageid": 1193812,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Flag_of_Eastern_Caribean.png/330px-Flag_of_Eastern_Caribean.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Flag_of_Eastern_Caribean.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 768
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96160360",
+     "tid": "d2951d90-fb96-11f1-88aa-ab99b8fad297",
+     "timestamp": "2026-12-19T10:27:37Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%8B%E5%AE%B6%E7%B5%84%E7%B9%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%8B%E5%AE%B6%E7%B5%84%E7%B9%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%8B%E5%AE%B6%E7%B5%84%E7%B9%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%8B%E5%AE%B6%E7%B5%84%E7%B9%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%8B%E5%AE%B6%E7%B5%84%E7%B9%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%B1%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%8B%E5%AE%B6%E7%B5%84%E7%B9%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%8B%E5%AE%B6%E7%B5%84%E7%B9%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E5%8A%A0%E5%8B%92%E6%AF%94%E5%9C%8B%E5%AE%B6%E7%B5%84%E7%B9%94"
+      }
+     },
+     "extract": "東加勒比國家組織，創建於1981年，是一個跨政府組織，致力於經濟協調和一體化、保護人權和法律權利，並鼓勵東加勒比各國各自的良好治理和之間的依賴。該組織也安排自然災害的救援活動，例如颱風事件的救援。\n",
+     "extract_html": "<p><b>東加勒比國家組織</b>，創建於1981年，是一個跨政府組織，致力於經濟協調和一體化、保護人權和法律權利，並鼓勵東加勒比各國各自的良好治理和之間的依賴。該組織也安排自然災害的救援活動，例如颱風事件的救援。\n</p>",
+     "normalizedtitle": "東加勒比國家組織"
+    },
+    {
+     "type": "standard",
+     "title": "格林纳达",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">格林纳达</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q769",
+     "titles": {
+      "canonical": "格林纳达",
+      "normalized": "格林纳达",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">格林纳达</span></span>"
+     },
+     "pageid": 63851,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Grenada.svg/langzh-330px-Flag_of_Grenada.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 198
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Grenada.svg/langzh-1280px-Flag_of_Grenada.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96158985",
+     "tid": "6f7492b0-fdd8-11f1-98f0-8decd72833c9",
+     "timestamp": "2026-12-19T09:48:57Z",
+     "description": "美洲加勒比地區國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%9E%97%E7%BA%B3%E8%BE%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%9E%97%E7%BA%B3%E8%BE%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%9E%97%E7%BA%B3%E8%BE%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A0%BC%E6%9E%97%E7%BA%B3%E8%BE%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%9E%97%E7%BA%B3%E8%BE%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%A0%BC%E6%9E%97%E7%BA%B3%E8%BE%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%9E%97%E7%BA%B3%E8%BE%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A0%BC%E6%9E%97%E7%BA%B3%E8%BE%BE"
+      }
+     },
+     "extract": "格林纳达 是美洲西印度群岛中向风群岛南部的英聯邦国家。首都圣乔治。农业和旅游业是经济的基础，主要农产品肉豆蔻产量约占世界总产量的三分之一，仅次于印度尼西亚而居世界第二位。\n",
+     "extract_html": "<p><b>格林纳达</b> 是美洲西印度群岛中向风群岛南部的英聯邦国家。首都圣乔治。农业和旅游业是经济的基础，主要农产品肉豆蔻产量约占世界总产量的三分之一，仅次于印度尼西亚而居世界第二位。\n</p>",
+     "normalizedtitle": "格林纳达"
+    },
+    {
+     "type": "standard",
+     "title": "美國入侵格林納達",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國入侵格林納達</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q501866",
+     "titles": {
+      "canonical": "美國入侵格林納達",
+      "normalized": "美國入侵格林納達",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國入侵格林納達</span></span>"
+     },
+     "pageid": 1156385,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/CH-53D_HMM-261_Grenada_Okt1983.jpeg/330px-CH-53D_HMM-261_Grenada_Okt1983.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 215
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f5/CH-53D_HMM-261_Grenada_Okt1983.jpeg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3040,
+      "height": 1980
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94438425",
+     "tid": "ad8c64b0-fd56-11f1-babc-5674b26cbf09",
+     "timestamp": "2026-09-19T08:24:29Z",
+     "description": "美國和數個鄰國對格林納達的軍事行動",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%85%A5%E4%BE%B5%E6%A0%BC%E6%9E%97%E7%B4%8D%E9%81%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%85%A5%E4%BE%B5%E6%A0%BC%E6%9E%97%E7%B4%8D%E9%81%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%85%A5%E4%BE%B5%E6%A0%BC%E6%9E%97%E7%B4%8D%E9%81%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E5%85%A5%E4%BE%B5%E6%A0%BC%E6%9E%97%E7%B4%8D%E9%81%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%85%A5%E4%BE%B5%E6%A0%BC%E6%9E%97%E7%B4%8D%E9%81%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9C%8B%E5%85%A5%E4%BE%B5%E6%A0%BC%E6%9E%97%E7%B4%8D%E9%81%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%85%A5%E4%BE%B5%E6%A0%BC%E6%9E%97%E7%B4%8D%E9%81%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E5%85%A5%E4%BE%B5%E6%A0%BC%E6%9E%97%E7%B4%8D%E9%81%94"
+      }
+     },
+     "extract": "入侵格瑞那達 是美國对格林纳达的軍事入侵行動，作戰代號緊急狂暴行動，这是美国自越南战争以来规模最大的军事行动。\n",
+     "extract_html": "<p><b>入侵格瑞那達</b> 是美國对格林纳达的軍事入侵行動，作戰代號<b>緊急狂暴行動</b>，这是美国自越南战争以来规模最大的军事行动。\n</p>",
+     "normalizedtitle": "美國入侵格林納達"
+    }
+   ],
+   "year": 1983
+  },
+  {
+   "text": "聯合國大會通過第2758號決議，由中華人民共和國取代中華民國的中國席次。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1971年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1971年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2475",
+     "titles": {
+      "canonical": "1971年",
+      "normalized": "1971年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1971年</span></span>"
+     },
+     "pageid": 4907,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95954781",
+     "tid": "a8748ec0-f910-11f1-9bce-f940151617ee",
+     "timestamp": "2026-12-02T19:00:34Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1971%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1971%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1971%E5%B9%B4"
+      }
+     },
+     "extract": "1971年是一个平年，第一天从星期五开始。\n",
+     "extract_html": "<p><b>1971年</b>是一个平年，第一天从星期五开始。\n</p>",
+     "normalizedtitle": "1971年"
+    },
+    {
+     "type": "standard",
+     "title": "联合国大会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国大会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q47423",
+     "titles": {
+      "canonical": "联合国大会",
+      "normalized": "联合国大会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合国大会</span></span>"
+     },
+     "pageid": 35297,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/langzh-330px-Emblem_of_the_United_Nations.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 281
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/langzh-960px-Emblem_of_the_United_Nations.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 436
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95742855",
+     "tid": "929697c0-fbf8-11f1-933e-f7d5c63c26b4",
+     "timestamp": "2026-11-21T16:04:21Z",
+     "description": "联合国的主要机构",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E5%90%88%E5%9B%BD%E5%A4%A7%E4%BC%9A"
+      }
+     },
+     "extract": "联合国大会（简称联大）是联合国主要机构之一。\n",
+     "extract_html": "<p><b>联合国大会</b>（简称<b>联大</b>）是联合国主要机构之一。\n</p>",
+     "normalizedtitle": "联合国大会"
+    },
+    {
+     "type": "standard",
+     "title": "聯合國大會第2758號決議",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國大會第2758號決議</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1334327",
+     "titles": {
+      "canonical": "聯合國大會第2758號決議",
+      "normalized": "聯合國大會第2758號決議",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">聯合國大會第2758號決議</span></span>"
+     },
+     "pageid": 45495,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/UN2758_zh.JPG/330px-UN2758_zh.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 231
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/UN2758_zh.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 538,
+      "height": 376
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95714601",
+     "tid": "478b5c10-fd5c-11f1-8f04-e07d2b3cbb78",
+     "timestamp": "2026-11-20T07:16:32Z",
+     "description": "聯合國大會1971年通過的關於「恢復中華人民共和國在聯合國組織中的合法權利問題」的決議",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC2758%E8%99%9F%E6%B1%BA%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC2758%E8%99%9F%E6%B1%BA%E8%AD%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC2758%E8%99%9F%E6%B1%BA%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC2758%E8%99%9F%E6%B1%BA%E8%AD%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC2758%E8%99%9F%E6%B1%BA%E8%AD%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC2758%E8%99%9F%E6%B1%BA%E8%AD%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC2758%E8%99%9F%E6%B1%BA%E8%AD%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%AF%E5%90%88%E5%9C%8B%E5%A4%A7%E6%9C%83%E7%AC%AC2758%E8%99%9F%E6%B1%BA%E8%AD%B0"
+      }
+     },
+     "extract": "聯合國大會第2758號決議，于1971年10月25日在第26屆联合国大会上表决通过，内容是关于「恢復中華人民共和國在聯合國組織中的合法權利問題」的決議。中华人民共和国依此取代中華民國在联合国的中國代表權席位，同時也為日後中華民國放棄中國代表權、以台灣代表權席位加入聯合國留下相關爭議。中華民國政府將此決議案稱作「退出聯合國」，當時的蔣中正政府也稱其為「排我納匪案」。中华人民共和国政府則稱作“中华人民共和国恢复联合国合法席位”、“重返联合国”。由於阿爾巴尼亞和阿爾及利亞排在提案發起國的最首位，故該決議又稱為「兩阿提案」或「阿爾巴尼亞提案」。\n",
+     "extract_html": "<p><b>聯合國大會第2758號決議</b>，于1971年10月25日在第26屆联合国大会上表决通过，内容是关于「恢復中華人民共和國在聯合國組織中的合法權利問題」的決議。中华人民共和国依此取代中華民國在联合国的中國代表權席位，同時也為日後中華民國放棄中國代表權、以台灣代表權席位加入聯合國留下相關爭議。中華民國政府將此決議案稱作「退出聯合國」，當時的蔣中正政府也稱其為「排我納匪案」。中华人民共和国政府則稱作“中华人民共和国恢复联合国合法席位”、“重返联合国”。由於阿爾巴尼亞和阿爾及利亞排在提案發起國的最首位，故該決議又稱為「兩阿提案」或「阿爾巴尼亞提案」。\n</p>",
+     "normalizedtitle": "聯合國大會第2758號決議"
+    },
+    {
+     "type": "standard",
+     "title": "中华人民共和国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中华人民共和国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q148",
+     "titles": {
+      "canonical": "中华人民共和国",
+      "normalized": "中华人民共和国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中华人民共和国</span></span>"
+     },
+     "pageid": 118,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langzh-330px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/langzh-960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95948025",
+     "tid": "b99bf250-fc59-11f1-ba1e-eee87c5b306b",
+     "timestamp": "2026-12-02T05:29:40Z",
+     "description": "东亚国家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 35,
+      "lon": 103
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD"
+      }
+     },
+     "extract": "中华人民共和国是位於东亚的国家，国土面积约960万平方千米，位居世界各國第三位。其国土地处亞洲大陸東部，濒临太平洋，並與14個國家以陸地邊界接壤。全国行政区域划分为23個省、5個自治區、4個直轄市、以及2個特别行政区，共計34個省級行政區。首都为北京市，城區常住人口最多城市为上海市。政治上依憲法实行人民代表大會制度，以社会主义为基础实行人民民主专政。中国共产党在国家体制及武装力量中处于绝对领导地位，国家实行中国共产党领导的多党合作和政治协商制度。\n",
+     "extract_html": "<p><b>中华人民共和国</b>是位於东亚的国家，国土面积约960万平方千米，位居世界各國第三位。其国土地处亞洲大陸東部，濒临太平洋，並與14個國家以陸地邊界接壤。全国行政区域划分为23個省、5個自治區、4個直轄市、以及2個特别行政区，共計34個省級行政區。首都为北京市，城區常住人口最多城市为上海市。政治上依憲法实行人民代表大會制度，以社会主义为基础实行人民民主专政。中国共产党在国家体制及武装力量中处于绝对领导地位，国家实行中国共产党领导的多党合作和政治协商制度。\n</p>",
+     "normalizedtitle": "中华人民共和国"
+    },
+    {
+     "type": "standard",
+     "title": "中華民國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華民國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q865",
+     "titles": {
+      "canonical": "中華民國",
+      "normalized": "中華民國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華民國</span></span>"
+     },
+     "pageid": 271,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/langzh-330px-Flag_of_the_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Flag_of_the_Republic_of_China.svg/langzh-960px-Flag_of_the_Republic_of_China.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96185492",
+     "tid": "d12252c0-fd4e-11f1-8103-c29dab3fb2bc",
+     "timestamp": "2026-12-21T13:48:46Z",
+     "description": "東亞國家",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 23.5,
+      "lon": 121
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B"
+      }
+     },
+     "extract": "中華民國是位於東亞的民主共和國。1912年建國時，以前清之中國既有領土為疆域，曾在国际上广泛代表中國；經歷1949年政府遷臺，現今多通稱「臺灣」；現有效管轄範圍包括臺灣本島、澎湖群島及其附屬島嶼，福建沿岸金門群島、馬祖列島等島嶼，以及部分南海諸島島礁，土地面積共36,197平方公里，其中臺灣及其附屬島嶼占99%以上，多合稱為「臺灣地區」、「臺澎金馬」或「自由地區」。全國人口約2千3百萬人，是人口密度最高的国家之一，其中大部分人口居住於臺灣西部平地，形成數個都會區。首都為臺北市，人口最多的城市則為新北市。\n",
+     "extract_html": "<p><b>中華民國</b>是位於東亞的民主共和國。1912年建國時，以前清之中國既有領土為疆域，曾在国际上广泛代表中國；經歷1949年政府遷臺，現今多通稱「臺灣」；現有效管轄範圍包括臺灣本島、澎湖群島及其附屬島嶼，福建沿岸金門群島、馬祖列島等島嶼，以及部分南海諸島島礁，土地面積共36,197平方公里，其中臺灣及其附屬島嶼占99%以上，多合稱為「臺灣地區」、「臺澎金馬」或「自由地區」。全國人口約2千3百萬人，是人口密度最高的国家之一，其中大部分人口居住於臺灣西部平地，形成數個都會區。首都為臺北市，人口最多的城市則為新北市。\n</p>",
+     "normalizedtitle": "中華民國"
+    },
+    {
+     "type": "standard",
+     "title": "中國與聯合國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中國與聯合國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2917181",
+     "titles": {
+      "canonical": "中國與聯合國",
+      "normalized": "中國與聯合國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中國與聯合國</span></span>"
+     },
+     "pageid": 88581,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93855946",
+     "tid": "441444d0-fb3a-11f1-8919-8ac348380b08",
+     "timestamp": "2026-08-11T21:34:08Z",
+     "description": "中國與聯合國關係史",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%88%87%E8%81%AF%E5%90%88%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%88%87%E8%81%AF%E5%90%88%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%88%87%E8%81%AF%E5%90%88%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9C%8B%E8%88%87%E8%81%AF%E5%90%88%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%88%87%E8%81%AF%E5%90%88%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9C%8B%E8%88%87%E8%81%AF%E5%90%88%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B%E8%88%87%E8%81%AF%E5%90%88%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9C%8B%E8%88%87%E8%81%AF%E5%90%88%E5%9C%8B"
+      }
+     },
+     "extract": "中國與聯合國的關係始於1945年聯合國籌建之初，中、美、英、蘇並稱第二次世界大戰戰勝國四巨頭，且是聯合國宣言最初簽署國。二戰後，中華民國國民政府以中國的席位参与联合国，並取得第一個簽署《聯合國憲章》的順位；中華民國是聯合國的創始會員國，而在《聯合國憲章》第23條中亦明載中華民國是五个聯合國安全理事會常任理事國之一。1971年聯合國大會2758號決議後，中華民國在联合国中的席位被中华人民共和国取代。\n",
+     "extract_html": "<p><b>中國與聯合國</b>的關係始於1945年聯合國籌建之初，中、美、英、蘇並稱第二次世界大戰戰勝國四巨頭，且是聯合國宣言最初簽署國。二戰後，中華民國國民政府以中國的席位参与联合国，並取得第一個簽署《聯合國憲章》的順位；中華民國是聯合國的創始會員國，而在《聯合國憲章》第23條中亦明載中華民國是五个聯合國安全理事會常任理事國之一。1971年聯合國大會2758號決議後，中華民國在联合国中的席位被中华人民共和国取代。\n</p>",
+     "normalizedtitle": "中國與聯合國"
+    }
+   ],
+   "year": 1971
+  },
+  {
+   "text": "俄羅斯作曲家彼得·伊里奇·柴可夫斯基作品《第1鋼琴協奏曲》在美國波士頓首次演出。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1875年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1875年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7764",
+     "titles": {
+      "canonical": "1875年",
+      "normalized": "1875年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1875年</span></span>"
+     },
+     "pageid": 15404,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860400",
+     "tid": "95e5d7b0-fe46-11f1-bce7-e30e4a7accb4",
+     "timestamp": "2026-05-31T01:11:05Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1875%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1875%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1875%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1875%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1875%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1875%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1875%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1875%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1875年"
+    },
+    {
+     "type": "standard",
+     "title": "彼得·柴可夫斯基",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">彼得·柴可夫斯基</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7315",
+     "titles": {
+      "canonical": "彼得·柴可夫斯基",
+      "normalized": "彼得·柴可夫斯基",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">彼得·柴可夫斯基</span></span>"
+     },
+     "pageid": 2590,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Tchaikovsky_by_Reutlinger_%28cropped%29.jpg/330px-Tchaikovsky_by_Reutlinger_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 460
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tchaikovsky_by_Reutlinger_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1369,
+      "height": 1910
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96143495",
+     "tid": "6f222e20-fdf2-11f1-a46d-819864769bfb",
+     "timestamp": "2026-12-18T07:12:32Z",
+     "description": "俄羅斯作曲家（1840－1893）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%C2%B7%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%C2%B7%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%C2%B7%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BD%BC%E5%BE%97%C2%B7%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%C2%B7%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BD%BC%E5%BE%97%C2%B7%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BD%BC%E5%BE%97%C2%B7%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BD%BC%E5%BE%97%C2%B7%E6%9F%B4%E5%8F%AF%E5%A4%AB%E6%96%AF%E5%9F%BA"
+      }
+     },
+     "extract": "彼得·伊里奇·柴可夫斯基，俄羅斯浪漫主義音樂作曲家，作有D大調小提琴協奏曲、B♭小調第1號鋼琴協奏曲、《1812序曲》，以及歌劇作品《葉甫蓋尼·奧涅金》、《黑桃王后》，芭蕾舞作品《天鵝湖》、《睡美人》、《胡桃鉗》等作品，是最著名的俄羅斯音樂家。\n",
+     "extract_html": "<p><b>彼得·伊里奇·柴可夫斯基</b>，俄羅斯浪漫主義音樂作曲家，作有D大調小提琴協奏曲、B♭小調第1號鋼琴協奏曲、《1812序曲》，以及歌劇作品《葉甫蓋尼·奧涅金》、《黑桃王后》，芭蕾舞作品《天鵝湖》、《睡美人》、《胡桃鉗》等作品，是最著名的俄羅斯音樂家。\n</p>",
+     "normalizedtitle": "彼得·柴可夫斯基"
+    },
+    {
+     "type": "standard",
+     "title": "波士顿",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波士顿</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q100",
+     "titles": {
+      "canonical": "波士顿",
+      "normalized": "波士顿",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波士顿</span></span>"
+     },
+     "pageid": 23848,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Fenway_from_Legend%27s_Box.jpg/330px-Fenway_from_Legend%27s_Box.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Fenway_from_Legend%27s_Box.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1600,
+      "height": 1063
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93875963",
+     "tid": "077145e0-f906-11f1-8087-534c18843170",
+     "timestamp": "2026-08-13T08:27:16Z",
+     "description": "美国马萨诸塞州首府及最大城市",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 42.35805556,
+      "lon": -71.06361111
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%A3%AB%E9%A1%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%A3%AB%E9%A1%BF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%A3%AB%E9%A1%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E5%A3%AB%E9%A1%BF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%A3%AB%E9%A1%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%A2%E5%A3%AB%E9%A1%BF",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E5%A3%AB%E9%A1%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E5%A3%AB%E9%A1%BF"
+      }
+     },
+     "extract": "波士頓 是美國马萨诸塞州首府及最大城市，佔地面積48.4平方英里（125平方公里），2018年居民總數為694,583人，是麻省乃至新英倫地區人口最多的城市，也是全美第24大城市。其為大波士頓（大都市統計區）的經濟與文化中心，並於1999年7月1日前，為沙福克縣縣政府的代表議席。2016年的人口普查结果顯示，以波士頓領銜的大波士頓擁有480萬人口，是全美第十大的大都會區；以波士頓為中心的聯合統計區則擁有820萬人口，乃全美第六大。\n",
+     "extract_html": "<p><b>波士頓</b> 是美國马萨诸塞州首府及最大城市，佔地面積48.4平方英里（125平方公里），2018年居民總數為694,583人，是麻省乃至新英倫地區<span class=\"ilh-all\"><span class=\"ilh-page\">人口最多的城市</span></span>，也是全美第24大城市。其為大波士頓（大都市統計區）的經濟與文化中心，並於1999年7月1日前，為沙福克縣縣政府的代表議席。2016年的人口普查结果顯示，以波士頓領銜的大波士頓擁有480萬人口，是全美第十大的大都會區；以波士頓為中心的聯合統計區則擁有820萬人口，乃全美第六大。\n</p>",
+     "normalizedtitle": "波士顿"
+    }
+   ],
+   "year": 1875
+  },
+  {
+   "text": "二世突然逝世後，22歲的三世繼位大不列顛國王和愛爾蘭國王。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1760年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1760年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7646",
+     "titles": {
+      "canonical": "1760年",
+      "normalized": "1760年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1760年</span></span>"
+     },
+     "pageid": 15282,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92859962",
+     "tid": "0450dda0-fcd8-11f1-bafd-83953ed0cdb7",
+     "timestamp": "2026-05-31T00:04:11Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1760%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1760%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1760%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1760%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1760%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1760%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1760%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1760%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1760年"
+    },
+    {
+     "type": "standard",
+     "title": "乔治二世_(大不列颠)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乔治二世 (大不列颠)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q131981",
+     "titles": {
+      "canonical": "乔治二世_(大不列颠)",
+      "normalized": "乔治二世 (大不列颠)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">乔治二世 (大不列颠)</span></span>"
+     },
+     "pageid": 108173,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/George_II_by_Thomas_Hudson.jpg/330px-George_II_by_Thomas_Hudson.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 544
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/George_II_by_Thomas_Hudson.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2400,
+      "height": 3954
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94531171",
+     "tid": "d6b34fa0-fdcb-11f1-a771-582e04c28245",
+     "timestamp": "2026-09-24T06:17:11Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%E4%BA%8C%E4%B8%96_(%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A2%A0)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%E4%BA%8C%E4%B8%96_(%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A2%A0)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%E4%BA%8C%E4%B8%96_(%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A2%A0)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%94%E6%B2%BB%E4%BA%8C%E4%B8%96_(%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A2%A0)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%E4%BA%8C%E4%B8%96_(%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A2%A0)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B9%94%E6%B2%BB%E4%BA%8C%E4%B8%96_(%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A2%A0)",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%94%E6%B2%BB%E4%BA%8C%E4%B8%96_(%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A2%A0)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%94%E6%B2%BB%E4%BA%8C%E4%B8%96_(%E5%A4%A7%E4%B8%8D%E5%88%97%E9%A2%A0)"
+      }
+     },
+     "extract": "乔治二世，1727年至1760年在位为大不列颠国王和爱尔兰国王，作为汉诺威选帝侯也称乔治二世·奥古斯特。\n",
+     "extract_html": "<p><b>乔治二世</b>，1727年至1760年在位为大不列颠国王和爱尔兰国王，作为汉诺威选帝侯也称<b>乔治二世·奥古斯特</b>。\n</p>",
+     "normalizedtitle": "乔治二世 (大不列颠)"
+    },
+    {
+     "type": "standard",
+     "title": "喬治三世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">喬治三世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q127318",
+     "titles": {
+      "canonical": "喬治三世",
+      "normalized": "喬治三世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">喬治三世</span></span>"
+     },
+     "pageid": 15468,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg/330px-Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 516
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2433,
+      "height": 3801
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95310569",
+     "tid": "15fe0130-fe9b-11f1-a844-5bedcd00b40a",
+     "timestamp": "2026-10-27T21:16:52Z",
+     "description": "英國國王和愛爾蘭國王",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%96%AC%E6%B2%BB%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%96%AC%E6%B2%BB%E4%B8%89%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%96%AC%E6%B2%BB%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%96%AC%E6%B2%BB%E4%B8%89%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%96%AC%E6%B2%BB%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%96%AC%E6%B2%BB%E4%B8%89%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%96%AC%E6%B2%BB%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%96%AC%E6%B2%BB%E4%B8%89%E4%B8%96"
+      }
+     },
+     "extract": "乔治三世，全名乔治·威廉·弗雷德里克，1760年10月25日登基為大不列顛國王和愛爾蘭國王，至1801年1月1日成為首位聯合王國國王，直到1820年逝世為止。喬治三世于1760年至1807年为汉诺威选帝侯，1814年至1820年逝世前在位为汉诺威国王。他是汉诺威王朝的第三位英国君主，以及首位以英语為母語的漢諾威王朝君主，而事實上，喬治三世從未到訪德意志。\n",
+     "extract_html": "<p><b>乔治三世</b>，全名<b>乔治·威廉·弗雷德里克</b>，1760年10月25日登基為大不列顛國王和愛爾蘭國王，至1801年1月1日成為首位聯合王國國王，直到1820年逝世為止。喬治三世于1760年至1807年为汉诺威选帝侯，1814年至1820年逝世前在位为汉诺威国王。他是汉诺威王朝的第三位英国君主，以及首位以英语為母語的漢諾威王朝君主，而事實上，喬治三世從未到訪<span class=\"mw-disambig\">德意志</span>。\n</p>",
+     "normalizedtitle": "喬治三世"
+    },
+    {
+     "type": "standard",
+     "title": "英国君主列表",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英国君主列表</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q4869954",
+     "titles": {
+      "canonical": "英国君主列表",
+      "normalized": "英国君主列表",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英国君主列表</span></span>"
+     },
+     "pageid": 3917,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Queen_Anne_of_Great_Britain.jpg/330px-Queen_Anne_of_Great_Britain.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 483
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Queen_Anne_of_Great_Britain.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1025,
+      "height": 1500
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94898884",
+     "tid": "dca72e70-fdc3-11f1-aa28-27e616d5c62c",
+     "timestamp": "2026-10-10T03:16:09Z",
+     "description": "收錄英國歷史上歷任國王和女王",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E5%9B%BD%E5%90%9B%E4%B8%BB%E5%88%97%E8%A1%A8"
+      }
+     },
+     "extract": "自1707年5月1日英格蘭王國與蘇格蘭王國合併為大不列顛王國以來，共有13位英國君主。首位英國君主是安妮，她於1707年至1714年間在位；現任君主為查爾斯三世，他於2022年9月登基。雖然自1603年3月24日詹姆斯六世及一世統治下英格蘭與蘇格蘭形成共主邦聯以來，非正式的「大不列顛國王」稱謂已被使用，但官方稱號直至1707年才通過立法正式生效，因此英國君主並不包含僅同時擁有英格蘭君主與蘇格蘭君主頭銜的統治者。\n",
+     "extract_html": "<p>自1707年5月1日英格蘭王國與蘇格蘭王國合併為大不列顛王國以來，共有13位英國君主。首位英國君主是安妮，她於1707年至1714年間在位；現任君主為查爾斯三世，他於2022年9月登基。雖然自1603年3月24日詹姆斯六世及一世統治下英格蘭與蘇格蘭形成共主邦聯以來，非正式的「大不列顛國王」稱謂已被使用，但官方稱號直至1707年才通過立法正式生效，因此英國君主並不包含僅同時擁有英格蘭君主與蘇格蘭君主頭銜的統治者。\n</p>",
+     "normalizedtitle": "英国君主列表"
+    }
+   ],
+   "year": 1760
+  }
+ ]
+}
