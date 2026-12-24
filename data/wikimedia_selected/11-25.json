@@ -1,0 +1,918 @@
+{
+ "selected": [
+  {
+   "text": "日本作家三島由紀夫在東京市谷駐屯地的陸上自衛隊東部方面隊指揮部鼓動兵變（圖）失敗後，切腹自殺身亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1970年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1970年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2474",
+     "titles": {
+      "canonical": "1970年",
+      "normalized": "1970年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1970年</span></span>"
+     },
+     "pageid": 26425,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96179834",
+     "tid": "1bf427e0-fcfc-11f1-b5e4-2c2cad33b7cc",
+     "timestamp": "2026-12-21T05:05:14Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1970%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1970%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1970%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1970年"
+    },
+    {
+     "type": "standard",
+     "title": "三岛由纪夫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">三岛由纪夫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q134456",
+     "titles": {
+      "canonical": "三岛由纪夫",
+      "normalized": "三岛由纪夫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">三岛由纪夫</span></span>"
+     },
+     "pageid": 10917,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Yukio_Mishima%2C_1955_%28cropped%29.jpg/330px-Yukio_Mishima%2C_1955_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 402
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Yukio_Mishima%2C_1955_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 630,
+      "height": 767
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95815007",
+     "tid": "0326e7e0-fafc-11f1-a5d9-b97a14b290ac",
+     "timestamp": "2026-11-25T07:12:41Z",
+     "description": "日本作家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B2%9B%E7%94%B1%E7%BA%AA%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B2%9B%E7%94%B1%E7%BA%AA%E5%A4%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B2%9B%E7%94%B1%E7%BA%AA%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%89%E5%B2%9B%E7%94%B1%E7%BA%AA%E5%A4%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B2%9B%E7%94%B1%E7%BA%AA%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%89%E5%B2%9B%E7%94%B1%E7%BA%AA%E5%A4%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B2%9B%E7%94%B1%E7%BA%AA%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%89%E5%B2%9B%E7%94%B1%E7%BA%AA%E5%A4%AB"
+      }
+     },
+     "extract": "三島由紀夫，本名平岡公威，日本小說家、劇作家、記者、電影製作人、電影演員與政治活动家。其被視為是日本戰後文學的大師之一，在日本文壇擁有高度聲譽。\n",
+     "extract_html": "<p><b>三島由紀夫</b>，本名<b>平岡公威</b>，日本小說家、劇作家、記者、電影製作人、電影演員與政治活动家。其被視為是日本戰後文學的大師之一，在日本文壇擁有高度聲譽。\n</p>",
+     "normalizedtitle": "三岛由纪夫"
+    },
+    {
+     "type": "standard",
+     "title": "防衛省市谷地區",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">防衛省市谷地區</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11479979",
+     "titles": {
+      "canonical": "防衛省市谷地區",
+      "normalized": "防衛省市谷地區",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">防衛省市谷地區</span></span>"
+     },
+     "pageid": 6176140,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ministry_of_Defense2.JPG/330px-Ministry_of_Defense2.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ministry_of_Defense2.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1280,
+      "height": 960
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95203896",
+     "tid": "0fe2bce0-fea6-11f1-8144-5adafe116948",
+     "timestamp": "2026-10-21T14:34:37Z",
+     "description": "日本防衛省本部、自衛隊統合幕僚監部及陸、海、空各幕僚監部所在地",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 35.692716,
+      "lon": 139.7286691
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%B2%E8%A1%9B%E7%9C%81%E5%B8%82%E8%B0%B7%E5%9C%B0%E5%8D%80",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%B2%E8%A1%9B%E7%9C%81%E5%B8%82%E8%B0%B7%E5%9C%B0%E5%8D%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%B2%E8%A1%9B%E7%9C%81%E5%B8%82%E8%B0%B7%E5%9C%B0%E5%8D%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%B2%E8%A1%9B%E7%9C%81%E5%B8%82%E8%B0%B7%E5%9C%B0%E5%8D%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%B2%E8%A1%9B%E7%9C%81%E5%B8%82%E8%B0%B7%E5%9C%B0%E5%8D%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%B2%E8%A1%9B%E7%9C%81%E5%B8%82%E8%B0%B7%E5%9C%B0%E5%8D%80",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%B2%E8%A1%9B%E7%9C%81%E5%B8%82%E8%B0%B7%E5%9C%B0%E5%8D%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%B2%E8%A1%9B%E7%9C%81%E5%B8%82%E8%B0%B7%E5%9C%B0%E5%8D%80"
+      }
+     },
+     "extract": "防衛省市谷地區，或稱防衛省市谷廳舍，是日本防衛省本部、自衛隊統合幕僚監部（總參謀部）及陸、海、空各幕僚監部（三幕）所在地，位於東京都新宿區市谷本村町5-1。此設施為陸海空各自衛隊聯駐，在陸上自衛隊稱呼為市谷駐屯地，海上自衛隊稱為市谷地區，航空自衛隊則稱呼為市谷基地。\n",
+     "extract_html": "<p><b>防衛省市谷地區</b>，或稱<b>防衛省市谷廳舍</b>，是日本防衛省本部、自衛隊統合幕僚監部（總參謀部）及陸、海、空各幕僚監部（三幕）所在地，位於東京都新宿區市谷本村町5-1。此設施為陸海空各自衛隊聯駐，在陸上自衛隊稱呼為<b>市谷駐屯地</b>，海上自衛隊稱為<b>市谷地區</b>，航空自衛隊則稱呼為<b>市谷基地</b>。\n</p>",
+     "normalizedtitle": "防衛省市谷地區"
+    },
+    {
+     "type": "standard",
+     "title": "陸上自衛隊東部方面隊",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">陸上自衛隊東部方面隊</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5329989",
+     "titles": {
+      "canonical": "陸上自衛隊東部方面隊",
+      "normalized": "陸上自衛隊東部方面隊",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">陸上自衛隊東部方面隊</span></span>"
+     },
+     "pageid": 4044463,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/JGSDF_Eastern_Army_%282019%29.svg/langzh-330px-JGSDF_Eastern_Army_%282019%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 383
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/JGSDF_Eastern_Army_%282019%29.svg/langzh-960px-JGSDF_Eastern_Army_%282019%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 594
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90612268",
+     "tid": "e7fc48e0-fcca-11f1-8769-e0050a43630f",
+     "timestamp": "2025-12-09T16:17:47Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E6%9D%B1%E9%83%A8%E6%96%B9%E9%9D%A2%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E6%9D%B1%E9%83%A8%E6%96%B9%E9%9D%A2%E9%9A%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E6%9D%B1%E9%83%A8%E6%96%B9%E9%9D%A2%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E6%9D%B1%E9%83%A8%E6%96%B9%E9%9D%A2%E9%9A%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E6%9D%B1%E9%83%A8%E6%96%B9%E9%9D%A2%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E6%9D%B1%E9%83%A8%E6%96%B9%E9%9D%A2%E9%9A%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E6%9D%B1%E9%83%A8%E6%96%B9%E9%9D%A2%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%99%B8%E4%B8%8A%E8%87%AA%E8%A1%9B%E9%9A%8A%E6%9D%B1%E9%83%A8%E6%96%B9%E9%9D%A2%E9%9A%8A"
+      }
+     },
+     "extract": "東部方面隊 為日本陸上自衛隊下屬的一支方面隊，其主要承擔关东地区、甲信越地方、靜岡縣的防衛警備與災害派遣任務。\n",
+     "extract_html": "<p><b>東部方面隊</b> 為日本陸上自衛隊下屬的一支方面隊，其主要承擔关东地区、甲信越地方、靜岡縣的防衛警備與災害派遣任務。\n</p>",
+     "normalizedtitle": "陸上自衛隊東部方面隊"
+    },
+    {
+     "type": "standard",
+     "title": "三島事件",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">三島事件</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11355226",
+     "titles": {
+      "canonical": "三島事件",
+      "normalized": "三島事件",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">三島事件</span></span>"
+     },
+     "pageid": 7760923,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Mishima_Yukio_1970.jpg/330px-Mishima_Yukio_1970.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 446
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Mishima_Yukio_1970.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1600,
+      "height": 2163
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95814536",
+     "tid": "79c2dd10-fdf3-11f1-820f-c8fe9b51ba83",
+     "timestamp": "2026-11-25T06:45:17Z",
+     "description": "1970年三岛由纪夫带领盾会成员发动的未遂政变",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E4%BA%8B%E4%BB%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E4%BA%8B%E4%BB%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E4%BA%8B%E4%BB%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%89%E5%B3%B6%E4%BA%8B%E4%BB%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E4%BA%8B%E4%BB%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%89%E5%B3%B6%E4%BA%8B%E4%BB%B6",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%89%E5%B3%B6%E4%BA%8B%E4%BB%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%89%E5%B3%B6%E4%BA%8B%E4%BB%B6"
+      }
+     },
+     "extract": "三島事件，是發生於1970年（昭和45年）11月25日，日本作家三島由紀夫（本名平岡公威）為了促成修憲鼓勵自衛隊發動政變未遂，最終切腹自殺身亡的事件。由三島擔任隊長的「楯之會」成員也有參加，而別名盾之會事件（楯の会事件／たてのかいじけん，Tatenokai jiken)。。\n",
+     "extract_html": "<p><b>三島事件</b>，是發生於1970年（昭和45年）11月25日，日本作家三島由紀夫（本名平岡公威）為了促成修憲鼓勵自衛隊發動政變未遂，最終切腹自殺身亡的事件。由三島擔任隊長的「<span class=\"ilh-all\"><span class=\"ilh-page\">楯之會</span></span>」成員也有參加，而別名<b>盾之會事件</b>（<span style=\"font-weight:normal\"><span><span>楯の会事件<small>／</small>たてのかいじけん</span></span>，Tatenokai jiken</span>)。。\n</p>",
+     "normalizedtitle": "三島事件"
+    },
+    {
+     "type": "standard",
+     "title": "切腹",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">切腹</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q133462",
+     "titles": {
+      "canonical": "切腹",
+      "normalized": "切腹",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">切腹</span></span>"
+     },
+     "pageid": 145377,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Seppuku-2.jpg/330px-Seppuku-2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 460
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Seppuku-2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1104,
+      "height": 1539
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94458744",
+     "tid": "d7df6ab0-ff17-11f1-928e-d6ca449472ae",
+     "timestamp": "2026-09-20T09:11:08Z",
+     "description": "日本武士自殺儀式",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%87%E8%85%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%88%87%E8%85%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%87%E8%85%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%87%E8%85%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%88%87%E8%85%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%88%87%E8%85%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%88%87%E8%85%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%88%87%E8%85%B9"
+      }
+     },
+     "extract": "切腹 是用短刀等日本刀切開腹部的自殺儀式，主要為日本武士所實行，日本文化中，將切腹視為有尊嚴的死法。近代除了自殺，也用在處刑。也稱為腹切 、割腹 、或屠腹。切腹自殺者日語稱為「切腹人」，而切腹人如為了追隨君主而自殺殉葬，則稱為「追腹」。切腹後產生劇痛，亦不太會即刻死亡，為了減輕痛苦，通常會找介錯，在最痛苦的一刻，将切腹者斬首。\n",
+     "extract_html": "<p><b>切腹</b> 是用短刀等日本刀切開腹部的自殺儀式，主要為日本武士所實行，日本文化中，將切腹視為有尊嚴的死法。近代除了自殺，也用在處刑。也稱為<b>腹切</b> 、<b>割腹</b> 、或<b>屠腹</b>。切腹自殺者日語稱為「<b>切腹人</b>」，而切腹人如為了追隨君主而自殺殉葬，則稱為「<b>追腹</b>」。切腹後產生劇痛，亦不太會即刻死亡，為了減輕痛苦，通常會找介錯，在最痛苦的一刻，将切腹者斬首。\n</p>",
+     "normalizedtitle": "切腹"
+    }
+   ],
+   "year": 1970
+  },
+  {
+   "text": "美軍和韓國國軍在經歷為期42天的上甘嶺戰役後，放棄佔領上甘岭地區的計畫。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1952年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1952年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5272",
+     "titles": {
+      "canonical": "1952年",
+      "normalized": "1952年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1952年</span></span>"
+     },
+     "pageid": 31360,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96212676",
+     "tid": "9d4c6200-ff3e-11f1-a384-1812187a3794",
+     "timestamp": "2026-12-24T02:06:19Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1952%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1952%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1952%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1952%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1952%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1952%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1952%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1952%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1952年"
+    },
+    {
+     "type": "standard",
+     "title": "美国武装部队",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国武装部队</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11211",
+     "titles": {
+      "canonical": "美国武装部队",
+      "normalized": "美国武装部队",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国武装部队</span></span>"
+     },
+     "pageid": 114627,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96144301",
+     "tid": "109bdc20-fb63-11f1-ae03-8dfd4c8b6e59",
+     "timestamp": "2026-12-18T08:13:32Z",
+     "description": "由多個軍種組成，以全球部署的志願役武裝部隊為核心，負責國防、全球軍事行動與威懾任務",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%AD%A6%E8%A3%85%E9%83%A8%E9%98%9F"
+      }
+     },
+     "extract": "美國武裝部隊是美国的军事力量。美国法典确立了六大军种：美国陆军、美国海军陆战队、美国海军、美国空军、美国太空军和美国海岸警卫队，各军种均有其特定职责和作战领域。除海岸警卫队在和平时期隶属于美国国土安全部外，其余军种均隶属于美国国防部。\n",
+     "extract_html": "<p><b>美國武裝部隊</b>是美国的军事力量。美国法典确立了六大军种：美国陆军、美国海军陆战队、美国海军、美国空军、美国太空军和美国海岸警卫队，各军种均有其特定职责和作战领域。除海岸警卫队在和平时期隶属于美国国土安全部外，其余军种均隶属于美国国防部。\n</p>",
+     "normalizedtitle": "美国武装部队"
+    },
+    {
+     "type": "standard",
+     "title": "大韓民國國軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大韓民國國軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q495345",
+     "titles": {
+      "canonical": "大韓民國國軍",
+      "normalized": "大韓民國國軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">大韓民國國軍</span></span>"
+     },
+     "pageid": 658016,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Flag_of_the_Republic_of_Korea_Armed_Forces.svg/langzh-330px-Flag_of_the_Republic_of_Korea_Armed_Forces.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Flag_of_the_Republic_of_Korea_Armed_Forces.svg/langzh-960px-Flag_of_the_Republic_of_Korea_Armed_Forces.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 960,
+      "height": 640
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95099485",
+     "tid": "8fb5d570-fc39-11f1-9808-3f48136e8f0a",
+     "timestamp": "2026-10-16T20:50:32Z",
+     "description": "大韓民國武裝部隊",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A7%E9%9F%93%E6%B0%91%E5%9C%8B%E5%9C%8B%E8%BB%8D"
+      }
+     },
+     "extract": "大韓民國國軍，通稱韓國國軍，簡稱為韓軍、韓國軍，是大韩民国的國家武裝部隊，由陸軍、海軍、海軍陸戰隊、空軍所构成，亦設有預備軍。\n",
+     "extract_html": "<p><b>大韓民國國軍</b>，通稱<b>韓國國軍</b>，簡稱為<b>韓軍</b>、<b>韓國軍</b>，是大韩民国的國家武裝部隊，由陸軍、海軍、海軍陸戰隊、空軍所构成，亦設有預備軍。\n</p>",
+     "normalizedtitle": "大韓民國國軍"
+    },
+    {
+     "type": "standard",
+     "title": "上甘岭战役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">上甘岭战役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q492671",
+     "titles": {
+      "canonical": "上甘岭战役",
+      "normalized": "上甘岭战役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">上甘岭战役</span></span>"
+     },
+     "pageid": 5552,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Battle_of_Triangle_Hill_Chinese_Infantrymen.jpg/330px-Battle_of_Triangle_Hill_Chinese_Infantrymen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 233
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Battle_of_Triangle_Hill_Chinese_Infantrymen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 396,
+      "height": 279
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95823756",
+     "tid": "1c2d0260-fb60-11f1-b4c8-2b587bbad3a7",
+     "timestamp": "2026-11-25T16:42:16Z",
+     "description": "朝鲜战争后期僵持阶段的一次主要战役",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 38.32138889,
+      "lon": 127.46444444
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%94%98%E5%B2%AD%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%94%98%E5%B2%AD%E6%88%98%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%94%98%E5%B2%AD%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%8A%E7%94%98%E5%B2%AD%E6%88%98%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%94%98%E5%B2%AD%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%8A%E7%94%98%E5%B2%AD%E6%88%98%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%94%98%E5%B2%AD%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%8A%E7%94%98%E5%B2%AD%E6%88%98%E5%BD%B9"
+      }
+     },
+     "extract": "上甘岭战役，是朝鲜战争后期僵持阶段的一次主要战役，為聯合國軍「摊牌行动」 的一部份。1952年夏季，美第9軍計劃動用美國陸軍第7師，大韓民國陸軍第2師及第9師，奪取五聖山南麓的上甘岭及其邻近的狙擊嶺，進而威脅五聖山，這次行動稱之為“攤牌行動”。\n",
+     "extract_html": "<p><b>上甘岭战役</b>，是朝鲜战争后期僵持阶段的一次主要战役，為聯合國軍「摊牌行动」 的一部份。1952年夏季，美第9軍計劃動用美國陸軍第7師，大韓民國陸軍第2師及第9師，奪取五聖山南麓的上甘岭及其邻近的狙擊嶺，進而威脅五聖山，這次行動稱之為“攤牌行動”。\n</p>",
+     "normalizedtitle": "上甘岭战役"
+    },
+    {
+     "type": "standard",
+     "title": "上甘岭",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">上甘岭</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1971107",
+     "titles": {
+      "canonical": "上甘岭",
+      "normalized": "上甘岭",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">上甘岭</span></span>"
+     },
+     "pageid": 1072322,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Triangle_Hill.gif/330px-Triangle_Hill.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 284
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/Triangle_Hill.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 516
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95815889",
+     "tid": "800f2ab0-ff20-11f1-b2d4-f218e72b36c4",
+     "timestamp": "2026-11-25T08:15:50Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%94%98%E5%B2%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%94%98%E5%B2%AD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%94%98%E5%B2%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%8A%E7%94%98%E5%B2%AD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%94%98%E5%B2%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%8A%E7%94%98%E5%B2%AD",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%94%98%E5%B2%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%8A%E7%94%98%E5%B2%AD"
+      }
+     },
+     "extract": "上甘嶺，是一個位於朝鮮半島中部江原道金化郡五聖山南麓的一個小村莊，位於38°20′0″N 127°28′0″E，597.9高地和537.7高地後面的山洼裡，距離金化郡的東北偏北約4公里，金剛里以東約2公里的五聖山地區內。\n",
+     "extract_html": "<p><b>上甘嶺</b>，是一個位於朝鮮半島中部江原道金化郡五聖山南麓的一個小村莊，位於<span class=\"geo-inline\"><span class=\"plainlinks nourlexpansion\"><span class=\"external text\"><span class=\"geo-default\"><span class=\"geo-dms\"><span class=\"latitude\">38°20′0″N</span> <span class=\"longitude\">127°28′0″E</span></span></span></span></span></span>，597.9高地和537.7高地後面的山洼裡，距離金化郡的東北偏北約4公里，金剛里以東約2公里的五聖山地區內。\n</p>",
+     "normalizedtitle": "上甘岭"
+    }
+   ],
+   "year": 1952
+  },
+  {
+   "text": "10名美國作家和導演因拒絕為眾議院非美活動調查委員會作證而被列入好萊塢黑名單中。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1947年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1947年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5263",
+     "titles": {
+      "canonical": "1947年",
+      "normalized": "1947年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1947年</span></span>"
+     },
+     "pageid": 8394,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95290668",
+     "tid": "82aad1c0-fdef-11f1-bf2c-d52ad824ce1d",
+     "timestamp": "2026-10-26T22:11:07Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1947%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1947%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1947%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1947%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1947%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1947%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1947%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1947%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1947年"
+    },
+    {
+     "type": "standard",
+     "title": "荷里活黑名單",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷里活黑名單</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q16864771",
+     "titles": {
+      "canonical": "荷里活黑名單",
+      "normalized": "荷里活黑名單",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">荷里活黑名單</span></span>"
+     },
+     "pageid": 384809,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91366430",
+     "tid": "e7eeb450-fcca-11f1-8c53-143ffeae162b",
+     "timestamp": "2026-02-02T10:54:16Z",
+     "description": "20世紀中葉，由於涉嫌共產主義而禁止人們進入美國娛樂場所",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E9%87%8C%E6%B4%BB%E9%BB%91%E5%90%8D%E5%96%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E9%87%8C%E6%B4%BB%E9%BB%91%E5%90%8D%E5%96%AE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E9%87%8C%E6%B4%BB%E9%BB%91%E5%90%8D%E5%96%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E9%87%8C%E6%B4%BB%E9%BB%91%E5%90%8D%E5%96%AE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E9%87%8C%E6%B4%BB%E9%BB%91%E5%90%8D%E5%96%AE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8D%B7%E9%87%8C%E6%B4%BB%E9%BB%91%E5%90%8D%E5%96%AE",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8D%B7%E9%87%8C%E6%B4%BB%E9%BB%91%E5%90%8D%E5%96%AE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8D%B7%E9%87%8C%E6%B4%BB%E9%BB%91%E5%90%8D%E5%96%AE"
+      }
+     },
+     "extract": "好莱坞黑名單，更適當的名稱為“娛樂業黑名單”，此名單詳述了美國1940和50年代中期，因政治信仰等原因而被剝奪工作權的演員、導演、編劇、音樂家和其他娛樂業人士，其中有被證實的，也有被質疑的。如果艺人被认为是美国共产党党员或对共产主义表示过赞许或同情、参与过认为是有社会主义背景的自由主义或人道主义政治活动、或者拒绝帮助政府调查共产党活动，都有可能被列入黑名单；一些人被列入黑名單僅僅是因為他們的名字出現在錯誤地點和時間。即使在最嚴密的執行期間：1940年代後期到50年代後期，黑名單也很少被確定和核實，但它對美國的娛樂產業發展造成直接損害，相關人士為了生計經常被迫背叛朋友或原則，整個產業籠罩在意識形態審查的陰影下。\n",
+     "extract_html": "<p><b>好莱坞黑名單</b>，更適當的名稱為<b>“娛樂業黑名單”</b>，此名單詳述了美國1940和50年代中期，因政治信仰等原因而被剝奪工作權的演員、導演、編劇、音樂家和其他娛樂業人士，其中有被證實的，也有被質疑的。如果艺人被认为是美国共产党党员或对共产主义表示过赞许或同情、参与过认为是有社会主义背景的自由主义或人道主义政治活动、或者拒绝帮助政府调查共产党活动，都有可能被列入黑名单；一些人被列入黑名單僅僅是因為他們的名字出現在錯誤地點和時間。即使在最嚴密的執行期間：1940年代後期到50年代後期，黑名單也很少被確定和核實，但它對美國的娛樂產業發展造成直接損害，相關人士為了生計經常被迫背叛朋友或原則，整個產業籠罩在意識形態審查的陰影下。\n</p>",
+     "normalizedtitle": "荷里活黑名單"
+    }
+   ],
+   "year": 1947
+  },
+  {
+   "text": "英國飛機製造商德哈維蘭所研製的多用途戰機蚊式轟炸機首次試飛成功。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1940年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1940年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18633",
+     "titles": {
+      "canonical": "1940年",
+      "normalized": "1940年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1940年</span></span>"
+     },
+     "pageid": 33530,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95362078",
+     "tid": "d495da10-fecc-11f1-90a9-cc986715ce78",
+     "timestamp": "2026-11-01T09:53:53Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1940%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1940%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1940%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1940%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1940年"
+    },
+    {
+     "type": "standard",
+     "title": "德哈維蘭",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德哈維蘭</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q283666",
+     "titles": {
+      "canonical": "德哈維蘭",
+      "normalized": "德哈維蘭",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德哈維蘭</span></span>"
+     },
+     "pageid": 1042732,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/c/ca/De_Havilland.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 302,
+      "height": 302
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/zh/c/ca/De_Havilland.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 302,
+      "height": 302
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96175092",
+     "tid": "e36cc060-fca3-11f1-bf53-59f543d1dbfa",
+     "timestamp": "2026-12-20T18:33:42Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%93%88%E7%B6%AD%E8%98%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%93%88%E7%B6%AD%E8%98%AD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%93%88%E7%B6%AD%E8%98%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E5%93%88%E7%B6%AD%E8%98%AD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%93%88%E7%B6%AD%E8%98%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E5%93%88%E7%B6%AD%E8%98%AD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%93%88%E7%B6%AD%E8%98%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E5%93%88%E7%B6%AD%E8%98%AD"
+      }
+     },
+     "extract": "德·哈维兰公司 是一家英国飞机、飞机发动机制造商，由傑弗里·德·哈維蘭创立。公司已于1964年合并至霍克薛利公司，後來也隨該公司與英国宇航公司一起被合併（今英國宇航系統前身）。\n",
+     "extract_html": "<p><b>德·哈维兰公司</b> 是一家英国飞机、飞机发动机制造商，由<span class=\"ilh-all\"><span class=\"ilh-page\">傑弗里·德·哈維蘭</span></span>创立。公司已于1964年合并至<span class=\"ilh-all\"><span class=\"ilh-page\">霍克薛利公司</span></span>，後來也隨該公司與英国宇航公司一起被合併（今英國宇航系統前身）。\n</p>",
+     "normalizedtitle": "德哈維蘭"
+    },
+    {
+     "type": "standard",
+     "title": "蚊式轟炸機",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蚊式轟炸機</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q221344",
+     "titles": {
+      "canonical": "蚊式轟炸機",
+      "normalized": "蚊式轟炸機",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蚊式轟炸機</span></span>"
+     },
+     "pageid": 646271,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Mosquito_600pix.jpg/330px-Mosquito_600pix.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 238
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Mosquito_600pix.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 432
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94938074",
+     "tid": "28c81a10-ff38-11f1-93aa-5b50e2219f10",
+     "timestamp": "2026-10-11T08:29:08Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%9A%8A%E5%BC%8F%E8%BD%9F%E7%82%B8%E6%A9%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%9A%8A%E5%BC%8F%E8%BD%9F%E7%82%B8%E6%A9%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%9A%8A%E5%BC%8F%E8%BD%9F%E7%82%B8%E6%A9%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%9A%8A%E5%BC%8F%E8%BD%9F%E7%82%B8%E6%A9%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%9A%8A%E5%BC%8F%E8%BD%9F%E7%82%B8%E6%A9%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%9A%8A%E5%BC%8F%E8%BD%9F%E7%82%B8%E6%A9%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%9A%8A%E5%BC%8F%E8%BD%9F%E7%82%B8%E6%A9%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%9A%8A%E5%BC%8F%E8%BD%9F%E7%82%B8%E6%A9%9F"
+      }
+     },
+     "extract": "蚊式轟炸機（Mosquito）是英國二次世界大戰時期服役的一款雙發動機轟炸機。因為機身結構以輕木為主，又有木製奇蹟 的綽號。除了擔任日間轟炸任務以外，還有夜間戰鬥機、偵察機等多種衍生型。\n",
+     "extract_html": "<p><b>蚊式轟炸機</b>（Mosquito）是英國二次世界大戰時期服役的一款雙發動機轟炸機。因為機身結構以輕木為主，又有<b>木製奇蹟</b> 的綽號。除了擔任日間轟炸任務以外，還有夜間戰鬥機、偵察機等多種衍生型。\n</p>",
+     "normalizedtitle": "蚊式轟炸機"
+    }
+   ],
+   "year": 1940
+  },
+  {
+   "text": "葡萄牙海軍在的指揮下，成功佔領，展開葡萄牙在當地451年的統治。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1510年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1510年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6182",
+     "titles": {
+      "canonical": "1510年",
+      "normalized": "1510年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1510年</span></span>"
+     },
+     "pageid": 15035,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92855325",
+     "tid": "1f7659c0-f9db-11f1-be27-f180e05868c1",
+     "timestamp": "2026-05-30T12:59:37Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1510%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1510%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1510%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1510%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1510%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1510%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1510%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1510%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1510年"
+    },
+    {
+     "type": "standard",
+     "title": "阿方索·德·阿尔布克尔克",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿方索·德·阿尔布克尔克</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q204397",
+     "titles": {
+      "canonical": "阿方索·德·阿尔布克尔克",
+      "normalized": "阿方索·德·阿尔布克尔克",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿方索·德·阿尔布克尔克</span></span>"
+     },
+     "pageid": 449814,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Retrato_de_Afonso_de_Albuquerque_%28ap%C3%B3s_1545%29_-_Autor_desconhecido.png/330px-Retrato_de_Afonso_de_Albuquerque_%28ap%C3%B3s_1545%29_-_Autor_desconhecido.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 608
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Retrato_de_Afonso_de_Albuquerque_%28ap%C3%B3s_1545%29_-_Autor_desconhecido.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 543,
+      "height": 1000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96184706",
+     "tid": "7828b420-fd3a-11f1-9f57-017b95681c71",
+     "timestamp": "2026-12-21T12:31:36Z",
+     "description": "葡萄牙將軍和貴族",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%C2%B7%E5%BE%B7%C2%B7%E9%98%BF%E5%B0%94%E5%B8%83%E5%85%8B%E5%B0%94%E5%85%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%C2%B7%E5%BE%B7%C2%B7%E9%98%BF%E5%B0%94%E5%B8%83%E5%85%8B%E5%B0%94%E5%85%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%C2%B7%E5%BE%B7%C2%B7%E9%98%BF%E5%B0%94%E5%B8%83%E5%85%8B%E5%B0%94%E5%85%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%96%B9%E7%B4%A2%C2%B7%E5%BE%B7%C2%B7%E9%98%BF%E5%B0%94%E5%B8%83%E5%85%8B%E5%B0%94%E5%85%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%C2%B7%E5%BE%B7%C2%B7%E9%98%BF%E5%B0%94%E5%B8%83%E5%85%8B%E5%B0%94%E5%85%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%96%B9%E7%B4%A2%C2%B7%E5%BE%B7%C2%B7%E9%98%BF%E5%B0%94%E5%B8%83%E5%85%8B%E5%B0%94%E5%85%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%96%B9%E7%B4%A2%C2%B7%E5%BE%B7%C2%B7%E9%98%BF%E5%B0%94%E5%B8%83%E5%85%8B%E5%B0%94%E5%85%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%96%B9%E7%B4%A2%C2%B7%E5%BE%B7%C2%B7%E9%98%BF%E5%B0%94%E5%B8%83%E5%85%8B%E5%B0%94%E5%85%8B"
+      }
+     },
+     "extract": "阿方索·德·阿尔布克尔克，有时称为“东方凯撒”、“海上雄狮”和“葡萄牙战神”，是一位葡萄牙贵族，海军将领，其军事和政治活动形成了在印度洋的葡萄牙殖民帝国。通常认为他是依靠成功的策略征服世界的军事天才。他在去世前不久由葡萄牙国王曼努埃尔一世冊封为首任果阿公爵，成为第一位并非出身王室的葡萄牙公爵，和第一个葡萄牙海外领地的贵族头衔。他试图控制所有从印度洋通往大西洋和太平洋的海军航线，将其由奥斯曼帝国及其穆斯林与印度盟友的“内海”，变成葡萄牙的“内海” \n。\n",
+     "extract_html": "<p><b>阿方索·德·阿尔布克尔克</b>，有时称为“东方凯撒”、“海上雄狮”和“葡萄牙战神”，是一位葡萄牙贵族，海军将领，其军事和政治活动形成了在印度洋的葡萄牙殖民帝国。通常认为他是依靠成功的策略征服世界的军事天才。他在去世前不久由葡萄牙国王曼努埃尔一世冊封为首任果阿公爵，成为第一位并非出身王室的葡萄牙公爵，和第一个葡萄牙海外领地的贵族头衔。他试图控制所有从印度洋通往大西洋和太平洋的海军航线，将其由奥斯曼帝国及其穆斯林与印度盟友的“内海”，变成葡萄牙的“内海” \n。\n</p>",
+     "normalizedtitle": "阿方索·德·阿尔布克尔克"
+    },
+    {
+     "type": "standard",
+     "title": "葡屬印度",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">葡屬印度</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q323904",
+     "titles": {
+      "canonical": "葡屬印度",
+      "normalized": "葡屬印度",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">葡屬印度</span></span>"
+     },
+     "pageid": 118173,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/langzh-330px-Flag_of_Portugal_%28official%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/langzh-960px-Flag_of_Portugal_%28official%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95319409",
+     "tid": "7fead940-feb1-11f1-8d30-bcf518c1ebc1",
+     "timestamp": "2026-10-28T16:48:00Z",
+     "description": "葡萄牙殖民地 (1505–1961)",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 2.18888889,
+      "lon": 102.38444444
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%91%A1%E5%B1%AC%E5%8D%B0%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%91%A1%E5%B1%AC%E5%8D%B0%E5%BA%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%91%A1%E5%B1%AC%E5%8D%B0%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%91%A1%E5%B1%AC%E5%8D%B0%E5%BA%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%91%A1%E5%B1%AC%E5%8D%B0%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%91%A1%E5%B1%AC%E5%8D%B0%E5%BA%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%91%A1%E5%B1%AC%E5%8D%B0%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%91%A1%E5%B1%AC%E5%8D%B0%E5%BA%A6"
+      }
+     },
+     "extract": "印度國，又稱葡萄牙印度國 或葡屬印度，是葡萄牙帝國的一個海外行政實體，於葡萄牙人瓦斯科·達伽馬發現通往印度次大陸之海上航線七年後建立。葡屬印度的首府，是葡萄牙在印度洋沿岸各處軍事堡壘與海港所構成之據點網絡的治理中心。\n",
+     "extract_html": "<p><b>印度國</b>，又稱<b>葡萄牙印度國</b> 或<b>葡屬印度</b>，是葡萄牙帝國的一個海外行政實體，於葡萄牙人瓦斯科·達伽馬發現通往印度次大陸之海上航線七年後建立。葡屬印度的首府，是葡萄牙在印度洋沿岸各處軍事堡壘與海港所構成之據點網絡的治理中心。\n</p>",
+     "normalizedtitle": "葡屬印度"
+    }
+   ],
+   "year": 1510
+  }
+ ]
+}

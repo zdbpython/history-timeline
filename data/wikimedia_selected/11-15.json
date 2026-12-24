@@ -1,0 +1,1194 @@
+{
+ "selected": [
+  {
+   "text": "經中共十八屆一中全會選舉後，習近平接替胡錦濤當選中央委員會總書記和中央軍事委員會主席，成為最高領導人。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2012年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2012年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1990",
+     "titles": {
+      "canonical": "2012年",
+      "normalized": "2012年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2012年</span></span>"
+     },
+     "pageid": 167777,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96028488",
+     "tid": "e589eea0-fb30-11f1-9ccd-e035ee314e2b",
+     "timestamp": "2026-12-08T14:12:05Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2012%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2012%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2012%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2012%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2012%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2012%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2012%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2012%E5%B9%B4"
+      }
+     },
+     "extract": "2012年是一個閏年，第一天是星期日。\n",
+     "extract_html": "<p><b>2012年</b>是一個閏年，第一天是星期日。\n</p>",
+     "normalizedtitle": "2012年"
+    },
+    {
+     "type": "standard",
+     "title": "中国共产党",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国共产党</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q17427",
+     "titles": {
+      "canonical": "中国共产党",
+      "normalized": "中国共产党",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国共产党</span></span>"
+     },
+     "pageid": 359,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Danghui.svg/langzh-330px-Danghui.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Danghui.svg/langzh-330px-Danghui.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 320,
+      "height": 320
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96157661",
+     "tid": "199e9270-fe99-11f1-ac90-226b98a2bd51",
+     "timestamp": "2026-12-19T08:15:48Z",
+     "description": "中国政党，1949年创立中华人民共和国并成为该国执政党",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+      }
+     },
+     "extract": "中國共產黨，簡稱中共，是中华人民共和国的缔造政党与唯一的執政黨。该党成立于1921年，经过国共内战取得胜利，于1949年10月宣告中华人民共和国中央人民政府成立。截至2025年，其党员人数超过1.01亿，有基层组织543.1万个。其中，基层党委31.4万个，总支部33.3万个，支部478.3万个，在全球政党中党员规模位居前列；基于其执政规模与严密的组织体系，它是世界上最大的马克思主义执政党，亦被称为“世界第一大党”。\n",
+     "extract_html": "<p><b>中國共產黨</b>，簡稱<b>中共</b>，是中华人民共和国的缔造政党与唯一的執政黨。该党成立于1921年，经过国共内战取得胜利，于1949年10月宣告中华人民共和国中央人民政府成立。截至2025年，其党员人数超过1.01亿，有基层组织543.1万个。其中，基层党委31.4万个，总支部33.3万个，支部478.3万个，在全球政党中党员规模位居前列；基于其执政规模与严密的组织体系，它是世界上最大的马克思主义执政党，亦被称为“世界第一大党”。\n</p>",
+     "normalizedtitle": "中国共产党"
+    },
+    {
+     "type": "standard",
+     "title": "习近平",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">习近平</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q15031",
+     "titles": {
+      "canonical": "习近平",
+      "normalized": "习近平",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">习近平</span></span>"
+     },
+     "pageid": 112582,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chinese_Present_Xi_Jinping_Jan_2026.jpg/330px-Chinese_Present_Xi_Jinping_Jan_2026.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Chinese_Present_Xi_Jinping_Jan_2026.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1086,
+      "height": 1448
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96075704",
+     "tid": "7d5dd3c0-fe17-11f1-9a4f-8b1ebab3b400",
+     "timestamp": "2026-12-12T14:39:21Z",
+     "description": "中国共产党中央委员会总书记（2012年至今）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%A0%E8%BF%91%E5%B9%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B9%A0%E8%BF%91%E5%B9%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%A0%E8%BF%91%E5%B9%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%A0%E8%BF%91%E5%B9%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B9%A0%E8%BF%91%E5%B9%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B9%A0%E8%BF%91%E5%B9%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B9%A0%E8%BF%91%E5%B9%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B9%A0%E8%BF%91%E5%B9%B3"
+      }
+     },
+     "extract": "习近平（1953年6月15日—），中國共產黨、中华人民共和国政治人物，陕西富平人，祖籍河南邓州，生于北京，正国级领导人。2012年11月至今任中共中央总书记及中共中央军委主席，2013年3月至今任中华人民共和国主席及国家中央军委主席，是中华人民共和国党、政、军自2012年至今以及第五代的最高领导人。\n",
+     "extract_html": "<p><b>习近平</b>（1953年6月15日—），中國共產黨、中华人民共和国政治人物，陕西富平人，祖籍河南邓州，生于北京，正国级领导人。2012年11月至今任中共中央总书记及中共中央军委主席，2013年3月至今任中华人民共和国主席及国家中央军委主席，是中华人民共和国党、政、军自2012年至今以及第五代的最高领导人。\n</p>",
+     "normalizedtitle": "习近平"
+    },
+    {
+     "type": "standard",
+     "title": "胡锦涛",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">胡锦涛</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q15029",
+     "titles": {
+      "canonical": "胡锦涛",
+      "normalized": "胡锦涛",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">胡锦涛</span></span>"
+     },
+     "pageid": 2044,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Chinese_President_Hu_Jintao_in_2011.jpg/330px-Chinese_President_Hu_Jintao_in_2011.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 421
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Chinese_President_Hu_Jintao_in_2011.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1019,
+      "height": 1301
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96070918",
+     "tid": "cb461cb0-fa0b-11f1-ab50-a6ce9207e99d",
+     "timestamp": "2026-12-12T06:49:15Z",
+     "description": "原中国共产党中央委员会总书记（2002—2012年）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%83%A1%E9%94%A6%E6%B6%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%83%A1%E9%94%A6%E6%B6%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%83%A1%E9%94%A6%E6%B6%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%83%A1%E9%94%A6%E6%B6%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%83%A1%E9%94%A6%E6%B6%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%83%A1%E9%94%A6%E6%B6%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%83%A1%E9%94%A6%E6%B6%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%83%A1%E9%94%A6%E6%B6%9B"
+      }
+     },
+     "extract": "胡錦濤（1942年12月21日—），祖籍安徽绩溪，生於江蘇泰县（今泰州市），中国共产党、中华人民共和国政治家、水利工程师，原正国级领导人，毕业于清华大学水利工程系。曾于2002至2012年间担任中共中央總書記，2003至2013年间担任中華人民共和國主席，2004至2013年间担任中共中央軍委主席、国家军委主席等职务，是中国党、政、军第四代的最高领导人，其任内的中央领导集体被称为“以胡锦涛同志为总书记的党中央”。\n",
+     "extract_html": "<p><b>胡錦濤</b>（1942年12月21日—），祖籍安徽绩溪，生於江蘇泰县（今泰州市），中国共产党、中华人民共和国政治家、水利工程师，原正国级领导人，毕业于清华大学水利工程系。曾于2002至2012年间担任中共中央總書記，2003至2013年间担任中華人民共和國主席，2004至2013年间担任中共中央軍委主席、国家军委主席等职务，是中国党、政、军第四代的最高领导人，其任内的中央领导集体被称为“以胡锦涛同志为总书记的党中央”。\n</p>",
+     "normalizedtitle": "胡锦涛"
+    },
+    {
+     "type": "standard",
+     "title": "中国共产党中央委员会总书记",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国共产党中央委员会总书记</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q849418",
+     "titles": {
+      "canonical": "中国共产党中央委员会总书记",
+      "normalized": "中国共产党中央委员会总书记",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国共产党中央委员会总书记</span></span>"
+     },
+     "pageid": 4710,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Flag_of_the_Chinese_Communist_Party.svg/langzh-330px-Flag_of_the_Chinese_Communist_Party.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Flag_of_the_Chinese_Communist_Party.svg/langzh-960px-Flag_of_the_Chinese_Communist_Party.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95818243",
+     "tid": "f23d2670-fbcc-11f1-8c96-1aaadd43aec5",
+     "timestamp": "2026-11-25T10:39:58Z",
+     "description": "中国共产党的最高领导人、中华人民共和国的最高领导职务",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A%E6%80%BB%E4%B9%A6%E8%AE%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A%E6%80%BB%E4%B9%A6%E8%AE%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A%E6%80%BB%E4%B9%A6%E8%AE%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A%E6%80%BB%E4%B9%A6%E8%AE%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A%E6%80%BB%E4%B9%A6%E8%AE%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A%E6%80%BB%E4%B9%A6%E8%AE%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A%E6%80%BB%E4%B9%A6%E8%AE%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%A7%94%E5%91%98%E4%BC%9A%E6%80%BB%E4%B9%A6%E8%AE%B0"
+      }
+     },
+     "extract": "中国共产党中央委员会总书记，简称中共中央总书记或总书记，是当前中华人民共和国執政黨中国共产党的主要负责人和领导者，也是中華人民共和國实际上的最高领导人及政治排名最高的正国级职务。中共中央总书记由中央委员会全体会议选出，负责领导党中央及全党的日常工作。\n",
+     "extract_html": "<p><b>中国共产党中央委员会总书记</b>，简称<b>中共中央总书记</b>或<b>总书记</b>，是当前中华人民共和国執政黨中国共产党的主要负责人和领导者，也是中華人民共和國实际上的最高领导人及政治排名最高的正国级职务。中共中央总书记由中央委员会全体会议选出，负责领导党中央及全党的日常工作。\n</p>",
+     "normalizedtitle": "中国共产党中央委员会总书记"
+    },
+    {
+     "type": "standard",
+     "title": "中国共产党中央军事委员会主席",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国共产党中央军事委员会主席</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q20792297",
+     "titles": {
+      "canonical": "中国共产党中央军事委员会主席",
+      "normalized": "中国共产党中央军事委员会主席",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国共产党中央军事委员会主席</span></span>"
+     },
+     "pageid": 44447,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Xi_Jinping_meets_Keir_Starmer_Jan_2026.jpg/330px-Xi_Jinping_meets_Keir_Starmer_Jan_2026.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Xi_Jinping_meets_Keir_Starmer_Jan_2026.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1389,
+      "height": 1851
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94143614",
+     "tid": "33d513a0-fa3c-11f1-b5ce-519736f37640",
+     "timestamp": "2026-09-01T16:20:51Z",
+     "description": "中共中央军委负责人、中华人民共和国武装力量最高统帅",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%9B%E4%BA%8B%E5%A7%94%E5%91%98%E4%BC%9A%E4%B8%BB%E5%B8%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%9B%E4%BA%8B%E5%A7%94%E5%91%98%E4%BC%9A%E4%B8%BB%E5%B8%AD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%9B%E4%BA%8B%E5%A7%94%E5%91%98%E4%BC%9A%E4%B8%BB%E5%B8%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%9B%E4%BA%8B%E5%A7%94%E5%91%98%E4%BC%9A%E4%B8%BB%E5%B8%AD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%9B%E4%BA%8B%E5%A7%94%E5%91%98%E4%BC%9A%E4%B8%BB%E5%B8%AD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%9B%E4%BA%8B%E5%A7%94%E5%91%98%E4%BC%9A%E4%B8%BB%E5%B8%AD",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%9B%E4%BA%8B%E5%A7%94%E5%91%98%E4%BC%9A%E4%B8%BB%E5%B8%AD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E4%B8%AD%E5%A4%AE%E5%86%9B%E4%BA%8B%E5%A7%94%E5%91%98%E4%BC%9A%E4%B8%BB%E5%B8%AD"
+      }
+     },
+     "extract": "中国共产党中央军事委员会主席，简称中共中央军委主席，是中国共产党中央军事委员会的负责人，為党的主要领导人之一，属正国级职务。根据「党指挥枪」原则，此职务的担任者为中华人民共和国武装力量实际上的最高统帅。\n",
+     "extract_html": "<p><b>中国共产党中央军事委员会主席</b>，简称<b>中共中央军委主席</b>，是中国共产党中央军事委员会的负责人，為党的主要领导人之一，属正国级职务。根据「党指挥枪」原则，此职务的担任者为中华人民共和国武装力量实际上的最高统帅。\n</p>",
+     "normalizedtitle": "中国共产党中央军事委员会主席"
+    },
+    {
+     "type": "standard",
+     "title": "中華人民共和國最高領導人",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華人民共和國最高領導人</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q50684",
+     "titles": {
+      "canonical": "中華人民共和國最高領導人",
+      "normalized": "中華人民共和國最高領導人",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華人民共和國最高領導人</span></span>"
+     },
+     "pageid": 1112570,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/2025_Xi_Jinping_%28cropped%29.jpg/330px-2025_Xi_Jinping_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 438
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/99/2025_Xi_Jinping_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1008,
+      "height": 1337
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95901784",
+     "tid": "39dfca40-ff20-11f1-99c8-4eaf379de97e",
+     "timestamp": "2026-11-29T11:59:52Z",
+     "description": "中华人民共和国掌握实权的领导人、事实上的国家元首，通常兼任中共中央总书记、中央军委主席",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9C%80%E9%AB%98%E9%A0%98%E5%B0%8E%E4%BA%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9C%80%E9%AB%98%E9%A0%98%E5%B0%8E%E4%BA%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9C%80%E9%AB%98%E9%A0%98%E5%B0%8E%E4%BA%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9C%80%E9%AB%98%E9%A0%98%E5%B0%8E%E4%BA%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9C%80%E9%AB%98%E9%A0%98%E5%B0%8E%E4%BA%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9C%80%E9%AB%98%E9%A0%98%E5%B0%8E%E4%BA%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9C%80%E9%AB%98%E9%A0%98%E5%B0%8E%E4%BA%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9C%8B%E6%9C%80%E9%AB%98%E9%A0%98%E5%B0%8E%E4%BA%BA"
+      }
+     },
+     "extract": "中华人民共和国最高领导人，即中国最高领导人，是一個中國非官方的稱謂，并非法定職位，意指在中华人民共和国政治中具有最終決定、最高地位的最高領導人。通常擔任中共中央总书记（1982年前为中共中央主席）、中共中央军委主席這2個最有權力的職位。目前为止，毛泽东、邓小平、江泽民、胡锦涛、习近平被认为是5代领导集体最高领导人，而华国锋为第1代、第2代之間过渡时期的最高领导人。最高領導人无需担任国家主席（国家代表）、国务院总理（政府首脑），且执政时期政治排名未必是第1位，但能有效控制党政军三大组织——中国共产党、中华人民共和国政府、国家武装力量（例如邓小平)，所以被称为最高領導人。胡锦涛任內的领导集体被称为“以胡锦涛同志为总书记的党中央”，而毛泽东、华国锋、习近平在任期間曾被冠以“領袖”稱號。1989年以來，中国共产党分别認定毛泽东、邓小平、江泽民、习近平为领导集体核心。\n",
+     "extract_html": "<p><b>中华人民共和国最高领导人</b>，即<b>中国最高领导人</b>，是一個中國非官方的稱謂，并非法定職位，意指在中华人民共和国政治中具有最終決定、最高地位的最高領導人。通常擔任中共中央总书记（1982年前为中共中央主席）、中共中央军委主席這2個最有權力的職位。目前为止，毛泽东、邓小平、江泽民、胡锦涛、习近平被认为是5代领导集体最高领导人，而华国锋为第1代、第2代之間过渡时期的最高领导人。最高領導人无需担任国家主席（国家代表）、国务院总理（政府首脑），且执政时期政治排名未必是第1位，但能有效控制党政军三大组织——中国共产党、中华人民共和国政府、国家武装力量（例如邓小平)，所以被称为最高領導人。胡锦涛任內的领导集体被称为“以胡锦涛同志为总书记的党中央”，而毛泽东、华国锋、习近平在任期間曾被冠以“領袖”稱號。1989年以來，中国共产党分别認定毛泽东、邓小平、江泽民、习近平为领导集体核心。\n</p>",
+     "normalizedtitle": "中華人民共和國最高領導人"
+    }
+   ],
+   "year": 2012
+  },
+  {
+   "text": "日本自由黨與日本民主黨合併成立自由民主黨，確立日本長期一黨執政的政治體制。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1955年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1955年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18577",
+     "titles": {
+      "canonical": "1955年",
+      "normalized": "1955年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1955年</span></span>"
+     },
+     "pageid": 31219,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95986042",
+     "tid": "0bf21070-fe53-11f1-a48a-de5d19e79a8e",
+     "timestamp": "2026-12-05T02:50:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1955%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1955%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1955%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1955%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1955%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1955%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1955%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1955%E5%B9%B4"
+      }
+     },
+     "extract": "1955年是一個平年，第一天是星期六。\n",
+     "extract_html": "<p><b>1955年</b>是一個平年，第一天是星期六。\n</p>",
+     "normalizedtitle": "1955年"
+    },
+    {
+     "type": "standard",
+     "title": "自由黨_(日本1950年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">自由黨 (日本1950年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q4981144",
+     "titles": {
+      "canonical": "自由黨_(日本1950年)",
+      "normalized": "自由黨 (日本1950年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">自由黨 (日本1950年)</span></span>"
+     },
+     "pageid": 3348101,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94577908",
+     "tid": "fe1a53b0-ff54-11f1-b63c-e8cba35d1c1d",
+     "timestamp": "2026-09-26T06:05:08Z",
+     "description": "日本政黨",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E9%BB%A8_(%E6%97%A5%E6%9C%AC1950%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E9%BB%A8_(%E6%97%A5%E6%9C%AC1950%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E9%BB%A8_(%E6%97%A5%E6%9C%AC1950%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%AA%E7%94%B1%E9%BB%A8_(%E6%97%A5%E6%9C%AC1950%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E9%BB%A8_(%E6%97%A5%E6%9C%AC1950%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%87%AA%E7%94%B1%E9%BB%A8_(%E6%97%A5%E6%9C%AC1950%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E9%BB%A8_(%E6%97%A5%E6%9C%AC1950%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%AA%E7%94%B1%E9%BB%A8_(%E6%97%A5%E6%9C%AC1950%E5%B9%B4)"
+      }
+     },
+     "extract": "自由黨，1950年至1955年期間存在的日本保守政黨。因以創黨黨首吉田茂為中心，又稱吉田自由黨。\n",
+     "extract_html": "<p><b>自由黨</b>，1950年至1955年期間存在的日本保守政黨。因以創黨黨首吉田茂為中心，又稱<b>吉田自由黨</b>。\n</p>",
+     "normalizedtitle": "自由黨 (日本1950年)"
+    },
+    {
+     "type": "standard",
+     "title": "日本民主黨_(1954年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日本民主黨 (1954年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1424871",
+     "titles": {
+      "canonical": "日本民主黨_(1954年)",
+      "normalized": "日本民主黨 (1954年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日本民主黨 (1954年)</span></span>"
+     },
+     "pageid": 66117,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/52_HatoyamaI.jpg/330px-52_HatoyamaI.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 426
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e1/52_HatoyamaI.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1080,
+      "height": 1393
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94492652",
+     "tid": "00f9f310-fe9c-11f1-abaf-35d53a94fae5",
+     "timestamp": "2026-09-22T07:01:14Z",
+     "description": "历史政党",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E4%B8%BB%E9%BB%A8_(1954%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E4%B8%BB%E9%BB%A8_(1954%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E4%B8%BB%E9%BB%A8_(1954%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E6%9C%AC%E6%B0%91%E4%B8%BB%E9%BB%A8_(1954%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E4%B8%BB%E9%BB%A8_(1954%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%97%A5%E6%9C%AC%E6%B0%91%E4%B8%BB%E9%BB%A8_(1954%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%B0%91%E4%B8%BB%E9%BB%A8_(1954%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E6%9C%AC%E6%B0%91%E4%B8%BB%E9%BB%A8_(1954%E5%B9%B4)"
+      }
+     },
+     "extract": "日本民主黨（にほんみんしゅとう）是日本1950年代的一個政黨，曾經於1954年在鳩山一郎的帶領下短暫執政。1955年11月15日，與同屬右翼的自由黨合併，形成自由民主黨，成為日本至今最大的右翼保守派政黨。\n",
+     "extract_html": "<p><b>日本民主黨</b>（にほんみんしゅとう）是日本1950年代的一個政黨，曾經於1954年在鳩山一郎的帶領下短暫執政。1955年11月15日，與同屬右翼的自由黨合併，形成自由民主黨，成為日本至今最大的右翼保守派政黨。\n</p>",
+     "normalizedtitle": "日本民主黨 (1954年)"
+    },
+    {
+     "type": "standard",
+     "title": "自由民主党_(日本)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">自由民主党 (日本)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q232595",
+     "titles": {
+      "canonical": "自由民主党_(日本)",
+      "normalized": "自由民主党 (日本)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">自由民主党 (日本)</span></span>"
+     },
+     "pageid": 94970,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Headquarters_of_Liberal_Democratic_Party_%28Japan%29%2C_2024-09-15_%281%29.jpg/330px-Headquarters_of_Liberal_Democratic_Party_%28Japan%29%2C_2024-09-15_%281%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Headquarters_of_Liberal_Democratic_Party_%28Japan%29%2C_2024-09-15_%281%29.jpg/3840px-Headquarters_of_Liberal_Democratic_Party_%28Japan%29%2C_2024-09-15_%281%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5056,
+      "height": 3792
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95590794",
+     "tid": "82386e50-fa75-11f1-8b88-b865012fc50f",
+     "timestamp": "2026-11-14T11:40:26Z",
+     "description": "日本政黨",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B0%91%E4%B8%BB%E5%85%9A_(%E6%97%A5%E6%9C%AC)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B0%91%E4%B8%BB%E5%85%9A_(%E6%97%A5%E6%9C%AC)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B0%91%E4%B8%BB%E5%85%9A_(%E6%97%A5%E6%9C%AC)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%AA%E7%94%B1%E6%B0%91%E4%B8%BB%E5%85%9A_(%E6%97%A5%E6%9C%AC)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B0%91%E4%B8%BB%E5%85%9A_(%E6%97%A5%E6%9C%AC)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%87%AA%E7%94%B1%E6%B0%91%E4%B8%BB%E5%85%9A_(%E6%97%A5%E6%9C%AC)",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B0%91%E4%B8%BB%E5%85%9A_(%E6%97%A5%E6%9C%AC)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%AA%E7%94%B1%E6%B0%91%E4%B8%BB%E5%85%9A_(%E6%97%A5%E6%9C%AC)"
+      }
+     },
+     "extract": "自由民主黨，簡稱自民黨 、自民，單字簡稱「自」，是1955年成立的日本大型政黨，政治光譜偏向保守主義。目前為日本的執政黨，在國會參眾兩院均握有最多席位。2025年起與日本維新會組成執政聯盟「自維聯合政府」，並在其中占主導地位。\n",
+     "extract_html": "<p><b>自由民主黨</b>，簡稱<b>自民黨</b> 、<b>自民</b>，單字簡稱「<b>自</b>」，是1955年成立的日本大型政黨，政治光譜偏向保守主義。目前為日本的執政黨，在國會參眾兩院均握有最多席位。2025年起與日本維新會組成執政聯盟「自維聯合政府」，並在其中占主導地位。\n</p>",
+     "normalizedtitle": "自由民主党 (日本)"
+    },
+    {
+     "type": "standard",
+     "title": "55年體制",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">55年體制</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q841842",
+     "titles": {
+      "canonical": "55年體制",
+      "normalized": "55年體制",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">55年體制</span></span>"
+     },
+     "pageid": 594618,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93562537",
+     "tid": "2b5372d0-fe1a-11f1-be58-6e9d64d9f828",
+     "timestamp": "2026-07-20T16:09:41Z",
+     "description": "日本政治格局",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/55%E5%B9%B4%E9%AB%94%E5%88%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/55%E5%B9%B4%E9%AB%94%E5%88%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/55%E5%B9%B4%E9%AB%94%E5%88%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:55%E5%B9%B4%E9%AB%94%E5%88%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/55%E5%B9%B4%E9%AB%94%E5%88%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/55%E5%B9%B4%E9%AB%94%E5%88%B6",
+       "edit": "https://zh.wikipedia.org/wiki/55%E5%B9%B4%E9%AB%94%E5%88%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:55%E5%B9%B4%E9%AB%94%E5%88%B6"
+      }
+     },
+     "extract": "55年體制 是指日本自1955年出現的一種政治格局，即長期維持自民黨為執政黨的穩定兩黨政治狀態。自民黨自1955年起長期執政，僅在1993-1994年和2009-2012年成為在野黨，並在1999-2025年和公明黨組建自公聯合政府。在野黨方面，社會黨直至1993年為最大在野黨，之後其政治地位先後由民主黨、民進黨和立憲民主黨繼承。\n",
+     "extract_html": "<p><b>55年體制</b> 是指日本自1955年出現的一種政治格局，即長期維持自民黨為執政黨的穩定兩黨政治狀態。自民黨自1955年起長期執政，僅在1993-1994年和2009-2012年成為在野黨，並在1999-2025年和公明黨組建自公聯合政府。在野黨方面，社會黨直至1993年為最大在野黨，之後其政治地位先後由民主黨、民進黨和立憲民主黨繼承。\n</p>",
+     "normalizedtitle": "55年體制"
+    },
+    {
+     "type": "standard",
+     "title": "日本政治",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日本政治</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q865455",
+     "titles": {
+      "canonical": "日本政治",
+      "normalized": "日本政治",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日本政治</span></span>"
+     },
+     "pageid": 73661,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93989136",
+     "tid": "945f5c00-fdc8-11f1-88e2-a167bfe27b33",
+     "timestamp": "2026-08-22T02:09:52Z",
+     "description": "地区政治概述",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%94%BF%E6%B2%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%94%BF%E6%B2%BB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%94%BF%E6%B2%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E6%9C%AC%E6%94%BF%E6%B2%BB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%94%BF%E6%B2%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%97%A5%E6%9C%AC%E6%94%BF%E6%B2%BB",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%94%BF%E6%B2%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E6%9C%AC%E6%94%BF%E6%B2%BB"
+      }
+     },
+     "extract": "日本的政治以《日本国宪法》为基础体制运行，因此日本是以立宪主义为基础的国家。另外，日本的司法、行政是以宪法和国会所制定的法律、明文化的法令为基础运行的，因此日本是法治的国家。\n",
+     "extract_html": "<p><b>日本</b>的<b>政治</b>以《日本国宪法》为基础体制运行，因此日本是以立宪主义为基础的国家。另外，日本的司法、行政是以宪法和国会所制定的法律、明文化的法令为基础运行的，因此日本是法治的国家。\n</p>",
+     "normalizedtitle": "日本政治"
+    }
+   ],
+   "year": 1955
+  },
+  {
+   "text": "國際聯盟依照《凡爾賽和約》成立後，41個國家代表在瑞士日内瓦威爾遜宮舉行首次全體大會。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1920年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1920年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2155",
+     "titles": {
+      "canonical": "1920年",
+      "normalized": "1920年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1920年</span></span>"
+     },
+     "pageid": 20732,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95544462",
+     "tid": "28d7f960-ff08-11f1-840d-ec2c31420ed7",
+     "timestamp": "2026-11-12T06:48:52Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1920%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1920%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1920%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1920%E5%B9%B4"
+      }
+     },
+     "extract": "1920年是一個閏年，第一天從星期四開始。\n",
+     "extract_html": "<p><b>1920年</b>是一個閏年，第一天從星期四開始。\n</p>",
+     "normalizedtitle": "1920年"
+    },
+    {
+     "type": "standard",
+     "title": "國際聯盟",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國際聯盟</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q38130",
+     "titles": {
+      "canonical": "國際聯盟",
+      "normalized": "國際聯盟",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國際聯盟</span></span>"
+     },
+     "pageid": 5726297,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Flag_of_the_League_of_Nations_%281939%29.svg/langzh-330px-Flag_of_the_League_of_Nations_%281939%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Flag_of_the_League_of_Nations_%281939%29.svg/langzh-960px-Flag_of_the_League_of_Nations_%281939%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95135092",
+     "tid": "5ce286d0-fbe8-11f1-b0de-fcab0e55851d",
+     "timestamp": "2026-10-18T03:51:48Z",
+     "description": "已解散的政府间国际组织",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E9%9A%9B%E8%81%AF%E7%9B%9F"
+      }
+     },
+     "extract": "國際聯盟，舊譯為國際聯合會，簡稱國聯，成立于1920年1月10日，是第一次世界大战结束，在巴黎和会召开后组成的跨政府组织，也是世界上第一個以維護世界和平為其主要任務的國際組織，為現今联合国之前身，總部設在日內瓦。國際聯盟的成立目的如《國際聯盟盟約》所述，包括透過集体安全及軍備控制來預防戰爭，藉由談判及仲裁來平息國際間的紛爭。国际联盟及其他同時期的條約也提到勞動條件、對原住民的公平待遇、人口走私与贩毒、軍備交易、公眾衛生、戰俘待遇，以及保護歐洲的少數族群。1934年9月28日至1935年2月23日期间，國際聯盟达到極盛時期，会员国数量高达58個。\n",
+     "extract_html": "<p><b>國際聯盟</b>，舊譯為<b>國際聯合會</b>，簡稱<b>國聯</b>，成立于1920年1月10日，是第一次世界大战结束，在巴黎和会召开后组成的跨政府组织，也是世界上第一個以維護世界和平為其主要任務的國際組織，為現今联合国之前身，總部設在日內瓦。國際聯盟的成立目的如《國際聯盟盟約》所述，包括透過集体安全及軍備控制來預防戰爭，藉由談判及仲裁來平息國際間的紛爭。国际联盟及其他同時期的條約也提到勞動條件、對原住民的公平待遇、人口走私与贩毒、軍備交易、公眾衛生、戰俘待遇，以及保護歐洲的少數族群。1934年9月28日至1935年2月23日期间，國際聯盟达到極盛時期，会员国数量高达58個。\n</p>",
+     "normalizedtitle": "國際聯盟"
+    },
+    {
+     "type": "standard",
+     "title": "凡尔赛条约",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">凡尔赛条约</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8736",
+     "titles": {
+      "canonical": "凡尔赛条约",
+      "normalized": "凡尔赛条约",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">凡尔赛条约</span></span>"
+     },
+     "pageid": 213772,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Treaty_of_Versailles%2C_English_version.jpg/330px-Treaty_of_Versailles%2C_English_version.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 502
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Treaty_of_Versailles%2C_English_version.jpg/3840px-Treaty_of_Versailles%2C_English_version.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 3990,
+      "height": 6074
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95149403",
+     "tid": "72bcd3d0-ff20-11f1-9aa6-40ee02052baf",
+     "timestamp": "2026-10-18T15:33:25Z",
+     "description": "1920年条约",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%87%A1%E5%B0%94%E8%B5%9B%E6%9D%A1%E7%BA%A6"
+      }
+     },
+     "extract": "《凡尔赛条约》，全称《协约国及聯繫國與德國之間的和平條约》，是第一次世界大战后，战胜的协约国和战败的同盟国签订的和约。协约国和同盟国于1918年11月11日宣布停火，经过巴黎和会长达7个月的谈判后，于1919年6月28日在巴黎的凡尔赛宫签署条约，这一条约的签署标志着第一次世界大战正式结束。得到国际联盟的承认后，《凡爾賽條約》于1920年1月10日正式生效。\n",
+     "extract_html": "<p>《<b>凡尔赛条约</b>》，全称《<b>协约国及聯繫國與德國之間的和平條约</b>》，是第一次世界大战后，战胜的协约国和战败的同盟国签订的和约。协约国和同盟国于1918年11月11日宣布停火，经过巴黎和会长达7个月的谈判后，于1919年6月28日在巴黎的凡尔赛宫签署条约，这一条约的签署标志着第一次世界大战正式结束。得到国际联盟的承认后，《凡爾賽條約》于1920年1月10日正式生效。\n</p>",
+     "normalizedtitle": "凡尔赛条约"
+    },
+    {
+     "type": "standard",
+     "title": "日内瓦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日内瓦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q71",
+     "titles": {
+      "canonical": "日内瓦",
+      "normalized": "日内瓦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">日内瓦</span></span>"
+     },
+     "pageid": 38678,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Palais_des_Nations_unies%2C_%C3%A0_Gen%C3%A8ve.jpg/330px-Palais_des_Nations_unies%2C_%C3%A0_Gen%C3%A8ve.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 264
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/74/Palais_des_Nations_unies%2C_%C3%A0_Gen%C3%A8ve.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2672,
+      "height": 2138
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95810399",
+     "tid": "a88831f0-ff5f-11f1-8031-d030c44f3388",
+     "timestamp": "2026-11-25T02:20:27Z",
+     "description": "瑞士日內瓦州首府",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 46.2,
+      "lon": 6.15
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%86%85%E7%93%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%86%85%E7%93%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%86%85%E7%93%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E5%86%85%E7%93%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%86%85%E7%93%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%97%A5%E5%86%85%E7%93%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%97%A5%E5%86%85%E7%93%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%97%A5%E5%86%85%E7%93%A6"
+      }
+     },
+     "extract": "日内瓦 是瑞士第二大城市，屬於瑞士法语区，日内瓦州首府。建在日内瓦湖流入羅訥河之處。現今，日内瓦蜚聲國際主要得益于众多國際組織设立在此，包括联合国日内瓦办事处。\n",
+     "extract_html": "<p><b>日内瓦</b> 是瑞士第二大城市，屬於瑞士法语区，日内瓦州首府。建在日内瓦湖流入羅訥河之處。現今，日内瓦蜚聲國際主要得益于众多國際組織设立在此，包括联合国日内瓦办事处。\n</p>",
+     "normalizedtitle": "日内瓦"
+    }
+   ],
+   "year": 1920
+  },
+  {
+   "text": "巴西陸軍元帥德奧多羅·達·豐塞卡發動政變，推翻佩德羅二世，建立巴西第一共和國。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1889年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1889年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7831",
+     "titles": {
+      "canonical": "1889年",
+      "normalized": "1889年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1889年</span></span>"
+     },
+     "pageid": 15417,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860432",
+     "tid": "9bc942a0-fd08-11f1-8915-1e111d9f4e3b",
+     "timestamp": "2026-05-31T01:14:37Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1889%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1889%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1889%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1889%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1889%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1889%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1889%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1889%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1889年"
+    },
+    {
+     "type": "standard",
+     "title": "德奧多羅·達·豐塞卡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德奧多羅·達·豐塞卡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q200812",
+     "titles": {
+      "canonical": "德奧多羅·達·豐塞卡",
+      "normalized": "德奧多羅·達·豐塞卡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德奧多羅·達·豐塞卡</span></span>"
+     },
+     "pageid": 120903,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Deodoro_da_Fonseca_%281889%29.jpg/330px-Deodoro_da_Fonseca_%281889%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 492
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Deodoro_da_Fonseca_%281889%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1055,
+      "height": 1574
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "87867684",
+     "tid": "ccfe7420-fe76-11f1-9d7b-609cc03ba70e",
+     "timestamp": "2025-06-22T10:57:08Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%A5%A7%E5%A4%9A%E7%BE%85%C2%B7%E9%81%94%C2%B7%E8%B1%90%E5%A1%9E%E5%8D%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%A5%A7%E5%A4%9A%E7%BE%85%C2%B7%E9%81%94%C2%B7%E8%B1%90%E5%A1%9E%E5%8D%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%A5%A7%E5%A4%9A%E7%BE%85%C2%B7%E9%81%94%C2%B7%E8%B1%90%E5%A1%9E%E5%8D%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E5%A5%A7%E5%A4%9A%E7%BE%85%C2%B7%E9%81%94%C2%B7%E8%B1%90%E5%A1%9E%E5%8D%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%A5%A7%E5%A4%9A%E7%BE%85%C2%B7%E9%81%94%C2%B7%E8%B1%90%E5%A1%9E%E5%8D%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E5%A5%A7%E5%A4%9A%E7%BE%85%C2%B7%E9%81%94%C2%B7%E8%B1%90%E5%A1%9E%E5%8D%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%A5%A7%E5%A4%9A%E7%BE%85%C2%B7%E9%81%94%C2%B7%E8%B1%90%E5%A1%9E%E5%8D%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E5%A5%A7%E5%A4%9A%E7%BE%85%C2%B7%E9%81%94%C2%B7%E8%B1%90%E5%A1%9E%E5%8D%A1"
+      }
+     },
+     "extract": "曼努埃尔·德奥多罗·达·丰塞卡，巴西軍人和政治家，生於一個軍人世家。1843年進里約熱內盧軍官學校，畢業後領中尉軍銜。1848年參加鎮壓伯南布哥省“海濱黨”起義後擢升為上尉。后因在巴拉圭戰爭（1864–1870）中立功晉陞為上校。1884年晉升陆军元帅。1887年組織軍事俱樂部，成為陸軍首腦，曾代表軍隊發布拒絕鎮壓逃亡奴隸的聲明。\n",
+     "extract_html": "<p><b>曼努埃尔·德奥多罗·达·丰塞卡</b>，巴西軍人和政治家，生於一個軍人世家。1843年進里約熱內盧軍官學校，畢業後領中尉軍銜。1848年參加鎮壓伯南布哥省“海濱黨”起義後擢升為上尉。后因在巴拉圭戰爭（1864–1870）中立功晉陞為上校。1884年晉升陆军元帅。1887年組織軍事俱樂部，成為陸軍首腦，曾代表軍隊發布拒絕鎮壓逃亡奴隸的聲明。\n</p>",
+     "normalizedtitle": "德奧多羅·達·豐塞卡"
+    },
+    {
+     "type": "standard",
+     "title": "巴西合众国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴西合众国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5848654",
+     "titles": {
+      "canonical": "巴西合众国",
+      "normalized": "巴西合众国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">巴西合众国</span></span>"
+     },
+     "pageid": 8435428,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91759133",
+     "tid": "e63823f0-fc78-11f1-ad80-4aafd2451ff2",
+     "timestamp": "2026-03-04T09:31:25Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF%E5%90%88%E4%BC%97%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF%E5%90%88%E4%BC%97%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF%E5%90%88%E4%BC%97%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E8%A5%BF%E5%90%88%E4%BC%97%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF%E5%90%88%E4%BC%97%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B7%B4%E8%A5%BF%E5%90%88%E4%BC%97%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E8%A5%BF%E5%90%88%E4%BC%97%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B7%B4%E8%A5%BF%E5%90%88%E4%BC%97%E5%9B%BD"
+      }
+     },
+     "extract": "巴西合眾國 曾經是巴西的國名，巴西合眾國還可以指的是：\n巴西第一共和國，至1889年–1930年國名為巴西合眾國\n瓦加斯時代，至1930年–1946年，1930年–1937年稱為巴西第二共和國，1937年–1946年稱為巴西第三共和國，國名為巴西合眾國\n巴西第四共和國，至1946年–1964年，國名為巴西合眾國\n巴西軍人獨裁統治時期，至1964年—1985年，1967年改國名為巴西聯邦共和國",
+     "extract_html": "<p><b>巴西合眾國</b> 曾經是巴西的國名，巴西合眾國還可以指的是：\n</p><ul><li>巴西第一共和國，至1889年–1930年國名為<b>巴西合眾國</b></li>\n<li><span class=\"ilh-all\"><span class=\"ilh-page\">瓦加斯時代</span></span>，至1930年–1946年，1930年–1937年稱為<b>巴西第二共和國</b>，1937年–1946年稱為<b>巴西第三共和國</b>，國名為<b>巴西合眾國</b></li>\n<li>巴西第四共和國，至1946年–1964年，國名為<b>巴西合眾國</b></li>\n<li>巴西軍人獨裁統治時期，至1964年—1985年，1967年改國名為<b>巴西聯邦共和國</b></li></ul>",
+     "normalizedtitle": "巴西合众国"
+    }
+   ],
+   "year": 1889
+  },
+  {
+   "text": "聯邦軍將領威廉·T·焚毀亞特蘭大並發起從亞特蘭大到薩凡納的「向大海進軍」（圖）行動。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1864年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1864年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7704",
+     "titles": {
+      "canonical": "1864年",
+      "normalized": "1864年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1864年</span></span>"
+     },
+     "pageid": 15392,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860364",
+     "tid": "7565fd40-fc1f-11f1-9987-0d4a28601969",
+     "timestamp": "2026-05-31T01:08:02Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1864%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1864%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1864%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1864%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1864%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1864%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1864%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1864%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1864年"
+    },
+    {
+     "type": "standard",
+     "title": "联邦军",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联邦军</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1752901",
+     "titles": {
+      "canonical": "联邦军",
+      "normalized": "联邦军",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">联邦军</span></span>"
+     },
+     "pageid": 223185,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Flag_of_the_United_States_of_America_%281863%E2%80%931865%29.svg/langzh-330px-Flag_of_the_United_States_of_America_%281863%E2%80%931865%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 174
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Flag_of_the_United_States_of_America_%281863%E2%80%931865%29.svg/langzh-1280px-Flag_of_the_United_States_of_America_%281863%E2%80%931865%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1024,
+      "height": 539
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94995252",
+     "tid": "3120d010-fed1-11f1-b120-b9c556cd823f",
+     "timestamp": "2026-10-13T07:27:47Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E9%82%A6%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%81%94%E9%82%A6%E5%86%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E9%82%A6%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E9%82%A6%E5%86%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%81%94%E9%82%A6%E5%86%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%81%94%E9%82%A6%E5%86%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%81%94%E9%82%A6%E5%86%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%81%94%E9%82%A6%E5%86%9B"
+      }
+     },
+     "extract": "联邦军，美国南北战争时期泛指北方联邦方面军队，亦稱北军 、联邦陆军 、洋基佬 等。在美国南北战争期间，联邦军作战的最高目标是击败联盟军，保卫美国国家统一。联邦陆军最终有效地保卫了一个持续有效、完整的共和国。它主要由北方未脱离联邦的美军正规军、義務役官兵、國民兵兵员以及南方反对奴隶制、要求联邦统一的志愿兵组成。\n",
+     "extract_html": "<p><b>联邦军</b>，美国南北战争时期泛指北方联邦方面军队，亦稱<b>北军</b> 、<b>联邦陆军</b> 、<b>洋基佬</b> 等。在美国南北战争期间，联邦军作战的最高目标是击败联盟军，保卫美国国家统一。联邦陆军最终有效地保卫了一个持续有效、完整的共和国。它主要由北方未脱离联邦的美军正规军、義務役官兵、國民兵兵员以及南方反对奴隶制、要求联邦统一的志愿兵组成。\n</p>",
+     "normalizedtitle": "联邦军"
+    },
+    {
+     "type": "standard",
+     "title": "威廉·特库姆塞·舍曼",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">威廉·特库姆塞·舍曼</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q188936",
+     "titles": {
+      "canonical": "威廉·特库姆塞·舍曼",
+      "normalized": "威廉·特库姆塞·舍曼",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">威廉·特库姆塞·舍曼</span></span>"
+     },
+     "pageid": 108697,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/General_William_T._Sherman_%284190887790%29_%28cropped%29.jpg/330px-General_William_T._Sherman_%284190887790%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 400
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/49/General_William_T._Sherman_%284190887790%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1746,
+      "height": 2118
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96164806",
+     "tid": "2b3fead0-fe1a-11f1-aad6-faf493c49407",
+     "timestamp": "2026-12-19T17:49:12Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E7%89%B9%E5%BA%93%E5%A7%86%E5%A1%9E%C2%B7%E8%88%8D%E6%9B%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E7%89%B9%E5%BA%93%E5%A7%86%E5%A1%9E%C2%B7%E8%88%8D%E6%9B%BC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E7%89%B9%E5%BA%93%E5%A7%86%E5%A1%9E%C2%B7%E8%88%8D%E6%9B%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A8%81%E5%BB%89%C2%B7%E7%89%B9%E5%BA%93%E5%A7%86%E5%A1%9E%C2%B7%E8%88%8D%E6%9B%BC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E7%89%B9%E5%BA%93%E5%A7%86%E5%A1%9E%C2%B7%E8%88%8D%E6%9B%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A8%81%E5%BB%89%C2%B7%E7%89%B9%E5%BA%93%E5%A7%86%E5%A1%9E%C2%B7%E8%88%8D%E6%9B%BC",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E7%89%B9%E5%BA%93%E5%A7%86%E5%A1%9E%C2%B7%E8%88%8D%E6%9B%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A8%81%E5%BB%89%C2%B7%E7%89%B9%E5%BA%93%E5%A7%86%E5%A1%9E%C2%B7%E8%88%8D%E6%9B%BC"
+      }
+     },
+     "extract": "威廉·特庫姆賽·謝爾曼，美國陸軍將領，最高軍階為上將，在南北戰爭期間擔任要職，是聯邦軍同等傑出的軍事戰略天才，但亦因火烧亚特兰大和「向大海进军」等焦土政策飽受批評。\n",
+     "extract_html": "<p><b>威廉·特庫姆賽·謝爾曼</b>，美國陸軍將領，最高軍階為上將，在南北戰爭期間擔任要職，是聯邦軍同等傑出的軍事戰略天才，但亦因火烧亚特兰大和「向大海进军」等焦土政策飽受批評。\n</p>",
+     "normalizedtitle": "威廉·特库姆塞·舍曼"
+    },
+    {
+     "type": "standard",
+     "title": "亚特兰大",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚特兰大</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q23556",
+     "titles": {
+      "canonical": "亚特兰大",
+      "normalized": "亚特兰大",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">亚特兰大</span></span>"
+     },
+     "pageid": 101402,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Atlanta_Montage_2018.png/330px-Atlanta_Montage_2018.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 375
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Atlanta_Montage_2018.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1411,
+      "height": 1605
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95488899",
+     "tid": "5519e970-fddc-11f1-9228-30a00c1a42a2",
+     "timestamp": "2026-11-09T17:41:50Z",
+     "description": "美国佐治亚州的首府",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 33.74888889,
+      "lon": -84.39
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%89%B9%E5%85%B0%E5%A4%A7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%89%B9%E5%85%B0%E5%A4%A7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%89%B9%E5%85%B0%E5%A4%A7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E7%89%B9%E5%85%B0%E5%A4%A7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%89%B9%E5%85%B0%E5%A4%A7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%9A%E7%89%B9%E5%85%B0%E5%A4%A7",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E7%89%B9%E5%85%B0%E5%A4%A7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%9A%E7%89%B9%E5%85%B0%E5%A4%A7"
+      }
+     },
+     "extract": "亞特蘭大 是美國喬治亞州首府及最大城市，也是富爾頓郡的郡政府駐地，根據2020年人口普查顯示，該城市人口約為498,715人，而作為亞特蘭大都會區的文化和經濟中心，在都會區擁有超過 600 萬人口，成為全美第九大都市區，也是美國的第10大經濟體，亞特蘭大位於阿巴拉契亞山脈的山腳下，該地區擁有獨特的地形，包括連綿起伏的丘陵和樹木所覆蓋。\n",
+     "extract_html": "<p><b>亞特蘭大</b> 是美國喬治亞州首府及最大城市，也是富爾頓郡的郡政府駐地，根據2020年人口普查顯示，該城市人口約為498,715人，而作為亞特蘭大都會區的文化和經濟中心，在都會區擁有超過 600 萬人口，成為全美第九大都市區，也是美國的第10大經濟體，亞特蘭大位於阿巴拉契亞山脈的山腳下，該地區擁有獨特的地形，包括連綿起伏的丘陵和樹木所覆蓋。\n</p>",
+     "normalizedtitle": "亚特兰大"
+    },
+    {
+     "type": "standard",
+     "title": "薩凡納",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">薩凡納</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q83813",
+     "titles": {
+      "canonical": "薩凡納",
+      "normalized": "薩凡納",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">薩凡納</span></span>"
+     },
+     "pageid": 184642,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Savannah%2C_GA_at_night.jpg/330px-Savannah%2C_GA_at_night.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 183
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/17/Savannah%2C_GA_at_night.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2969,
+      "height": 1643
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95068463",
+     "tid": "0d287740-ff48-11f1-8d4f-d85a6da87563",
+     "timestamp": "2026-10-15T18:55:27Z",
+     "description": "美國佐治亞州查塔姆縣的縣城",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%96%A9%E5%87%A1%E7%B4%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%96%A9%E5%87%A1%E7%B4%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%96%A9%E5%87%A1%E7%B4%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%96%A9%E5%87%A1%E7%B4%8D"
+      }
+     },
+     "extract": "薩凡納 是美国南方喬治亞州查塔姆郡的郡治，也是州內最古老的城市，於1733年在薩凡納河畔建立，成為喬治亞州的英國殖民首府，曾經一度是喬治亞州的首府。薩凡納是美國獨立革命時期和美國內戰期間的戰略港口，現在仍是一個工業中心和海港，亦為1996年亞特蘭大奧運帆船比賽的主辦城市。\n",
+     "extract_html": "<p><b>薩凡納</b> 是美国南方喬治亞州查塔姆郡的郡治，也是州內最古老的城市，於1733年在薩凡納河畔建立，成為喬治亞州的英國殖民首府，曾經一度是喬治亞州的首府。薩凡納是美國獨立革命時期和美國內戰期間的戰略港口，現在仍是一個工業中心和海港，亦為1996年亞特蘭大奧運帆船比賽的主辦城市。\n</p>",
+     "normalizedtitle": "薩凡納"
+    }
+   ],
+   "year": 1864
+  }
+ ]
+}

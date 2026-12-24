@@ -1,0 +1,1100 @@
+{
+ "selected": [
+  {
+   "text": "美國家丹尼斯·里奇和肯·湯普遜為UNIX編寫的《程式設計師手冊》首次出版。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1971年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1971年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2475",
+     "titles": {
+      "canonical": "1971年",
+      "normalized": "1971年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1971年</span></span>"
+     },
+     "pageid": 4907,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95954781",
+     "tid": "edd54620-ff06-11f1-99a1-9e29114869ca",
+     "timestamp": "2026-12-02T19:00:34Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1971%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1971%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1971%E5%B9%B4"
+      }
+     },
+     "extract": "1971年是一个平年，第一天从星期五开始。\n",
+     "extract_html": "<p><b>1971年</b>是一个平年，第一天从星期五开始。\n</p>",
+     "normalizedtitle": "1971年"
+    },
+    {
+     "type": "standard",
+     "title": "丹尼斯·里奇",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">丹尼斯·里奇</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q45575",
+     "titles": {
+      "canonical": "丹尼斯·里奇",
+      "normalized": "丹尼斯·里奇",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">丹尼斯·里奇</span></span>"
+     },
+     "pageid": 308885,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Dennis_Ritchie_2011.jpg/330px-Dennis_Ritchie_2011.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 424
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/23/Dennis_Ritchie_2011.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 558,
+      "height": 717
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95509146",
+     "tid": "6d83dd30-feff-11f1-8b02-9cef52628f8a",
+     "timestamp": "2026-11-10T13:04:59Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%B0%BC%E6%96%AF%C2%B7%E9%87%8C%E5%A5%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%B0%BC%E6%96%AF%C2%B7%E9%87%8C%E5%A5%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%B0%BC%E6%96%AF%C2%B7%E9%87%8C%E5%A5%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%B9%E5%B0%BC%E6%96%AF%C2%B7%E9%87%8C%E5%A5%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%B0%BC%E6%96%AF%C2%B7%E9%87%8C%E5%A5%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%B9%E5%B0%BC%E6%96%AF%C2%B7%E9%87%8C%E5%A5%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%B0%BC%E6%96%AF%C2%B7%E9%87%8C%E5%A5%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%B9%E5%B0%BC%E6%96%AF%C2%B7%E9%87%8C%E5%A5%87"
+      }
+     },
+     "extract": "丹尼斯·麦卡利斯泰尔·里奇，美國計算機科學家。駭客圈子通常稱他為「dmr」。他是C語言的創造者、Unix作業系統的關鍵開發者，對電腦領域產生了深遠影響，並與肯·湯普遜同為1983年圖靈獎得主。\n",
+     "extract_html": "<p><b>丹尼斯·麦卡利斯泰尔·里奇</b>，美國計算機科學家。駭客圈子通常稱他為「<b>dmr</b>」。他是C語言的創造者、Unix作業系統的關鍵開發者，對電腦領域產生了深遠影響，並與肯·湯普遜同為1983年圖靈獎得主。\n</p>",
+     "normalizedtitle": "丹尼斯·里奇"
+    },
+    {
+     "type": "standard",
+     "title": "肯·汤普逊",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">肯·汤普逊</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1107006",
+     "titles": {
+      "canonical": "肯·汤普逊",
+      "normalized": "肯·汤普逊",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">肯·汤普逊</span></span>"
+     },
+     "pageid": 503147,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ken_Thompson_and_Dennis_Ritchie--1973.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 310,
+      "height": 201
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Ken_Thompson_and_Dennis_Ritchie--1973.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 310,
+      "height": 201
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95509312",
+     "tid": "5ac3dda0-fbc9-11f1-9cc6-fbc04ad392bc",
+     "timestamp": "2026-11-10T13:10:19Z",
+     "description": "美国计算机科学家，Unix操作系统联合创始人",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%82%AF%C2%B7%E6%B1%A4%E6%99%AE%E9%80%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%82%AF%C2%B7%E6%B1%A4%E6%99%AE%E9%80%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%82%AF%C2%B7%E6%B1%A4%E6%99%AE%E9%80%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%82%AF%C2%B7%E6%B1%A4%E6%99%AE%E9%80%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%82%AF%C2%B7%E6%B1%A4%E6%99%AE%E9%80%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%82%AF%C2%B7%E6%B1%A4%E6%99%AE%E9%80%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%82%AF%C2%B7%E6%B1%A4%E6%99%AE%E9%80%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%82%AF%C2%B7%E6%B1%A4%E6%99%AE%E9%80%8A"
+      }
+     },
+     "extract": "肯尼斯·蓝·汤普逊，小名肯·汤普逊，美国计算机科学学者和工程师。駭客文化圈子通常称他为“ken”。在贝尔实验室工作期间，汤普逊设计和实现了Unix操作系统。他创造了B语言——C语言的前身，而且他是Plan 9操作系统的创造者和开发者之一。2006年，汤普逊进入Google公司工作，与他人共同设计了Go語言。他與丹尼斯·里奇同為1983年圖靈獎得主。\n",
+     "extract_html": "<p><b>肯尼斯·蓝·汤普逊</b>，小名<b>肯·汤普逊</b>，美国计算机科学学者和工程师。駭客文化圈子通常称他为“ken”。在贝尔实验室工作期间，汤普逊设计和实现了Unix操作系统。他创造了B语言——C语言的前身，而且他是Plan 9操作系统的创造者和开发者之一。2006年，汤普逊进入Google公司工作，与他人共同设计了Go語言。他與丹尼斯·里奇同為1983年圖靈獎得主。\n</p>",
+     "normalizedtitle": "肯·汤普逊"
+    },
+    {
+     "type": "standard",
+     "title": "UNIX",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">UNIX</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11368",
+     "titles": {
+      "canonical": "UNIX",
+      "normalized": "UNIX",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">UNIX</span></span>"
+     },
+     "pageid": 18665,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Pdp11-unixv7.png/330px-Pdp11-unixv7.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 184
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Pdp11-unixv7.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 726,
+      "height": 405
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94601953",
+     "tid": "ba2535a0-fec1-11f1-8a6e-6031b8e5be7d",
+     "timestamp": "2026-09-27T07:33:08Z",
+     "description": "計算機操作系統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/UNIX",
+       "revisions": "https://zh.wikipedia.org/wiki/UNIX?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/UNIX?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:UNIX"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/UNIX",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/UNIX",
+       "edit": "https://zh.wikipedia.org/wiki/UNIX?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:UNIX"
+      }
+     },
+     "extract": "UNIX，一种多用户、多进程的计算机操作系统，源自于从20世纪70年代开始在美国AT&T公司的贝尔实验室开发的AT&T Unix。\n",
+     "extract_html": "<p><b>UNIX</b>，一种多用户、多进程的计算机操作系统，源自于从20世纪70年代开始在美国AT&amp;T公司的贝尔实验室开发的AT&amp;T Unix。\n</p>",
+     "normalizedtitle": "UNIX"
+    }
+   ],
+   "year": 1971
+  },
+  {
+   "text": "蘇聯太空犬萊卡搭乘人造衛星進入太空，為第一隻到達地球軌道的動物。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1957年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1957年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5311",
+     "titles": {
+      "canonical": "1957年",
+      "normalized": "1957年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1957年</span></span>"
+     },
+     "pageid": 26424,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95571917",
+     "tid": "9d90e340-fd08-11f1-87f5-d14f01170b4c",
+     "timestamp": "2026-11-13T13:05:48Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1957%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1957%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1957%E5%B9%B4"
+      }
+     },
+     "extract": "1957年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1957年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1957年"
+    },
+    {
+     "type": "standard",
+     "title": "蘇聯太空犬",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蘇聯太空犬</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q327132",
+     "titles": {
+      "canonical": "蘇聯太空犬",
+      "normalized": "蘇聯太空犬",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蘇聯太空犬</span></span>"
+     },
+     "pageid": 102068,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93731439",
+     "tid": "1664be00-fc45-11f1-94bc-3ad0d9e8deec",
+     "timestamp": "2026-08-01T16:18:01Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC"
+      }
+     },
+     "extract": "在1950年代到1960年代之間，蘇聯太空署使用一群犬隻進行次軌道和軌道上的太空飛行，以確認人類太空飛行的可行性。\n",
+     "extract_html": "<p>在1950年代到1960年代之間，蘇聯太空署使用一群犬隻進行次軌道和軌道上的太空飛行，以確認人類太空飛行的可行性。\n</p>",
+     "normalizedtitle": "蘇聯太空犬"
+    },
+    {
+     "type": "standard",
+     "title": "萊卡_(蘇聯太空犬)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">萊卡 (蘇聯太空犬)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q53662",
+     "titles": {
+      "canonical": "萊卡_(蘇聯太空犬)",
+      "normalized": "萊卡 (蘇聯太空犬)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">萊卡 (蘇聯太空犬)</span></span>"
+     },
+     "pageid": 102107,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Posta_Romana_-_1959_-_Laika_120_B.jpg/330px-Posta_Romana_-_1959_-_Laika_120_B.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 205
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Posta_Romana_-_1959_-_Laika_120_B.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 811,
+      "height": 505
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95510592",
+     "tid": "165eca90-fc45-11f1-814e-e7f9d8dac0ba",
+     "timestamp": "2026-11-10T13:48:15Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%90%8A%E5%8D%A1_(%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%90%8A%E5%8D%A1_(%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%90%8A%E5%8D%A1_(%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%90%8A%E5%8D%A1_(%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%90%8A%E5%8D%A1_(%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%90%8A%E5%8D%A1_(%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC)",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%90%8A%E5%8D%A1_(%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%90%8A%E5%8D%A1_(%E8%98%87%E8%81%AF%E5%A4%AA%E7%A9%BA%E7%8A%AC)"
+      }
+     },
+     "extract": "萊卡 是一隻蘇聯太空犬，是史上最早進入太空的動物之一，也是第一隻進入地球軌道的動物。萊卡原先是隻在莫斯科街頭尋獲的雌性混種流浪狗，後來於1957年11月3日被蘇聯以太空載具史普尼克2號送入太空。\n",
+     "extract_html": "<p><b>萊卡</b> 是一隻蘇聯太空犬，是史上最早進入太空的動物之一，也是第一隻進入地球軌道的動物。萊卡原先是隻在莫斯科街頭尋獲的雌性混種流浪狗，後來於1957年11月3日被蘇聯以太空載具史普尼克2號送入太空。\n</p>",
+     "normalizedtitle": "萊卡 (蘇聯太空犬)"
+    },
+    {
+     "type": "standard",
+     "title": "史普尼克2號",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">史普尼克2號</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q190555",
+     "titles": {
+      "canonical": "史普尼克2號",
+      "normalized": "史普尼克2號",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">史普尼克2號</span></span>"
+     },
+     "pageid": 1167163,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94035517",
+     "tid": "f26cb970-fd62-11f1-8ef4-48ab57b4dc01",
+     "timestamp": "2026-08-25T05:12:40Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B2%E8%99%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B2%E8%99%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B2%E8%99%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B2%E8%99%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B2%E8%99%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B2%E8%99%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B2%E8%99%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8F%B2%E6%99%AE%E5%B0%BC%E5%85%8B2%E8%99%9F"
+      }
+     },
+     "extract": "史普尼克2號 是苏联史普尼克計畫之中发射的第二颗人造卫星，也是第二枚进入地球轨道的人造卫星。它于1957年11月3日发射，它搭载着一只名为莱卡的小狗——第一个绕地球轨道飞行的生物。在进入轨道后，其内部温度上升到40摄氏度，导致莱卡仅存活了数小时，而不是计划中的几天。\n",
+     "extract_html": "<p><b>史普尼克2號</b> 是苏联史普尼克計畫之中发射的第二颗人造卫星，也是第二枚进入地球轨道的人造卫星。它于1957年11月3日发射，它搭载着一只名为莱卡的小狗——第一个绕地球轨道飞行的生物。在进入轨道后，其内部温度上升到40摄氏度，导致莱卡仅存活了数小时，而不是计划中的几天。\n</p>",
+     "normalizedtitle": "史普尼克2號"
+    }
+   ],
+   "year": 1957
+  },
+  {
+   "text": "日本東寶公司的特攝電影《》（圖）首映，為怪獸系列電影的第一部作品。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1954年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1954年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18581",
+     "titles": {
+      "canonical": "1954年",
+      "normalized": "1954年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1954年</span></span>"
+     },
+     "pageid": 31366,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93810567",
+     "tid": "cdb41100-ff51-11f1-a493-5b5e2a9500b3",
+     "timestamp": "2026-08-08T06:06:52Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1954%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1954%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1954%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1954%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1954%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1954%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1954%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1954%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1954年"
+    },
+    {
+     "type": "standard",
+     "title": "東寶",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東寶</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q875920",
+     "titles": {
+      "canonical": "東寶",
+      "normalized": "東寶",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">東寶</span></span>"
+     },
+     "pageid": 444536,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/%E6%9D%B1%E5%AE%9D%E6%97%A5%E6%AF%94%E8%B0%B7%E3%83%93%E3%83%AB%EF%BC%882018%E5%B9%B44%E6%9C%8830%E6%97%A5%E6%92%AE%E5%BD%B1%EF%BC%89.jpg/330px-%E6%9D%B1%E5%AE%9D%E6%97%A5%E6%AF%94%E8%B0%B7%E3%83%93%E3%83%AB%EF%BC%882018%E5%B9%B44%E6%9C%8830%E6%97%A5%E6%92%AE%E5%BD%B1%EF%BC%89.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 407
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%E6%9D%B1%E5%AE%9D%E6%97%A5%E6%AF%94%E8%B0%B7%E3%83%93%E3%83%AB%EF%BC%882018%E5%B9%B44%E6%9C%8830%E6%97%A5%E6%92%AE%E5%BD%B1%EF%BC%89.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1987,
+      "height": 2453
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95240572",
+     "tid": "b38f5e70-fb7c-11f1-8867-ddf4522982f6",
+     "timestamp": "2026-10-24T15:40:46Z",
+     "description": "總部位於日本東京都千代田區有樂町的電影公司",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%AF%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%AF%B6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%AF%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E5%AF%B6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%AF%B6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%B1%E5%AF%B6",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%AF%B6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B1%E5%AF%B6"
+      }
+     },
+     "extract": "東寶株式會社，簡稱東寶，是日本規模最大、擁有最多的電影院和票房收入的電影公司，1932年創立時名為「株式會社東京寶塚劇場」，1943年改為現名。其商號即為「東京寶塚」之意。目前亦為阪急阪神東寶集團的3大核心企業之一。其與東映、松竹並稱為日本電影公司「御三家」。\n",
+     "extract_html": "<p><b>東寶株式會社</b>，簡稱<b>東寶</b>，是日本規模最大、擁有最多的電影院和票房收入的電影公司，1932年創立時名為「株式會社東京寶塚劇場」，1943年改為現名。其商號即為「東京<span class=\"mw-disambig\">寶塚</span>」之意。目前亦為阪急阪神東寶集團的3大核心企業之一。其與東映、松竹並稱為日本電影公司「御三家」。\n</p>",
+     "normalizedtitle": "東寶"
+    },
+    {
+     "type": "standard",
+     "title": "特攝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">特攝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q275934",
+     "titles": {
+      "canonical": "特攝",
+      "normalized": "特攝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">特攝</span></span>"
+     },
+     "pageid": 75565,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Gojira_1954_Japanese_poster.jpg/330px-Gojira_1954_Japanese_poster.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 464
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/95/Gojira_1954_Japanese_poster.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2135,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95403606",
+     "tid": "0fda2000-ff17-11f1-b186-7a76b0d1e208",
+     "timestamp": "2026-11-04T13:25:55Z",
+     "description": "日本攝影技術、影像作品的電影類型",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%89%B9%E6%94%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%89%B9%E6%94%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%89%B9%E6%94%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%89%B9%E6%94%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%89%B9%E6%94%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%89%B9%E6%94%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%89%B9%E6%94%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%89%B9%E6%94%9D"
+      }
+     },
+     "extract": "特摄，全称特殊摄影，一般指涉及摄影技术或影片制作的领域。在摄影技术方面，它是特技效果的一部分。在影片方面，特摄指的是使用大量特效的真人电影、电视剧的剧情片一种类型。\n",
+     "extract_html": "<p><b>特摄</b>，全称<b>特殊摄影</b>，一般指涉及摄影技术或<span class=\"mw-disambig\">影片</span>制作的领域。在摄影技术方面，它是特技效果的一部分。在影片方面，特摄指的是使用大量特效的真人电影、电视剧的剧情片一种类型。\n</p>",
+     "normalizedtitle": "特攝"
+    },
+    {
+     "type": "standard",
+     "title": "哥吉拉_(1954年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哥吉拉 (1954年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q860461",
+     "titles": {
+      "canonical": "哥吉拉_(1954年)",
+      "normalized": "哥吉拉 (1954年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哥吉拉 (1954年)</span></span>"
+     },
+     "pageid": 1007126,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Gojira_1954_Japanese_poster.jpg/330px-Gojira_1954_Japanese_poster.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 464
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/95/Gojira_1954_Japanese_poster.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2135,
+      "height": 3000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95389564",
+     "tid": "0fe48040-ff17-11f1-9778-f8f292a35c53",
+     "timestamp": "2026-11-03T10:28:34Z",
+     "description": "1954年日本電影",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%A5%E5%90%89%E6%8B%89_(1954%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%93%A5%E5%90%89%E6%8B%89_(1954%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%A5%E5%90%89%E6%8B%89_(1954%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%A5%E5%90%89%E6%8B%89_(1954%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%A5%E5%90%89%E6%8B%89_(1954%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%93%A5%E5%90%89%E6%8B%89_(1954%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%A5%E5%90%89%E6%8B%89_(1954%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%A5%E5%90%89%E6%8B%89_(1954%E5%B9%B4)"
+      }
+     },
+     "extract": "《哥吉拉》 是1954年11月3日首映的日本電影，由本多豬四郎執導，圓谷英二負責特效，東寶株式會社發行，是哥吉拉系列電影的第一部電影。主演陣容則包括寶田明、河内桃子、平田昭彥、志村喬，中島春雄及手塚勝巳則飾演哥斯拉。在電影中，日本政府當局應對突然出現的巨型怪獸，其襲擊東京的災害從而引發了對戰後日本核浩劫的恐懼。當時的併映作品為古裝喜劇電影《復仇怪劍法》，台灣則於1955年12月7日首映，上映當時譯名為《原子恐龍》。1956年，將本片經過大量重新剪輯，名為《哥斯拉，怪獸之王！》的「美國化」版本則在美國上映。\n",
+     "extract_html": "<p>《<b>哥吉拉</b>》 是1954年11月3日首映的日本電影，由本多豬四郎執導，圓谷英二負責特效，東寶株式會社發行，是哥吉拉系列電影的第一部電影。主演陣容則包括寶田明、河内桃子、平田昭彥、志村喬，中島春雄及手塚勝巳則飾演哥斯拉。在電影中，日本政府當局應對突然出現的巨型怪獸，其襲擊東京的災害從而引發了對戰後日本核浩劫的恐懼。當時的併映作品為古裝喜劇電影《復仇怪劍法》，台灣則於1955年12月7日首映，上映當時譯名為《原子恐龍》。1956年，將本片經過大量重新剪輯，名為《<span class=\"ilh-all\"><span class=\"ilh-page\">哥斯拉，怪獸之王！</span></span>》的「美國化」版本則在美國上映。\n</p>",
+     "normalizedtitle": "哥吉拉 (1954年)"
+    },
+    {
+     "type": "standard",
+     "title": "哥斯拉",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哥斯拉</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6567",
+     "titles": {
+      "canonical": "哥斯拉",
+      "normalized": "哥斯拉",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哥斯拉</span></span>"
+     },
+     "pageid": 55518,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Godzilla_%281954%29.jpg/330px-Godzilla_%281954%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 255
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Godzilla_%281954%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2617,
+      "height": 2022
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95119341",
+     "tid": "d7123760-ff5e-11f1-a1c1-13bde164ab40",
+     "timestamp": "2026-10-17T13:45:34Z",
+     "description": "日本影視作品中的怪獸",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%A5%E6%96%AF%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%93%A5%E6%96%AF%E6%8B%89?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%A5%E6%96%AF%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%A5%E6%96%AF%E6%8B%89"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%A5%E6%96%AF%E6%8B%89",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%93%A5%E6%96%AF%E6%8B%89",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%A5%E6%96%AF%E6%8B%89?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%A5%E6%96%AF%E6%8B%89"
+      }
+     },
+     "extract": "哥吉拉，為日本東寶株式會社《哥斯拉系列》所登場的怪獸，是日本影史上最悠久，世界影史上公認最經典最有名的怪獸角色，更是日本流行文化中最知名的象徵之一。\n",
+     "extract_html": "<p><b>哥吉拉</b>，為日本東寶株式會社《哥斯拉系列》所登場的怪獸，是日本影史上最悠久，世界影史上公認最經典最有名的怪獸角色，更是日本流行文化中最知名的象徵之一。\n</p>",
+     "normalizedtitle": "哥斯拉"
+    }
+   ],
+   "year": 1954
+  },
+  {
+   "text": "駐紮於基爾的公海艦隊爆發水兵兵變，進而擴散為遍及德意志帝國反霍亨索倫王朝的十一月革命。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1918年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1918年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2094",
+     "titles": {
+      "canonical": "1918年",
+      "normalized": "1918年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1918年</span></span>"
+     },
+     "pageid": 30831,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95753602",
+     "tid": "210e96b0-fea1-11f1-9536-dbfafed0c561",
+     "timestamp": "2026-11-22T07:20:54Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1918%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1918%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1918%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1918%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1918%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1918%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1918%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1918%E5%B9%B4"
+      }
+     },
+     "extract": "1918年是一个平年，第一天从星期二开始。\n",
+     "extract_html": "<p><b>1918年</b>是一个平年，第一天从星期二开始。\n</p>",
+     "normalizedtitle": "1918年"
+    },
+    {
+     "type": "standard",
+     "title": "基尔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">基尔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1707",
+     "titles": {
+      "canonical": "基尔",
+      "normalized": "基尔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">基尔</span></span>"
+     },
+     "pageid": 221980,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/KielerStadtzentrumLuftaufnahme.jpg/330px-KielerStadtzentrumLuftaufnahme.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/62/KielerStadtzentrumLuftaufnahme.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 768
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94748571",
+     "tid": "48fab9b0-ff00-11f1-827b-fa60aef355e6",
+     "timestamp": "2026-10-04T08:40:35Z",
+     "description": "德国石勒苏益格-荷尔斯泰因州首府",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E5%B0%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%BA%E5%B0%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E5%B0%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9F%BA%E5%B0%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E5%B0%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%BA%E5%B0%94"
+      }
+     },
+     "extract": "基尔 是德国石勒苏益格-荷尔斯泰因州的首府和最大城市（非县辖城市），面积118.65平方千米，2025年12月31日人口为251,842人。\n",
+     "extract_html": "<p><b>基尔</b> 是德国石勒苏益格-荷尔斯泰因州的首府和最大城市（非县辖城市），面积118.65平方千米，2025年12月31日人口为251,842人。\n</p>",
+     "normalizedtitle": "基尔"
+    },
+    {
+     "type": "standard",
+     "title": "公海舰队",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">公海舰队</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q275599",
+     "titles": {
+      "canonical": "公海舰队",
+      "normalized": "公海舰队",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">公海舰队</span></span>"
+     },
+     "pageid": 522415,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Hochseeflotte_2.jpg/330px-Hochseeflotte_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 184
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/62/Hochseeflotte_2.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 680,
+      "height": 380
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95697784",
+     "tid": "1b6432d0-fcce-11f1-a297-e7c87037cd55",
+     "timestamp": "2026-11-19T10:13:52Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%AC%E6%B5%B7%E8%88%B0%E9%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%AC%E6%B5%B7%E8%88%B0%E9%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%AC%E6%B5%B7%E8%88%B0%E9%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%AC%E6%B5%B7%E8%88%B0%E9%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%AC%E6%B5%B7%E8%88%B0%E9%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%AC%E6%B5%B7%E8%88%B0%E9%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%AC%E6%B5%B7%E8%88%B0%E9%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%AC%E6%B5%B7%E8%88%B0%E9%98%9F"
+      }
+     },
+     "extract": "公海艦隊 是德意志帝國海軍的一支艦隊，主要由戰艦所構成，參與過第一次世界大战。公海艦隊始於1907年2月由本土艦隊（Heimatflotte）改名而來，由阿爾弗雷德·馮·鐵必制依其「風險理論」設計，用於挑戰英國皇家海軍的海上霸權，其核心思想為相對於海軍兵力分散於帝國各處的皇家海軍，僅在北海一處集結的德國戰艦艦隊，將能與英軍形成均勢，後者也將為防止因雙方交戰而蒙受損失、進而失去海上霸權，足以嚴重破壞英國的海上霸權，最終會避免與德國發生衝突。\n",
+     "extract_html": "<p><b>公海艦隊</b> 是德意志帝國海軍的一支艦隊，主要由戰艦所構成，參與過第一次世界大战。公海艦隊始於1907年2月由本土艦隊（Heimatflotte）改名而來，由阿爾弗雷德·馮·鐵必制依其「風險理論」設計，用於挑戰英國皇家海軍的海上霸權，其核心思想為相對於海軍兵力分散於帝國各處的皇家海軍，僅在北海一處集結的德國戰艦艦隊，將能與英軍形成均勢，後者也將為防止因雙方交戰而蒙受損失、進而失去海上霸權，足以嚴重破壞英國的海上霸權，最終會避免與德國發生衝突。\n</p>",
+     "normalizedtitle": "公海舰队"
+    },
+    {
+     "type": "standard",
+     "title": "基爾水兵兵變",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">基爾水兵兵變</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q702250",
+     "titles": {
+      "canonical": "基爾水兵兵變",
+      "normalized": "基爾水兵兵變",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">基爾水兵兵變</span></span>"
+     },
+     "pageid": 7585999,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Revolutionspostkarte%2C_anonym%2C_1918.JPG/330px-Revolutionspostkarte%2C_anonym%2C_1918.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 544
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Revolutionspostkarte%2C_anonym%2C_1918.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1074,
+      "height": 1772
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95834801",
+     "tid": "4cf96430-fe74-11f1-87aa-975ab2530fea",
+     "timestamp": "2026-11-26T07:21:24Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E7%88%BE%E6%B0%B4%E5%85%B5%E5%85%B5%E8%AE%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E7%88%BE%E6%B0%B4%E5%85%B5%E5%85%B5%E8%AE%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E7%88%BE%E6%B0%B4%E5%85%B5%E5%85%B5%E8%AE%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%BA%E7%88%BE%E6%B0%B4%E5%85%B5%E5%85%B5%E8%AE%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E7%88%BE%E6%B0%B4%E5%85%B5%E5%85%B5%E8%AE%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9F%BA%E7%88%BE%E6%B0%B4%E5%85%B5%E5%85%B5%E8%AE%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%BA%E7%88%BE%E6%B0%B4%E5%85%B5%E5%85%B5%E8%AE%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%BA%E7%88%BE%E6%B0%B4%E5%85%B5%E5%85%B5%E8%AE%8A"
+      }
+     },
+     "extract": "基爾水兵兵變 是由德國水手於1918年11月在波羅的海港口的基爾海軍基地發動的兵變。它引发了德國十一月革命，最终導致了第二帝國的終結和魏瑪共和國的建立。\n",
+     "extract_html": "<p><b>基爾水兵兵變</b> 是由德國水手於1918年11月在波羅的海港口的基爾海軍基地發動的兵變。它引发了德國十一月革命，最终導致了第二帝國的終結和魏瑪共和國的建立。\n</p>",
+     "normalizedtitle": "基爾水兵兵變"
+    },
+    {
+     "type": "standard",
+     "title": "德意志帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德意志帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q43287",
+     "titles": {
+      "canonical": "德意志帝國",
+      "normalized": "德意志帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">德意志帝國</span></span>"
+     },
+     "pageid": 102411,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Germany_%281867%E2%80%931918%29.svg/langzh-330px-Flag_of_Germany_%281867%E2%80%931918%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Flag_of_Germany_%281867%E2%80%931918%29.svg/langzh-960px-Flag_of_Germany_%281867%E2%80%931918%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95927068",
+     "tid": "f36ffa40-fd02-11f1-8558-6c2053bce872",
+     "timestamp": "2026-11-30T14:59:58Z",
+     "description": "1871年普鲁士王國建立的德意志第二帝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BE%B7%E6%84%8F%E5%BF%97%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "德意志帝國，正式國號德意志國，史稱「第二帝國」，是指從在普法戰爭之後的1871年1月18日，普魯士的德皇威廉一世在凡爾賽登基並宣佈統一德意志，且被授予德意志的皇帝頭銜之時，到1918年11月9日霍亨索倫王朝末任皇帝威廉二世宣佈退位為止，這47年間的德國。\n",
+     "extract_html": "<p><b>德意志帝國</b>，正式國號<b>德意志國</b>，史稱「<b>第二帝國</b>」，是指從在普法戰爭之後的1871年1月18日，普魯士的德皇威廉一世在凡爾賽登基並宣佈統一德意志，且被授予德意志的皇帝頭銜之時，到1918年11月9日霍亨索倫王朝末任皇帝威廉二世宣佈退位為止，這47年間的德國。\n</p>",
+     "normalizedtitle": "德意志帝國"
+    },
+    {
+     "type": "standard",
+     "title": "霍亨索伦王朝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">霍亨索伦王朝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q83969",
+     "titles": {
+      "canonical": "霍亨索伦王朝",
+      "normalized": "霍亨索伦王朝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">霍亨索伦王朝</span></span>"
+     },
+     "pageid": 164863,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Wappen_Hohenzollern_2.svg/langzh-330px-Wappen_Hohenzollern_2.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 395
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Wappen_Hohenzollern_2.svg/langzh-960px-Wappen_Hohenzollern_2.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 506,
+      "height": 606
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95496435",
+     "tid": "556b2e60-fbc6-11f1-a195-282eab22d0d8",
+     "timestamp": "2026-11-10T03:35:28Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E4%BA%A8%E7%B4%A2%E4%BC%A6%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E4%BA%A8%E7%B4%A2%E4%BC%A6%E7%8E%8B%E6%9C%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E4%BA%A8%E7%B4%A2%E4%BC%A6%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9C%8D%E4%BA%A8%E7%B4%A2%E4%BC%A6%E7%8E%8B%E6%9C%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E4%BA%A8%E7%B4%A2%E4%BC%A6%E7%8E%8B%E6%9C%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9C%8D%E4%BA%A8%E7%B4%A2%E4%BC%A6%E7%8E%8B%E6%9C%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9C%8D%E4%BA%A8%E7%B4%A2%E4%BC%A6%E7%8E%8B%E6%9C%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9C%8D%E4%BA%A8%E7%B4%A2%E4%BC%A6%E7%8E%8B%E6%9C%9D"
+      }
+     },
+     "extract": "霍亨索伦王朝，也称霍亨索伦家族，為勃蘭登堡-普魯士（1415年—1918年）、德意志帝國（1871年—1918年）及羅馬尼亞王國（1866年—1947年）的主要統治家族。霍亨索伦家族起源于士瓦本公国境内的黑兴根附近，其始祖布尔夏德一世在11世纪初叶受封為索倫伯爵，領地在今上內卡河、施瓦本山和上多瑙河之間。\n",
+     "extract_html": "<p><b>霍亨索伦王朝</b>，也称<b>霍亨索伦家族</b>，為勃蘭登堡-普魯士（1415年—1918年）、德意志帝國（1871年—1918年）及羅馬尼亞王國（1866年—1947年）的主要統治家族。霍亨索伦家族起源于士瓦本公国境内的黑兴根附近，其始祖布尔夏德一世在11世纪初叶受封為索倫伯爵，領地在今上內卡河、施瓦本山和上多瑙河之間。\n</p>",
+     "normalizedtitle": "霍亨索伦王朝"
+    }
+   ],
+   "year": 1918
+  },
+  {
+   "text": "在穆罕默德逝世後接替成為第二任哈里發的遭到波斯奴隸刺殺身亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "644年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">644年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q33275",
+     "titles": {
+      "canonical": "644年",
+      "normalized": "644年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">644年</span></span>"
+     },
+     "pageid": 14089,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92718158",
+     "tid": "4cad4000-fe74-11f1-adf3-bf2211d455fc",
+     "timestamp": "2026-05-19T14:32:38Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/644%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/644%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/644%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:644%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/644%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/644%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/644%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:644%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "644年"
+    },
+    {
+     "type": "standard",
+     "title": "穆罕默德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">穆罕默德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q9458",
+     "titles": {
+      "canonical": "穆罕默德",
+      "normalized": "穆罕默德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">穆罕默德</span></span>"
+     },
+     "pageid": 40921,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Calligraphic_representation_of_Muhammad%27s_name.png/330px-Calligraphic_representation_of_Muhammad%27s_name.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 332
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Calligraphic_representation_of_Muhammad%27s_name.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1073,
+      "height": 1080
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95434748",
+     "tid": "bd2247d0-fea7-11f1-b188-c74c29075717",
+     "timestamp": "2026-11-07T00:17:00Z",
+     "description": "阿拉伯政治領袖和伊斯蘭教的創始人",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A9%86%E7%BD%95%E9%BB%98%E5%BE%B7"
+      }
+     },
+     "extract": "穆罕默德 是伊斯蘭教的創立者及先知，早期穆斯林社群的政治、宗教及軍事領導人。他的全名是艾布·卡西姆·穆罕默德·本·阿卜杜拉·本·阿卜杜勒·穆塔里布·本·哈希姆，通稱「穆罕默德」；以往有馬哈麻、馬合麻等異譯，中國穆斯林又尊稱為穆聖、馬聖人。\n",
+     "extract_html": "<p><b>穆罕默德</b> 是伊斯蘭教的創立者及先知，早期穆斯林社群的政治、宗教及軍事領導人。他的全名是<b>艾布·卡西姆·穆罕默德·本·阿卜杜拉·本·阿卜杜勒·穆塔里布·本·哈希姆</b>，通稱「穆罕默德」；以往有<b>馬哈麻</b>、<b>馬合麻</b>等異譯，中國穆斯林又尊稱為<b>穆聖</b>、<b>馬聖人</b>。\n</p>",
+     "normalizedtitle": "穆罕默德"
+    },
+    {
+     "type": "standard",
+     "title": "哈里发",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈里发</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q65997",
+     "titles": {
+      "canonical": "哈里发",
+      "normalized": "哈里发",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈里发</span></span>"
+     },
+     "pageid": 130623,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/UsulALFiqh.svg/langzh-330px-UsulALFiqh.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/UsulALFiqh.svg/langzh-960px-UsulALFiqh.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 576,
+      "height": 576
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92224124",
+     "tid": "159e7c10-fe9b-11f1-b8fd-0672fe9790c0",
+     "timestamp": "2026-04-09T17:21:58Z",
+     "description": "以穆罕默德继承人自居的君主头衔",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%87%8C%E5%8F%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%87%8C%E5%8F%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%87%8C%E5%8F%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E9%87%8C%E5%8F%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%87%8C%E5%8F%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%93%88%E9%87%8C%E5%8F%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%87%8C%E5%8F%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E9%87%8C%E5%8F%91"
+      }
+     },
+     "extract": "哈里发，為哈里發國 與烏瑪的統治者，是伊斯兰教的宗教及世俗的最高统治者的称号。最早源自於，意為繼承者，指先知穆罕默德的繼承者。在穆罕默德死後，其弟子以「安拉使者的繼承者」 為名號，繼續領導伊斯蘭教，隨後稱號簡化為哈里發，所謂的四大哈里發為巴克爾、歐瑪爾、奧斯曼和阿里。\n",
+     "extract_html": "<p><b>哈里发</b>，為哈里發國 與烏瑪的統治者，是伊斯兰教的宗教及世俗的最高统治者的称号。最早源自於，意為繼承者，指先知穆罕默德的繼承者。在穆罕默德死後，其弟子以「安拉使者的繼承者」 為名號，繼續領導伊斯蘭教，隨後稱號簡化為哈里發，所謂的四大哈里發為巴克爾、歐瑪爾、奧斯曼和阿里。\n</p>",
+     "normalizedtitle": "哈里发"
+    },
+    {
+     "type": "standard",
+     "title": "欧麦尔·本·赫塔卜",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">欧麦尔·本·赫塔卜</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8467",
+     "titles": {
+      "canonical": "欧麦尔·本·赫塔卜",
+      "normalized": "欧麦尔·本·赫塔卜",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">欧麦尔·本·赫塔卜</span></span>"
+     },
+     "pageid": 70208,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Rashidun_Caliphs_Umar_ibn_Al-Khatt%C4%81b_-_%D8%B9%D9%8F%D9%85%D8%B1_%D8%A8%D9%86_%D8%A7%D9%84%D8%AE%D8%B7%D9%91%D8%A7%D8%A8_%D8%AB%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%AE%D9%84%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B4%D8%AF%D9%8A%D9%86.svg/langzh-330px-Rashidun_Caliphs_Umar_ibn_Al-Khatt%C4%81b_-_%D8%B9%D9%8F%D9%85%D8%B1_%D8%A8%D9%86_%D8%A7%D9%84%D8%AE%D8%B7%D9%91%D8%A7%D8%A8_%D8%AB%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%AE%D9%84%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B4%D8%AF%D9%8A%D9%86.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Rashidun_Caliphs_Umar_ibn_Al-Khatt%C4%81b_-_%D8%B9%D9%8F%D9%85%D8%B1_%D8%A8%D9%86_%D8%A7%D9%84%D8%AE%D8%B7%D9%91%D8%A7%D8%A8_%D8%AB%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%AE%D9%84%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B4%D8%AF%D9%8A%D9%86.svg/langzh-1280px-Rashidun_Caliphs_Umar_ibn_Al-Khatt%C4%81b_-_%D8%B9%D9%8F%D9%85%D8%B1_%D8%A8%D9%86_%D8%A7%D9%84%D8%AE%D8%B7%D9%91%D8%A7%D8%A8_%D8%AB%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%AE%D9%84%D9%81%D8%A7%D8%A1_%D8%A7%D9%84%D8%B1%D8%A7%D8%B4%D8%AF%D9%8A%D9%86.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 1200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91305247",
+     "tid": "0ed996f0-fd09-11f1-8a0e-b35bdb272def",
+     "timestamp": "2026-01-28T21:37:13Z",
+     "description": "穆罕默德的同伴",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E9%BA%A6%E5%B0%94%C2%B7%E6%9C%AC%C2%B7%E8%B5%AB%E5%A1%94%E5%8D%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E9%BA%A6%E5%B0%94%C2%B7%E6%9C%AC%C2%B7%E8%B5%AB%E5%A1%94%E5%8D%9C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E9%BA%A6%E5%B0%94%C2%B7%E6%9C%AC%C2%B7%E8%B5%AB%E5%A1%94%E5%8D%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%AC%A7%E9%BA%A6%E5%B0%94%C2%B7%E6%9C%AC%C2%B7%E8%B5%AB%E5%A1%94%E5%8D%9C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E9%BA%A6%E5%B0%94%C2%B7%E6%9C%AC%C2%B7%E8%B5%AB%E5%A1%94%E5%8D%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%AC%A7%E9%BA%A6%E5%B0%94%C2%B7%E6%9C%AC%C2%B7%E8%B5%AB%E5%A1%94%E5%8D%9C",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E9%BA%A6%E5%B0%94%C2%B7%E6%9C%AC%C2%B7%E8%B5%AB%E5%A1%94%E5%8D%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%AC%A7%E9%BA%A6%E5%B0%94%C2%B7%E6%9C%AC%C2%B7%E8%B5%AB%E5%A1%94%E5%8D%9C"
+      }
+     },
+     "extract": "歐瑪爾·賓·哈塔卜，又译奥马尔，是伊斯兰教历史上四大哈里發中的第二代（634年起）。先知穆罕默德的薩哈巴。他在634年8月23日繼穆罕默德的岳父阿布·伯克尔（632–634）之後，成為正統哈里發的第二位哈里發。他是穆斯林法学家。伊斯兰歷史家常稱他為歐瑪爾一世。\n",
+     "extract_html": "<p><b>歐瑪爾·賓·哈塔卜</b>，又译<b>奥马尔</b>，是伊斯兰教历史上四大哈里發中的第二代（634年起）。先知穆罕默德的薩哈巴。他在634年8月23日繼穆罕默德的岳父阿布·伯克尔（632–634）之後，成為正統哈里發的第二位哈里發。他是穆斯林法学家。伊斯兰歷史家常稱他為<b>歐瑪爾一世</b>。\n</p>",
+     "normalizedtitle": "欧麦尔·本·赫塔卜"
+    }
+   ],
+   "year": 644
+  }
+ ]
+}

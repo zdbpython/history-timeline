@@ -1,0 +1,934 @@
+{
+ "selected": [
+  {
+   "text": "經過近一年的反政府示威後，葉門總統簽署協議，同意交出權力。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2011年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1994",
+     "titles": {
+      "canonical": "2011年",
+      "normalized": "2011年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年</span></span>"
+     },
+     "pageid": 186380,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94575341",
+     "tid": "e6c637e0-ff51-11f1-abb4-94283f39236e",
+     "timestamp": "2026-09-26T04:20:57Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2011%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4"
+      }
+     },
+     "extract": "2011年是一個平年，第一天是星期六。\n",
+     "extract_html": "<p><b>2011年</b>是一個平年，第一天是星期六。\n</p>",
+     "normalizedtitle": "2011年"
+    },
+    {
+     "type": "standard",
+     "title": "2011年葉門反政府示威",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年葉門反政府示威</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q210005",
+     "titles": {
+      "canonical": "2011年葉門反政府示威",
+      "normalized": "2011年葉門反政府示威",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2011年葉門反政府示威</span></span>"
+     },
+     "pageid": 1521060,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Yemen_protest.jpg/330px-Yemen_protest.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Yemen_protest.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 768
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93233914",
+     "tid": "70146470-fe41-11f1-acad-09142efdbdf3",
+     "timestamp": "2026-06-28T13:15:53Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4%E8%91%89%E9%96%80%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81",
+       "revisions": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4%E8%91%89%E9%96%80%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4%E8%91%89%E9%96%80%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4%E8%91%89%E9%96%80%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4%E8%91%89%E9%96%80%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2011%E5%B9%B4%E8%91%89%E9%96%80%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81",
+       "edit": "https://zh.wikipedia.org/wiki/2011%E5%B9%B4%E8%91%89%E9%96%80%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2011%E5%B9%B4%E8%91%89%E9%96%80%E5%8F%8D%E6%94%BF%E5%BA%9C%E7%A4%BA%E5%A8%81"
+      }
+     },
+     "extract": "2011年葉門反政府示威是2011年1月開始在葉門爆發的一系列反政府示威。1月中旬，葉門民眾開始在首都沙那街頭展開反政府示威，最初的抗议是针对失业，经济状况和腐败行为，以及建议修改国家宪法等进行政治改革。\n",
+     "extract_html": "<p><b>2011年葉門反政府示威</b>是2011年1月開始在葉門爆發的一系列反政府示威。1月中旬，葉門民眾開始在首都沙那街頭展開反政府示威，最初的抗议是针对失业，经济状况和腐败行为，以及建议修改国家宪法等进行政治改革。\n</p>",
+     "normalizedtitle": "2011年葉門反政府示威"
+    },
+    {
+     "type": "standard",
+     "title": "阿里·阿卜杜拉·萨利赫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿里·阿卜杜拉·萨利赫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q483672",
+     "titles": {
+      "canonical": "阿里·阿卜杜拉·萨利赫",
+      "normalized": "阿里·阿卜杜拉·萨利赫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿里·阿卜杜拉·萨利赫</span></span>"
+     },
+     "pageid": 115374,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/President_Ali_Abdullah_Saleh.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 248,
+      "height": 312
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/President_Ali_Abdullah_Saleh.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 248,
+      "height": 312
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94351166",
+     "tid": "9351e290-fe97-11f1-8e29-fcaa1cfea512",
+     "timestamp": "2026-09-14T06:05:00Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E6%8B%89%C2%B7%E8%90%A8%E5%88%A9%E8%B5%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E6%8B%89%C2%B7%E8%90%A8%E5%88%A9%E8%B5%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E6%8B%89%C2%B7%E8%90%A8%E5%88%A9%E8%B5%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%87%8C%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E6%8B%89%C2%B7%E8%90%A8%E5%88%A9%E8%B5%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E6%8B%89%C2%B7%E8%90%A8%E5%88%A9%E8%B5%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E9%87%8C%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E6%8B%89%C2%B7%E8%90%A8%E5%88%A9%E8%B5%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%87%8C%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E6%8B%89%C2%B7%E8%90%A8%E5%88%A9%E8%B5%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%87%8C%C2%B7%E9%98%BF%E5%8D%9C%E6%9D%9C%E6%8B%89%C2%B7%E8%90%A8%E5%88%A9%E8%B5%AB"
+      }
+     },
+     "extract": "阿里·阿卜杜拉·薩利赫，首任葉門總統、獨裁者。他曾在1978年到1990年間擔任阿拉伯也门共和国（北葉門）的總統。也門統一後，擔任也门共和国总统，连任至2012年辞职，執政長達34年。\n",
+     "extract_html": "<p><b>阿里·阿卜杜拉·薩利赫</b>，首任葉門總統、獨裁者。他曾在1978年到1990年間擔任阿拉伯也门共和国（北葉門）的總統。也門統一後，擔任也门共和国总统，连任至2012年辞职，執政長達34年。\n</p>",
+     "normalizedtitle": "阿里·阿卜杜拉·萨利赫"
+    },
+    {
+     "type": "standard",
+     "title": "阿拉伯之春",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉伯之春</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q33761",
+     "titles": {
+      "canonical": "阿拉伯之春",
+      "normalized": "阿拉伯之春",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿拉伯之春</span></span>"
+     },
+     "pageid": 1510407,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Infobox_collage_for_MENA_protests.PNG/330px-Infobox_collage_for_MENA_protests.PNG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/14/Infobox_collage_for_MENA_protests.PNG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1500,
+      "height": 1125
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95733746",
+     "tid": "3df86210-fb36-11f1-af05-ef6b16787db1",
+     "timestamp": "2026-11-21T05:23:54Z",
+     "description": "2010年代初期在中東發生的一系列革命運動",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B9%8B%E6%98%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B9%8B%E6%98%A5?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B9%8B%E6%98%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B9%8B%E6%98%A5"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B9%8B%E6%98%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B9%8B%E6%98%A5",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B9%8B%E6%98%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E6%8B%89%E4%BC%AF%E4%B9%8B%E6%98%A5"
+      }
+     },
+     "extract": "阿拉伯之春 是指自2010年底开始的，阿拉伯世界的一次革命浪潮。自从2010年12月17日突尼西亞爆发茉莉花革命以来，阿拉伯世界的一些国家民众纷纷走上街头，要求推翻本国专制政体，并乐观地把“一个新中东即将诞生”预见为这个运动的前景，认为“阿拉伯之春”属于“谙熟互联网、要求和世界其它大部分地区一样享有基本民主权利的年轻一代”。\n",
+     "extract_html": "<p><b>阿拉伯之春</b> 是指自2010年底开始的，阿拉伯世界的一次革命浪潮。自从2010年12月17日突尼西亞爆发茉莉花革命以来，阿拉伯世界的一些国家民众纷纷走上街头，要求推翻本国专制政体，并乐观地把“一个新中东即将诞生”预见为这个运动的前景，认为“阿拉伯之春”属于“谙熟互联网、要求和世界其它大部分地区一样享有基本民主权利的年轻一代”。\n</p>",
+     "normalizedtitle": "阿拉伯之春"
+    }
+   ],
+   "year": 2011
+  },
+  {
+   "text": "遭到劫持的航空961號班機在葛摩附近印度洋海域墜毀，造成125人死亡。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1996年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1996年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2070",
+     "titles": {
+      "canonical": "1996年",
+      "normalized": "1996年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1996年</span></span>"
+     },
+     "pageid": 5142,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94634970",
+     "tid": "8feed210-fef2-11f1-a9c2-f6585897f332",
+     "timestamp": "2026-09-29T02:57:35Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1996%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1996%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1996%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1996%E5%B9%B4"
+      }
+     },
+     "extract": "1996年是一個閏年，第一天是星期一。\n",
+     "extract_html": "<p><b>1996年</b>是一個閏年，第一天是星期一。\n</p>",
+     "normalizedtitle": "1996年"
+    },
+    {
+     "type": "standard",
+     "title": "印度洋",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">印度洋</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1239",
+     "titles": {
+      "canonical": "印度洋",
+      "normalized": "印度洋",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">印度洋</span></span>"
+     },
+     "pageid": 16421,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/43/Indianocean.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/43/Indianocean.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 330,
+      "height": 330
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89779080",
+     "tid": "8a09c610-fce6-11f1-8908-745b3c52d764",
+     "timestamp": "2025-11-02T12:43:10Z",
+     "description": "地球的一片海洋",
+     "description_source": "central",
+     "coordinates": {
+      "lat": -20,
+      "lon": 80
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E6%B4%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E6%B4%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E6%B4%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%B0%E5%BA%A6%E6%B4%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E6%B4%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%B0%E5%BA%A6%E6%B4%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E6%B4%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%B0%E5%BA%A6%E6%B4%8B"
+      }
+     },
+     "extract": "印度洋，位于亚洲、非洲、大洋洲和南极洲之间，印度位在印度洋北部的中央位置，這也是印度洋名稱的由來，印度洋大部分在南半球。總面积7491万平方公里，约占世界海洋总面积的21.1%，是世界第三大洋。印度洋的範圍北至印度次大陸及阿拉伯半島（南亞及西亞）；西達東非；東側則以印度尼西亞、巽他群島及澳大利亞為界；南迄南冰洋（也有定義至南極洲）。印度洋西面于开始于厄加勒斯角的东经20°处与大西洋相接，东面于东经146°55'处与太平洋相接。印度洋的最北边大概为波斯湾内北纬30°处。印度洋的宽度有将近10,000公里（6,214英里）（从非洲南部尖端到澳大利亚之间），它的总面积大约为73,556,000平方公里（28,400,130平方英里），包括红海和波斯湾。印度洋的水量大约为70,086,000立方英里（292,131,191立方公里）。\n",
+     "extract_html": "<p><b>印度洋</b>，位于亚洲、非洲、大洋洲和南极洲之间，印度位在印度洋北部的中央位置，這也是印度洋名稱的由來，印度洋大部分在南半球。總面积7491万平方公里，约占世界海洋总面积的21.1%，是世界第三大洋。印度洋的範圍北至印度次大陸及阿拉伯半島（南亞及西亞）；西達東非；東側則以印度尼西亞、巽他群島及澳大利亞為界；南迄南冰洋（也有定義至南極洲）。印度洋西面于开始于厄加勒斯角的东经20°处与大西洋相接，东面于东经146°55'处与太平洋相接。印度洋的最北边大概为波斯湾内北纬30°处。印度洋的宽度有将近10,000公里（6,214英里）（从非洲南部尖端到澳大利亚之间），它的总面积大约为73,556,000平方公里（28,400,130平方英里），包括红海和波斯湾。印度洋的水量大约为70,086,000立方英里（292,131,191立方公里）。\n</p>",
+     "normalizedtitle": "印度洋"
+    }
+   ],
+   "year": 1996
+  },
+  {
+   "text": "自由法國將領菲利普·勒克萊爾領導的法軍，成功在擊敗德軍後解放了法國東部重鎮。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1944年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1944年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5268",
+     "titles": {
+      "canonical": "1944年",
+      "normalized": "1944年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1944年</span></span>"
+     },
+     "pageid": 13325,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95658047",
+     "tid": "edd8fa70-fe68-11f1-a46d-d36b92a9c0e0",
+     "timestamp": "2026-11-17T14:20:29Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1944%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1944%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1944%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1944%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1944年"
+    },
+    {
+     "type": "standard",
+     "title": "自由法國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">自由法國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q152582",
+     "titles": {
+      "canonical": "自由法國",
+      "normalized": "自由法國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">自由法國</span></span>"
+     },
+     "pageid": 340263,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Flag_of_Free_France_%281940-1944%29.svg/langzh-330px-Flag_of_Free_France_%281940-1944%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Flag_of_Free_France_%281940-1944%29.svg/langzh-960px-Flag_of_Free_France_%281940-1944%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 341
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96073588",
+     "tid": "4a3e83e0-fd09-11f1-a50b-cacc45fff12a",
+     "timestamp": "2026-12-12T11:39:11Z",
+     "description": "二战期间的一个流亡政府",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B3%95%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B3%95%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B3%95%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%AA%E7%94%B1%E6%B3%95%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B3%95%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%87%AA%E7%94%B1%E6%B3%95%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E6%B3%95%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%87%AA%E7%94%B1%E6%B3%95%E5%9C%8B"
+      }
+     },
+     "extract": "自由法国 是法兰西第三共和国法理上被维希法国取代后宣称为法国唯一合法政府的政治實體，领袖是法國准將夏爾·戴高樂。1940年法國淪陷后，6月自由法国作为流亡政府于伦敦成立。第二次世界大战期间其武装自由法军 是盟军的一方，主要在欧洲和北非战场与轴心国作战，同時支援法国抵抗运动在德占区對纳粹德军進行敵後破壞，并成功于1942年9月后获得部分法属西非殖民地作为反攻本土的战略據點。\n",
+     "extract_html": "<p><b>自由法国</b> 是法兰西第三共和国法理上被维希法国取代后宣称为法国唯一合法政府的政治實體，领袖是法國准將夏爾·戴高樂。1940年法國淪陷后，6月自由法国作为流亡政府于伦敦成立。第二次世界大战期间其武装<b>自由法军</b> 是盟军的一方，主要在欧洲和北非战场与轴心国作战，同時支援法国抵抗运动在德占区對纳粹德军進行敵後破壞，并成功于1942年9月后获得部分法属西非殖民地作为反攻本土的战略據點。\n</p>",
+     "normalizedtitle": "自由法國"
+    },
+    {
+     "type": "standard",
+     "title": "菲利普·勒克萊爾",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">菲利普·勒克萊爾</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q312391",
+     "titles": {
+      "canonical": "菲利普·勒克萊爾",
+      "normalized": "菲利普·勒克萊爾",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">菲利普·勒克萊爾</span></span>"
+     },
+     "pageid": 1265203,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Leclerc-casque.jpg/330px-Leclerc-casque.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 423
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Leclerc-casque.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 473,
+      "height": 607
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95564953",
+     "tid": "35d3fa30-fd58-11f1-a2c5-756b5f0c224e",
+     "timestamp": "2026-11-13T05:33:45Z",
+     "description": "法國元帥",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%88%A9%E6%99%AE%C2%B7%E5%8B%92%E5%85%8B%E8%90%8A%E7%88%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%88%A9%E6%99%AE%C2%B7%E5%8B%92%E5%85%8B%E8%90%8A%E7%88%BE?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%88%A9%E6%99%AE%C2%B7%E5%8B%92%E5%85%8B%E8%90%8A%E7%88%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8F%B2%E5%88%A9%E6%99%AE%C2%B7%E5%8B%92%E5%85%8B%E8%90%8A%E7%88%BE"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%88%A9%E6%99%AE%C2%B7%E5%8B%92%E5%85%8B%E8%90%8A%E7%88%BE",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8F%B2%E5%88%A9%E6%99%AE%C2%B7%E5%8B%92%E5%85%8B%E8%90%8A%E7%88%BE",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E5%88%A9%E6%99%AE%C2%B7%E5%8B%92%E5%85%8B%E8%90%8A%E7%88%BE?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8F%B2%E5%88%A9%E6%99%AE%C2%B7%E5%8B%92%E5%85%8B%E8%90%8A%E7%88%BE"
+      }
+     },
+     "extract": "菲利普·法蘭索瓦·馬里·勒克萊爾·德·奥特克洛克，法國陸軍將領，死後追授法国元帅，在第二次世界大戰期間擔任法國第2裝甲師司令，以庫夫拉誓言、棟派爾戰役、解放巴黎、史特拉斯堡戰役聞名。\n",
+     "extract_html": "<p><b>菲利普·法蘭索瓦·馬里·勒克萊爾·德·奥特克洛克</b>，法國陸軍將領，死後追授法国元帅，在第二次世界大戰期間擔任法國第2裝甲師司令，以<span class=\"ilh-all\"><span class=\"ilh-page\">庫夫拉誓言</span></span>、棟派爾戰役、解放巴黎、史特拉斯堡戰役聞名。\n</p>",
+     "normalizedtitle": "菲利普·勒克萊爾"
+    },
+    {
+     "type": "standard",
+     "title": "解放史特拉斯堡",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">解放史特拉斯堡</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q65129037",
+     "titles": {
+      "canonical": "解放史特拉斯堡",
+      "normalized": "解放史特拉斯堡",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">解放史特拉斯堡</span></span>"
+     },
+     "pageid": 7847682,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Serment_de_Koufra_2_mars_1941.JPG/330px-Serment_de_Koufra_2_mars_1941.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Serment_de_Koufra_2_mars_1941.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3705,
+      "height": 2470
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95873193",
+     "tid": "b79b9e70-fe1a-11f1-b19f-2c3e01552079",
+     "timestamp": "2026-11-28T05:14:26Z",
+     "coordinates": {
+      "lat": 48.5833,
+      "lon": 7.7458
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%8F%B2%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%8F%B2%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%8F%B2%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A7%A3%E6%94%BE%E5%8F%B2%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%8F%B2%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A7%A3%E6%94%BE%E5%8F%B2%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A7%A3%E6%94%BE%E5%8F%B2%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A7%A3%E6%94%BE%E5%8F%B2%E7%89%B9%E6%8B%89%E6%96%AF%E5%A0%A1"
+      }
+     },
+     "extract": "解放史特拉斯堡發生於1944年11月23日，是法國在第二次世界大戰解放期間最具代表性的戰役，法國通過這場戰役，成功使德軍逐步撤出阿爾薩斯地區。\n",
+     "extract_html": "<p><b>解放史特拉斯堡</b>發生於1944年11月23日，是法國在第二次世界大戰解放期間最具代表性的戰役，法國通過這場戰役，成功使德軍逐步撤出阿爾薩斯地區。\n</p>",
+     "normalizedtitle": "解放史特拉斯堡"
+    }
+   ],
+   "year": 1944
+  },
+  {
+   "text": "美國天文學家（圖）指出仙女座星系並不屬於銀河系，同時宇宙亦存在眾多星系。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1924年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1924年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2173",
+     "titles": {
+      "canonical": "1924年",
+      "normalized": "1924年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1924年</span></span>"
+     },
+     "pageid": 26495,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96133537",
+     "tid": "6a87add0-fa15-11f1-98b3-c9437caebee7",
+     "timestamp": "2026-12-17T12:28:48Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1924%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1924%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1924%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1924%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1924%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1924%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1924%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1924%E5%B9%B4"
+      }
+     },
+     "extract": "1924年是一個閏年，第一天從星期二開始和結束。\n",
+     "extract_html": "<p>1924年是一個閏年，第一天從星期二開始和結束。\n</p>",
+     "normalizedtitle": "1924年"
+    },
+    {
+     "type": "standard",
+     "title": "愛德文·哈勃",
+     "displaytitle": "愛德文·哈勃",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q43027",
+     "titles": {
+      "canonical": "愛德文·哈勃",
+      "normalized": "愛德文·哈勃",
+      "display": "愛德文·哈勃"
+     },
+     "pageid": 75259,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Studio_portrait_photograph_of_Edwin_Powell_Hubble.JPG/330px-Studio_portrait_photograph_of_Edwin_Powell_Hubble.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 476
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Studio_portrait_photograph_of_Edwin_Powell_Hubble.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1413,
+      "height": 2040
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95849127",
+     "tid": "5337bae0-feab-11f1-bc85-5089109e6979",
+     "timestamp": "2026-11-27T00:46:07Z",
+     "description": "20世紀美國天文學家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E6%96%87%C2%B7%E5%93%88%E5%8B%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E6%96%87%C2%B7%E5%93%88%E5%8B%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E6%96%87%C2%B7%E5%93%88%E5%8B%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%84%9B%E5%BE%B7%E6%96%87%C2%B7%E5%93%88%E5%8B%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E6%96%87%C2%B7%E5%93%88%E5%8B%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%84%9B%E5%BE%B7%E6%96%87%C2%B7%E5%93%88%E5%8B%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E6%96%87%C2%B7%E5%93%88%E5%8B%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%84%9B%E5%BE%B7%E6%96%87%C2%B7%E5%93%88%E5%8B%83"
+      }
+     },
+     "extract": "愛德溫·鮑威爾·哈勃，美國天文學家，被普遍认为是星系天文学的奠基人与观测宇宙学的开创者。\n",
+     "extract_html": "<p><b>愛德溫·鮑威爾·哈勃</b>，美國天文學家，被普遍认为是星系天文学的奠基人与观测宇宙学的开创者。\n</p>",
+     "normalizedtitle": "愛德文·哈勃"
+    },
+    {
+     "type": "standard",
+     "title": "仙女座星系",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">仙女座星系</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2469",
+     "titles": {
+      "canonical": "仙女座星系",
+      "normalized": "仙女座星系",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">仙女座星系</span></span>"
+     },
+     "pageid": 9963,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Andromeda_Galaxy_%28with_h-alpha%29.jpg/330px-Andromeda_Galaxy_%28with_h-alpha%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 217
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/98/Andromeda_Galaxy_%28with_h-alpha%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3000,
+      "height": 1971
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96091304",
+     "tid": "7e47ff40-ff20-11f1-93ff-eae5f2ed3c23",
+     "timestamp": "2026-12-14T00:40:41Z",
+     "description": "位于仙女座的本星系群内巨型旋涡星系",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BB%99%E5%A5%B3%E5%BA%A7%E6%98%9F%E7%B3%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BB%99%E5%A5%B3%E5%BA%A7%E6%98%9F%E7%B3%BB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BB%99%E5%A5%B3%E5%BA%A7%E6%98%9F%E7%B3%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BB%99%E5%A5%B3%E5%BA%A7%E6%98%9F%E7%B3%BB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BB%99%E5%A5%B3%E5%BA%A7%E6%98%9F%E7%B3%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BB%99%E5%A5%B3%E5%BA%A7%E6%98%9F%E7%B3%BB",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BB%99%E5%A5%B3%E5%BA%A7%E6%98%9F%E7%B3%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BB%99%E5%A5%B3%E5%BA%A7%E6%98%9F%E7%B3%BB"
+      }
+     },
+     "extract": "仙女座星系 是一個螺旋星系，距離地球約250萬光年，是除麦哲伦云（银河系的伴星系）以外最近的星系。\n",
+     "extract_html": "<p><b>仙女座星系</b> 是一個螺旋星系，距離地球約250萬光年，是除麦哲伦云（银河系的伴星系）以外最近的星系。\n</p>",
+     "normalizedtitle": "仙女座星系"
+    },
+    {
+     "type": "standard",
+     "title": "银河系",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">银河系</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q321",
+     "titles": {
+      "canonical": "银河系",
+      "normalized": "银河系",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">银河系</span></span>"
+     },
+     "pageid": 9834,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/ESO-VLT-Laser-phot-33a-07.jpg/330px-ESO-VLT-Laser-phot-33a-07.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/ESO-VLT-Laser-phot-33a-07.jpg/3840px-ESO-VLT-Laser-phot-33a-07.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 3888,
+      "height": 2583
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96150464",
+     "tid": "ba764810-fb2d-11f1-a854-01ed29c917a8",
+     "timestamp": "2026-12-18T21:26:39Z",
+     "description": "太陽系所處的星系",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%93%B6%E6%B2%B3%E7%B3%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%93%B6%E6%B2%B3%E7%B3%BB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%93%B6%E6%B2%B3%E7%B3%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%93%B6%E6%B2%B3%E7%B3%BB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%93%B6%E6%B2%B3%E7%B3%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%93%B6%E6%B2%B3%E7%B3%BB",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%93%B6%E6%B2%B3%E7%B3%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%93%B6%E6%B2%B3%E7%B3%BB"
+      }
+     },
+     "extract": "銀河系，古稱银河、天河、星河、天汉、銀漢等，是一個由众多恒星和星际介质组成的巨大星系。人类所生活的地球和太陽系就位于银河系当中。\n",
+     "extract_html": "<p><b>銀河系</b>，古稱<b>银河</b>、<b>天河</b>、<b>星河</b>、<b>天汉</b>、<b>銀漢</b>等，是一個由众多恒星和星际介质组成的巨大星系。人类所生活的地球和太陽系就位于银河系当中。\n</p>",
+     "normalizedtitle": "银河系"
+    },
+    {
+     "type": "standard",
+     "title": "宇宙",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">宇宙</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1",
+     "titles": {
+      "canonical": "宇宙",
+      "normalized": "宇宙",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">宇宙</span></span>"
+     },
+     "pageid": 3574,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hubble_ultra_deep_field.jpg/330px-Hubble_ultra_deep_field.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Hubble_ultra_deep_field.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3100,
+      "height": 3100
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96130380",
+     "tid": "6d3f0a60-ff5f-11f1-b1b0-77449aa820ae",
+     "timestamp": "2026-12-17T08:00:49Z",
+     "description": "行星、恆星、星系、所有物質和能量的總體",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%87%E5%AE%99",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AE%87%E5%AE%99?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%87%E5%AE%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%87%E5%AE%99"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AE%87%E5%AE%99",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AE%87%E5%AE%99",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AE%87%E5%AE%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AE%87%E5%AE%99"
+      }
+     },
+     "extract": "宇宙 包括所有的空間、時間及其內容。它包括所有存在的事物、所有基本相互作用、物理變化和物理常數，因此也包括所有形式的物質和能量及其所形成的結構，其範圍小到次原子粒子，大到整個星系絲狀結構。根據當前主流的宇宙學理論——大爆炸理論，空間和時間在大約137.87±0.020 億年前共同誕生，從那時起，宇宙就開始不斷膨脹。今天，宇宙已經膨脹到只有部分範圍可被人類觀測，即所謂的可觀測宇宙，其直徑大約為930億光年，而整個宇宙的空間大小（如果有的話）仍然未知。\n",
+     "extract_html": "<p><b>宇宙</b> 包括所有的空間、時間及其內容。它包括所有存在的事物、所有基本相互作用、物理變化和物理常數，因此也包括所有形式的物質和能量及其所形成的結構，其範圍小到次原子粒子，大到整個星系絲狀結構。根據當前主流的宇宙學理論——大爆炸理論，空間和時間在大約<span class=\"nowrap\">137.87<span>±</span>0.020 億年</span>前共同誕生，從那時起，宇宙就開始不斷膨脹。今天，宇宙已經膨脹到只有部分範圍可被人類觀測，即所謂的可觀測宇宙，其直徑大約為930億光年，而整個宇宙的空間大小（如果有的話）仍然未知。\n</p>",
+     "normalizedtitle": "宇宙"
+    },
+    {
+     "type": "standard",
+     "title": "星系",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">星系</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q318",
+     "titles": {
+      "canonical": "星系",
+      "normalized": "星系",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">星系</span></span>"
+     },
+     "pageid": 737885,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/NGC_4414_%28NASA-med%29.jpg/330px-NGC_4414_%28NASA-med%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 272
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c3/NGC_4414_%28NASA-med%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1730,
+      "height": 1428
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96060988",
+     "tid": "7e5dd130-ff20-11f1-b2c1-423058cdbc5e",
+     "timestamp": "2026-12-11T08:56:39Z",
+     "description": "天文結構",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%9F%E7%B3%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%98%9F%E7%B3%BB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%9F%E7%B3%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%9F%E7%B3%BB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%9F%E7%B3%BB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%98%9F%E7%B3%BB",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%9F%E7%B3%BB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%9F%E7%B3%BB"
+      }
+     },
+     "extract": "星系 是由恆星、恆星遺骸、星際氣體、塵埃和暗物質等組成，並受到引力綁定的系統。Galaxy 這個詞源於希臘 galaxias（γαλαξίας），字面的意思是「銀河」（参见銀河系）。星系的大小從只有幾億顆 恆星的矮星系到擁有上兆顆 恆星的巨大星系，都繞著其質量中心運行。銀河系是包括地球在內的太陽系所在的星系。銀河系以外的星系被合稱為河外星系。\n",
+     "extract_html": "<p><b>星系</b> 是由恆星、恆星遺骸、星際氣體、塵埃和暗物質等組成，並受到引力綁定的系統。<b>Galaxy </b>這個詞源於希臘 <i>galaxias</i>（γαλαξίας），字面的意思是「銀河」（参见銀河系）。星系的大小從只有幾億顆 恆星的矮星系到擁有上兆顆 恆星的巨大星系，都繞著其質量中心運行。銀河系是包括地球在內的太陽系所在的星系。銀河系以外的星系被合稱為<b>河外星系</b>。\n</p>",
+     "normalizedtitle": "星系"
+    }
+   ],
+   "year": 1924
+  },
+  {
+   "text": "英國詩人因反對內戰時期的審查制度，而發表提倡言論自由的《論出版自由》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1644年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1644年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6920",
+     "titles": {
+      "canonical": "1644年",
+      "normalized": "1644年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1644年</span></span>"
+     },
+     "pageid": 15168,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95800347",
+     "tid": "accf7740-fe5c-11f1-9820-461ca824cade",
+     "timestamp": "2026-11-24T14:56:38Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1644%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1644%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1644%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1644%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1644%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1644%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1644%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1644%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1644年"
+    },
+    {
+     "type": "standard",
+     "title": "约翰·弥尔顿",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">约翰·弥尔顿</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q79759",
+     "titles": {
+      "canonical": "约翰·弥尔顿",
+      "normalized": "约翰·弥尔顿",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">约翰·弥尔顿</span></span>"
+     },
+     "pageid": 3458,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/John_Milton_Christ%27s_College.jpg/330px-John_Milton_Christ%27s_College.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 410
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2c/John_Milton_Christ%27s_College.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 700,
+      "height": 869
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96131095",
+     "tid": "90090d00-fcd2-11f1-a8d3-f3243ddde575",
+     "timestamp": "2026-12-17T08:44:07Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%BC%A5%E5%B0%94%E9%A1%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%BC%A5%E5%B0%94%E9%A1%BF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%BC%A5%E5%B0%94%E9%A1%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A6%E7%BF%B0%C2%B7%E5%BC%A5%E5%B0%94%E9%A1%BF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%BC%A5%E5%B0%94%E9%A1%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%A6%E7%BF%B0%C2%B7%E5%BC%A5%E5%B0%94%E9%A1%BF",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%A6%E7%BF%B0%C2%B7%E5%BC%A5%E5%B0%94%E9%A1%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%A6%E7%BF%B0%C2%B7%E5%BC%A5%E5%B0%94%E9%A1%BF"
+      }
+     },
+     "extract": "约翰·弥尔顿，英国诗人、思想家。英格蘭共和国时期曾出任公务员。因其史诗《失乐园》和反对书报审查制的《论出版自由》而闻名于后世。\n",
+     "extract_html": "<p><b>约翰·弥尔顿</b>，英国诗人、思想家。英格蘭共和国时期曾出任公务员。因其史诗《失乐园》和反对书报审查制的《论出版自由》而闻名于后世。\n</p>",
+     "normalizedtitle": "约翰·弥尔顿"
+    },
+    {
+     "type": "standard",
+     "title": "英格蘭內戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭內戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q80330",
+     "titles": {
+      "canonical": "英格蘭內戰",
+      "normalized": "英格蘭內戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英格蘭內戰</span></span>"
+     },
+     "pageid": 77786,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Battle_of_Naseby.jpg/330px-Battle_of_Naseby.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 260
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/12/Battle_of_Naseby.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 550,
+      "height": 433
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94286328",
+     "tid": "58617030-faa3-11f1-8baa-59d72156b6fa",
+     "timestamp": "2026-09-10T20:52:47Z",
+     "description": "17世纪中叶的一场战争",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%85%A7%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%85%A7%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%85%A7%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%85%A7%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%85%A7%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%85%A7%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%85%A7%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E6%A0%BC%E8%98%AD%E5%85%A7%E6%88%B0"
+      }
+     },
+     "extract": "英格蘭內戰 是指1642年至1651年發生在英格兰王国議會派（「圆颅党」）與保皇派（「骑士党」）之間一系列聚焦于管理体系和宗教自由的武裝衝突及政治鬥爭。\n",
+     "extract_html": "<p><b>英格蘭內戰</b> 是指1642年至1651年發生在英格兰王国議會派（「圆颅党」）與保皇派（「骑士党」）之間一系列聚焦于管理体系和宗教自由的武裝衝突及政治鬥爭。\n</p>",
+     "normalizedtitle": "英格蘭內戰"
+    }
+   ],
+   "year": 1644
+  }
+ ]
+}
