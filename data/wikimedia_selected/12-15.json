@@ -1,0 +1,762 @@
+{
+ "selected": [
+  {
+   "text": "台灣新竹科學工業園區正式成立，其後逐漸發展為全球主要高科技產品代工重鎮。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1980年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1980年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2439",
+     "titles": {
+      "canonical": "1980年",
+      "normalized": "1980年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1980年</span></span>"
+     },
+     "pageid": 22652,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95123442",
+     "tid": "72b96b30-fddd-11f1-9d7f-0594d6aa243e",
+     "timestamp": "2026-10-17T17:00:15Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1980%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1980%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1980%E5%B9%B4"
+      }
+     },
+     "extract": "1980年是一個閏年，第一天是星期二。\n",
+     "extract_html": "<p><b>1980年</b>是一個閏年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1980年"
+    },
+    {
+     "type": "standard",
+     "title": "新竹科學園區",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">新竹科學園區</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q717461",
+     "titles": {
+      "canonical": "新竹科學園區",
+      "normalized": "新竹科學園區",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">新竹科學園區</span></span>"
+     },
+     "pageid": 120166,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hsinchu_Science_and_Industrial_Park_Administration_20101017.jpg/330px-Hsinchu_Science_and_Industrial_Park_Administration_20101017.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 221
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/99/Hsinchu_Science_and_Industrial_Park_Administration_20101017.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1500,
+      "height": 1004
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96010431",
+     "tid": "b6a766d0-ff40-11f1-95ab-010cc25f9fa5",
+     "timestamp": "2026-12-07T05:10:44Z",
+     "description": "臺灣第一座及規模最大的科學園區",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 24.7823005,
+      "lon": 121.0062859
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%96%B0%E7%AB%B9%E7%A7%91%E5%AD%B8%E5%9C%92%E5%8D%80"
+      }
+     },
+     "extract": "新竹科學園區，簡稱竹科，舊稱新竹科學工業園區，是臺灣的第一座科學園區，所屬園區包含新竹竹科園區、苗栗竹南園區、苗栗銅鑼園區、新竹生醫園區、桃園龍潭園區以及宜蘭園區，官方劃設的園區範圍涵蓋臺灣新竹市東區、新竹縣寶山鄉與竹北市、桃園市龍潭區與平鎮區、苗栗縣銅鑼鄉及宜蘭縣宜蘭市，園區內廠商以積體電路產業為主，為全球半導體業的主要科技重鎮之一，亦有「台灣矽谷」之稱。\n",
+     "extract_html": "<p><b>新竹科學園區</b>，簡稱<b>竹科</b>，舊稱<b>新竹科學工業園區</b>，是臺灣的第一座科學園區，所屬園區包含<span class=\"mw-selflink selflink\">新竹竹科園區</span>、苗栗竹南園區、苗栗銅鑼園區、新竹生醫園區、桃園龍潭園區以及宜蘭園區，官方劃設的園區範圍涵蓋臺灣新竹市東區、新竹縣寶山鄉與竹北市、桃園市龍潭區與平鎮區、苗栗縣銅鑼鄉及宜蘭縣宜蘭市，園區內廠商以積體電路產業為主，為全球半導體業的主要科技重鎮之一，亦有「台灣矽谷」之稱。\n</p>",
+     "normalizedtitle": "新竹科學園區"
+    },
+    {
+     "type": "standard",
+     "title": "電子專業製造服務",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">電子專業製造服務</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1307914",
+     "titles": {
+      "canonical": "電子專業製造服務",
+      "normalized": "電子專業製造服務",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">電子專業製造服務</span></span>"
+     },
+     "pageid": 396635,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Electronics_factory_in_Shenzhen.jpg/330px-Electronics_factory_in_Shenzhen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 181
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/Electronics_factory_in_Shenzhen.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2074,
+      "height": 1138
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95546221",
+     "tid": "5557dfb0-ff43-11f1-8e0a-63a90ef48c0a",
+     "timestamp": "2026-11-12T08:26:39Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E5%B0%88%E6%A5%AD%E8%A3%BD%E9%80%A0%E6%9C%8D%E5%8B%99",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E5%B0%88%E6%A5%AD%E8%A3%BD%E9%80%A0%E6%9C%8D%E5%8B%99?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E5%B0%88%E6%A5%AD%E8%A3%BD%E9%80%A0%E6%9C%8D%E5%8B%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9B%BB%E5%AD%90%E5%B0%88%E6%A5%AD%E8%A3%BD%E9%80%A0%E6%9C%8D%E5%8B%99"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E5%B0%88%E6%A5%AD%E8%A3%BD%E9%80%A0%E6%9C%8D%E5%8B%99",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9B%BB%E5%AD%90%E5%B0%88%E6%A5%AD%E8%A3%BD%E9%80%A0%E6%9C%8D%E5%8B%99",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E5%B0%88%E6%A5%AD%E8%A3%BD%E9%80%A0%E6%9C%8D%E5%8B%99?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9B%BB%E5%AD%90%E5%B0%88%E6%A5%AD%E8%A3%BD%E9%80%A0%E6%9C%8D%E5%8B%99"
+      }
+     },
+     "extract": "電子專業製造服務，通稱EMS，又稱為專業電子代工服務，是電子工業的生產方式之一，代工服務（OEM）廠商將電子元件製造的供應鏈完全外包給提供該服務之廠商，包括製造、生產、組裝、乃至退貨及維修服務等。相對於傳統研發製造領域的ODM或OEM，兩者已經負責了產品設計服務與代工生產工作，更需要委託EMS廠商所提供的全套知識及管理，例如製造、組裝、存貨管理、合格檢查、後勤運輸，甚至提供產品維修等，整合完成整套製造業務的處理。\n",
+     "extract_html": "<p><b>電子專業製造服務</b>，通稱<b>EMS</b>，又稱為<b>專業電子代工服務</b>，是電子工業的生產方式之一，代工服務（OEM）廠商將電子元件製造的供應鏈完全外包給提供該服務之廠商，包括製造、生產、組裝、乃至退貨及維修服務等。相對於傳統研發製造領域的ODM或OEM，兩者已經負責了產品設計服務與代工生產工作，更需要委託EMS廠商所提供的全套知識及管理，例如製造、組裝、存貨管理、合格檢查、後勤運輸，甚至提供產品維修等，整合完成整套製造業務的處理。\n</p>",
+     "normalizedtitle": "電子專業製造服務"
+    }
+   ],
+   "year": 1980
+  },
+  {
+   "text": "蘇聯金星7號成功於金星表面著陸，成為史上第一個於其他行星成功著陸的探測器。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1970年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1970年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2474",
+     "titles": {
+      "canonical": "1970年",
+      "normalized": "1970年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1970年</span></span>"
+     },
+     "pageid": 26425,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96179834",
+     "tid": "1bf427e0-fcfc-11f1-b5e4-2c2cad33b7cc",
+     "timestamp": "2026-12-21T05:05:14Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1970%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1970%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1970%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1970%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1970年"
+    },
+    {
+     "type": "standard",
+     "title": "金星7號",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">金星7號</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q152800",
+     "titles": {
+      "canonical": "金星7號",
+      "normalized": "金星7號",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">金星7號</span></span>"
+     },
+     "pageid": 1707606,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92830591",
+     "tid": "b2595b30-fe08-11f1-b8b4-730d1630b646",
+     "timestamp": "2026-05-28T16:36:19Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F7%E8%99%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F7%E8%99%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F7%E8%99%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%91%E6%98%9F7%E8%99%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F7%E8%99%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%87%91%E6%98%9F7%E8%99%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F7%E8%99%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%91%E6%98%9F7%E8%99%9F"
+      }
+     },
+     "extract": "金星7號 主要用以研究金星大氣與其他金星的現象。1970年12月15日降落於金星，將金星膠囊釋放，並利用空氣阻力剎車。前35分鐘傳回一些科學數據，之後的25分鐘傳回微弱訊號。成為第一台著陸於其他行星表面的人造探測器。\n",
+     "extract_html": "<p><b>金星7號</b> 主要用以研究金星大氣與其他金星的現象。1970年12月15日降落於金星，將金星膠囊釋放，並利用空氣阻力剎車。前35分鐘傳回一些科學數據，之後的25分鐘傳回微弱訊號。成為第一台著陸於其他行星表面的人造探測器。\n</p>",
+     "normalizedtitle": "金星7號"
+    },
+    {
+     "type": "standard",
+     "title": "金星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">金星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q313",
+     "titles": {
+      "canonical": "金星",
+      "normalized": "金星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">金星</span></span>"
+     },
+     "pageid": 3304,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Venus_from_Mariner_10.jpg/330px-Venus_from_Mariner_10.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Venus_from_Mariner_10.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1000,
+      "height": 1000
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96181729",
+     "tid": "0f7923c0-ffa5-11f1-9a52-21e9dafff82e",
+     "timestamp": "2026-12-21T07:30:19Z",
+     "description": "距離太陽第二近的行星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%91%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%87%91%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%91%E6%98%9F"
+      }
+     },
+     "extract": "金星 是太陽系的八大行星之一，為其中第二近太陽之行星，軌道公轉週期為224.7地球日，其無衛星。\n",
+     "extract_html": "<p><b>金星</b> 是太陽系的八大行星之一，為其中第二近太陽之行星，軌道公轉週期為224.7地球日，其無衛星。\n</p>",
+     "normalizedtitle": "金星"
+    }
+   ],
+   "year": 1970
+  },
+  {
+   "text": "納粹德國高階官員阿道夫·艾希曼因戰爭罪與危害人類罪等15項罪名而遭判處死刑。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1961年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1961年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3696",
+     "titles": {
+      "canonical": "1961年",
+      "normalized": "1961年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1961年</span></span>"
+     },
+     "pageid": 9406,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95987060",
+     "tid": "d461cda0-fe0f-11f1-af48-b73ce4129214",
+     "timestamp": "2026-12-05T05:07:59Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1961%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1961%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1961%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1961%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1961%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1961%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1961%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1961%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1961年"
+    },
+    {
+     "type": "standard",
+     "title": "阿道夫·艾希曼",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿道夫·艾希曼</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q28085",
+     "titles": {
+      "canonical": "阿道夫·艾希曼",
+      "normalized": "阿道夫·艾希曼",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿道夫·艾希曼</span></span>"
+     },
+     "pageid": 133087,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Adolf_Eichmann%2C_1942.jpg/330px-Adolf_Eichmann%2C_1942.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 518
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Adolf_Eichmann%2C_1942.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 827,
+      "height": 1297
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96112722",
+     "tid": "b5b718f0-fd07-11f1-95cd-4d3653c81958",
+     "timestamp": "2026-12-15T15:57:27Z",
+     "description": "纳粹军官",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%89%BE%E5%B8%8C%E6%9B%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%89%BE%E5%B8%8C%E6%9B%BC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%89%BE%E5%B8%8C%E6%9B%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%89%BE%E5%B8%8C%E6%9B%BC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%89%BE%E5%B8%8C%E6%9B%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%89%BE%E5%B8%8C%E6%9B%BC",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%89%BE%E5%B8%8C%E6%9B%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%98%BF%E9%81%93%E5%A4%AB%C2%B7%E8%89%BE%E5%B8%8C%E6%9B%BC"
+      }
+     },
+     "extract": "奥托·阿道夫·艾希曼，德國納粹党卫队軍官，是第二次世界大戰期間納粹大屠殺的主要組織者之一，曾參與1942年萬湖會議研討「最终解决方案」。戰爭結束後，其逃往阿根廷定居，於1960年5月被以色列摩薩德抓捕至耶路撒冷受審，後於1962年被絞死。 \n",
+     "extract_html": "<p><b>奥托·阿道夫·艾希曼</b>，德國納粹党卫队軍官，是第二次世界大戰期間納粹大屠殺的主要組織者之一，曾參與1942年萬湖會議研討「最终解决方案」。戰爭結束後，其逃往阿根廷定居，於1960年5月被以色列摩薩德抓捕至耶路撒冷受審，後於1962年被絞死。 \n</p>",
+     "normalizedtitle": "阿道夫·艾希曼"
+    },
+    {
+     "type": "standard",
+     "title": "危害人类罪",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">危害人类罪</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q173462",
+     "titles": {
+      "canonical": "危害人类罪",
+      "normalized": "危害人类罪",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">危害人类罪</span></span>"
+     },
+     "pageid": 227926,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94346304",
+     "tid": "e4bb5d40-ff10-11f1-881b-7e7541949ce4",
+     "timestamp": "2026-09-13T23:26:03Z",
+     "description": "国际刑事法院罪名",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%B1%E5%AE%B3%E4%BA%BA%E7%B1%BB%E7%BD%AA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%B1%E5%AE%B3%E4%BA%BA%E7%B1%BB%E7%BD%AA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%B1%E5%AE%B3%E4%BA%BA%E7%B1%BB%E7%BD%AA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%B1%E5%AE%B3%E4%BA%BA%E7%B1%BB%E7%BD%AA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%B1%E5%AE%B3%E4%BA%BA%E7%B1%BB%E7%BD%AA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%B1%E5%AE%B3%E4%BA%BA%E7%B1%BB%E7%BD%AA",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%B1%E5%AE%B3%E4%BA%BA%E7%B1%BB%E7%BD%AA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%B1%E5%AE%B3%E4%BA%BA%E7%B1%BB%E7%BD%AA"
+      }
+     },
+     "extract": "危害人類罪或反人类罪，旧译违反人道罪，于2002年7月1日生效的《国际刑事法院罗马规约》将该罪名中文译名确定为危害人类罪。规约中的定义为“是指那些针对人性尊严极其严重的侵犯与凌辱的众多行为构成的事实。这些一般不是孤立或偶发的事件，而是出于政府的政策，或是实施了一系列被政府允许的暴行。如针对民众实施的谋杀、种族灭绝、人體試驗、致病針劑實驗、酷刑、强奸、政治性的、种族性的或宗教性的迫害，以及其他非人道的行为”。\n",
+     "extract_html": "<p><b>危害人類罪</b>或<b>反人类罪</b>，旧译<b>违反人道罪</b>，于2002年7月1日生效的《国际刑事法院罗马规约》将该罪名中文译名确定为危害人类罪。规约中的定义为“是指那些针对人性尊严极其严重的侵犯与凌辱的众多行为构成的事实。这些一般不是孤立或偶发的事件，而是出于政府的政策，或是实施了一系列被政府允许的暴行。如针对民众实施的谋杀、种族灭绝、人體試驗、致病針劑實驗、酷刑、强奸、政治性的、种族性的或宗教性的迫害，以及其他非人道的行为”。\n</p>",
+     "normalizedtitle": "危害人类罪"
+    },
+    {
+     "type": "standard",
+     "title": "死刑",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">死刑</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8454",
+     "titles": {
+      "canonical": "死刑",
+      "normalized": "死刑",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">死刑</span></span>"
+     },
+     "pageid": 16696,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Mexican_execution%2C_1914.jpg/330px-Mexican_execution%2C_1914.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 187
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/17/Mexican_execution%2C_1914.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2008,
+      "height": 1139
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96117643",
+     "tid": "182636c0-fefb-11f1-a984-afc0e62045a3",
+     "timestamp": "2026-12-16T05:21:14Z",
+     "description": "剥夺罪犯生命的刑罚",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%AD%BB%E5%88%91",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%AD%BB%E5%88%91?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%AD%BB%E5%88%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%AD%BB%E5%88%91"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%AD%BB%E5%88%91",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%AD%BB%E5%88%91",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%AD%BB%E5%88%91?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%AD%BB%E5%88%91"
+      }
+     },
+     "extract": "死刑是世界歷史上最古老的刑罰之一，指國家機關或政治團體或組織，基於法律所賦予的權力，以結束犯人的生命，剝奪生命權作為刑罰的處罰方式。执行死刑可称作處決、正法，被执行死刑称作伏誅、伏法。會判死刑的罪名称死罪，死刑通常的適用範圍包括謀殺、屠殺、反人类罪、人口販賣、種族滅絕、恐怖活动、武裝暴動、海盜、販毒、叛国等；而執行死刑也有多種方式，不同國家、不同時代甚至不同的罪名，可能會有不同的處決方法。\n",
+     "extract_html": "<p><b>死刑</b>是世界歷史上最古老的刑罰之一，指國家機關或政治團體或組織，基於法律所賦予的權力，以結束犯人的生命，剝奪生命權作為刑罰的處罰方式。执行死刑可称作<b>處決</b>、<b>正法</b>，被执行死刑称作<b>伏誅</b>、<b>伏法</b>。會判死刑的罪名称<b>死罪</b>，死刑通常的適用範圍包括謀殺、屠殺、反人类罪、人口販賣、種族滅絕、恐怖活动、武裝暴動、海盜、販毒、叛国等；而執行死刑也有多種方式，不同國家、不同時代甚至不同的罪名，可能會有不同的處決方法。\n</p>",
+     "normalizedtitle": "死刑"
+    }
+   ],
+   "year": 1961
+  },
+  {
+   "text": "美國基督教青年會國際訓練學校體育教師·奈史密斯（圖）提出籃球運動的相關規則。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1891年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1891年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7837",
+     "titles": {
+      "canonical": "1891年",
+      "normalized": "1891年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1891年</span></span>"
+     },
+     "pageid": 11978,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860433",
+     "tid": "f6de36e0-fcbe-11f1-92d5-b34aa0559e96",
+     "timestamp": "2026-05-31T01:14:43Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1891%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1891%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1891%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1891%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1891年"
+    },
+    {
+     "type": "standard",
+     "title": "詹姆斯·奈史密斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">詹姆斯·奈史密斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q188962",
+     "titles": {
+      "canonical": "詹姆斯·奈史密斯",
+      "normalized": "詹姆斯·奈史密斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">詹姆斯·奈史密斯</span></span>"
+     },
+     "pageid": 381865,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Dr._James_Naismith.jpg/330px-Dr._James_Naismith.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 434
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Dr._James_Naismith.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2217,
+      "height": 2916
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96112668",
+     "tid": "ca82d1a0-fd09-11f1-b51f-4477af9fcf2b",
+     "timestamp": "2026-12-15T15:51:34Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E5%A5%88%E5%8F%B2%E5%AF%86%E6%96%AF"
+      }
+     },
+     "extract": "詹姆斯·奈史密斯，加拿大裔美國運動家，是篮球运动的发明者。其於1861年出生在英屬北美加拿大安大略省，在麦吉尔大学接受體育教育，於1890年移民至美國，編寫最初的籃球規則手冊，並於1898年創立了堪薩斯大學籃球隊。\n",
+     "extract_html": "<p><b>詹姆斯·奈史密斯</b>，加拿大裔美國運動家，是篮球运动的发明者。其於1861年出生在英屬北美加拿大安大略省，在麦吉尔大学接受體育教育，於1890年移民至美國，編寫最初的籃球規則手冊，並於1898年創立了堪薩斯大學籃球隊。\n</p>",
+     "normalizedtitle": "詹姆斯·奈史密斯"
+    },
+    {
+     "type": "standard",
+     "title": "篮球",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">篮球</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5372",
+     "titles": {
+      "canonical": "篮球",
+      "normalized": "篮球",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">篮球</span></span>"
+     },
+     "pageid": 19839,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Cleveland_Cavaliers_vs._Boston_Celtics_%2851688485310%29.jpg/330px-Cleveland_Cavaliers_vs._Boston_Celtics_%2851688485310%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Cleveland_Cavaliers_vs._Boston_Celtics_%2851688485310%29.jpg/3840px-Cleveland_Cavaliers_vs._Boston_Celtics_%2851688485310%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 6048,
+      "height": 4026
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93410835",
+     "tid": "e995eb60-fc6c-11f1-bcd8-a1c72f4a6f91",
+     "timestamp": "2026-07-11T06:09:02Z",
+     "description": "團隊球類運動，在有球籃的場地上進行",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AF%AE%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AF%AE%E7%90%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AF%AE%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AF%AE%E7%90%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AF%AE%E7%90%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AF%AE%E7%90%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AF%AE%E7%90%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AF%AE%E7%90%83"
+      }
+     },
+     "extract": "籃球，是一種由兩隊參與，在一個長方形籃球場進行的球類運動。每隊出場5名隊员，攻方可將球向任何方向傳、投、拍、滾或運，目的是將籃球投入守方球籃得分，並阻止對方得分。籃球是世界上最多人觀看的球類活動之一，從1936年起就是奧運會的正式競賽項目之一。在三分線內投進可得兩分，若在三分線外投籃，可以得到三分。在比賽結束時，得分最多的球隊獲勝，但若二隊平手，會進行延長賽。在球賽中，控球者可以用持續運球 的方式行進或奔跑，也可以將球傳給其他隊員，但若走步 、翻球或二次運球均是違例。\n",
+     "extract_html": "<p><b>籃球</b>，是一種由兩隊參與，在一個長方形籃球場進行的球類運動。每隊出場5名隊员，攻方可將球向任何方向傳、投、拍、滾或運，目的是將籃球投入守方球籃得分，並阻止對方得分。籃球是世界上最多人觀看的球類活動之一，從1936年起就是奧運會的正式競賽項目之一。在三分線內投進可得兩分，若在三分線外投籃，可以得到三分。在比賽結束時，得分最多的球隊獲勝，但若二隊平手，會進行延長賽。在球賽中，控球者可以用持續運球 的方式行進或奔跑，也可以將球傳給其他隊員，但若走步 、翻球或二次運球均是違例。\n</p>",
+     "normalizedtitle": "篮球"
+    }
+   ],
+   "year": 1891
+  },
+  {
+   "text": "《美國憲法》第一條至第十條修正案獲得批准，後來統稱為「美國權利法案」。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1791年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1791年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7784",
+     "titles": {
+      "canonical": "1791年",
+      "normalized": "1791年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1791年</span></span>"
+     },
+     "pageid": 15312,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860092",
+     "tid": "abb2fed0-fe1c-11f1-8f5a-d68802b29736",
+     "timestamp": "2026-05-31T00:23:14Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1791%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1791%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1791%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1791%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1791%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1791%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1791%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1791%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1791年"
+    },
+    {
+     "type": "standard",
+     "title": "美国宪法",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国宪法</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11698",
+     "titles": {
+      "canonical": "美国宪法",
+      "normalized": "美国宪法",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国宪法</span></span>"
+     },
+     "pageid": 134197,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg/330px-Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 399
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg/3840px-Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_%28page_1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 7258,
+      "height": 8785
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96139188",
+     "tid": "2790b190-fe32-11f1-9dfb-dc2eaabbfe68",
+     "timestamp": "2026-12-17T21:38:01Z",
+     "description": "美國的根本大法",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%AE%AA%E6%B3%95"
+      }
+     },
+     "extract": "《美利坚合众国宪法》，简称《美国宪法》或《合眾國憲法》，是美利坚合众国的最高法律，自1789年3月4日起生效，取代了之前的《邦联条例》。这部宪法由七篇正文构成，确立了联邦政府的基本框架，是当今世界上最早、持续运作时间最长的成文国家宪法，亦为日后许多国家成文宪法的制定提供了成功的典范。\n",
+     "extract_html": "<p><b>《美利坚合众国宪法》</b>，简称<b>《美国宪法》</b>或<b>《合眾國憲法》</b>，是美利坚合众国的最高法律，自1789年3月4日起生效，取代了之前的《邦联条例》。这部宪法由七篇正文构成，确立了联邦政府的基本框架，是当今世界上最早、持续运作时间最长的成文国家宪法，亦为日后许多国家成文宪法的制定提供了成功的典范。\n</p>",
+     "normalizedtitle": "美国宪法"
+    },
+    {
+     "type": "standard",
+     "title": "美国权利法案",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国权利法案</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q862765",
+     "titles": {
+      "canonical": "美国权利法案",
+      "normalized": "美国权利法案",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国权利法案</span></span>"
+     },
+     "pageid": 7205,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg/330px-Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 351
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg/3840px-Bill_of_Rights_-_DPLA_-_a65f6d0b6210c18d17c596908ebcf270_%28page_1%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 8636,
+      "height": 9183
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93890465",
+     "tid": "7438a890-fed7-11f1-a3de-2235e0b6a3dd",
+     "timestamp": "2026-08-14T11:53:11Z",
+     "description": "美國憲法第一至第十修正案的統稱",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%9D%83%E5%88%A9%E6%B3%95%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%9D%83%E5%88%A9%E6%B3%95%E6%A1%88?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%9D%83%E5%88%A9%E6%B3%95%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%9D%83%E5%88%A9%E6%B3%95%E6%A1%88"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%9D%83%E5%88%A9%E6%B3%95%E6%A1%88",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E6%9D%83%E5%88%A9%E6%B3%95%E6%A1%88",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%9D%83%E5%88%A9%E6%B3%95%E6%A1%88?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E6%9D%83%E5%88%A9%E6%B3%95%E6%A1%88"
+      }
+     },
+     "extract": "美国权利法案 是美国宪法前十条修正案的统称。这些修正案的提出，是为了缓解那些反对批准宪法的反联邦党人的担忧，其中保障了多项个人自由，限制了政府的司法和其他方面权力，并将一些权力保留给各州和公众。起初这些修正案仅针对联邦政府有效，不过在第十四条修正案通过后，美国最高法院通过一系列统称合併原則的进程，将权利法案中的大部分条款应用到了各州。\n",
+     "extract_html": "<p><b>美国权利法案</b> 是美国宪法前十条修正案的统称。这些修正案的提出，是为了缓解那些反对批准宪法的<span class=\"ilh-all\"><span class=\"ilh-page\">反联邦党人</span></span>的担忧，其中保障了多项个人自由，限制了政府的司法和其他方面权力，并将一些权力保留给各州和公众。起初这些修正案仅针对联邦政府有效，不过在第十四条修正案通过后，美国最高法院通过一系列统称合併原則的进程，将权利法案中的大部分条款应用到了各州。\n</p>",
+     "normalizedtitle": "美国权利法案"
+    }
+   ],
+   "year": 1791
+  }
+ ]
+}

@@ -1,0 +1,1262 @@
+{
+ "selected": [
+  {
+   "text": "韓國陸軍少將全斗煥發動軍事政變，逮捕與其不和的陸軍參謀總長鄭昇和，實質掌握韓國軍政權力。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1979年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1979年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2484",
+     "titles": {
+      "canonical": "1979年",
+      "normalized": "1979年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1979年</span></span>"
+     },
+     "pageid": 26283,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95437383",
+     "tid": "29a61f50-fdca-11f1-99a2-53d1c0ad43f3",
+     "timestamp": "2026-11-07T05:24:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1979%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1979%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1979%E5%B9%B4"
+      }
+     },
+     "extract": "1979年是一個平年，第一天是星期一。联合国教科文组织将本年定为国际儿童年。\n",
+     "extract_html": "<p><b>1979年</b>是一個平年，第一天是星期一。联合国教科文组织将本年定为国际儿童年。\n</p>",
+     "normalizedtitle": "1979年"
+    },
+    {
+     "type": "standard",
+     "title": "韓國陸軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">韓國陸軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q483268",
+     "titles": {
+      "canonical": "韓國陸軍",
+      "normalized": "韓國陸軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">韓國陸軍</span></span>"
+     },
+     "pageid": 1447617,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Flag_of_the_South_Korean_army.svg/langzh-330px-Flag_of_the_South_Korean_army.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Flag_of_the_South_Korean_army.svg/langzh-1920px-Flag_of_the_South_Korean_army.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1332,
+      "height": 888
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95939161",
+     "tid": "4f6a26c0-fcab-11f1-aa63-42e01a67b455",
+     "timestamp": "2026-12-01T11:11:20Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%9C%8B%E9%99%B8%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%9C%8B%E9%99%B8%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%9C%8B%E9%99%B8%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9F%93%E5%9C%8B%E9%99%B8%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%9C%8B%E9%99%B8%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9F%93%E5%9C%8B%E9%99%B8%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9F%93%E5%9C%8B%E9%99%B8%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9F%93%E5%9C%8B%E9%99%B8%E8%BB%8D"
+      }
+     },
+     "extract": "大韓民國陸軍，通稱為韓國陸軍，為韓國國軍的陆军，也是三軍中規模最大者。\n",
+     "extract_html": "<p><b>大韓民國陸軍</b>，通稱為<b>韓國陸軍</b>，為韓國國軍的陆军，也是三軍中規模最大者。\n</p>",
+     "normalizedtitle": "韓國陸軍"
+    },
+    {
+     "type": "standard",
+     "title": "少将",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">少将</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q157148",
+     "titles": {
+      "canonical": "少将",
+      "normalized": "少将",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">少将</span></span>"
+     },
+     "pageid": 351789,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Major_General_Matt_Holmes_CBE_DSO.jpg/330px-Major_General_Matt_Holmes_CBE_DSO.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 437
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/20/Major_General_Matt_Holmes_CBE_DSO.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 774,
+      "height": 1026
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94710663",
+     "tid": "e3c5eb50-fe00-11f1-9ee7-354a5c68a9d2",
+     "timestamp": "2026-10-02T14:18:52Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%91%E5%B0%86",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%91%E5%B0%86?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%91%E5%B0%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%91%E5%B0%86"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%91%E5%B0%86",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%91%E5%B0%86",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%91%E5%B0%86?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%91%E5%B0%86"
+      }
+     },
+     "extract": "少將是軍隊的高級軍階，中将以下，准將或上校或大校以上的一階，在有大校的國家中，少將為將官最初階。在有的國家中，准將是将官中最初階，少将則是兩顆星。根據國家不同，少將為將官中的第三階或第四階。法國等國則不稱少將，稱「師級將軍」。中文裡的少將一詞是來自於日本軍制，日本軍制中的少將來自日本古代官職「近衛左右府少將」。當代日本自衛隊中的少將稱作「將補」。在北約軍隊中，相當於OF-7。\n",
+     "extract_html": "<p><b>少將</b>是軍隊的高級軍階，中将以下，准將或上校或大校以上的一階，在有大校的國家中，少將為將官最初階。在有的國家中，准將是将官中最初階，少将則是兩顆星。根據國家不同，少將為將官中的第三階或第四階。法國等國則不稱少將，稱「師級將軍」。中文裡的少將一詞是來自於日本軍制，日本軍制中的少將來自日本古代官職「近衛左右府少將」。當代日本自衛隊中的少將稱作「將補」。在北約軍隊中，相當於OF-7。\n</p>",
+     "normalizedtitle": "少将"
+    },
+    {
+     "type": "standard",
+     "title": "全斗煥",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">全斗煥</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q14362",
+     "titles": {
+      "canonical": "全斗煥",
+      "normalized": "全斗煥",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">全斗煥</span></span>"
+     },
+     "pageid": 17319,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Chun_Doo-hwan_%28%EC%A0%84%EB%91%90%ED%99%98%29_Presidential_Portrait.jpg/330px-Chun_Doo-hwan_%28%EC%A0%84%EB%91%90%ED%99%98%29_Presidential_Portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 442
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/26/Chun_Doo-hwan_%28%EC%A0%84%EB%91%90%ED%99%98%29_Presidential_Portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 583,
+      "height": 781
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94298451",
+     "tid": "94dda0b0-ff5d-11f1-9ac6-7776021c85ae",
+     "timestamp": "2026-09-11T12:28:36Z",
+     "description": "第11-12任大韩民国总统",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%96%97%E7%85%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%96%97%E7%85%A5?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%96%97%E7%85%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%A8%E6%96%97%E7%85%A5"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%96%97%E7%85%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%A8%E6%96%97%E7%85%A5",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%A8%E6%96%97%E7%85%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%A8%E6%96%97%E7%85%A5"
+      }
+     },
+     "extract": "全斗煥，号日海（일해），本贯完山全氏，大韓民國第11、12任總統，韓國陸軍退役軍官（上將军衔）。\n",
+     "extract_html": "<p><b>全斗煥</b>，号<b>日海</b>（일해），本贯<span class=\"ilh-all\"><span class=\"ilh-page\">完山全氏</span></span>，大韓民國第11、12任總統，韓國陸軍退役軍官（上將军衔）。\n</p>",
+     "normalizedtitle": "全斗煥"
+    },
+    {
+     "type": "standard",
+     "title": "雙十二政變",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">雙十二政變</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q623641",
+     "titles": {
+      "canonical": "雙十二政變",
+      "normalized": "雙十二政變",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">雙十二政變</span></span>"
+     },
+     "pageid": 3508009,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96207890",
+     "tid": "ffc76ba0-ff4d-11f1-b76b-27184f0e3dff",
+     "timestamp": "2026-12-23T13:27:02Z",
+     "description": "1979年的韓國軍事政變",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9B%99%E5%8D%81%E4%BA%8C%E6%94%BF%E8%AE%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%9B%99%E5%8D%81%E4%BA%8C%E6%94%BF%E8%AE%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9B%99%E5%8D%81%E4%BA%8C%E6%94%BF%E8%AE%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9B%99%E5%8D%81%E4%BA%8C%E6%94%BF%E8%AE%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%9B%99%E5%8D%81%E4%BA%8C%E6%94%BF%E8%AE%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%9B%99%E5%8D%81%E4%BA%8C%E6%94%BF%E8%AE%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%9B%99%E5%8D%81%E4%BA%8C%E6%94%BF%E8%AE%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%9B%99%E5%8D%81%E4%BA%8C%E6%94%BF%E8%AE%8A"
+      }
+     },
+     "extract": "雙十二政變，亦稱肅軍政變，是1979年12月12日由时任韩军军内秘密组织一心会领袖、國軍保安司令官兼戒严司令部聯合搜查本部長全斗煥策動政變，導致韩国第四共和国結束，促成第五共和国開始。納入翌年全斗煥為了鞏固權力而實施5·17戒嚴。\n",
+     "extract_html": "<p><b>雙十二政變</b>，亦稱<b>肅軍政變</b>，是1979年12月12日由时任韩军军内秘密组织一心会领袖、國軍保安司令官兼戒严司令部聯合搜查本部長全斗煥策動政變，導致韩国第四共和国結束，促成第五共和国開始。納入翌年全斗煥為了鞏固權力而實施5·17戒嚴。\n</p>",
+     "normalizedtitle": "雙十二政變"
+    },
+    {
+     "type": "standard",
+     "title": "鄭昇和",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">鄭昇和</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q625609",
+     "titles": {
+      "canonical": "鄭昇和",
+      "normalized": "鄭昇和",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">鄭昇和</span></span>"
+     },
+     "pageid": 3389377,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96068548",
+     "tid": "652e9880-ff38-11f1-b94e-1650bb4f8d50",
+     "timestamp": "2026-12-12T01:25:35Z",
+     "description": "韓國陸軍上將",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%98%87%E5%92%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%98%87%E5%92%8C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%98%87%E5%92%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%84%AD%E6%98%87%E5%92%8C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%98%87%E5%92%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%84%AD%E6%98%87%E5%92%8C",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%84%AD%E6%98%87%E5%92%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%84%AD%E6%98%87%E5%92%8C"
+      }
+     },
+     "extract": "鄭昇和，號松山（송산），大韓民國陸軍上將，1950年代韓戰期間擔任戰場指揮官，1970年代為陸軍參謀總長。\n",
+     "extract_html": "<p><b>鄭昇和</b>，號松山（송산），大韓民國陸軍上將，1950年代韓戰期間擔任戰場指揮官，1970年代為陸軍參謀總長。\n</p>",
+     "normalizedtitle": "鄭昇和"
+    }
+   ],
+   "year": 1979
+  },
+  {
+   "text": "納粹德國軍隊發起冬季風暴作戰，嘗試救出在中遭包圍的軸心國軍隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1942年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1942年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18625",
+     "titles": {
+      "canonical": "1942年",
+      "normalized": "1942年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1942年</span></span>"
+     },
+     "pageid": 24082,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95730715",
+     "tid": "30378770-ff53-11f1-9546-413348721400",
+     "timestamp": "2026-11-21T01:36:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1942%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1942%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1942%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1942%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1942%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1942%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1942%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1942%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1942年"
+    },
+    {
+     "type": "standard",
+     "title": "冬季風暴作戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">冬季風暴作戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q698170",
+     "titles": {
+      "canonical": "冬季風暴作戰",
+      "normalized": "冬季風暴作戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">冬季風暴作戰</span></span>"
+     },
+     "pageid": 712609,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bundesarchiv_Bild_101I-457-0065-36%2C_Russland%2C_Panzer_VI_%28Tiger_I%29_und_T34.jpg/330px-Bundesarchiv_Bild_101I-457-0065-36%2C_Russland%2C_Panzer_VI_%28Tiger_I%29_und_T34.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 227
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/89/Bundesarchiv_Bild_101I-457-0065-36%2C_Russland%2C_Panzer_VI_%28Tiger_I%29_und_T34.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 550
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95057269",
+     "tid": "c8415160-fb2d-11f1-b6a0-337c3c446390",
+     "timestamp": "2026-10-15T10:30:16Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%86%AC%E5%AD%A3%E9%A2%A8%E6%9A%B4%E4%BD%9C%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%86%AC%E5%AD%A3%E9%A2%A8%E6%9A%B4%E4%BD%9C%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%86%AC%E5%AD%A3%E9%A2%A8%E6%9A%B4%E4%BD%9C%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%86%AC%E5%AD%A3%E9%A2%A8%E6%9A%B4%E4%BD%9C%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%86%AC%E5%AD%A3%E9%A2%A8%E6%9A%B4%E4%BD%9C%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%86%AC%E5%AD%A3%E9%A2%A8%E6%9A%B4%E4%BD%9C%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%86%AC%E5%AD%A3%E9%A2%A8%E6%9A%B4%E4%BD%9C%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%86%AC%E5%AD%A3%E9%A2%A8%E6%9A%B4%E4%BD%9C%E6%88%B0"
+      }
+     },
+     "extract": "冬季風暴作戰 發生在1942年12月12日至12月23日，是德國第4裝甲軍團在史達林格勒戰役中為嘗試救出被包圍的軸心國軍隊而實施的軍事行動，在11月底，蘇聯紅軍完成了天王星行動，包圍了在史達林格勒城內及附近之軸心國軍隊，在史達林格勒包圍圈中及圈外的德軍被重新配屬在由埃里希·馮·曼施坦因陸軍元帥指揮的頓河集團軍，當紅軍繼續增加其力量，分配盡可能多的兵力及裝備實施計劃中的小土星行動，從而將德國A集團軍從其它德意志國防軍孤立起來時，德國空軍已經開始嘗試利用空中橋樑向史達林格勒城內的德軍進行補給，但是當德國空軍証明沒有能力執行其使命及情況變得明顯地只有一次成功的突圍出現戰況才有可能改變，曼施坦因決定籌劃及實施一次專門的救援行動。\n",
+     "extract_html": "<p><b>冬季風暴作戰</b> 發生在1942年12月12日至12月23日，是德國第4裝甲軍團在史達林格勒戰役中為嘗試救出被包圍的軸心國軍隊而實施的軍事行動，在11月底，蘇聯紅軍完成了天王星行動，包圍了在史達林格勒城內及附近之軸心國軍隊，在史達林格勒包圍圈中及圈外的德軍被重新配屬在由埃里希·馮·曼施坦因陸軍元帥指揮的頓河集團軍，當紅軍繼續增加其力量，分配盡可能多的兵力及裝備實施計劃中的小土星行動，從而將德國A集團軍從其它德意志國防軍孤立起來時，德國空軍已經開始嘗試利用空中橋樑向史達林格勒城內的德軍進行補給，但是當德國空軍証明沒有能力執行其使命及情況變得明顯地只有一次成功的突圍出現戰況才有可能改變，曼施坦因決定籌劃及實施一次專門的救援行動。\n</p>",
+     "normalizedtitle": "冬季風暴作戰"
+    },
+    {
+     "type": "standard",
+     "title": "斯大林格勒战役",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">斯大林格勒战役</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q38789",
+     "titles": {
+      "canonical": "斯大林格勒战役",
+      "normalized": "斯大林格勒战役",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">斯大林格勒战役</span></span>"
+     },
+     "pageid": 39672,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%C2%AB%D0%94%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%C2%BB.jpg/330px-%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%C2%AB%D0%94%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%C2%BB.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e8/%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%C2%AB%D0%94%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%C2%BB.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1511,
+      "height": 1002
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96055373",
+     "tid": "af400d50-ffb5-11f1-98a3-37955bc39faf",
+     "timestamp": "2026-12-10T20:48:26Z",
+     "description": "二战苏德战役",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 48.7,
+      "lon": 44.51666667
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%96%AF%E5%A4%A7%E6%9E%97%E6%A0%BC%E5%8B%92%E6%88%98%E5%BD%B9"
+      }
+     },
+     "extract": "史達林格勒戰役，亦称斯大林格勒保卫战，是第二次世界大戰中納粹德國及其盟國為争夺蘇聯南部城市斯大林格勒而發起的战役，从1942年7月17日持续到1943年2月2日。斯大林格勒戰役是第二次世界大战規模最大的戰役，被認為是歷史上最慘重的城市巷戰，雙方陣亡超過70萬名兵員，並有許多平民遭波及。\n",
+     "extract_html": "<p><b>史達林格勒戰役</b>，亦称<b>斯大林格勒保卫战</b>，是第二次世界大戰中納粹德國及其盟國為争夺蘇聯南部城市斯大林格勒而發起的战役，从1942年7月17日持续到1943年2月2日。斯大林格勒戰役是第二次世界大战規模最大的戰役，被認為是歷史上最慘重的城市巷戰，雙方陣亡超過70萬名兵員，並有許多平民遭波及。\n</p>",
+     "normalizedtitle": "斯大林格勒战役"
+    },
+    {
+     "type": "standard",
+     "title": "轴心国",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">轴心国</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q43056",
+     "titles": {
+      "canonical": "轴心国",
+      "normalized": "轴心国",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">轴心国</span></span>"
+     },
+     "pageid": 4984,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Map_of_participants_in_World_War_II.svg/langzh-330px-Map_of_participants_in_World_War_II.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 204
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Map_of_participants_in_World_War_II.svg/langzh-960px-Map_of_participants_in_World_War_II.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 317
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95950153",
+     "tid": "7a394110-fcec-11f1-a397-2aaaf47921a0",
+     "timestamp": "2026-12-02T09:02:58Z",
+     "description": "第二次世界大戰戰敗方",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%BD%B4%E5%BF%83%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%BD%B4%E5%BF%83%E5%9B%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%BD%B4%E5%BF%83%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%BD%B4%E5%BF%83%E5%9B%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%BD%B4%E5%BF%83%E5%9B%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%BD%B4%E5%BF%83%E5%9B%BD",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%BD%B4%E5%BF%83%E5%9B%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%BD%B4%E5%BF%83%E5%9B%BD"
+      }
+     },
+     "extract": "軸心國，最初稱為羅馬-柏林軸心，是納粹德國、法西斯義大利、大日本帝國組成的國際軍事聯盟，曾在第二次世界大戰期間與大英帝國、蘇聯、美國和中華民國領導的同盟國交戰。\n",
+     "extract_html": "<p><b>軸心國</b>，最初稱為<b>羅馬-柏林軸心</b>，是納粹德國、法西斯義大利、大日本帝國組成的國際軍事聯盟，曾在第二次世界大戰期間與大英帝國、蘇聯、美國和中華民國領導的同盟國交戰。\n</p>",
+     "normalizedtitle": "轴心国"
+    }
+   ],
+   "year": 1942
+  },
+  {
+   "text": "國民革命軍將領張學良（圖）、楊虎城於西安挾持國民政府軍事委員會委員長蔣中正，要求其停止內戰，立即抗日。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1936年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1936年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18649",
+     "titles": {
+      "canonical": "1936年",
+      "normalized": "1936年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1936年</span></span>"
+     },
+     "pageid": 6887,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96204792",
+     "tid": "c9800250-fea3-11f1-8fa0-85f025aada22",
+     "timestamp": "2026-12-23T07:38:00Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1936%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1936%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1936%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1936%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1936年"
+    },
+    {
+     "type": "standard",
+     "title": "國民革命軍",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國民革命軍</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q714843",
+     "titles": {
+      "canonical": "國民革命軍",
+      "normalized": "國民革命軍",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國民革命軍</span></span>"
+     },
+     "pageid": 90345,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Flag_of_the_Republic_of_China_Army.svg/langzh-330px-Flag_of_the_Republic_of_China_Army.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Flag_of_the_Republic_of_China_Army.svg/langzh-960px-Flag_of_the_Republic_of_China_Army.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95700913",
+     "tid": "0c951b90-0032-11f2-8263-27be19a83d0c",
+     "timestamp": "2026-11-19T14:01:27Z",
+     "description": "歷史軍隊",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E6%B0%91%E9%9D%A9%E5%91%BD%E8%BB%8D"
+      }
+     },
+     "extract": "國民革命軍 1920年代中期，中國國民黨為發動北伐統一中國，而在1924年6月16日在中華民國廣東省番禺縣長洲島 成立中國國民黨陸軍軍官學校，並且於翌年7月1日將廣州國民政府眾多所屬部隊改組而成；成立之初正式編制為6個軍，約8.5萬人。該軍是今日中華民國國軍的前身。\n",
+     "extract_html": "<p><b>國民革命軍</b> 1920年代中期，中國國民黨為發動北伐統一中國，而在1924年6月16日在中華民國廣東省番禺縣長洲島 成立中國國民黨陸軍軍官學校，並且於翌年7月1日將廣州國民政府眾多所屬部隊改組而成；成立之初正式編制為6個軍，約8.5萬人。該軍是今日中華民國國軍的前身。\n</p>",
+     "normalizedtitle": "國民革命軍"
+    },
+    {
+     "type": "standard",
+     "title": "张学良",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">张学良</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q20148",
+     "titles": {
+      "canonical": "张学良",
+      "normalized": "张学良",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">张学良</span></span>"
+     },
+     "pageid": 15459,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Chang_Shueliang.jpg/330px-Chang_Shueliang.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 425
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Chang_Shueliang.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 355,
+      "height": 457
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96154319",
+     "tid": "ca776470-fb9f-11f1-b895-a8569cdd6e04",
+     "timestamp": "2026-12-19T06:26:46Z",
+     "description": "中華民國軍事將領（1901—2001）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BC%A0%E5%AD%A6%E8%89%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BC%A0%E5%AD%A6%E8%89%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E5%AD%A6%E8%89%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BC%A0%E5%AD%A6%E8%89%AF"
+      }
+     },
+     "extract": "張學良（1901年6月3日—2001年10月14日），字汉卿，号毅庵，乳名双喜、小六子，奉天省海城縣（今遼寧省海城市）人，祖籍河北大城，中華民國陸軍一级上将和政治人物。其父为奉系军阀首领、中华民国陆海军大元帅张作霖。\n",
+     "extract_html": "<p><b>張學良</b>（1901年6月3日—2001年10月14日），字<b>汉卿</b>，号<b>毅庵</b>，乳名<b>双喜</b>、<b>小六子</b>，奉天省海城縣（今遼寧省海城市）人，祖籍河北大城，中華民國陸軍一级上将和政治人物。其父为奉系军阀首领、中华民国陆海军大元帅张作霖。\n</p>",
+     "normalizedtitle": "张学良"
+    },
+    {
+     "type": "standard",
+     "title": "杨虎城",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">杨虎城</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q715841",
+     "titles": {
+      "canonical": "杨虎城",
+      "normalized": "杨虎城",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">杨虎城</span></span>"
+     },
+     "pageid": 32544,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Yang_Hucheng_1937.jpg/330px-Yang_Hucheng_1937.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 452
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Yang_Hucheng_1937.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 550,
+      "height": 753
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95993485",
+     "tid": "f247db30-fbd4-11f1-b5f2-1f975012e19a",
+     "timestamp": "2026-12-05T17:22:35Z",
+     "description": "中國近代軍人",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E8%99%8E%E5%9F%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E8%99%8E%E5%9F%8E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E8%99%8E%E5%9F%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%A8%E8%99%8E%E5%9F%8E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E8%99%8E%E5%9F%8E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%A8%E8%99%8E%E5%9F%8E",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%A8%E8%99%8E%E5%9F%8E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%A8%E8%99%8E%E5%9F%8E"
+      }
+     },
+     "extract": "杨虎城（1893年11月26日—1949年9月6日），原名彪，後易名忠，別號虎臣，國民革命軍北伐時改為虎城，此後即以字行。又名虎冬、忠祥。曾化名楊呼塵，男，陝西蒲城人。中華民國军事將領，西安事变领导者之一，堅持把時任國民政府軍事委員會委員長蔣中正除之後快，但不被張學良所接受。曾任中华民国中央监察委员、西北绥靖公署主任、國民革命軍第十七路军总指挥、中華民國陸軍二级上将。因与张学良发动“西安事变”被迫出洋“考察”，隨後秘密回國，遭到军统捕囚十二年。1949年9月6日，于重庆市白公馆被杀身亡，终年56岁。\n",
+     "extract_html": "<p><b>杨虎城</b>（1893年11月26日—1949年9月6日），原名<b>彪</b>，後易名<b>忠</b>，別號<b>虎臣</b>，國民革命軍北伐時改為<b>虎城</b>，此後即以字行。又名<b>虎冬</b>、<b>忠祥</b>。曾化名<b>楊呼塵</b>，男，陝西蒲城人。中華民國军事將領，西安事变领导者之一，堅持把時任國民政府軍事委員會委員長蔣中正除之後快，但不被張學良所接受。曾任中华民国中央监察委员、西北绥靖公署主任、國民革命軍第十七路军总指挥、中華民國陸軍二级上将。因与张学良发动“西安事变”被迫出洋“考察”，隨後秘密回國，遭到军统捕囚十二年。1949年9月6日，于重庆市白公馆被杀身亡，终年56岁。\n</p>",
+     "normalizedtitle": "杨虎城"
+    },
+    {
+     "type": "standard",
+     "title": "西安事变",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西安事变</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q244941",
+     "titles": {
+      "canonical": "西安事变",
+      "normalized": "西安事变",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">西安事变</span></span>"
+     },
+     "pageid": 48589,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Mao_Proclaiming_New_China.JPG/330px-Mao_Proclaiming_New_China.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 242
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mao_Proclaiming_New_China.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 771,
+      "height": 566
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96054912",
+     "tid": "64219450-fcd2-11f1-bf12-2337a188a11b",
+     "timestamp": "2026-12-10T18:56:51Z",
+     "description": "發生於陝西西安的一場軍事政變，致使蔣介石同意停止剿共，第一次國共內戰結束，第二次國共合作全民族共同抗戰局面逐步開始形成",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E4%BA%8B%E5%8F%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E4%BA%8B%E5%8F%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E4%BA%8B%E5%8F%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E5%AE%89%E4%BA%8B%E5%8F%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E4%BA%8B%E5%8F%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A5%BF%E5%AE%89%E4%BA%8B%E5%8F%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E4%BA%8B%E5%8F%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A5%BF%E5%AE%89%E4%BA%8B%E5%8F%98"
+      }
+     },
+     "extract": "西安事变，也被稱作西安兵變、雙十二事變是第一次国共内战期間一場國民革命軍西北軍與東北軍發動的軍事政變。1936年12月12日，西北剿匪总司令部副總司令、东北军將領張學良和國民革命軍第十七路軍總指揮、西北军將領楊虎城在西安发动“兵谏”，扣押國民政府軍事委員會委員長兼行政院院长蔣介石，要求蒋介石立即抗日，停止「剿共」。\n",
+     "extract_html": "<p><b>西安事变</b>，也被稱作<b>西安兵變</b>、<b>雙十二事變</b>是第一次国共内战期間一場國民革命軍西北軍與東北軍發動的軍事政變。1936年12月12日，西北剿匪总司令部副總司令、东北军將領張學良和國民革命軍第十七路軍總指揮、西北军將領楊虎城在西安发动“兵谏”，扣押國民政府軍事委員會委員長兼行政院院长蔣介石，要求蒋介石立即抗日，停止「剿共」。\n</p>",
+     "normalizedtitle": "西安事变"
+    },
+    {
+     "type": "standard",
+     "title": "國民政府軍事委員會",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國民政府軍事委員會</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6851957",
+     "titles": {
+      "canonical": "國民政府軍事委員會",
+      "normalized": "國民政府軍事委員會",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">國民政府軍事委員會</span></span>"
+     },
+     "pageid": 294275,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_the_Chairman_of_the_ROC_Military_Affairs_Commission.svg/langzh-330px-Flag_of_the_Chairman_of_the_ROC_Military_Affairs_Commission.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 367
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_the_Chairman_of_the_ROC_Military_Affairs_Commission.svg/langzh-1280px-Flag_of_the_Chairman_of_the_ROC_Military_Affairs_Commission.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1070,
+      "height": 1190
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93807898",
+     "tid": "52788d80-ff43-11f1-9352-12dad5de095e",
+     "timestamp": "2026-08-08T00:46:42Z",
+     "description": "已解散机构",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E8%BB%8D%E4%BA%8B%E5%A7%94%E5%93%A1%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E8%BB%8D%E4%BA%8B%E5%A7%94%E5%93%A1%E6%9C%83?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E8%BB%8D%E4%BA%8B%E5%A7%94%E5%93%A1%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E8%BB%8D%E4%BA%8B%E5%A7%94%E5%93%A1%E6%9C%83"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E8%BB%8D%E4%BA%8B%E5%A7%94%E5%93%A1%E6%9C%83",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E8%BB%8D%E4%BA%8B%E5%A7%94%E5%93%A1%E6%9C%83",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E8%BB%8D%E4%BA%8B%E5%A7%94%E5%93%A1%E6%9C%83?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9C%8B%E6%B0%91%E6%94%BF%E5%BA%9C%E8%BB%8D%E4%BA%8B%E5%A7%94%E5%93%A1%E6%9C%83"
+      }
+     },
+     "extract": "國民政府軍事委員會為中國國民黨主導之中華民國國民政府最高軍事機關。1925年7月1日，廣州國民政府正式成立時就設立軍事委員會，其職權是在中國國民黨指導、監督下，管理、統率國民政府所轄境內陸軍、海軍、航空隊及一切關於軍事之各機關，首任主席是汪兆铭。國民革命軍北伐開始後，又設國民革命軍總司令部，蔣中正任總司令，規定軍事委員會內各機關改隸總司令部。軍事委員會專責以軍事武力統一中國。\n",
+     "extract_html": "<p><b>國民政府軍事委員會</b>為中國國民黨主導之中華民國國民政府最高軍事機關。1925年7月1日，廣州國民政府正式成立時就設立軍事委員會，其職權是在中國國民黨指導、監督下，管理、統率國民政府所轄境內陸軍、海軍、航空隊及一切關於軍事之各機關，首任主席是汪兆铭。國民革命軍北伐開始後，又設國民革命軍總司令部，蔣中正任總司令，規定軍事委員會內各機關改隸總司令部。軍事委員會專責以軍事武力統一中國。\n</p>",
+     "normalizedtitle": "國民政府軍事委員會"
+    },
+    {
+     "type": "standard",
+     "title": "蔣中正",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蔣中正</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q16574",
+     "titles": {
+      "canonical": "蔣中正",
+      "normalized": "蔣中正",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蔣中正</span></span>"
+     },
+     "pageid": 20716,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%B8%BD%E7%B5%B1%E7%8E%89%E7%85%A7_%289to12%29.png/330px-%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%B8%BD%E7%B5%B1%E7%8E%89%E7%85%A7_%289to12%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 440
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%B8%BD%E7%B5%B1%E7%8E%89%E7%85%A7_%289to12%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 500,
+      "height": 667
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96203849",
+     "tid": "053907e0-fe92-11f1-935f-363ad7fa2c52",
+     "timestamp": "2026-12-23T05:30:24Z",
+     "description": "（1887—1975）中華民國政治人物、軍事家，中國國民黨總裁，中華民國第1—5任總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%94%A3%E4%B8%AD%E6%AD%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%94%A3%E4%B8%AD%E6%AD%A3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%94%A3%E4%B8%AD%E6%AD%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%94%A3%E4%B8%AD%E6%AD%A3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%94%A3%E4%B8%AD%E6%AD%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%94%A3%E4%B8%AD%E6%AD%A3",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%94%A3%E4%B8%AD%E6%AD%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%94%A3%E4%B8%AD%E6%AD%A3"
+      }
+     },
+     "extract": "蔣中正（1887年10月31日—1975年4月5日），字介石，谱名周泰，学名志清，浙江奉化人。歷任黃埔軍校校長、國民革命軍總司令、國民政府主席、國民政府軍事委員會委員長、中國國民黨總裁、中華民國總統等職務。\n",
+     "extract_html": "<p><b>蔣中正</b>（1887年10月31日—1975年4月5日），字<b>介石</b>，谱名<b>周泰</b>，学名<b>志清</b>，浙江奉化人。歷任黃埔軍校校長、國民革命軍總司令、國民政府主席、國民政府軍事委員會委員長、中國國民黨總裁、中華民國總統等職務。\n</p>",
+     "normalizedtitle": "蔣中正"
+    },
+    {
+     "type": "standard",
+     "title": "第一次国共内战",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第一次国共内战</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q15902637",
+     "titles": {
+      "canonical": "第一次国共内战",
+      "normalized": "第一次国共内战",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">第一次国共内战</span></span>"
+     },
+     "pageid": 177703,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Chiang_Kai-shek_in_1933.jpg/330px-Chiang_Kai-shek_in_1933.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 238
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Chiang_Kai-shek_in_1933.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 450,
+      "height": 325
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95977617",
+     "tid": "9e4566e0-fbef-11f1-b3c7-62b5e308aa5d",
+     "timestamp": "2026-12-04T13:32:03Z",
+     "description": "中國國民黨及中國共產黨爭取中國大陸的統治權而引發的戰爭",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%9B%BD%E5%85%B1%E5%86%85%E6%88%98"
+      }
+     },
+     "extract": "第一次國共內戰是指中國在1927年至1937年間，由中國國民黨領導的國民政府、國民革命軍與中國共產黨領導的政權和軍隊之間的內戰，在西安事變和平解決、第二次國共合作共同抗日後趨向隱化，以國共摩擦形式存在，中國國民黨稱為剿共或剿匪。中國共產黨稱第二次國內革命戰爭、土地革命戰爭或十年內戰，有时候简称为“二战”。\n",
+     "extract_html": "<p><b>第一次國共內戰</b>是指中國在1927年至1937年間，由中國國民黨領導的國民政府、國民革命軍與中國共產黨領導的政權和軍隊之間的內戰，在西安事變和平解決、第二次國共合作共同抗日後趨向隱化，以國共摩擦形式存在，中國國民黨稱為<b>剿共</b>或<b>剿匪</b>。中國共產黨稱<b>第二次國內革命戰爭</b>、<b>土地革命戰爭</b>或<b>十年內戰</b>，有时候简称为“<b>二战</b>”。\n</p>",
+     "normalizedtitle": "第一次国共内战"
+    }
+   ],
+   "year": 1936
+  },
+  {
+   "text": "中華民國大總統袁世凱宣布更改國號而將隔年訂為洪憲元年，準備就任中華帝國皇帝。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1915年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1915年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2084",
+     "titles": {
+      "canonical": "1915年",
+      "normalized": "1915年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1915年</span></span>"
+     },
+     "pageid": 19533,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95849428",
+     "tid": "ec2f68c0-fe1e-11f1-9155-4ddf1cf228f0",
+     "timestamp": "2026-11-27T01:05:29Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1915%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1915%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1915%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1915%E5%B9%B4"
+      }
+     },
+     "extract": "1915年是一個平年，第一天從星期五開始。\n",
+     "extract_html": "<p><b>1915年</b>是一個平年，第一天從星期五開始。\n</p>",
+     "normalizedtitle": "1915年"
+    },
+    {
+     "type": "standard",
+     "title": "中華民國大總統",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華民國大總統</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q837221",
+     "titles": {
+      "canonical": "中華民國大總統",
+      "normalized": "中華民國大總統",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華民國大總統</span></span>"
+     },
+     "pageid": 70432,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_China_%281912%E2%80%931928%29.svg/langzh-330px-Flag_of_China_%281912%E2%80%931928%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_China_%281912%E2%80%931928%29.svg/langzh-960px-Flag_of_China_%281912%E2%80%931928%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 960,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95074105",
+     "tid": "bf9ab6c0-fe37-11f1-8e2f-a18a492143da",
+     "timestamp": "2026-10-16T00:30:14Z",
+     "description": "1912－1928年中華民國國家元首",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%A4%A7%E7%B8%BD%E7%B5%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%A4%A7%E7%B8%BD%E7%B5%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%A4%A7%E7%B8%BD%E7%B5%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%A4%A7%E7%B8%BD%E7%B5%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%A4%A7%E7%B8%BD%E7%B5%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%A4%A7%E7%B8%BD%E7%B5%B1",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%A4%A7%E7%B8%BD%E7%B5%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E5%A4%A7%E7%B8%BD%E7%B5%B1"
+      }
+     },
+     "extract": "中華民國大總統，簡稱大總統，是中華民國北洋政府時期的國家元首，也是行憲後中華民國總統的前身。\n",
+     "extract_html": "<p><b>中華民國大總統</b>，簡稱<b>大總統</b>，是中華民國北洋政府時期的國家元首，也是行憲後中華民國總統的前身。\n</p>",
+     "normalizedtitle": "中華民國大總統"
+    },
+    {
+     "type": "standard",
+     "title": "袁世凯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">袁世凯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q210329",
+     "titles": {
+      "canonical": "袁世凯",
+      "normalized": "袁世凯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">袁世凯</span></span>"
+     },
+     "pageid": 857,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/YuanShikaiPresidente1915.jpg/330px-YuanShikaiPresidente1915.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 439
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4e/YuanShikaiPresidente1915.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2480,
+      "height": 3296
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96013490",
+     "tid": "9f3a2e90-fd99-11f1-9b02-5041af10c397",
+     "timestamp": "2026-12-07T09:40:29Z",
+     "description": "第一任中华民国大总统",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A2%81%E4%B8%96%E5%87%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%A2%81%E4%B8%96%E5%87%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%A2%81%E4%B8%96%E5%87%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%A2%81%E4%B8%96%E5%87%AF"
+      }
+     },
+     "extract": "袁世凱（1859年9月16日—1916年6月6日），字慰廷、慰庭或慰亭，號容庵，又稱袁宮保、袁大炮、袁老四、袁大帥，因出身河南項城亦被稱為袁項城。曾任清朝直隸總督、军机大臣、内阁總理大臣，第二任中华民国臨時大總統，第一任中华民国大总统等，曾擬任中華帝國皇帝。他也是北洋政府最高領導人、北洋軍首领。\n",
+     "extract_html": "<p><b>袁世凱</b>（1859年9月16日—1916年6月6日），字<b>慰廷</b>、<b>慰庭</b>或<b>慰亭</b>，號<b>容庵</b>，又稱<b>袁宮保</b>、<b>袁大炮</b>、<b>袁老四</b>、<b>袁大帥</b>，因出身河南項城亦被稱為<b>袁項城</b>。曾任清朝直隸總督、军机大臣、内阁總理大臣，第二任中华民国臨時大總統，第一任中华民国大总统等，曾擬任中華帝國皇帝。他也是北洋政府最高領導人、北洋軍首领。\n</p>",
+     "normalizedtitle": "袁世凯"
+    },
+    {
+     "type": "standard",
+     "title": "洪憲",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">洪憲</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q15977848",
+     "titles": {
+      "canonical": "洪憲",
+      "normalized": "洪憲",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">洪憲</span></span>"
+     },
+     "pageid": 83575,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Coin_of_Empire_of_China_A.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 329,
+      "height": 345
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/Coin_of_Empire_of_China_A.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 329,
+      "height": 345
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "85235892",
+     "tid": "464e1960-ff86-11f1-ae07-dc3f0edc002f",
+     "timestamp": "2024-12-08T04:50:56Z",
+     "description": "袁世凯年号",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E6%86%B2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E6%86%B2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E6%86%B2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B4%AA%E6%86%B2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E6%86%B2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B4%AA%E6%86%B2",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E6%86%B2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B4%AA%E6%86%B2"
+      }
+     },
+     "extract": "洪憲（1916年1月1日—3月23日）是袁世凯预备成立的中華帝國之年号。\n",
+     "extract_html": "<p><b>洪憲</b>（1916年1月1日—3月23日）是袁世凯预备成立的中華帝國之年号。\n</p>",
+     "normalizedtitle": "洪憲"
+    },
+    {
+     "type": "standard",
+     "title": "中華帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q175379",
+     "titles": {
+      "canonical": "中華帝國",
+      "normalized": "中華帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中華帝國</span></span>"
+     },
+     "pageid": 65793,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_Empire_of_China_%281915%E2%80%931916%29.svg/langzh-330px-Flag_of_the_Empire_of_China_%281915%E2%80%931916%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_Empire_of_China_%281915%E2%80%931916%29.svg/langzh-1280px-Flag_of_the_Empire_of_China_%281915%E2%80%931916%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 625
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96062522",
+     "tid": "46866770-ff86-11f1-b481-78be12cc00da",
+     "timestamp": "2026-12-11T11:14:01Z",
+     "description": "中國在1915年至1916年由袁世凱籌備但未成的帝國",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E8%8F%AF%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E8%8F%AF%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "中華帝國是1915年12月12日至1916年3月22日间，時任中華民國大總統袁世凯在多重因素影响下预备成立的一个君主立宪制政權。因為袁氏原定年号為「洪宪」，並以1916年為洪憲元年，亦称洪憲帝制。因包括蔡锷領導的護國軍、日本支持的中华革命党以及宗社党的前朝遺老等各方勢力接連挑戰，使中华帝国还未对世界各國宣布成立便以失败收场，而袁世凱在此期間並未正式登基為皇帝，對外則仍以「中華民國」為國號。中華帝國從袁世凯接纳国民代表推戴为皇帝的1915年12月12日起算，「國祚」僅102天，而從改元的1916年1月1日起算更僅82天。\n",
+     "extract_html": "<p><b>中華帝國</b>是1915年12月12日至1916年3月22日间，時任中華民國大總統袁世凯在多重因素影响下预备成立的一个君主立宪制政權。因為袁氏原定年号為「洪宪」，並以1916年為洪憲元年，亦称<b>洪憲帝制</b>。因包括蔡锷領導的護國軍、日本支持的中华革命党以及宗社党的前朝遺老等各方勢力接連挑戰，使中华帝国还未对世界各國宣布成立便以失败收场，而袁世凱在此期間並未正式登基為皇帝，對外則仍以「中華民國」為國號。中華帝國從袁世凯接纳国民代表推戴为皇帝的1915年12月12日起算，「國祚」僅102天，而從改元的1916年1月1日起算更僅82天。\n</p>",
+     "normalizedtitle": "中華帝國"
+    }
+   ],
+   "year": 1915
+  },
+  {
+   "text": "巴西第一個經規劃建設的城市落成，取代歐魯普雷圖成為米納斯吉拉斯州首府。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1897年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1897年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7847",
+     "titles": {
+      "canonical": "1897年",
+      "normalized": "1897年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1897年</span></span>"
+     },
+     "pageid": 15422,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860450",
+     "tid": "8e36b0c0-fb8f-11f1-b142-33f0fd2d87e2",
+     "timestamp": "2026-05-31T01:17:28Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1897%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1897%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1897%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1897%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1897%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1897%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1897%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1897%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1897年"
+    },
+    {
+     "type": "standard",
+     "title": "贝洛奥里藏特",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">贝洛奥里藏特</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q42800",
+     "titles": {
+      "canonical": "贝洛奥里藏特",
+      "normalized": "贝洛奥里藏特",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">贝洛奥里藏特</span></span>"
+     },
+     "pageid": 215493,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Montagem_Belo_Horizonte.jpg/330px-Montagem_Belo_Horizonte.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 550
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Montagem_Belo_Horizonte.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3072,
+      "height": 5120
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95461023",
+     "tid": "a9b791f0-fd35-11f1-a29a-83052eda5a21",
+     "timestamp": "2026-11-08T11:40:09Z",
+     "description": "巴西城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E6%B4%9B%E5%A5%A5%E9%87%8C%E8%97%8F%E7%89%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E6%B4%9B%E5%A5%A5%E9%87%8C%E8%97%8F%E7%89%B9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E6%B4%9B%E5%A5%A5%E9%87%8C%E8%97%8F%E7%89%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B4%9D%E6%B4%9B%E5%A5%A5%E9%87%8C%E8%97%8F%E7%89%B9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E6%B4%9B%E5%A5%A5%E9%87%8C%E8%97%8F%E7%89%B9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B4%9D%E6%B4%9B%E5%A5%A5%E9%87%8C%E8%97%8F%E7%89%B9",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E6%B4%9B%E5%A5%A5%E9%87%8C%E8%97%8F%E7%89%B9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B4%9D%E6%B4%9B%E5%A5%A5%E9%87%8C%E8%97%8F%E7%89%B9"
+      }
+     },
+     "extract": "贝洛奥里藏特，也称作美景市、比路贺利桑特，位于巴西东南部，是巴西第六大城市，人口約210萬，面積334平方公里，米纳斯吉拉斯州政府所在地，是该州的政治、经济、文化中心。该市的冶金、宝石加工、汽车制造、纺织、食品等工業較為發達。\n",
+     "extract_html": "<p><b>贝洛奥里藏特</b>，也称作<b>美景市、比路贺利桑特</b>，位于巴西东南部，是巴西第六大城市，人口約210萬，面積334平方公里，米纳斯吉拉斯州政府所在地，是该州的政治、经济、文化中心。该市的冶金、宝石加工、汽车制造、纺织、食品等工業較為發達。\n</p>",
+     "normalizedtitle": "贝洛奥里藏特"
+    },
+    {
+     "type": "standard",
+     "title": "米纳斯吉拉斯州",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">米纳斯吉拉斯州</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q39109",
+     "titles": {
+      "canonical": "米纳斯吉拉斯州",
+      "normalized": "米纳斯吉拉斯州",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">米纳斯吉拉斯州</span></span>"
+     },
+     "pageid": 221000,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Brazil_State_MinasGerais.svg/langzh-330px-Brazil_State_MinasGerais.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 323
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Brazil_State_MinasGerais.svg/langzh-960px-Brazil_State_MinasGerais.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 702,
+      "height": 687
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91743001",
+     "tid": "c443ded0-fdbb-11f1-b007-5c7e0bdfc515",
+     "timestamp": "2026-03-03T05:01:03Z",
+     "description": "巴西第一级行政区划",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E7%BA%B3%E6%96%AF%E5%90%89%E6%8B%89%E6%96%AF%E5%B7%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E7%BA%B3%E6%96%AF%E5%90%89%E6%8B%89%E6%96%AF%E5%B7%9E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E7%BA%B3%E6%96%AF%E5%90%89%E6%8B%89%E6%96%AF%E5%B7%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B1%B3%E7%BA%B3%E6%96%AF%E5%90%89%E6%8B%89%E6%96%AF%E5%B7%9E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E7%BA%B3%E6%96%AF%E5%90%89%E6%8B%89%E6%96%AF%E5%B7%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%B1%B3%E7%BA%B3%E6%96%AF%E5%90%89%E6%8B%89%E6%96%AF%E5%B7%9E",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E7%BA%B3%E6%96%AF%E5%90%89%E6%8B%89%E6%96%AF%E5%B7%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B1%B3%E7%BA%B3%E6%96%AF%E5%90%89%E6%8B%89%E6%96%AF%E5%B7%9E"
+      }
+     },
+     "extract": "米纳斯吉拉斯州 是巴西东南部一个州，人口约两千万。是巴西第二人口大州，国内生产总值也排名全国第三。该州以山、瀑布、历史名城、宝石，以及盛产铁等金属而著称。\n",
+     "extract_html": "<p><b>米纳斯吉拉斯州</b> 是巴西东南部一个州，人口约两千万。是巴西第二人口大州，国内生产总值也排名全国第三。该州以山、瀑布、历史名城、宝石，以及盛产铁等金属而著称。\n</p>",
+     "normalizedtitle": "米纳斯吉拉斯州"
+    }
+   ],
+   "year": 1897
+  }
+ ]
+}

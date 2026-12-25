@@ -1,0 +1,968 @@
+{
+ "selected": [
+  {
+   "text": "世界衛生組織聘僱的科學家宣布各地天花（圖）已經絕跡，為唯一一種人為撲滅的感染疾病。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1979年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1979年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2484",
+     "titles": {
+      "canonical": "1979年",
+      "normalized": "1979年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1979年</span></span>"
+     },
+     "pageid": 26283,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95437383",
+     "tid": "29a61f50-fdca-11f1-99a2-53d1c0ad43f3",
+     "timestamp": "2026-11-07T05:24:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1979%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1979%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1979%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1979%E5%B9%B4"
+      }
+     },
+     "extract": "1979年是一個平年，第一天是星期一。联合国教科文组织将本年定为国际儿童年。\n",
+     "extract_html": "<p><b>1979年</b>是一個平年，第一天是星期一。联合国教科文组织将本年定为国际儿童年。\n</p>",
+     "normalizedtitle": "1979年"
+    },
+    {
+     "type": "standard",
+     "title": "世界卫生组织",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">世界卫生组织</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7817",
+     "titles": {
+      "canonical": "世界卫生组织",
+      "normalized": "世界卫生组织",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">世界卫生组织</span></span>"
+     },
+     "pageid": 1348,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg/330px-World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 226
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/60/World_Health_Organisation_headquarters%2C_Geneva%2C_north_and_west_sides_2007.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2583,
+      "height": 1772
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95997611",
+     "tid": "07efbd00-ff4e-11f1-b191-abb8578d3649",
+     "timestamp": "2026-12-06T04:29:44Z",
+     "description": "聯合國系統內負責國際公共衛生事務的機構",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%96%E7%95%8C%E5%8D%AB%E7%94%9F%E7%BB%84%E7%BB%87"
+      }
+     },
+     "extract": "世界衛生組織，中文簡稱为世衛組織或世衛，是联合国专门机构之一，為世界最大的政府間公共衛生組織，總部設於瑞士日內瓦。根據《世界卫生组织组织法》，世界衛生組織的宗旨是「使世界各地的人們盡可能獲得高水準的健康」。該組織对健康的定義為“身體、精神及社會生活中的完美狀態”。世界衛生組織的主要職能包括：促進流行病和地方病的防治；提供和改進公共衛生，疾病醫療和有關事項的教學與訓練；推動確定生物製品的國際標準。截至2026年，世界衛生組織共有192個成員國。\n",
+     "extract_html": "<p><b>世界衛生組織</b>，中文簡稱为<b>世衛組織</b>或<b>世衛</b>，是联合国专门机构之一，為世界最大的政府間公共衛生組織，總部設於瑞士日內瓦。根據《世界卫生组织组织法》，世界衛生組織的宗旨是「使世界各地的人們盡可能獲得高水準的健康」。該組織对健康的定義為“身體、精神及社會生活中的完美狀態”。世界衛生組織的主要職能包括：促進流行病和地方病的防治；提供和改進公共衛生，疾病<span class=\"mw-disambig\">醫療</span>和有關事項的教學與訓練；推動確定生物製品的國際標準。截至2026年，世界衛生組織共有192個成員國。\n</p>",
+     "normalizedtitle": "世界卫生组织"
+    },
+    {
+     "type": "standard",
+     "title": "天花",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天花</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q12214",
+     "titles": {
+      "canonical": "天花",
+      "normalized": "天花",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天花</span></span>"
+     },
+     "pageid": 1382,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Child_with_Smallpox_Bangladesh.jpg/330px-Child_with_Smallpox_Bangladesh.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 503
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/66/Child_with_Smallpox_Bangladesh.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1995,
+      "height": 3040
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95510537",
+     "tid": "d3aa4250-ff60-11f1-9c87-81bb5949eac9",
+     "timestamp": "2026-11-10T13:46:28Z",
+     "description": "天花病毒引起的傳染病",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E8%8A%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E8%8A%B1?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E8%8A%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E8%8A%B1"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E8%8A%B1",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A9%E8%8A%B1",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E8%8A%B1?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E8%8A%B1"
+      }
+     },
+     "extract": "天花，又稱痘瘡、痘病、天然痘，特指人痘，是由天花病毒所致的急性接触性烈性人類傳染病，临床表现为严重的毒血症和皮肤损害，各种皮疹（斑疹、丘疹、疱疹和脓疱疹）同时存在，皮疹结痂后留有瘢痕。\n",
+     "extract_html": "<p><b>天花</b>，又稱<b>痘瘡</b>、<b>痘病</b>、<b>天然痘</b>，特指人痘，是由天花病毒所致的急性接触性烈性人類傳染病，临床表现为严重的毒血症和皮肤损害，各种皮疹（斑疹、丘疹、疱疹和脓疱疹）同时存在，皮疹结痂后留有瘢痕。\n</p>",
+     "normalizedtitle": "天花"
+    },
+    {
+     "type": "standard",
+     "title": "感染",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">感染</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q166231",
+     "titles": {
+      "canonical": "感染",
+      "normalized": "感染",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">感染</span></span>"
+     },
+     "pageid": 462935,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Malaria.jpg/330px-Malaria.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Malaria.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 650,
+      "height": 650
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95585277",
+     "tid": "bcd003e0-ff7d-11f1-814c-1bb96be3a347",
+     "timestamp": "2026-11-14T06:28:06Z",
+     "description": "致病生物入侵宿主并在体内繁殖的病理现象",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%84%9F%E6%9F%93",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%84%9F%E6%9F%93?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%84%9F%E6%9F%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%84%9F%E6%9F%93"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%84%9F%E6%9F%93",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%84%9F%E6%9F%93",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%84%9F%E6%9F%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%84%9F%E6%9F%93"
+      }
+     },
+     "extract": "感染 指的是疾病的病原體侵入生物的組織後，開始繁殖，以及宿主的組織對這些病原體及病原體產生毒素的反應。感染性疾病 是由感染而引起的疾病。\n",
+     "extract_html": "<p><b>感染</b> 指的是疾病的病原體侵入生物的組織後，開始繁殖，以及宿主的組織對這些病原體及病原體產生毒素的反應。感染性疾病 是由感染而引起的疾病。\n</p>",
+     "normalizedtitle": "感染"
+    }
+   ],
+   "year": 1979
+  },
+  {
+   "text": "美國發明家道格拉斯·恩格爾巴特首次公開演示、、等設計。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1968年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1968年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2644",
+     "titles": {
+      "canonical": "1968年",
+      "normalized": "1968年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1968年</span></span>"
+     },
+     "pageid": 31080,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95635210",
+     "tid": "c4cc9b50-fec2-11f1-8353-9e6c0935845a",
+     "timestamp": "2026-11-16T13:42:03Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1968%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1968%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1968%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1968%E5%B9%B4"
+      }
+     },
+     "extract": "1968年是一个闰年，第一天从星期一开始。\n",
+     "extract_html": "<p><b>1968年</b>是一个闰年，第一天从星期一开始。\n</p>",
+     "normalizedtitle": "1968年"
+    },
+    {
+     "type": "standard",
+     "title": "所有演示之母",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">所有演示之母</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3521932",
+     "titles": {
+      "canonical": "所有演示之母",
+      "normalized": "所有演示之母",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">所有演示之母</span></span>"
+     },
+     "pageid": 6392343,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/SRI_Douglas_Engelbart_1968.jpg/330px-SRI_Douglas_Engelbart_1968.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 453
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/04/SRI_Douglas_Engelbart_1968.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 823
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90552215",
+     "tid": "0ef10e20-fddb-11f1-8f6f-c3c86cdb3235",
+     "timestamp": "2025-12-07T06:28:45Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%89%80%E6%9C%89%E6%BC%94%E7%A4%BA%E4%B9%8B%E6%AF%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%89%80%E6%9C%89%E6%BC%94%E7%A4%BA%E4%B9%8B%E6%AF%8D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%89%80%E6%9C%89%E6%BC%94%E7%A4%BA%E4%B9%8B%E6%AF%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%89%80%E6%9C%89%E6%BC%94%E7%A4%BA%E4%B9%8B%E6%AF%8D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%89%80%E6%9C%89%E6%BC%94%E7%A4%BA%E4%B9%8B%E6%AF%8D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%89%80%E6%9C%89%E6%BC%94%E7%A4%BA%E4%B9%8B%E6%AF%8D",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%89%80%E6%9C%89%E6%BC%94%E7%A4%BA%E4%B9%8B%E6%AF%8D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%89%80%E6%9C%89%E6%BC%94%E7%A4%BA%E4%B9%8B%E6%AF%8D"
+      }
+     },
+     "extract": "所有演示之母 是一场于1968年12月9日由扩增研究中心在当年的旧金山秋季联合计算机会议上所进行的计算机演示，演示由扩增研究中心的创办者，美国计算机科学家道格拉斯·恩格尔巴特主持，他在这场演示中展示了扩增研究中心的一系列研究成果，这场演示对于计算机发展史来说具有里程碑意义，故而被后人称为“所有演示之母”\n",
+     "extract_html": "<p><b>所有演示之母</b> 是一场于1968年12月9日由扩增研究中心在当年的旧金山秋季联合计算机会议上所进行的计算机演示，演示由扩增研究中心的创办者，美国计算机科学家道格拉斯·恩格尔巴特主持，他在这场演示中展示了扩增研究中心的一系列研究成果，这场演示对于计算机发展史来说具有里程碑意义，故而被后人称为“所有演示之母”\n</p>",
+     "normalizedtitle": "所有演示之母"
+    },
+    {
+     "type": "standard",
+     "title": "鼠标",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">鼠标</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7987",
+     "titles": {
+      "canonical": "鼠标",
+      "normalized": "鼠标",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">鼠标</span></span>"
+     },
+     "pageid": 9342,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/3-Tasten-Maus_Microsoft.jpg/330px-3-Tasten-Maus_Microsoft.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 289
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/22/3-Tasten-Maus_Microsoft.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 701
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94347158",
+     "tid": "70e23a50-fec6-11f1-b3f4-ccdadff98eaa",
+     "timestamp": "2026-09-14T00:46:13Z",
+     "description": "电脑输入设备",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BC%A0%E6%A0%87",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%BC%A0%E6%A0%87?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BC%A0%E6%A0%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BC%A0%E6%A0%87"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BC%A0%E6%A0%87",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%BC%A0%E6%A0%87",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BC%A0%E6%A0%87?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BC%A0%E6%A0%87"
+      }
+     },
+     "extract": "滑鼠，是一种電腦使用的定点输入设备，可以对屏幕上的游标进行定位，并通过按键和滚轮装置对游标所经过位置的屏幕元素进行操作。滑鼠的鼻祖於1968年出现。美国科学家道格拉斯·恩格尔巴特在加利福尼亚制作了第一個滑鼠。\n",
+     "extract_html": "<p><b>滑鼠</b>，是一种電腦使用的定点输入设备，可以对屏幕上的游标进行定位，并通过按键和滚轮装置对游标所经过位置的屏幕元素进行操作。滑鼠的鼻祖於1968年出现。美国科学家道格拉斯·恩格尔巴特在加利福尼亚制作了第一個滑鼠。\n</p>",
+     "normalizedtitle": "鼠标"
+    },
+    {
+     "type": "standard",
+     "title": "超文本",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">超文本</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q93241",
+     "titles": {
+      "canonical": "超文本",
+      "normalized": "超文本",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">超文本</span></span>"
+     },
+     "pageid": 3498,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Sistema_hipertextual.jpg/330px-Sistema_hipertextual.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 217
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/41/Sistema_hipertextual.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 497,
+      "height": 327
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93789385",
+     "tid": "d318ee40-fd30-11f1-a854-6f4328a75d25",
+     "timestamp": "2026-08-06T07:58:20Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B6%85%E6%96%87%E6%9C%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%B6%85%E6%96%87%E6%9C%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B6%85%E6%96%87%E6%9C%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B6%85%E6%96%87%E6%9C%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%B6%85%E6%96%87%E6%9C%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%B6%85%E6%96%87%E6%9C%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%B6%85%E6%96%87%E6%9C%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%B6%85%E6%96%87%E6%9C%AC"
+      }
+     },
+     "extract": "超文本 是一種可以顯示在電腦顯示器或其他電子裝置上的文本，普遍以电子文档的方式存在，其中的超文本包含有可以链接到其他文件/檔案頁面的超链接，允许从当前阅读的文字直接切换到超链接所指向的所有文字。\n",
+     "extract_html": "<p><b>超文本</b> 是一種可以顯示在電腦顯示器或其他電子裝置上的文本，普遍以电子文档的方式存在，其中的超文本包含有可以链接到其他文件/檔案頁面的超链接，允许从当前阅读的文字直接切换到超链接所指向的所有文字。\n</p>",
+     "normalizedtitle": "超文本"
+    },
+    {
+     "type": "standard",
+     "title": "图形用户界面",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">图形用户界面</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q782543",
+     "titles": {
+      "canonical": "图形用户界面",
+      "normalized": "图形用户界面",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">图形用户界面</span></span>"
+     },
+     "pageid": 12441,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/KDE_4.png/330px-KDE_4.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 206
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/54/KDE_4.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1280,
+      "height": 800
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95252906",
+     "tid": "70571150-fec6-11f1-ad09-536c0301fab0",
+     "timestamp": "2026-10-25T06:14:38Z",
+     "description": "提供用户与计算机通信的硬件或软件。",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%BD%A2%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%BD%A2%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%BD%A2%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%BE%E5%BD%A2%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%BD%A2%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9B%BE%E5%BD%A2%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%BD%A2%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9B%BE%E5%BD%A2%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2"
+      }
+     },
+     "extract": "图形用户界面 是指采用图形方式显示的计算机操作用戶介面。与早期计算机使用的命令行界面相比，除了降低使用者的操作負擔之外，對於新使用者而言，图形界面对于用户来说在视觉上更易于接受，學習成本大幅下降，也讓電腦的大眾化得以實現。\n",
+     "extract_html": "<p><b>图形用户界面</b> 是指采用图形方式显示的计算机操作用戶介面。与早期计算机使用的命令行界面相比，除了降低使用者的操作負擔之外，對於新使用者而言，图形界面对于用户来说在视觉上更易于接受，學習成本大幅下降，也讓電腦的大眾化得以實現。\n</p>",
+     "normalizedtitle": "图形用户界面"
+    }
+   ],
+   "year": 1968
+  },
+  {
+   "text": "在紐倫堡審判結束後，美國軍事法院針對涉嫌參與納粹人體實驗的醫生展開審判。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1946年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18610",
+     "titles": {
+      "canonical": "1946年",
+      "normalized": "1946年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1946年</span></span>"
+     },
+     "pageid": 24956,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860629",
+     "tid": "905376a0-fe4a-11f1-8b6d-d7d4829beea5",
+     "timestamp": "2026-05-31T01:35:28Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1946%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1946%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1946%E5%B9%B4"
+      }
+     },
+     "extract": "1946年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1946年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1946年"
+    },
+    {
+     "type": "standard",
+     "title": "纽伦堡审判",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">纽伦堡审判</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q80130",
+     "titles": {
+      "canonical": "纽伦堡审判",
+      "normalized": "纽伦堡审判",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">纽伦堡审判</span></span>"
+     },
+     "pageid": 171736,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Color_photograph_of_judges%27_bench_at_IMT.jpg/330px-Color_photograph_of_judges%27_bench_at_IMT.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 252
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Color_photograph_of_judges%27_bench_at_IMT.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2224,
+      "height": 1696
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94156686",
+     "tid": "ee983370-fd02-11f1-8a77-ef3bf358ca34",
+     "timestamp": "2026-09-02T11:28:05Z",
+     "description": "二戰後成立的國際軍事法庭",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BA%BD%E4%BC%A6%E5%A0%A1%E5%AE%A1%E5%88%A4"
+      }
+     },
+     "extract": "紐倫堡審判，亦稱紐倫堡大審，全名為國際軍事法庭對主要戰犯的審判，是1945年第二次世界大戰結束後，同盟國針對納粹德國所舉行的審判納粹德國在戰爭期間策劃並實施對歐洲其他國家的侵略、以及對這些國家的公民暴行而特設的軍事法庭。\n",
+     "extract_html": "<p><b>紐倫堡審判</b>，亦稱<b>紐倫堡大審</b>，全名為<b>國際軍事法庭對主要戰犯的審判</b>，是1945年第二次世界大戰結束後，同盟國針對納粹德國所舉行的審判納粹德國在戰爭期間策劃並實施對歐洲其他國家的侵略、以及對這些國家的公民暴行而特設的軍事法庭。\n</p>",
+     "normalizedtitle": "纽伦堡审判"
+    },
+    {
+     "type": "standard",
+     "title": "納粹人體實驗",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">納粹人體實驗</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q31896",
+     "titles": {
+      "canonical": "納粹人體實驗",
+      "normalized": "納粹人體實驗",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">納粹人體實驗</span></span>"
+     },
+     "pageid": 3229344,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bundesarchiv_Bild_183-N0827-318%2C_KZ_Auschwitz%2C_Ankunft_ungarischer_Juden.jpg/330px-Bundesarchiv_Bild_183-N0827-318%2C_KZ_Auschwitz%2C_Ankunft_ungarischer_Juden.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 250
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bundesarchiv_Bild_183-N0827-318%2C_KZ_Auschwitz%2C_Ankunft_ungarischer_Juden.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2253,
+      "height": 1707
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95250377",
+     "tid": "e09f48c0-fe75-11f1-9891-4da841362b18",
+     "timestamp": "2026-10-25T03:44:14Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E4%BA%BA%E9%AB%94%E5%AF%A6%E9%A9%97",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E4%BA%BA%E9%AB%94%E5%AF%A6%E9%A9%97?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E4%BA%BA%E9%AB%94%E5%AF%A6%E9%A9%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B4%8D%E7%B2%B9%E4%BA%BA%E9%AB%94%E5%AF%A6%E9%A9%97"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E4%BA%BA%E9%AB%94%E5%AF%A6%E9%A9%97",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%B4%8D%E7%B2%B9%E4%BA%BA%E9%AB%94%E5%AF%A6%E9%A9%97",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9%E4%BA%BA%E9%AB%94%E5%AF%A6%E9%A9%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%B4%8D%E7%B2%B9%E4%BA%BA%E9%AB%94%E5%AF%A6%E9%A9%97"
+      }
+     },
+     "extract": "納粹人體實驗是納粹德國在第二次世界大戰期間利用大量囚犯進行的一系列不人道的人體試驗。囚犯主要來自歐洲各地的猶太人，包括猶太兒童，亦有部份吉卜賽人、蘇聯戰俘和非猶太裔德國的殘疾人士。這些人體試驗在主要是在20世紀40年代初的納粹集中營裏進行。囚犯被迫參加實驗，相關實驗導致大量死亡、毀容或永久殘疾，被視為醫療折磨的例子。奧斯威辛集中營和其他集中營在親衛隊的首席精神病學家愛德華·維爾特指導下，選定囚犯進行各種危險實驗，以幫助德國軍人開發新式武器、尋找使受傷軍事人員復原的方法，並推動第三帝國的種族思想。\n",
+     "extract_html": "<p><b>納粹人體實驗</b>是納粹德國在第二次世界大戰期間利用大量囚犯進行的一系列不人道的人體試驗。囚犯主要來自歐洲各地的猶太人，包括猶太兒童，亦有部份吉卜賽人、蘇聯戰俘和非猶太裔德國的殘疾人士。這些人體試驗在主要是在20世紀40年代初的納粹集中營裏進行。囚犯被迫參加實驗，相關實驗導致大量死亡、毀容或永久殘疾，被視為醫療折磨的例子。奧斯威辛集中營和其他集中營在親衛隊的首席精神病學家<span class=\"ilh-all\"><span class=\"ilh-page\">愛德華·維爾特</span></span>指導下，選定囚犯進行各種危險實驗，以幫助德國軍人開發新式武器、尋找使受傷軍事人員復原的方法，並推動第三帝國的種族思想。\n</p>",
+     "normalizedtitle": "納粹人體實驗"
+    },
+    {
+     "type": "standard",
+     "title": "醫生審判",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">醫生審判</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q160721",
+     "titles": {
+      "canonical": "醫生審判",
+      "normalized": "醫生審判",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">醫生審判</span></span>"
+     },
+     "pageid": 5540662,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Karl-Brandt.jpg/330px-Karl-Brandt.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 264
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Karl-Brandt.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1392,
+      "height": 1112
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94487234",
+     "tid": "14ebab90-ff03-11f1-a30a-6a5a9c36d132",
+     "timestamp": "2026-09-22T00:02:54Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%86%AB%E7%94%9F%E5%AF%A9%E5%88%A4",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%86%AB%E7%94%9F%E5%AF%A9%E5%88%A4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%86%AB%E7%94%9F%E5%AF%A9%E5%88%A4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%86%AB%E7%94%9F%E5%AF%A9%E5%88%A4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%86%AB%E7%94%9F%E5%AF%A9%E5%88%A4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%86%AB%E7%94%9F%E5%AF%A9%E5%88%A4",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%86%AB%E7%94%9F%E5%AF%A9%E5%88%A4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%86%AB%E7%94%9F%E5%AF%A9%E5%88%A4"
+      }
+     },
+     "extract": "醫生審判，正式案號為美利堅合眾國訴卡爾·勃蘭特等人案 是第二次世界大戰結束後，於德國紐倫堡舉行的12場軍事審判中的第一場，原告在名義上由美國聯邦政府擔任（實際上亦由美國主導），被告為23位前納粹德國醫療從業人員，被以戰爭罪起訴。該場審判在紐倫堡審判後召開軍事法庭進行審理，因此與其他審判合稱為「紐倫堡後續審判」，正式名稱為「紐倫堡軍事法庭戰爭罪行審判」。\n",
+     "extract_html": "<p><b>醫生審判</b>，正式案號為<b>美利堅合眾國訴卡爾·勃蘭特等人案</b> 是第二次世界大戰結束後，於德國紐倫堡舉行的12場軍事審判中的第一場，原告在名義上由美國聯邦政府擔任（實際上亦由美國主導），被告為23位前納粹德國醫療從業人員，被以戰爭罪起訴。該場審判在紐倫堡審判後召開軍事法庭進行審理，因此與其他審判合稱為「紐倫堡後續審判」，正式名稱為「紐倫堡軍事法庭戰爭罪行審判」。\n</p>",
+     "normalizedtitle": "醫生審判"
+    }
+   ],
+   "year": 1946
+  },
+  {
+   "text": "在中共北平临时市委的领导下，北平各界学生发起了要求“停止攘外必先安内、一致对外抗日”的学生运动。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1935年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1935年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18658",
+     "titles": {
+      "canonical": "1935年",
+      "normalized": "1935年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1935年</span></span>"
+     },
+     "pageid": 36582,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96000579",
+     "tid": "af117f20-fa16-11f1-9858-ff5fb0369f77",
+     "timestamp": "2026-12-06T08:49:53Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1935%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1935%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1935%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1935%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1935%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1935%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1935%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1935%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1935年"
+    },
+    {
+     "type": "standard",
+     "title": "中国共产党北京市委员会",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国共产党北京市委员会</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q10873187",
+     "titles": {
+      "canonical": "中国共产党北京市委员会",
+      "normalized": "中国共产党北京市委员会",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国共产党北京市委员会</span></span>"
+     },
+     "pageid": 1355631,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Beijing_Municipal_Committee_of_the_CPC_%2820210930151128%29.jpg/330px-Beijing_Municipal_Committee_of_the_CPC_%2820210930151128%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Beijing_Municipal_Committee_of_the_CPC_%2820210930151128%29.jpg/3840px-Beijing_Municipal_Committee_of_the_CPC_%2820210930151128%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 6807,
+      "height": 4538
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96213300",
+     "tid": "39f4e0d0-ff8c-11f1-b0a1-f4bbcd72550c",
+     "timestamp": "2026-12-24T03:27:24Z",
+     "description": "中国共产党地方领导机关",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 39.89963,
+      "lon": 116.71869
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%91%98%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%91%98%E4%BC%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%91%98%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%91%98%E4%BC%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%91%98%E4%BC%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%91%98%E4%BC%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%91%98%E4%BC%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A%E5%8C%97%E4%BA%AC%E5%B8%82%E5%A7%94%E5%91%98%E4%BC%9A"
+      }
+     },
+     "extract": "中国共产党北京市委员会，简称中共北京市委，是中国共产党在北京市的领导机关，由中国共产党北京市代表大会选举产生，并在代表大会闭会期间，执行中国共产党中央委员会的指示和中国共产党北京市代表大会的决议，领导北京市的党务工作，并定期向中国共产党中央委员会报告工作。目前，中共中央政治局委员尹力兼任该委员会书记，殷勇担任该委员会副书记。\n",
+     "extract_html": "<p><b>中国共产党北京市委员会</b>，简称<b>中共北京市委</b>，是中国共产党在北京市的领导机关，由中国共产党北京市代表大会选举产生，并在代表大会闭会期间，执行中国共产党中央委员会的指示和中国共产党北京市代表大会的决议，领导北京市的党务工作，并定期向中国共产党中央委员会报告工作。目前，中共中央政治局委员尹力兼任该委员会书记，殷勇担任该委员会副书记。\n</p>",
+     "normalizedtitle": "中国共产党北京市委员会"
+    },
+    {
+     "type": "standard",
+     "title": "一二·九运动",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">一二·九运动</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q697547",
+     "titles": {
+      "canonical": "一二·九运动",
+      "normalized": "一二·九运动",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">一二·九运动</span></span>"
+     },
+     "pageid": 39526,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/Beijing-1935.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 240
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/Beijing-1935.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 240
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91838481",
+     "tid": "34cbeab0-fdf5-11f1-93f9-16f2b851f691",
+     "timestamp": "2026-03-11T01:30:28Z",
+     "description": "历史上由中共所发动的学生运动",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BA%8C%C2%B7%E4%B9%9D%E8%BF%90%E5%8A%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BA%8C%C2%B7%E4%B9%9D%E8%BF%90%E5%8A%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BA%8C%C2%B7%E4%B9%9D%E8%BF%90%E5%8A%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%80%E4%BA%8C%C2%B7%E4%B9%9D%E8%BF%90%E5%8A%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BA%8C%C2%B7%E4%B9%9D%E8%BF%90%E5%8A%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%80%E4%BA%8C%C2%B7%E4%B9%9D%E8%BF%90%E5%8A%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%80%E4%BA%8C%C2%B7%E4%B9%9D%E8%BF%90%E5%8A%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%80%E4%BA%8C%C2%B7%E4%B9%9D%E8%BF%90%E5%8A%A8"
+      }
+     },
+     "extract": "一二·九运动，指1935年12月9日由中共北平临时市委的彭涛等人通过「北平大中学校抗日救国学生联合会」（简称“北平学联”）发动的要求“停止攘外必先安内、一致对外抗日”的学生运动。中共對之定性為抗日民主運動、爱国民主运动、抗日救亡运动。是中國學生運動史重要一頁。\n",
+     "extract_html": "<p><b>一二·九运动</b>，指1935年12月9日由中共北平临时市委的彭涛等人通过「北平大中学校抗日救国学生联合会」（简称“北平学联”）发动的要求“停止攘外必先安内、一致对外抗日”的学生运动。中共對之定性為抗日民主運動、爱国民主运动、抗日救亡运动。是中國學生運動史重要一頁。\n</p>",
+     "normalizedtitle": "一二·九运动"
+    }
+   ],
+   "year": 1935
+  },
+  {
+   "text": "教宗頒布諭令，於比利時創建天主教魯汶大學，為世界現存最古老的天主教大學。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1425年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1425年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6283",
+     "titles": {
+      "canonical": "1425年",
+      "normalized": "1425年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1425年</span></span>"
+     },
+     "pageid": 14945,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92854800",
+     "tid": "7905f880-fdad-11f1-acc7-fb6bba2d7cc0",
+     "timestamp": "2026-05-30T12:09:52Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1425%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1425%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1425%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1425%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1425%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1425%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1425%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1425%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1425年"
+    },
+    {
+     "type": "standard",
+     "title": "教宗",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">教宗</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q19546",
+     "titles": {
+      "canonical": "教宗",
+      "normalized": "教宗",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">教宗</span></span>"
+     },
+     "pageid": 5836,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Emblem_of_the_Holy_See_usual.svg/langzh-330px-Emblem_of_the_Holy_See_usual.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 449
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Emblem_of_the_Holy_See_usual.svg/langzh-960px-Emblem_of_the_Holy_See_usual.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 675,
+      "height": 918
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95704268",
+     "tid": "7133a350-ff42-11f1-9b5a-f9039cc55adc",
+     "timestamp": "2026-11-19T17:47:24Z",
+     "description": "全世界天主教會的領袖",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%99%E5%AE%97"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%95%99%E5%AE%97",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%95%99%E5%AE%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%95%99%E5%AE%97"
+      }
+     },
+     "extract": "教宗，又称教皇，是羅馬主教，為普世天主教會的最高領袖、以及梵蒂岡城國國家元首，在天主教會傳統上認為是耶穌十二宗徒之長聖伯多祿权柄的继承人，被天主教会视为“基督在世之代表”。根據現行宗座宪章，教宗由符合資格的樞機透過秘密會議选举產生，通常终身任职。其主教座，即聖座，為普世天主教會的最高领导机构，在國際社會擁有特別的主權地位。現任（第267任）教宗是良十四世，於2025年5月8日當選。\n",
+     "extract_html": "<p><b>教宗</b>，又称<b>教皇</b>，是羅馬主教，為普世天主教會的最高領袖、以及梵蒂岡城國國家元首，在天主教會傳統上認為是耶穌十二宗徒之長聖伯多祿权柄的继承人，被天主教会视为“<span class=\"ilh-all\"><span class=\"ilh-page\">基督在世之代表</span></span>”。根據現行宗座宪章，教宗由符合資格的樞機透過秘密會議选举產生，通常终身任职。其主教座，即聖座，為普世天主教會的最高领导机构，在國際社會擁有特別的主權地位。現任（第267任）教宗是良十四世，於2025年5月8日當選。\n</p>",
+     "normalizedtitle": "教宗"
+    },
+    {
+     "type": "standard",
+     "title": "瑪定五世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">瑪定五世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q169612",
+     "titles": {
+      "canonical": "瑪定五世",
+      "normalized": "瑪定五世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">瑪定五世</span></span>"
+     },
+     "pageid": 192961,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Papa_Martino_V.jpg/330px-Papa_Martino_V.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 408
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/05/Papa_Martino_V.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1772,
+      "height": 2191
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93512917",
+     "tid": "6ff1eb10-febf-11f1-b5a4-8a0df05818b4",
+     "timestamp": "2026-07-17T07:00:50Z",
+     "description": "天主教會第206任教宗",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%91%AA%E5%AE%9A%E4%BA%94%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%91%AA%E5%AE%9A%E4%BA%94%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%91%AA%E5%AE%9A%E4%BA%94%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%91%AA%E5%AE%9A%E4%BA%94%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%91%AA%E5%AE%9A%E4%BA%94%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%91%AA%E5%AE%9A%E4%BA%94%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%91%AA%E5%AE%9A%E4%BA%94%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%91%AA%E5%AE%9A%E4%BA%94%E4%B8%96"
+      }
+     },
+     "extract": "瑪定五世 原名奧多內·科隆納，1417年11月11日當選教宗，同年11月21日即位至1431年2月20日為止。他属于著名的科隆納家族，于1417年的聖馬蒂諾日被選為教宗，並曾在任內的1425年舉行過禧年慶典。\n",
+     "extract_html": "<p><b>瑪定五世</b> 原名<b>奧多內·科隆納</b>，1417年11月11日當選教宗，同年11月21日即位至1431年2月20日為止。他属于著名的科隆納家族，于1417年的聖馬蒂諾日被選為教宗，並曾在任內的1425年舉行過禧年慶典。\n</p>",
+     "normalizedtitle": "瑪定五世"
+    },
+    {
+     "type": "standard",
+     "title": "天主教大學",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天主教大學</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q557206",
+     "titles": {
+      "canonical": "天主教大學",
+      "normalized": "天主教大學",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">天主教大學</span></span>"
+     },
+     "pageid": 386187,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94645328",
+     "tid": "e79a9860-fe60-11f1-a6dc-dd27b7361c4f",
+     "timestamp": "2026-09-29T13:55:27Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A4%A7%E5%AD%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A4%A7%E5%AD%B8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A4%A7%E5%AD%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A4%A7%E5%AD%B8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A4%A7%E5%AD%B8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A4%A7%E5%AD%B8",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A4%A7%E5%AD%B8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A4%A9%E4%B8%BB%E6%95%99%E5%A4%A7%E5%AD%B8"
+      }
+     },
+     "extract": "天主教大學，又稱公教大學，是指由天主教會創辦與經營的大學。根據《天主教法典》第808條，一所大學必須經教會主管當局（一般指聖座）的同意，才能冠上「天主教大學」這個名稱，即使該大學是由天主教會屬下單位所興辦亦同。\n",
+     "extract_html": "<p><b>天主教大學</b>，又稱<b>公教大學</b>，是指由天主教會創辦與經營的大學。根據《天主教法典》第808條，一所大學必須經教會主管當局（一般指聖座）的同意，才能冠上「天主教大學」這個名稱，即使該大學是由天主教會屬下單位所興辦亦同。\n</p>",
+     "normalizedtitle": "天主教大學"
+    }
+   ],
+   "year": 1425
+  }
+ ]
+}

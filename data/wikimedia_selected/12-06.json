@@ -1,0 +1,916 @@
+{
+ "selected": [
+  {
+   "text": "蘇聯與匈牙利於奧運水球爆發嚴重肢體衝突，最終由匈牙利以4比0獲勝。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1956年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1956年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5221",
+     "titles": {
+      "canonical": "1956年",
+      "normalized": "1956年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1956年</span></span>"
+     },
+     "pageid": 5214,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95362527",
+     "tid": "1fd88150-fe99-11f1-a1e2-9c9a7d109981",
+     "timestamp": "2026-11-01T10:36:30Z",
+     "description": "1950年代的第7个年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1956%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1956%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1956%E5%B9%B4"
+      }
+     },
+     "extract": "1956年是一個閏年，第一天是星期日。\n",
+     "extract_html": "<p><b>1956年</b>是一個閏年，第一天是星期日。\n</p>",
+     "normalizedtitle": "1956年"
+    },
+    {
+     "type": "standard",
+     "title": "奧林匹克運動會蘇聯代表團",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奧林匹克運動會蘇聯代表團</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q462135",
+     "titles": {
+      "canonical": "奧林匹克運動會蘇聯代表團",
+      "normalized": "奧林匹克運動會蘇聯代表團",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奧林匹克運動會蘇聯代表團</span></span>"
+     },
+     "pageid": 4261795,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/langzh-330px-Flag_of_the_Soviet_Union.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_the_Soviet_Union.svg/langzh-1280px-Flag_of_the_Soviet_Union.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "86164275",
+     "tid": "7d1f3780-fef0-11f1-b8fd-cc76a074c450",
+     "timestamp": "2025-02-19T13:33:48Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E8%98%87%E8%81%AF%E4%BB%A3%E8%A1%A8%E5%9C%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E8%98%87%E8%81%AF%E4%BB%A3%E8%A1%A8%E5%9C%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E8%98%87%E8%81%AF%E4%BB%A3%E8%A1%A8%E5%9C%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E8%98%87%E8%81%AF%E4%BB%A3%E8%A1%A8%E5%9C%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E8%98%87%E8%81%AF%E4%BB%A3%E8%A1%A8%E5%9C%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E8%98%87%E8%81%AF%E4%BB%A3%E8%A1%A8%E5%9C%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E8%98%87%E8%81%AF%E4%BB%A3%E8%A1%A8%E5%9C%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E8%98%87%E8%81%AF%E4%BB%A3%E8%A1%A8%E5%9C%98"
+      }
+     },
+     "extract": "蘇聯以蘇聯奧林匹克委員會身份參加夏季奧林匹克運動會，蘇聯代表團於1952年夏季奧林匹克運動會首次參加賽事，一共參加過9次夏季奧林匹克運動會，合共取得1010面奧運獎牌，包括395面金牌，319面銀牌，226面銅牌，是目前奪得第二多奧運獎牌的國家。\n",
+     "extract_html": "<p><b>蘇聯</b>以蘇聯奧林匹克委員會身份參加<b>夏季奧林匹克運動會</b>，蘇聯代表團於1952年夏季奧林匹克運動會首次參加賽事，一共參加過9次夏季奧林匹克運動會，合共取得1010面奧運獎牌，包括395面金牌，319面銀牌，226面銅牌，是目前奪得第二多奧運獎牌的國家。\n</p>",
+     "normalizedtitle": "奧林匹克運動會蘇聯代表團"
+    },
+    {
+     "type": "standard",
+     "title": "奧林匹克運動會匈牙利代表團",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奧林匹克運動會匈牙利代表團</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q621481",
+     "titles": {
+      "canonical": "奧林匹克運動會匈牙利代表團",
+      "normalized": "奧林匹克運動會匈牙利代表團",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">奧林匹克運動會匈牙利代表團</span></span>"
+     },
+     "pageid": 4261826,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/langzh-330px-Flag_of_Hungary.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/langzh-1280px-Flag_of_Hungary.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "83822986",
+     "tid": "3fe35680-ff86-11f1-890b-19dd37851633",
+     "timestamp": "2024-08-15T18:17:20Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E5%8C%88%E7%89%99%E5%88%A9%E4%BB%A3%E8%A1%A8%E5%9C%98",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E5%8C%88%E7%89%99%E5%88%A9%E4%BB%A3%E8%A1%A8%E5%9C%98?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E5%8C%88%E7%89%99%E5%88%A9%E4%BB%A3%E8%A1%A8%E5%9C%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E5%8C%88%E7%89%99%E5%88%A9%E4%BB%A3%E8%A1%A8%E5%9C%98"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E5%8C%88%E7%89%99%E5%88%A9%E4%BB%A3%E8%A1%A8%E5%9C%98",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E5%8C%88%E7%89%99%E5%88%A9%E4%BB%A3%E8%A1%A8%E5%9C%98",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E5%8C%88%E7%89%99%E5%88%A9%E4%BB%A3%E8%A1%A8%E5%9C%98?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E5%8C%88%E7%89%99%E5%88%A9%E4%BB%A3%E8%A1%A8%E5%9C%98"
+      }
+     },
+     "extract": "匈牙利以匈牙利奧林匹克委員會身份參加夏季奧林匹克運動會，匈牙利代表團於1896年夏季奧林匹克運動會首次參加賽事，合共取得540面奧運獎牌，包括189面金牌，163面銀牌，188面銅牌，是目前奪得第13多奧運獎牌的國家。該國奧委會曾積極申辦2024年夏季奧林匹克運動會，因為前10多奧運獎牌的國家中中僅剩下匈牙利仍然未獲得舉辦權，但是在2017年2月22日宣布退出。\n",
+     "extract_html": "<p><b>匈牙利</b>以匈牙利奧林匹克委員會身份參加<b>夏季奧林匹克運動會</b>，匈牙利代表團於1896年夏季奧林匹克運動會首次參加賽事，合共取得540面奧運獎牌，包括189面金牌，163面銀牌，188面銅牌，是目前奪得第13多奧運獎牌的國家。該國奧委會曾積極申辦2024年夏季奧林匹克運動會，因為前10多奧運獎牌的國家中中僅剩下匈牙利仍然未獲得舉辦權，但是在2017年2月22日宣布退出。\n</p>",
+     "normalizedtitle": "奧林匹克運動會匈牙利代表團"
+    },
+    {
+     "type": "standard",
+     "title": "1956年夏季奧林匹克運動會水球比賽",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1956年夏季奧林匹克運動會水球比賽</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q268907",
+     "titles": {
+      "canonical": "1956年夏季奧林匹克運動會水球比賽",
+      "normalized": "1956年夏季奧林匹克運動會水球比賽",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1956年夏季奧林匹克運動會水球比賽</span></span>"
+     },
+     "pageid": 1607689,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "68980340",
+     "tid": "e18e1a90-fbcd-11f1-b2f0-738fe9efb91d",
+     "timestamp": "2021-12-06T19:01:24Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E6%B0%B4%E7%90%83%E6%AF%94%E8%B3%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E6%B0%B4%E7%90%83%E6%AF%94%E8%B3%BD?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E6%B0%B4%E7%90%83%E6%AF%94%E8%B3%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1956%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E6%B0%B4%E7%90%83%E6%AF%94%E8%B3%BD"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E6%B0%B4%E7%90%83%E6%AF%94%E8%B3%BD",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1956%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E6%B0%B4%E7%90%83%E6%AF%94%E8%B3%BD",
+       "edit": "https://zh.wikipedia.org/wiki/1956%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E6%B0%B4%E7%90%83%E6%AF%94%E8%B3%BD?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1956%E5%B9%B4%E5%A4%8F%E5%AD%A3%E5%A5%A7%E6%9E%97%E5%8C%B9%E5%85%8B%E9%81%8B%E5%8B%95%E6%9C%83%E6%B0%B4%E7%90%83%E6%AF%94%E8%B3%BD"
+      }
+     },
+     "extract": "1956年夏季奧林匹克運動會的水球比賽由1956年11月28日至12月7日進行，為期11天；只設男子項目，決出金、銀、銅牌各一面。本屆賽事有10隊參與，最終由匈牙利奪得金牌。\n",
+     "extract_html": "<p><b>1956年夏季奧林匹克運動會的水球比賽</b>由1956年11月28日至12月7日進行，為期11天；只設男子項目，決出金、銀、銅牌各一面。本屆賽事有10隊參與，最終由匈牙利奪得金牌。\n</p>",
+     "normalizedtitle": "1956年夏季奧林匹克運動會水球比賽"
+    }
+   ],
+   "year": 1956
+  },
+  {
+   "text": "俄羅斯裔美國作家弗拉基米爾·納博科夫經過5年完成其爭議小說《》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1953年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1953年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q18585",
+     "titles": {
+      "canonical": "1953年",
+      "normalized": "1953年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1953年</span></span>"
+     },
+     "pageid": 31218,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96131425",
+     "tid": "c5bc8c70-fd08-11f1-a409-a0b2d5a718ce",
+     "timestamp": "2026-12-17T09:06:21Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1953%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1953%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1953%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1953%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1953年"
+    },
+    {
+     "type": "standard",
+     "title": "弗拉迪米爾·納博可夫",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">弗拉迪米爾·納博可夫</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q36591",
+     "titles": {
+      "canonical": "弗拉迪米爾·納博可夫",
+      "normalized": "弗拉迪米爾·納博可夫",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">弗拉迪米爾·納博可夫</span></span>"
+     },
+     "pageid": 197940,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Vladimir_Nabokov_1960s.jpg/330px-Vladimir_Nabokov_1960s.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 448
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Vladimir_Nabokov_1960s.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 556,
+      "height": 754
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96002823",
+     "tid": "d482a800-fbde-11f1-b7a1-5901be4d0468",
+     "timestamp": "2026-12-06T12:35:18Z",
+     "description": "美籍俄裔小说家、评论家、鳞翅目昆虫学家（1899－1977）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E8%BF%AA%E7%B1%B3%E7%88%BE%C2%B7%E7%B4%8D%E5%8D%9A%E5%8F%AF%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E8%BF%AA%E7%B1%B3%E7%88%BE%C2%B7%E7%B4%8D%E5%8D%9A%E5%8F%AF%E5%A4%AB?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E8%BF%AA%E7%B1%B3%E7%88%BE%C2%B7%E7%B4%8D%E5%8D%9A%E5%8F%AF%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BC%97%E6%8B%89%E8%BF%AA%E7%B1%B3%E7%88%BE%C2%B7%E7%B4%8D%E5%8D%9A%E5%8F%AF%E5%A4%AB"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E8%BF%AA%E7%B1%B3%E7%88%BE%C2%B7%E7%B4%8D%E5%8D%9A%E5%8F%AF%E5%A4%AB",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BC%97%E6%8B%89%E8%BF%AA%E7%B1%B3%E7%88%BE%C2%B7%E7%B4%8D%E5%8D%9A%E5%8F%AF%E5%A4%AB",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E8%BF%AA%E7%B1%B3%E7%88%BE%C2%B7%E7%B4%8D%E5%8D%9A%E5%8F%AF%E5%A4%AB?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BC%97%E6%8B%89%E8%BF%AA%E7%B1%B3%E7%88%BE%C2%B7%E7%B4%8D%E5%8D%9A%E5%8F%AF%E5%A4%AB"
+      }
+     },
+     "extract": "弗拉基米爾·弗拉基米羅維奇·納博可夫，20世纪俄裔美国小說家、文学评论家、翻譯家、詩人、国际象棋爱好者与昆蟲學家。\n",
+     "extract_html": "<p><b>弗拉基米爾·弗拉基米羅維奇·納博可夫</b>，20世纪俄裔美国小說家、文学评论家、翻譯家、詩人、国际象棋爱好者与昆蟲學家。\n</p>",
+     "normalizedtitle": "弗拉迪米爾·納博可夫"
+    },
+    {
+     "type": "standard",
+     "title": "洛丽塔",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">洛丽塔</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q127149",
+     "titles": {
+      "canonical": "洛丽塔",
+      "normalized": "洛丽塔",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">洛丽塔</span></span>"
+     },
+     "pageid": 56949,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Lolita_1955.JPG/330px-Lolita_1955.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 521
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/57/Lolita_1955.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 666,
+      "height": 1051
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95424835",
+     "tid": "302ef9e0-fb4b-11f1-bafa-afddbfad212b",
+     "timestamp": "2026-11-06T03:47:17Z",
+     "description": "弗拉基米尔·纳博科夫小说",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E4%B8%BD%E5%A1%94",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E4%B8%BD%E5%A1%94?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E4%B8%BD%E5%A1%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B4%9B%E4%B8%BD%E5%A1%94"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E4%B8%BD%E5%A1%94",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B4%9B%E4%B8%BD%E5%A1%94",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E4%B8%BD%E5%A1%94?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B4%9B%E4%B8%BD%E5%A1%94"
+      }
+     },
+     "extract": "《洛丽塔》 是俄裔美籍作家弗拉基米尔·纳博科夫用英语写作的长篇小说，1955年由巴黎的奥林匹亚出版社首次出版。全书是主人公亨伯特·亨伯特在狱中写下的自白，记述他对十二岁女孩多洛蕾丝·黑兹的痴迷：他为接近这个女孩而娶了她的母亲，母亲车祸身亡后带着她在美国各州辗转旅行两年，最后失去她，并枪杀了从他手中带走她的剧作家克莱尔·奎尔蒂。「洛丽塔」是多洛蕾丝名字的西班牙语昵称，只有亨伯特这样称呼她。\n",
+     "extract_html": "<p>《<b>洛丽塔</b>》 是俄裔美籍作家弗拉基米尔·纳博科夫用英语写作的长篇小说，1955年由巴黎的奥林匹亚出版社首次出版。全书是主人公亨伯特·亨伯特在狱中写下的自白，记述他对十二岁女孩多洛蕾丝·黑兹的痴迷：他为接近这个女孩而娶了她的母亲，母亲车祸身亡后带着她在美国各州辗转旅行两年，最后失去她，并枪杀了从他手中带走她的剧作家克莱尔·奎尔蒂。「洛丽塔」是多洛蕾丝名字的西班牙语昵称，只有亨伯特这样称呼她。\n</p>",
+     "normalizedtitle": "洛丽塔"
+    }
+   ],
+   "year": 1953
+  },
+  {
+   "text": "英國與愛爾蘭代表簽訂《英愛條約》，將愛爾蘭島劃分為愛爾蘭自由邦與北愛爾蘭。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1921年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1921年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2162",
+     "titles": {
+      "canonical": "1921年",
+      "normalized": "1921年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1921年</span></span>"
+     },
+     "pageid": 11660,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95753913",
+     "tid": "dcd02cb0-fde3-11f1-b7d4-836497a5c8c7",
+     "timestamp": "2026-11-22T07:31:46Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1921%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1921%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1921%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1921%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1921%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1921%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1921%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1921%E5%B9%B4"
+      }
+     },
+     "extract": "1921年是一個平年，第一天從星期六開始。\n",
+     "extract_html": "<p><b>1921年</b>是一個平年，第一天從星期六開始。\n</p>",
+     "normalizedtitle": "1921年"
+    },
+    {
+     "type": "standard",
+     "title": "爱尔兰共和国_(1919年—1922年)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">爱尔兰共和国 (1919年—1922年)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1140152",
+     "titles": {
+      "canonical": "爱尔兰共和国_(1919年—1922年)",
+      "normalized": "爱尔兰共和国 (1919年—1922年)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">爱尔兰共和国 (1919年—1922年)</span></span>"
+     },
+     "pageid": 427785,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/langzh-330px-Flag_of_Ireland.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/langzh-1280px-Flag_of_Ireland.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "89580078",
+     "tid": "39207900-ffbc-11f1-8568-2f490b4ca337",
+     "timestamp": "2025-10-18T19:58:35Z",
+     "description": "1919-1922年国家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E5%85%B1%E5%92%8C%E5%9B%BD_(1919%E5%B9%B4%E2%80%941922%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E5%85%B1%E5%92%8C%E5%9B%BD_(1919%E5%B9%B4%E2%80%941922%E5%B9%B4)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E5%85%B1%E5%92%8C%E5%9B%BD_(1919%E5%B9%B4%E2%80%941922%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%88%B1%E5%B0%94%E5%85%B0%E5%85%B1%E5%92%8C%E5%9B%BD_(1919%E5%B9%B4%E2%80%941922%E5%B9%B4)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E5%85%B1%E5%92%8C%E5%9B%BD_(1919%E5%B9%B4%E2%80%941922%E5%B9%B4)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%88%B1%E5%B0%94%E5%85%B0%E5%85%B1%E5%92%8C%E5%9B%BD_(1919%E5%B9%B4%E2%80%941922%E5%B9%B4)",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E5%85%B1%E5%92%8C%E5%9B%BD_(1919%E5%B9%B4%E2%80%941922%E5%B9%B4)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%88%B1%E5%B0%94%E5%85%B0%E5%85%B1%E5%92%8C%E5%9B%BD_(1919%E5%B9%B4%E2%80%941922%E5%B9%B4)"
+      }
+     },
+     "extract": "爱尔兰共和国 是1919年第一届爱尔兰国会发表獨立宣言后宣布成立的爱尔兰国家。\n",
+     "extract_html": "<p><b>爱尔兰共和国</b> 是1919年第一届爱尔兰国会发表獨立宣言后宣布成立的爱尔兰国家。\n</p>",
+     "normalizedtitle": "爱尔兰共和国 (1919年—1922年)"
+    },
+    {
+     "type": "standard",
+     "title": "英爱条约",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英爱条约</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q541191",
+     "titles": {
+      "canonical": "英爱条约",
+      "normalized": "英爱条约",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">英爱条约</span></span>"
+     },
+     "pageid": 417268,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Anglo-Irish_Treaty_signatures.gif/330px-Anglo-Irish_Treaty_signatures.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 521
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Anglo-Irish_Treaty_signatures.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 433,
+      "height": 684
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94443915",
+     "tid": "e4ae2b90-fc57-11f1-91cc-853b471ae7f0",
+     "timestamp": "2026-09-19T14:44:39Z",
+     "description": "1921年条约",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E7%88%B1%E6%9D%A1%E7%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E7%88%B1%E6%9D%A1%E7%BA%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E7%88%B1%E6%9D%A1%E7%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E7%88%B1%E6%9D%A1%E7%BA%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E7%88%B1%E6%9D%A1%E7%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%8B%B1%E7%88%B1%E6%9D%A1%E7%BA%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%8B%B1%E7%88%B1%E6%9D%A1%E7%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%8B%B1%E7%88%B1%E6%9D%A1%E7%BA%A6"
+      }
+     },
+     "extract": "《英爱条约》，是英国与爱尔兰代表于1921年签订的划分爱尔兰岛归属的条约。\n",
+     "extract_html": "<p>《<b>英爱条约</b>》，是英国与爱尔兰代表于1921年签订的划分爱尔兰岛归属的条约。\n</p>",
+     "normalizedtitle": "英爱条约"
+    },
+    {
+     "type": "standard",
+     "title": "爱尔兰岛",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">爱尔兰岛</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q22890",
+     "titles": {
+      "canonical": "爱尔兰岛",
+      "normalized": "爱尔兰岛",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">爱尔兰岛</span></span>"
+     },
+     "pageid": 31290,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ireland_%28MODIS%29.jpg/330px-Ireland_%28MODIS%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 454
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ireland_%28MODIS%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1600,
+      "height": 2200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95903656",
+     "tid": "8ed11720-ff20-11f1-9645-2ebeb8d190b4",
+     "timestamp": "2026-11-29T13:55:01Z",
+     "description": "欧洲西北部的一座岛屿",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 53.33333333,
+      "lon": -8
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E5%B2%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E5%B2%9B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E5%B2%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%88%B1%E5%B0%94%E5%85%B0%E5%B2%9B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E5%B2%9B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%88%B1%E5%B0%94%E5%85%B0%E5%B2%9B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E5%B2%9B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%88%B1%E5%B0%94%E5%85%B0%E5%B2%9B"
+      }
+     },
+     "extract": "爱尔兰岛 是位於欧洲西北部的大西洋島嶼，以面積計算是歐洲第三大島。島上大部分區域屬於爱尔兰共和国的領土，至於島上東北部的北愛爾蘭地區之主權則屬於英国。\n",
+     "extract_html": "<p><b>爱尔兰岛</b> 是位於欧洲西北部的大西洋島嶼，以面積計算是歐洲第三大島。島上大部分區域屬於爱尔兰共和国的領土，至於島上東北部的北愛爾蘭地區之主權則屬於英国。\n</p>",
+     "normalizedtitle": "爱尔兰岛"
+    },
+    {
+     "type": "standard",
+     "title": "爱尔兰自由邦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">爱尔兰自由邦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q31747",
+     "titles": {
+      "canonical": "爱尔兰自由邦",
+      "normalized": "爱尔兰自由邦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">爱尔兰自由邦</span></span>"
+     },
+     "pageid": 425538,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/langzh-330px-Flag_of_Ireland.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/langzh-1280px-Flag_of_Ireland.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1200,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94515214",
+     "tid": "4f572910-fa3c-11f1-9fae-9a3666e0a318",
+     "timestamp": "2026-09-23T09:38:03Z",
+     "description": "历史国家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E8%87%AA%E7%94%B1%E9%82%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E8%87%AA%E7%94%B1%E9%82%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E8%87%AA%E7%94%B1%E9%82%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%88%B1%E5%B0%94%E5%85%B0%E8%87%AA%E7%94%B1%E9%82%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E8%87%AA%E7%94%B1%E9%82%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%88%B1%E5%B0%94%E5%85%B0%E8%87%AA%E7%94%B1%E9%82%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%88%B1%E5%B0%94%E5%85%B0%E8%87%AA%E7%94%B1%E9%82%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%88%B1%E5%B0%94%E5%85%B0%E8%87%AA%E7%94%B1%E9%82%A6"
+      }
+     },
+     "extract": "爱尔兰自由邦 （1922年—1937年）是由爱尔兰32郡中由英国和爱尔兰共和国代表于1921年12月6日在伦敦签署的《爱尔兰自由邦协定》（或《英愛條約》）规定的26個从英國分裂出来的郡所组成的国家。爱尔兰自由邦从1922年12月6日产生，取代两个同时并存但名义上又敌对的国家：由《1920年愛爾蘭政府法令》规定的，1922年一月起由一个叫做迈克尔·柯林斯领导的临时政府统治的，“法理上”的南愛爾蘭；以及一个由爱尔兰议会在1919年建立的，由爱尔兰议会议长亚瑟·格利菲斯领导的“事实上的”爱尔兰共和国。1922年8月，两个国家由于各自领导人的死亡合并生效；两个头衔同时被W.T.科斯格雷夫拥有。\n",
+     "extract_html": "<p><b>爱尔兰自由邦</b> （1922年—1937年）是由爱尔兰32郡中由英国和爱尔兰共和国代表于1921年12月6日在伦敦签署的《爱尔兰自由邦协定》（或《英愛條約》）规定的26個从英國分裂出来的郡所组成的国家。爱尔兰自由邦从1922年12月6日产生，取代两个同时并存但名义上又敌对的国家：由《1920年愛爾蘭政府法令》规定的，1922年一月起由一个叫做迈克尔·柯林斯领导的临时政府统治的，“法理上”的南愛爾蘭；以及一个由爱尔兰议会在1919年建立的，由爱尔兰议会议长亚瑟·格利菲斯领导的“事实上的”爱尔兰共和国。1922年8月，两个国家由于各自领导人的死亡合并生效；两个头衔同时被W.T.科斯格雷夫拥有。\n</p>",
+     "normalizedtitle": "爱尔兰自由邦"
+    },
+    {
+     "type": "standard",
+     "title": "北爱尔兰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北爱尔兰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q26",
+     "titles": {
+      "canonical": "北爱尔兰",
+      "normalized": "北爱尔兰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">北爱尔兰</span></span>"
+     },
+     "pageid": 43204,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Northern_Ireland_in_the_UK_and_Europe.svg/langzh-330px-Northern_Ireland_in_the_UK_and_Europe.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 278
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Northern_Ireland_in_the_UK_and_Europe.svg/langzh-3840px-Northern_Ireland_in_the_UK_and_Europe.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 2045,
+      "height": 1720
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94246273",
+     "tid": "95efb370-fddd-11f1-80ee-0b4e79390df5",
+     "timestamp": "2026-09-08T12:45:14Z",
+     "description": "組成英國的一部分",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%88%B1%E5%B0%94%E5%85%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%88%B1%E5%B0%94%E5%85%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%88%B1%E5%B0%94%E5%85%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E7%88%B1%E5%B0%94%E5%85%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%88%B1%E5%B0%94%E5%85%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8C%97%E7%88%B1%E5%B0%94%E5%85%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8C%97%E7%88%B1%E5%B0%94%E5%85%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8C%97%E7%88%B1%E5%B0%94%E5%85%B0"
+      }
+     },
+     "extract": "北愛爾蘭 是英國的組成部分，位于爱尔兰岛东北部，擁有國家、省、地區這些不同的術語稱呼。北愛爾蘭的西部和南部與愛爾蘭共和國保持著邊境開放。2021年，北愛爾蘭人口數量達到190.3萬，約佔整個愛爾蘭島人口的27%、全英國人口的3%。根據1998年《北爱尔兰法令》成立的北愛爾蘭議會負責一系列權力下放的政策事務，其他方面则由英國政府保留。北愛爾蘭政府與愛爾蘭共和國政府在《贝尔法斯特协议》條款商定的領域當中進行合作。\n",
+     "extract_html": "<p><b>北愛爾蘭</b> 是英國的組成部分，位于爱尔兰岛东北部，擁有國家、省、地區這些不同的術語稱呼。北愛爾蘭的西部和南部與愛爾蘭共和國保持著邊境開放。2021年，北愛爾蘭人口數量達到190.3萬，約佔整個愛爾蘭島人口的27%、全英國人口的3%。根據1998年《北爱尔兰法令》成立的北愛爾蘭議會負責一系列權力下放的政策事務，其他方面则由英國政府保留。北愛爾蘭政府與愛爾蘭共和國政府在《贝尔法斯特协议》條款商定的領域當中進行合作。\n</p>",
+     "normalizedtitle": "北爱尔兰"
+    }
+   ],
+   "year": 1921
+  },
+  {
+   "text": "中国清朝政府奉旨设立学部，并决定自次年起废止延续千年的科舉制度（圖）。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1905年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1905年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2047",
+     "titles": {
+      "canonical": "1905年",
+      "normalized": "1905年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1905年</span></span>"
+     },
+     "pageid": 21136,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860470",
+     "tid": "51b8e160-faed-11f1-a0ac-9fae18a31576",
+     "timestamp": "2026-05-31T01:19:48Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1905%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1905%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1905%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1905%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1905年"
+    },
+    {
+     "type": "standard",
+     "title": "中國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q29520",
+     "titles": {
+      "canonical": "中國",
+      "normalized": "中國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中國</span></span>"
+     },
+     "pageid": 263,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chinaimg.png/330px-Chinaimg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Chinaimg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 600,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96118432",
+     "tid": "3ed93060-ff00-11f1-a7b0-ee3982bb9a2c",
+     "timestamp": "2026-12-16T06:48:17Z",
+     "description": "具有歷史、文化意義。現今政治上通常指稱中華人民共和國，少數情形會指涉中華民國",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 34.207,
+      "lon": 113.829
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E5%9C%8B"
+      }
+     },
+     "extract": "中國是涵蓋亞歐大陸東部廣大面積的地域、以及在此建立的國家，以汉族為主體民族、在傳統觀念下，其指位於天下正中的國家。\n",
+     "extract_html": "<p><b>中國</b>是涵蓋亞歐大陸東部廣大面積的地域、以及在此建立的國家，以汉族為主體民族、在傳統觀念下，其指位於天下正中的國家。\n</p>",
+     "normalizedtitle": "中國"
+    },
+    {
+     "type": "standard",
+     "title": "清朝政府",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">清朝政府</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q11560665",
+     "titles": {
+      "canonical": "清朝政府",
+      "normalized": "清朝政府",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">清朝政府</span></span>"
+     },
+     "pageid": 3437441,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Flag_of_China_%281889%E2%80%931912%29.svg/langzh-330px-Flag_of_China_%281889%E2%80%931912%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Flag_of_China_%281889%E2%80%931912%29.svg/langzh-960px-Flag_of_China_%281889%E2%80%931912%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 512,
+      "height": 341
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91622260",
+     "tid": "f15f3330-fee5-11f1-8f3a-923d5d2ed264",
+     "timestamp": "2026-02-21T22:18:35Z",
+     "description": "维基媒体列表条目",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E6%94%BF%E5%BA%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E6%94%BF%E5%BA%9C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E6%94%BF%E5%BA%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%85%E6%9C%9D%E6%94%BF%E5%BA%9C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E6%94%BF%E5%BA%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B8%85%E6%9C%9D%E6%94%BF%E5%BA%9C",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B8%85%E6%9C%9D%E6%94%BF%E5%BA%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B8%85%E6%9C%9D%E6%94%BF%E5%BA%9C"
+      }
+     },
+     "extract": "清朝政府，俗称清廷 是清朝的統治機構，以清朝皇帝為核心的君主專制，權力範圍亦隨皇帝授權而定。清朝政权始于后金，長達296年，至1912年宣統帝退位後终结，是中國歷史上最後一個帝制政府。最初是仿效明朝建立的君主集权体制，不设宰相，先后由清朝皇帝主导的议政王大臣会议、南书房、军机处掌权。清末新政实施后，仿效西方国家实行君主立宪制，置责任内阁和内阁总理大臣，但因多半為皇族和滿人，遭漢人革命黨推翻。\n",
+     "extract_html": "<p><b>清朝政府</b>，俗称<b>清廷</b> 是清朝的統治機構，以清朝皇帝為核心的君主專制，權力範圍亦隨皇帝授權而定。清朝政权始于后金，長達296年，至1912年宣統帝退位後终结，是中國歷史上最後一個帝制政府。最初是仿效明朝建立的君主集权体制，不设宰相，先后由清朝皇帝主导的议政王大臣会议、南书房、军机处掌权。清末新政实施后，仿效西方国家实行君主立宪制，置责任内阁和内阁总理大臣，但因多半為皇族和滿人，遭漢人革命黨推翻。\n</p>",
+     "normalizedtitle": "清朝政府"
+    },
+    {
+     "type": "standard",
+     "title": "學部_(清朝)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">學部 (清朝)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q10945775",
+     "titles": {
+      "canonical": "學部_(清朝)",
+      "normalized": "學部 (清朝)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">學部 (清朝)</span></span>"
+     },
+     "pageid": 1345486,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95675333",
+     "tid": "337e25e0-fdb1-11f1-ae23-f2fd65d67f1e",
+     "timestamp": "2026-11-18T09:43:18Z",
+     "coordinates": {
+      "lat": 39.903796,
+      "lon": 116.367325
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AD%B8%E9%83%A8_(%E6%B8%85%E6%9C%9D)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%AD%B8%E9%83%A8_(%E6%B8%85%E6%9C%9D)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AD%B8%E9%83%A8_(%E6%B8%85%E6%9C%9D)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AD%B8%E9%83%A8_(%E6%B8%85%E6%9C%9D)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%AD%B8%E9%83%A8_(%E6%B8%85%E6%9C%9D)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%AD%B8%E9%83%A8_(%E6%B8%85%E6%9C%9D)",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%AD%B8%E9%83%A8_(%E6%B8%85%E6%9C%9D)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%AD%B8%E9%83%A8_(%E6%B8%85%E6%9C%9D)"
+      }
+     },
+     "extract": "學部是清政府於1905年（光緒三十一年）設立的中央機構，總管教育事務。\n",
+     "extract_html": "<p><b>學部</b>是清政府於1905年（光緒三十一年）設立的中央機構，總管教育事務。\n</p>",
+     "normalizedtitle": "學部 (清朝)"
+    }
+   ],
+   "year": 1905
+  },
+  {
+   "text": "美國憲法第十三修正案獲得批准生效，正式廢除奴隸制度。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1865年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1865年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7708",
+     "titles": {
+      "canonical": "1865年",
+      "normalized": "1865年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1865年</span></span>"
+     },
+     "pageid": 15393,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860365",
+     "tid": "4db28e90-fba1-11f1-b267-1e9e0b070921",
+     "timestamp": "2026-05-31T01:08:04Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1865%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1865%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1865%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1865%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1865%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1865%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1865%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1865%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1865年"
+    },
+    {
+     "type": "standard",
+     "title": "美國奴隸制度",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國奴隸制度</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q118382",
+     "titles": {
+      "canonical": "美國奴隸制度",
+      "normalized": "美國奴隸制度",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國奴隸制度</span></span>"
+     },
+     "pageid": 795155,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/US_Slave_Free_1789-1861.gif/330px-US_Slave_Free_1789-1861.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 200
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/85/US_Slave_Free_1789-1861.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 774,
+      "height": 468
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94790682",
+     "tid": "0f5e4da0-fe85-11f1-a5d3-32f010eee5d5",
+     "timestamp": "2026-10-06T07:55:22Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E5%A5%B4%E9%9A%B8%E5%88%B6%E5%BA%A6"
+      }
+     },
+     "extract": "美国奴隶制度是美国在18世纪至19世纪合法的奴隶制度。奴隶制起源于不列颠对北美殖民早期，并在1776年《独立宣言》中被十三个殖民地承认。当美国建国时，虽然自由的有色人种已经存在，但是奴隶大多数是非洲后裔，显示种族在体制和遗产上起了决定性的因素。在独立战争后，废奴主义法律和情绪逐渐在北方各州中散布，但在1800年起棉花工业的快速发展使得南方各州与奴隶制强烈地联系在一起，並且试图将奴隶制扩散到新开辟的西方领域。國内對奴隸制度的觀點，則延梅森-迪克森线成极端的分化，并分裂了马里兰州（蓄奴）和宾夕法尼亚州（解放）。\n",
+     "extract_html": "<p><b>美国奴隶制度</b>是美国在18世纪至19世纪合法的奴隶制度。奴隶制起源于<span class=\"mw-disambig\">不列颠</span>对北美殖民早期，并在1776年《独立宣言》中被十三个殖民地承认。当美国建国时，虽然自由的有色人种已经存在，但是奴隶大多数是非洲后裔，显示种族在体制和遗产上起了决定性的因素。在独立战争后，废奴主义法律和情绪逐渐在北方各州中散布，但在1800年起棉花工业的快速发展使得南方各州与奴隶制强烈地联系在一起，並且试图将奴隶制扩散到新开辟的西方领域。國内對奴隸制度的觀點，則延梅森-迪克森线成极端的分化，并分裂了马里兰州（蓄奴）和宾夕法尼亚州（解放）。\n</p>",
+     "normalizedtitle": "美國奴隸制度"
+    }
+   ],
+   "year": 1865
+  }
+ ]
+}

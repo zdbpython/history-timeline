@@ -1,0 +1,1228 @@
+{
+ "selected": [
+  {
+   "text": "俄羅斯總統簽署法案，同意將蘇聯國歌改編版定為《俄羅斯聯邦國歌》。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "2000年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2000年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1985",
+     "titles": {
+      "canonical": "2000年",
+      "normalized": "2000年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">2000年</span></span>"
+     },
+     "pageid": 5136,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96059074",
+     "tid": "b4d70770-fabd-11f1-a878-2f16c977ca4a",
+     "timestamp": "2026-12-11T05:33:20Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2000%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/2000%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/2000%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:2000%E5%B9%B4"
+      }
+     },
+     "extract": "2000年是一個閏年，第一天是星期六。\n",
+     "extract_html": "<p><b>2000年</b>是一個閏年，第一天是星期六。\n</p>",
+     "normalizedtitle": "2000年"
+    },
+    {
+     "type": "standard",
+     "title": "俄罗斯总统",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">俄罗斯总统</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q218295",
+     "titles": {
+      "canonical": "俄罗斯总统",
+      "normalized": "俄罗斯总统",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">俄罗斯总统</span></span>"
+     },
+     "pageid": 78210,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Emblem_of_the_President_of_Russia.svg/langzh-330px-Emblem_of_the_President_of_Russia.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 367
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Emblem_of_the_President_of_Russia.svg/langzh-330px-Emblem_of_the_President_of_Russia.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 324,
+      "height": 360
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94546408",
+     "tid": "3f372340-fd5d-11f1-b135-7c5ea63d8100",
+     "timestamp": "2026-09-25T03:40:56Z",
+     "description": "俄羅斯聯邦國家元首",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BF%84%E7%BD%97%E6%96%AF%E6%80%BB%E7%BB%9F"
+      }
+     },
+     "extract": "俄罗斯联邦总统 是俄罗斯联邦的国家元首和武装力量统帅。1993年12月12日通过的第一部《联邦宪法》，规定俄联邦是“共和制的民主联邦法制国家”，确立總統和联邦政府主席（总理）權力二元結構的政府體制，近似法兰西第五共和国的雙首長制。第三任總統德米特里·梅德韋傑夫在2008年12月30日簽署憲法修正案，延長總統任期與國家杜馬（下議院）任期，總統任期由四年延至六年，國家杜馬任期由四年延至五年。\n",
+     "extract_html": "<p><b>俄罗斯联邦总统</b> 是俄罗斯联邦的国家元首和武装力量统帅。1993年12月12日通过的第一部《联邦宪法》，规定俄联邦是“共和制的民主联邦法制国家”，确立總統和联邦政府主席（总理）權力二元結構的政府體制，近似法兰西第五共和国的雙首長制。第三任總統德米特里·梅德韋傑夫在2008年12月30日簽署憲法修正案，延長總統任期與國家杜馬（下議院）任期，總統任期由四年延至六年，國家杜馬任期由四年延至五年。\n</p>",
+     "normalizedtitle": "俄罗斯总统"
+    },
+    {
+     "type": "standard",
+     "title": "弗拉基米尔·普京",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">弗拉基米尔·普京</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7747",
+     "titles": {
+      "canonical": "弗拉基米尔·普京",
+      "normalized": "弗拉基米尔·普京",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">弗拉基米尔·普京</span></span>"
+     },
+     "pageid": 17890,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg/330px-Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 454
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 666,
+      "height": 917
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95529680",
+     "tid": "d4178b60-fb34-11f1-aa21-ce6ad95d666b",
+     "timestamp": "2026-11-11T11:54:41Z",
+     "description": "俄羅斯總統",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E5%9F%BA%E7%B1%B3%E5%B0%94%C2%B7%E6%99%AE%E4%BA%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E5%9F%BA%E7%B1%B3%E5%B0%94%C2%B7%E6%99%AE%E4%BA%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E5%9F%BA%E7%B1%B3%E5%B0%94%C2%B7%E6%99%AE%E4%BA%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BC%97%E6%8B%89%E5%9F%BA%E7%B1%B3%E5%B0%94%C2%B7%E6%99%AE%E4%BA%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E5%9F%BA%E7%B1%B3%E5%B0%94%C2%B7%E6%99%AE%E4%BA%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%BC%97%E6%8B%89%E5%9F%BA%E7%B1%B3%E5%B0%94%C2%B7%E6%99%AE%E4%BA%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%8B%89%E5%9F%BA%E7%B1%B3%E5%B0%94%C2%B7%E6%99%AE%E4%BA%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%BC%97%E6%8B%89%E5%9F%BA%E7%B1%B3%E5%B0%94%C2%B7%E6%99%AE%E4%BA%AC"
+      }
+     },
+     "extract": "弗拉基米爾·弗拉基米羅維奇·普京，俄罗斯政治人物及前情報人員，自2012年起擔任俄罗斯总统。其曾於2000年至2008年擔任俄羅斯總統，並於1999年至2000年及2008年至2012年間兩度出任俄罗斯总理，自2000年以來被外界視為俄羅斯的實質最高領導人。\n",
+     "extract_html": "<p><b>弗拉基米爾·弗拉基米羅維奇·普京</b>，俄罗斯政治人物及前情報人員，自2012年起擔任俄罗斯总统。其曾於2000年至2008年擔任俄羅斯總統，並於1999年至2000年及2008年至2012年間兩度出任俄罗斯总理，自2000年以來被外界視為俄羅斯的實質最高領導人。\n</p>",
+     "normalizedtitle": "弗拉基米尔·普京"
+    },
+    {
+     "type": "standard",
+     "title": "蘇聯國歌",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蘇聯國歌</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q251918",
+     "titles": {
+      "canonical": "蘇聯國歌",
+      "normalized": "蘇聯國歌",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">蘇聯國歌</span></span>"
+     },
+     "pageid": 11277,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/USSR_Anthem_Music_Sheet.InstrumentalSimple.svg/langzh-330px-USSR_Anthem_Music_Sheet.InstrumentalSimple.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 225
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/USSR_Anthem_Music_Sheet.InstrumentalSimple.svg/langzh-960px-USSR_Anthem_Music_Sheet.InstrumentalSimple.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 666,
+      "height": 454
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95232170",
+     "tid": "8e188d50-fdf3-11f1-86a7-68d40b1730f2",
+     "timestamp": "2026-10-24T07:24:39Z",
+     "description": "苏维埃社会主义共和国联盟的国歌",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%81%AF%E5%9C%8B%E6%AD%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%81%AF%E5%9C%8B%E6%AD%8C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%81%AF%E5%9C%8B%E6%AD%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%98%87%E8%81%AF%E5%9C%8B%E6%AD%8C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%81%AF%E5%9C%8B%E6%AD%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%98%87%E8%81%AF%E5%9C%8B%E6%AD%8C",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%98%87%E8%81%AF%E5%9C%8B%E6%AD%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%98%87%E8%81%AF%E5%9C%8B%E6%AD%8C"
+      }
+     },
+     "extract": "《苏维埃社会主义共和国联盟国歌》，简称《苏联国歌》，或依歌词首句称为《牢不可破的联盟》，是1944年之后的苏联国歌。現今俄羅斯國歌與此曲採用相同旋律。\n",
+     "extract_html": "<p>《<b>苏维埃社会主义共和国联盟国歌</b>》，简称《<b>苏联国歌</b>》，或依歌词首句称为《<b>牢不可破的联盟</b>》，是1944年之后的苏联国歌。現今俄羅斯國歌與此曲採用相同旋律。\n</p>",
+     "normalizedtitle": "蘇聯國歌"
+    },
+    {
+     "type": "standard",
+     "title": "俄羅斯聯邦國歌",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">俄羅斯聯邦國歌</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1225991",
+     "titles": {
+      "canonical": "俄羅斯聯邦國歌",
+      "normalized": "俄羅斯聯邦國歌",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">俄羅斯聯邦國歌</span></span>"
+     },
+     "pageid": 216495,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Russian_Anthem_Music_Sheet.InstrumentalSimple.svg/langzh-330px-Russian_Anthem_Music_Sheet.InstrumentalSimple.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 223
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Russian_Anthem_Music_Sheet.InstrumentalSimple.svg/langzh-960px-Russian_Anthem_Music_Sheet.InstrumentalSimple.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 666,
+      "height": 450
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96135261",
+     "tid": "d4cc5c70-fb34-11f1-bed3-b74b16d69da1",
+     "timestamp": "2026-12-17T14:49:41Z",
+     "description": "蘇聯國歌曲調的俄羅斯當前國歌",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BE%85%E6%96%AF%E8%81%AF%E9%82%A6%E5%9C%8B%E6%AD%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BE%85%E6%96%AF%E8%81%AF%E9%82%A6%E5%9C%8B%E6%AD%8C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BE%85%E6%96%AF%E8%81%AF%E9%82%A6%E5%9C%8B%E6%AD%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BF%84%E7%BE%85%E6%96%AF%E8%81%AF%E9%82%A6%E5%9C%8B%E6%AD%8C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BE%85%E6%96%AF%E8%81%AF%E9%82%A6%E5%9C%8B%E6%AD%8C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BF%84%E7%BE%85%E6%96%AF%E8%81%AF%E9%82%A6%E5%9C%8B%E6%AD%8C",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BF%84%E7%BE%85%E6%96%AF%E8%81%AF%E9%82%A6%E5%9C%8B%E6%AD%8C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BF%84%E7%BE%85%E6%96%AF%E8%81%AF%E9%82%A6%E5%9C%8B%E6%AD%8C"
+      }
+     },
+     "extract": "《俄罗斯联邦国歌》，或依歌詞首句稱為《俄罗斯，我们神圣的祖国》，是俄罗斯从2000年採用至今的国歌，采用了与《苏维埃社会主义共和国联盟国歌》相同的旋律，由为1944年版和1977年版《苏联国歌》作词的谢尔盖·米哈尔科夫作词。\n",
+     "extract_html": "<p><b>《俄罗斯联邦国歌》</b>，或依歌詞首句稱為《俄罗斯，我们神圣的祖国》，是俄罗斯从2000年採用至今的国歌，采用了与《苏维埃社会主义共和国联盟国歌》相同的旋律，由为1944年版和1977年版《苏联国歌》作词的谢尔盖·米哈尔科夫作词。\n</p>",
+     "normalizedtitle": "俄羅斯聯邦國歌"
+    }
+   ],
+   "year": 2000
+  },
+  {
+   "text": "羅馬尼亞共產黨總書記及其妻子遭支持救國陣線的士兵槍決。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1989年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1989年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2425",
+     "titles": {
+      "canonical": "1989年",
+      "normalized": "1989年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1989年</span></span>"
+     },
+     "pageid": 5161,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95453129",
+     "tid": "7b6e9580-ff99-11f1-837f-8b1c738c8c16",
+     "timestamp": "2026-11-08T03:26:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1989%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1989%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1989%E5%B9%B4"
+      }
+     },
+     "extract": "1989年是一個平年，第一天是星期日。\n",
+     "extract_html": "<p><b>1989年</b>是一個平年，第一天是星期日。\n</p>",
+     "normalizedtitle": "1989年"
+    },
+    {
+     "type": "standard",
+     "title": "罗马尼亚共产党",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">罗马尼亚共产党</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q256121",
+     "titles": {
+      "canonical": "罗马尼亚共产党",
+      "normalized": "罗马尼亚共产党",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">罗马尼亚共产党</span></span>"
+     },
+     "pageid": 727746,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Coat_of_arms_of_PCR.svg/langzh-330px-Coat_of_arms_of_PCR.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 391
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Coat_of_arms_of_PCR.svg/langzh-960px-Coat_of_arms_of_PCR.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 916,
+      "height": 1084
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95939043",
+     "tid": "beb91a80-0012-11f2-83c8-17ed842497bf",
+     "timestamp": "2026-12-01T11:00:37Z",
+     "description": "存在於1921–1989年期間的羅馬尼亞共產黨",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%97%E9%A9%AC%E5%B0%BC%E4%BA%9A%E5%85%B1%E4%BA%A7%E5%85%9A"
+      }
+     },
+     "extract": "罗马尼亚共产党，简称罗共（PCR），是罗马尼亚历史上的一个共产主义政党。\n",
+     "extract_html": "<p><b>罗马尼亚共产党</b>，简称<b>罗共</b>（PCR），是罗马尼亚历史上的一个共产主义政党。\n</p>",
+     "normalizedtitle": "罗马尼亚共产党"
+    },
+    {
+     "type": "standard",
+     "title": "尼古拉·齐奥塞斯库",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼古拉·齐奥塞斯库</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q80504",
+     "titles": {
+      "canonical": "尼古拉·齐奥塞斯库",
+      "normalized": "尼古拉·齐奥塞斯库",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">尼古拉·齐奥塞斯库</span></span>"
+     },
+     "pageid": 21126,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Nicolae_Ceau%C8%99escu.jpg/330px-Nicolae_Ceau%C8%99escu.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 507
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/01/Nicolae_Ceau%C8%99escu.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1055,
+      "height": 1622
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95300647",
+     "tid": "15167ec0-ff48-11f1-8d75-8a3719000792",
+     "timestamp": "2026-10-27T08:47:47Z",
+     "description": "羅馬尼亞共產黨中央委員會總書記",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%B0%BC%E5%8F%A4%E6%8B%89%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93"
+      }
+     },
+     "extract": "尼古拉·齐奥塞斯库，罗马尼亚政治人物，1965年至1989年间担任罗马尼亚共产党总书记及罗马尼亚社会主义共和国最高领导人。1933年加入罗马尼亚共产党，其后多次因参加革命斗争和反法西斯活动而被捕入狱。1944年被营救出狱后，历任罗马尼亚共青团中央书记、多布羅加和奧爾特尼亞州委书记、农业部国务秘书、武装部队部副部长和武装部队总政治部主任等职。1952年获中将军衔。1955年当选为党中央政治局委员、中央书记。1965年3月22日当选为罗马尼亚工人党第一书记，同年7月，工人党改名为共产党，齐奥塞斯库任罗共中央总书记。1965年至1989年任罗马尼亚共产党总书记，1967年至1989年间任国务委员会主席，1974年起出任羅馬尼亞總統，為該國首任總統。\n",
+     "extract_html": "<p><b>尼古拉·</b><b>齐奥塞斯库</b>，罗马尼亚政治人物，1965年至1989年间担任罗马尼亚共产党总书记及罗马尼亚社会主义共和国最高领导人。1933年加入罗马尼亚共产党，其后多次因参加革命斗争和反法西斯活动而被捕入狱。1944年被营救出狱后，历任罗马尼亚共青团中央书记、多布羅加和奧爾特尼亞州委书记、农业部国务秘书、武装部队部副部长和武装部队总政治部主任等职。1952年获中将军衔。1955年当选为党中央政治局委员、中央书记。1965年3月22日当选为罗马尼亚工人党第一书记，同年7月，工人党改名为共产党，齐奥塞斯库任罗共中央总书记。1965年至1989年任罗马尼亚共产党总书记，1967年至1989年间任国务委员会主席，1974年起出任羅馬尼亞總統，為該國首任總統。\n</p>",
+     "normalizedtitle": "尼古拉·齐奥塞斯库"
+    },
+    {
+     "type": "standard",
+     "title": "埃列娜·齐奥塞斯库",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">埃列娜·齐奥塞斯库</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q229162",
+     "titles": {
+      "canonical": "埃列娜·齐奥塞斯库",
+      "normalized": "埃列娜·齐奥塞斯库",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">埃列娜·齐奥塞斯库</span></span>"
+     },
+     "pageid": 36842,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Elena_Ceausescu_portrait.jpg/330px-Elena_Ceausescu_portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 461
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/Elena_Ceausescu_portrait.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 886,
+      "height": 1238
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95510878",
+     "tid": "94c18970-feea-11f1-90ea-69b2af359a5d",
+     "timestamp": "2026-11-10T13:57:26Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%88%97%E5%A8%9C%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%88%97%E5%A8%9C%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%88%97%E5%A8%9C%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%83%E5%88%97%E5%A8%9C%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%88%97%E5%A8%9C%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%9F%83%E5%88%97%E5%A8%9C%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%9F%83%E5%88%97%E5%A8%9C%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%9F%83%E5%88%97%E5%A8%9C%C2%B7%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93"
+      }
+     },
+     "extract": "埃列娜·齐奥塞斯库 原名莱努察·彼特雷斯库，罗马尼亚社会主义共和国政治人物。前罗马尼亚共产党总书记及总统尼古拉·齐奥塞斯库之夫人，曾经出任部长会议副主席（副总理）。\n",
+     "extract_html": "<p><b>埃列娜·齐奥塞斯库</b> 原名<b>莱努察·彼特雷斯库</b>，罗马尼亚社会主义共和国政治人物。前罗马尼亚共产党总书记及总统尼古拉·齐奥塞斯库之夫人，曾经出任部长会议副主席（副总理）。\n</p>",
+     "normalizedtitle": "埃列娜·齐奥塞斯库"
+    },
+    {
+     "type": "standard",
+     "title": "齐奥塞斯库夫妇审判及处决",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">齐奥塞斯库夫妇审判及处决</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1397233",
+     "titles": {
+      "canonical": "齐奥塞斯库夫妇审判及处决",
+      "normalized": "齐奥塞斯库夫妇审判及处决",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">齐奥塞斯库夫妇审判及处决</span></span>"
+     },
+     "pageid": 8122514,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95516350",
+     "tid": "753637d0-fd29-11f1-a218-dee43be01e6d",
+     "timestamp": "2026-11-10T20:07:57Z",
+     "description": "1989年对齐奥塞斯库夫妇的审判",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93%E5%A4%AB%E5%A6%87%E5%AE%A1%E5%88%A4%E5%8F%8A%E5%A4%84%E5%86%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93%E5%A4%AB%E5%A6%87%E5%AE%A1%E5%88%A4%E5%8F%8A%E5%A4%84%E5%86%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93%E5%A4%AB%E5%A6%87%E5%AE%A1%E5%88%A4%E5%8F%8A%E5%A4%84%E5%86%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93%E5%A4%AB%E5%A6%87%E5%AE%A1%E5%88%A4%E5%8F%8A%E5%A4%84%E5%86%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93%E5%A4%AB%E5%A6%87%E5%AE%A1%E5%88%A4%E5%8F%8A%E5%A4%84%E5%86%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93%E5%A4%AB%E5%A6%87%E5%AE%A1%E5%88%A4%E5%8F%8A%E5%A4%84%E5%86%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93%E5%A4%AB%E5%A6%87%E5%AE%A1%E5%88%A4%E5%8F%8A%E5%A4%84%E5%86%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BD%90%E5%A5%A5%E5%A1%9E%E6%96%AF%E5%BA%93%E5%A4%AB%E5%A6%87%E5%AE%A1%E5%88%A4%E5%8F%8A%E5%A4%84%E5%86%B3"
+      }
+     },
+     "extract": "对齐奥塞斯库夫妇的审判于1989年12月25日由特别军事法庭进行，该法庭是应新設組織“救国阵线”要求而专门设立的战地法庭。\n",
+     "extract_html": "<p><b>对齐奥塞斯库夫妇的审判</b>于1989年12月25日由特别军事法庭进行，该法庭是应新設組織“救国阵线”要求而专门设立的战地法庭。\n</p>",
+     "normalizedtitle": "齐奥塞斯库夫妇审判及处决"
+    }
+   ],
+   "year": 1989
+  },
+  {
+   "text": "香港總督楊慕琦率領英國軍隊在半島酒店向日本軍無條件投降，香港日佔時期開始。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1941年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1941年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5231",
+     "titles": {
+      "canonical": "1941年",
+      "normalized": "1941年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1941年</span></span>"
+     },
+     "pageid": 33346,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96205775",
+     "tid": "5b8b6fc0-feb0-11f1-953d-f2b8e2ddf2dd",
+     "timestamp": "2026-12-23T09:08:00Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1941%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1941%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1941%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1941年"
+    },
+    {
+     "type": "standard",
+     "title": "香港總督",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">香港總督</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1159846",
+     "titles": {
+      "canonical": "香港總督",
+      "normalized": "香港總督",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">香港總督</span></span>"
+     },
+     "pageid": 10125,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Coat_of_arms_of_Hong_Kong_%281959%E2%80%931997%29.svg/langzh-330px-Coat_of_arms_of_Hong_Kong_%281959%E2%80%931997%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 296
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Coat_of_arms_of_Hong_Kong_%281959%E2%80%931997%29.svg/langzh-1280px-Coat_of_arms_of_Hong_Kong_%281959%E2%80%931997%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1052,
+      "height": 945
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95398422",
+     "tid": "d76cbf30-fd08-11f1-aaf1-8f99063a5c89",
+     "timestamp": "2026-11-04T05:29:18Z",
+     "description": "香港英治時期的政府首長",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%B8%BD%E7%9D%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%B8%BD%E7%9D%A3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%B8%BD%E7%9D%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%99%E6%B8%AF%E7%B8%BD%E7%9D%A3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%B8%BD%E7%9D%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A6%99%E6%B8%AF%E7%B8%BD%E7%9D%A3",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%B8%BD%E7%9D%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%99%E6%B8%AF%E7%B8%BD%E7%9D%A3"
+      }
+     },
+     "extract": "香港總督，通常簡稱港督，俗稱“督爺”，尊稱督憲或督憲閣下，前身為香港行政官（共有3任），是英屬香港（1841－1997）之行政首長，共歷28任，當中第26任总督尤德是唯一一位在任期間逝世的总督。總督是英國君主在香港的代表，具有香港政務之最高決策權力，同時身兼香港三軍總司令及香港立法局主席，直至1993年2月18日為止。\n",
+     "extract_html": "<p><b>香港總督</b>，通常簡稱<b>港督</b>，俗稱“<b>督爺</b>”，尊稱<b>督憲</b>或<b>督憲閣下</b>，前身為<b>香港行政官</b>（共有3任），是英屬香港（1841－1997）之行政首長，共歷28任，當中第26任总督尤德是唯一一位在任期間逝世的总督。總督是英國君主在香港的代表，具有香港政務之最高決策權力，同時身兼香港三軍總司令及香港立法局主席，直至1993年2月18日為止。\n</p>",
+     "normalizedtitle": "香港總督"
+    },
+    {
+     "type": "standard",
+     "title": "楊慕琦",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">楊慕琦</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1899909",
+     "titles": {
+      "canonical": "楊慕琦",
+      "normalized": "楊慕琦",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">楊慕琦</span></span>"
+     },
+     "pageid": 69730,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Mark_Aitchison_Young.jpg/330px-Mark_Aitchison_Young.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 470
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Mark_Aitchison_Young.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 540,
+      "height": 769
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95981196",
+     "tid": "1441d060-ff9a-11f1-988f-b3de94b2b80a",
+     "timestamp": "2026-12-04T18:05:16Z",
+     "description": "英國資深殖民地官員",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%85%95%E7%90%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%85%95%E7%90%A6?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%85%95%E7%90%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A5%8A%E6%85%95%E7%90%A6"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%85%95%E7%90%A6",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%A5%8A%E6%85%95%E7%90%A6",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%A5%8A%E6%85%95%E7%90%A6?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%A5%8A%E6%85%95%E7%90%A6"
+      }
+     },
+     "extract": "楊慕琦爵士，GCMG，KStJ，英國資深殖民地官員，1909年至1928年間於錫蘭任職，官至首席助理輔政司兼錫蘭行政局秘書，後來先後於塞拉利昂及巴勒斯坦託管地任職，期間曾任塞拉利昂護督及署任巴勒斯坦高級專員。楊慕琦自1933年至1938年任巴巴多斯總督，1938年至1941年任坦噶尼喀地區總督，兩段總督任內以推行改革著稱，獲得英政府肯定。\n",
+     "extract_html": "<p><b>楊慕琦</b>爵士<span>，GCMG</span><span>，KStJ</span>，英國資深殖民地官員，1909年至1928年間於錫蘭任職，官至首席助理輔政司兼錫蘭行政局秘書，後來先後於塞拉利昂及巴勒斯坦託管地任職，期間曾任塞拉利昂護督及署任巴勒斯坦高級專員。楊慕琦自1933年至1938年任巴巴多斯總督，1938年至1941年任坦噶尼喀地區總督，兩段總督任內以推行改革著稱，獲得英政府肯定。\n</p>",
+     "normalizedtitle": "楊慕琦"
+    },
+    {
+     "type": "standard",
+     "title": "半島酒店",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">半島酒店</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1757744",
+     "titles": {
+      "canonical": "半島酒店",
+      "normalized": "半島酒店",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">半島酒店</span></span>"
+     },
+     "pageid": 173837,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Peninsula_Hong_Kong_%28full_view%29.jpg/330px-The_Peninsula_Hong_Kong_%28full_view%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 246
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_Peninsula_Hong_Kong_%28full_view%29.jpg/3840px-The_Peninsula_Hong_Kong_%28full_view%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4858,
+      "height": 3621
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96038339",
+     "tid": "de506f30-fbe2-11f1-babd-07fb0ad5e40b",
+     "timestamp": "2026-12-09T10:07:35Z",
+     "description": "香港上海大酒店的旗艦酒店",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 22.2951024,
+      "lon": 114.1718537
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%B3%B6%E9%85%92%E5%BA%97",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%B3%B6%E9%85%92%E5%BA%97?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%B3%B6%E9%85%92%E5%BA%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%8A%E5%B3%B6%E9%85%92%E5%BA%97"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%B3%B6%E9%85%92%E5%BA%97",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%8A%E5%B3%B6%E9%85%92%E5%BA%97",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%B3%B6%E9%85%92%E5%BA%97?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%8A%E5%B3%B6%E9%85%92%E5%BA%97"
+      }
+     },
+     "extract": "香港半島酒店，為香港上海大酒店的旗艦酒店，於1928年開業，是香港上海大酒店首間命名為「半島」的酒店。位於九龍尖沙咀梳士巴利道22號，是香港現存歷史最悠久及最著名的甲級高價酒店，也是全球最著名及最豪華的酒店之一。基於其極為珍貴的歷史及建築價值，酒店建築被古物古蹟辦事處評審為一級歷史建築。\n",
+     "extract_html": "<p><b>香港半島酒店</b>，為香港上海大酒店的旗艦酒店，於1928年開業，是香港上海大酒店首間命名為「半島」的酒店。位於九龍尖沙咀梳士巴利道22號，是香港現存歷史最悠久及最著名的甲級高價酒店，也是全球最著名及最豪華的酒店之一。基於其極為珍貴的歷史及建築價值，酒店建築被古物古蹟辦事處評審為一級歷史建築。\n</p>",
+     "normalizedtitle": "半島酒店"
+    },
+    {
+     "type": "standard",
+     "title": "香港保衛戰",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">香港保衛戰</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q697059",
+     "titles": {
+      "canonical": "香港保衛戰",
+      "normalized": "香港保衛戰",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">香港保衛戰</span></span>"
+     },
+     "pageid": 53016,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/HK-Battle-1.jpg/330px-HK-Battle-1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/da/HK-Battle-1.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1024,
+      "height": 683
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95510768",
+     "tid": "30b252f0-fd75-11f1-925c-338dd56ad827",
+     "timestamp": "2026-11-10T13:53:55Z",
+     "description": "1941年12月日軍攻佔英屬香港",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E4%BF%9D%E8%A1%9B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E4%BF%9D%E8%A1%9B%E6%88%B0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E4%BF%9D%E8%A1%9B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%99%E6%B8%AF%E4%BF%9D%E8%A1%9B%E6%88%B0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E4%BF%9D%E8%A1%9B%E6%88%B0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A6%99%E6%B8%AF%E4%BF%9D%E8%A1%9B%E6%88%B0",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E4%BF%9D%E8%A1%9B%E6%88%B0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%99%E6%B8%AF%E4%BF%9D%E8%A1%9B%E6%88%B0"
+      }
+     },
+     "extract": "香港保衛戰，是第二次世界大戰期間，大日本帝國發動太平洋戰爭的首天，日軍入侵英屬香港的一場戰役，戰役爆發於1941年12月8日清晨，亦即日軍偷襲珍珠港約6小時後，日軍在12月10日攻破醉酒灣防線，12月13日佔領九龍半島，日軍於12月18日晚上成功登陸香港島，香港守軍（駐港英軍、香港義勇防衛軍、香港華人軍團、加拿大陸軍）展開顽强抵抗，攻守兩軍在黃泥涌峽、淺水灣及赤柱等地爆發激戰。因為香港守軍作戰失利而且孤軍無援，身兼香港三軍總司令的總督楊慕琦於12月25日下午決定投降，當日時值聖誕節，因而被稱為「黑色聖誕」。香港日佔時期歷時「三年零八個月」，至1945年8月30日英國皇家海軍艦隊抵達維多利亞港，佔領香港的日軍向英軍投降，香港重光，香港恢復由英國管治。\n",
+     "extract_html": "<p><b>香港保衛戰</b>，是第二次世界大戰期間，大日本帝國發動太平洋戰爭的首天，日軍入侵英屬香港的一場戰役，戰役爆發於1941年12月8日清晨，亦即日軍偷襲珍珠港約6小時後，日軍在12月10日攻破醉酒灣防線，12月13日佔領九龍半島，日軍於12月18日晚上成功登陸香港島，香港守軍（駐港英軍、香港義勇防衛軍、香港華人軍團、加拿大陸軍）展開顽强抵抗，攻守兩軍在黃泥涌峽、淺水灣及赤柱等地爆發激戰。因為香港守軍作戰失利而且孤軍無援，身兼香港三軍總司令的總督楊慕琦於12月25日下午決定投降，當日時值聖誕節，因而被稱為「黑色聖誕」。香港日佔時期歷時「三年零八個月」，至1945年8月30日英國皇家海軍艦隊抵達維多利亞港，佔領香港的日軍向英軍投降，香港重光，香港恢復由英國管治。\n</p>",
+     "normalizedtitle": "香港保衛戰"
+    },
+    {
+     "type": "standard",
+     "title": "香港日佔時期",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">香港日佔時期</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q701967",
+     "titles": {
+      "canonical": "香港日佔時期",
+      "normalized": "香港日佔時期",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">香港日佔時期</span></span>"
+     },
+     "pageid": 49948,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Japan_%281870%E2%80%931999%29.svg/langzh-330px-Flag_of_Japan_%281870%E2%80%931999%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 231
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Japan_%281870%E2%80%931999%29.svg/langzh-1280px-Flag_of_Japan_%281870%E2%80%931999%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1000,
+      "height": 700
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96217655",
+     "tid": "6d602520-ff9a-11f1-8f89-54f810e707db",
+     "timestamp": "2026-12-24T13:03:24Z",
+     "description": "香港歷史時期（1941年12月25日至1945年8月15日）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%99%E6%B8%AF%E6%97%A5%E4%BD%94%E6%99%82%E6%9C%9F"
+      }
+     },
+     "extract": "香港日佔時期，又稱為香港日治時期或香港淪陷時期，是指第二次世界大戰時日本軍事占領香港的時期，從1941年12月25日時任香港總督楊慕琦投降起，至1945年8月15日日本無條件投降為止。在行政上，日軍稱其為香港地區或香港占領地。香港人俗稱這段時期為「三年零八個月」。\n",
+     "extract_html": "<p><b>香港日佔時期</b>，又稱為<b>香港日治時期</b>或<b>香港淪陷時期</b>，是指第二次世界大戰時日本軍事占領香港的時期，從1941年12月25日時任香港總督楊慕琦投降起，至1945年8月15日日本無條件投降為止。在行政上，日軍稱其為<b>香港地區</b>或<b>香港占領地</b>。香港人俗稱這段時期為「<b>三年零八個月</b>」。\n</p>",
+     "normalizedtitle": "香港日佔時期"
+    }
+   ],
+   "year": 1941
+  },
+  {
+   "text": "根據愛德蒙·哈雷的預測，約翰·帕里茨奇（英语：）觀測到了一顆後來被命名為哈雷彗星的彗星。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1758年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1758年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7639",
+     "titles": {
+      "canonical": "1758年",
+      "normalized": "1758年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1758年</span></span>"
+     },
+     "pageid": 4103,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92476992",
+     "tid": "0f1c6b90-fc75-11f1-8ffd-ee9b63650878",
+     "timestamp": "2026-05-01T00:55:24Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1758%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1758%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1758%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1758%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1758%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1758%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1758%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1758%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1758年"
+    },
+    {
+     "type": "standard",
+     "title": "愛德蒙·哈雷",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">愛德蒙·哈雷</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q47434",
+     "titles": {
+      "canonical": "愛德蒙·哈雷",
+      "normalized": "愛德蒙·哈雷",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">愛德蒙·哈雷</span></span>"
+     },
+     "pageid": 102191,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Edmund_Halley.gif/330px-Edmund_Halley.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 402
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/7/77/Edmund_Halley.gif?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3059,
+      "height": 3724
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95580168",
+     "tid": "1443a520-ff9a-11f1-b75d-250b5ab008ac",
+     "timestamp": "2026-11-14T00:24:40Z",
+     "description": "英国天文学家，地球物理学家，数学家，气象学家和物理学家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E8%92%99%C2%B7%E5%93%88%E9%9B%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E8%92%99%C2%B7%E5%93%88%E9%9B%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E8%92%99%C2%B7%E5%93%88%E9%9B%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%84%9B%E5%BE%B7%E8%92%99%C2%B7%E5%93%88%E9%9B%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E8%92%99%C2%B7%E5%93%88%E9%9B%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%84%9B%E5%BE%B7%E8%92%99%C2%B7%E5%93%88%E9%9B%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%84%9B%E5%BE%B7%E8%92%99%C2%B7%E5%93%88%E9%9B%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%84%9B%E5%BE%B7%E8%92%99%C2%B7%E5%93%88%E9%9B%B7"
+      }
+     },
+     "extract": "愛德蒙·哈雷，英国天文学家、地理学家、数学家、气象学家和物理学家，曾計算出哈雷彗星的公轉軌道，並預測該天體將再度回歸，另外，第一位以運用科學繪製地磁偏角的製圖家。他也是第二任英国格林威治天文台台長，繼承天文學家约翰·弗兰斯蒂德。\n",
+     "extract_html": "<p><b>愛德蒙·哈雷</b>，英国天文学家、地理学家、数学家、气象学家和物理学家，曾計算出哈雷彗星的公轉軌道，並預測該天體將再度回歸，另外，第一位以運用科學繪製地磁偏角的製圖家。他也是第二任英国格林威治天文台台長，繼承天文學家约翰·弗兰斯蒂德。\n</p>",
+     "normalizedtitle": "愛德蒙·哈雷"
+    },
+    {
+     "type": "standard",
+     "title": "哈雷彗星",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈雷彗星</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q23054",
+     "titles": {
+      "canonical": "哈雷彗星",
+      "normalized": "哈雷彗星",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">哈雷彗星</span></span>"
+     },
+     "pageid": 10073,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Lspn_comet_halley.jpg/330px-Lspn_comet_halley.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 229
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Lspn_comet_halley.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1492,
+      "height": 1036
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94547430",
+     "tid": "aacbf750-ff26-11f1-86db-6906b3905809",
+     "timestamp": "2026-09-25T04:21:56Z",
+     "description": "短周期彗星",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%9B%B7%E5%BD%97%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%9B%B7%E5%BD%97%E6%98%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%9B%B7%E5%BD%97%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E9%9B%B7%E5%BD%97%E6%98%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%9B%B7%E5%BD%97%E6%98%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%93%88%E9%9B%B7%E5%BD%97%E6%98%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%93%88%E9%9B%B7%E5%BD%97%E6%98%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%93%88%E9%9B%B7%E5%BD%97%E6%98%9F"
+      }
+     },
+     "extract": "\n哈雷彗星大約每75至76年出現一次，是唯一已知從地球上，能持續以肉眼可見的的短週期彗星。不過大多數記錄的出現（30次中有25次）發生在75至77年之間。它上一次出現在太陽系內部是在1986年，下一次出現將在2061年中。官方名稱為「1P/哈雷」，也常被稱為「哈雷彗星」，有時簡稱為「哈雷」。\n",
+     "extract_html": "<p><br />\n<b>哈雷彗星</b>大約每75至76年出現一次，是唯一已知從地球上，能持續以肉眼可見的的短週期彗星。不過大多數記錄的出現（30次中有25次）發生在75至77年之間。它上一次出現在太陽系內部是在1986年，下一次出現將在2061年中。官方名稱為「1P/哈雷」，也常被稱為「哈雷彗星」，有時簡稱為「<b>哈雷</b>」。\n</p>",
+     "normalizedtitle": "哈雷彗星"
+    }
+   ],
+   "year": 1758
+  },
+  {
+   "text": "教宗良三世在羅馬聖伯多祿大殿加冕法蘭克國王查理曼（圖）為神聖羅馬皇帝。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "800年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">800年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q23677",
+     "titles": {
+      "canonical": "800年",
+      "normalized": "800年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">800年</span></span>"
+     },
+     "pageid": 14325,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "93361190",
+     "tid": "7f89f330-fe72-11f1-b6f1-d0ec3f90095e",
+     "timestamp": "2026-07-08T02:13:10Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/800%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/800%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/800%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:800%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/800%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/800%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/800%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:800%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "800年"
+    },
+    {
+     "type": "standard",
+     "title": "良三世",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">良三世</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q132086",
+     "titles": {
+      "canonical": "良三世",
+      "normalized": "良三世",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">良三世</span></span>"
+     },
+     "pageid": 182758,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/96-St.Leo_III.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/86/96-St.Leo_III.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 300,
+      "height": 300
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "90109277",
+     "tid": "774fe8f0-fc8d-11f1-985d-305e6c64b850",
+     "timestamp": "2025-11-19T22:01:29Z",
+     "description": "天主教會第96任教宗",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%AF%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%89%AF%E4%B8%89%E4%B8%96?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%AF%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%AF%E4%B8%89%E4%B8%96"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%89%AF%E4%B8%89%E4%B8%96",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%89%AF%E4%B8%89%E4%B8%96",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%89%AF%E4%B8%89%E4%B8%96?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%89%AF%E4%B8%89%E4%B8%96"
+      }
+     },
+     "extract": "聖良三世 於795年12月27日至816年6月12日出任教宗。\n",
+     "extract_html": "<p>聖<b>良三世</b> 於795年12月27日至816年6月12日出任教宗。\n</p>",
+     "normalizedtitle": "良三世"
+    },
+    {
+     "type": "standard",
+     "title": "罗马",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">罗马</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q220",
+     "titles": {
+      "canonical": "罗马",
+      "normalized": "罗马",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">罗马</span></span>"
+     },
+     "pageid": 39129,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Rome_Montage_2017.png/330px-Rome_Montage_2017.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 462
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Rome_Montage_2017.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1000,
+      "height": 1400
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94549666",
+     "tid": "f2873c30-ff58-11f1-8e09-9935dcd79724",
+     "timestamp": "2026-09-25T06:12:54Z",
+     "description": "意大利首都及最大城市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%97%E9%A9%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BD%97%E9%A9%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BD%97%E9%A9%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BD%97%E9%A9%AC"
+      }
+     },
+     "extract": "羅馬 是意大利首都及罗马首都广域市首府，為意大利全国的政治、经济、文化和交通中心，位于意大利半島中部的拉齐奥大区，台伯河下游平原地，建城初期在七座小山丘上，故又名“七丘之城”。按行政区范围内人口计算，罗马是意大利人口最多的城市、以及歐盟區第三大城市，面積範圍約1,285平方公里（496平方英里），市區人口約2,860,009人；其都會區人口總計約4,223,885人，位居義大利第三位。\n",
+     "extract_html": "<p><b>羅馬</b> 是意大利首都及罗马首都广域市首府，為意大利全国的政治、经济、文化和交通中心，位于意大利半島中部的拉齐奥大区，台伯河下游平原地，建城初期在七座小山丘上，故又名“<b>七丘之城</b>”。按行政区范围内人口计算，罗马是意大利人口最多的城市、以及歐盟區第三大城市，面積範圍約1,285平方公里（496平方英里），市區人口約2,860,009人；其都會區人口總計約4,223,885人，位居義大利第三位。\n</p>",
+     "normalizedtitle": "罗马"
+    },
+    {
+     "type": "standard",
+     "title": "舊聖伯多祿大殿",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">舊聖伯多祿大殿</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q810126",
+     "titles": {
+      "canonical": "舊聖伯多祿大殿",
+      "normalized": "舊聖伯多祿大殿",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">舊聖伯多祿大殿</span></span>"
+     },
+     "pageid": 5710774,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Basilica_di_San_Pietro_1450.jpg/330px-Basilica_di_San_Pietro_1450.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 219
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/df/Basilica_di_San_Pietro_1450.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 831,
+      "height": 551
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94944809",
+     "tid": "d1366f00-0017-11f2-b168-2097d121a26e",
+     "timestamp": "2026-10-11T13:22:34Z",
+     "coordinates": {
+      "lat": 41.90222222,
+      "lon": 12.45333333
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%81%96%E4%BC%AF%E5%A4%9A%E7%A5%BF%E5%A4%A7%E6%AE%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%81%96%E4%BC%AF%E5%A4%9A%E7%A5%BF%E5%A4%A7%E6%AE%BF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%81%96%E4%BC%AF%E5%A4%9A%E7%A5%BF%E5%A4%A7%E6%AE%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%88%8A%E8%81%96%E4%BC%AF%E5%A4%9A%E7%A5%BF%E5%A4%A7%E6%AE%BF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%81%96%E4%BC%AF%E5%A4%9A%E7%A5%BF%E5%A4%A7%E6%AE%BF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%88%8A%E8%81%96%E4%BC%AF%E5%A4%9A%E7%A5%BF%E5%A4%A7%E6%AE%BF",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%88%8A%E8%81%96%E4%BC%AF%E5%A4%9A%E7%A5%BF%E5%A4%A7%E6%AE%BF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%88%8A%E8%81%96%E4%BC%AF%E5%A4%9A%E7%A5%BF%E5%A4%A7%E6%AE%BF"
+      }
+     },
+     "extract": "聖伯多祿大殿 是4世紀時建成的天主教會聖殿，位於現時梵蒂岡聖伯多祿大殿的位置。大殿前身為尼祿馬車競技場，於君士坦丁在位的時候建造。為分別此大殿及建於1506年至1626年的新聖伯多祿大殿，此大殿又稱爲舊聖伯多祿大殿。\n",
+     "extract_html": "<p><b>聖伯多祿大殿</b> 是4世紀時建成的天主教會聖殿，位於現時梵蒂岡聖伯多祿大殿的位置。大殿前身為尼祿馬車競技場，於<span class=\"mw-disambig\">君士坦丁</span>在位的時候建造。為分別此大殿及建於1506年至1626年的新聖伯多祿大殿，此大殿又稱爲<b>舊聖伯多祿大殿</b>。\n</p>",
+     "normalizedtitle": "舊聖伯多祿大殿"
+    },
+    {
+     "type": "standard",
+     "title": "查理曼",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查理曼</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3044",
+     "titles": {
+      "canonical": "查理曼",
+      "normalized": "查理曼",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">查理曼</span></span>"
+     },
+     "pageid": 16204,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Statuette_%C3%A9questre_dite_de_Charlemagne_-_Mus%C3%A9e_du_Louvre_Objets_d%27Art_OA_8260.jpg/330px-Statuette_%C3%A9questre_dite_de_Charlemagne_-_Mus%C3%A9e_du_Louvre_Objets_d%27Art_OA_8260.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 530
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Statuette_%C3%A9questre_dite_de_Charlemagne_-_Mus%C3%A9e_du_Louvre_Objets_d%27Art_OA_8260.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2196,
+      "height": 3528
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96210019",
+     "tid": "e84a3d40-fef8-11f1-a679-94e6e09da890",
+     "timestamp": "2026-12-23T17:47:12Z",
+     "description": "法兰克国王，神圣罗马帝国皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E6%9B%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E6%9B%BC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E6%9B%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E7%90%86%E6%9B%BC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E6%9B%BC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9F%A5%E7%90%86%E6%9B%BC",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9F%A5%E7%90%86%E6%9B%BC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9F%A5%E7%90%86%E6%9B%BC"
+      }
+     },
+     "extract": "查理一世，通稱查理曼或查理大帝，768年起在位為加洛林王朝的法蘭克國王，774年起在位為倫巴底國王。他在800年受教宗加冕為“羅馬人的皇帝”，是西歐自西羅馬帝國衰亡三個世紀後的首位受教宗認可的皇帝。自羅馬帝國以來，他首度統一了西歐大部分地區，為後世的法国、德国以及低地諸國作為一個政治實體奠下了基石。\n",
+     "extract_html": "<p><b>查理一世</b>，通稱<b>查理曼</b>或<b>查理大帝</b>，768年起在位為加洛林王朝的法蘭克國王，774年起在位為倫巴底國王。他在800年受教宗加冕為“羅馬人的皇帝”，是西歐自西羅馬帝國衰亡三個世紀後的首位受教宗認可的皇帝。自羅馬帝國以來，他首度統一了西歐大部分地區，為後世的法国、德国以及低地諸國作為一個政治實體奠下了基石。\n</p>",
+     "normalizedtitle": "查理曼"
+    },
+    {
+     "type": "standard",
+     "title": "神聖羅馬皇帝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神聖羅馬皇帝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q181765",
+     "titles": {
+      "canonical": "神聖羅馬皇帝",
+      "normalized": "神聖羅馬皇帝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">神聖羅馬皇帝</span></span>"
+     },
+     "pageid": 68350,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/D%C3%BCrer_karl_der_grosse.jpg/330px-D%C3%BCrer_karl_der_grosse.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 616
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/3/32/D%C3%BCrer_karl_der_grosse.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 782,
+      "height": 1460
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95178942",
+     "tid": "cf12af70-fd08-11f1-91dc-39036a972f1e",
+     "timestamp": "2026-10-20T02:33:37Z",
+     "description": "神聖羅馬帝國的皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%A5%9E%E8%81%96%E7%BE%85%E9%A6%AC%E7%9A%87%E5%B8%9D"
+      }
+     },
+     "extract": "神聖羅馬皇帝，中世紀時正式稱呼為羅馬人的皇帝，近世以來也被稱為德意志-羅馬皇帝，是神圣罗马帝国的統治者和國家元首。在中世纪和近世時期，該帝國被天主教會認為是羅馬帝國的唯一合法繼承者。\n",
+     "extract_html": "<p><b>神聖羅馬皇帝</b>，中世紀時正式稱呼為<b>羅馬人的皇帝</b>，近世以來也被稱為<b>德意志-羅馬皇帝</b>，是神圣罗马帝国的統治者和國家元首。在中世纪和近世時期，該帝國被天主教會認為是羅馬帝國的唯一合法繼承者。\n</p>",
+     "normalizedtitle": "神聖羅馬皇帝"
+    }
+   ],
+   "year": 800
+  }
+ ]
+}

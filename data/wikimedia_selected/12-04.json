@@ -1,0 +1,684 @@
+{
+ "selected": [
+  {
+   "text": "受到洛克比空難的影響，曾是美國主要航空公司的泛美航空宣布破產倒閉。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1991年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1991年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2062",
+     "titles": {
+      "canonical": "1991年",
+      "normalized": "1991年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1991年</span></span>"
+     },
+     "pageid": 5147,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95897298",
+     "tid": "7b063dd0-fc17-11f1-a0ad-662060512cd1",
+     "timestamp": "2026-11-29T07:42:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1991%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1991%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1991%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1991%E5%B9%B4"
+      }
+     },
+     "extract": "1991年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1991年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1991年"
+    },
+    {
+     "type": "standard",
+     "title": "洛克比空難",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">洛克比空難</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q211087",
+     "titles": {
+      "canonical": "洛克比空難",
+      "normalized": "洛克比空難",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">洛克比空難</span></span>"
+     },
+     "pageid": 53963,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg/330px-Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 238
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Pan_Am_Flight_103._Crashed_Lockerbie%2C_Scotland%2C_21_December_1988.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 3021,
+      "height": 2177
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95982810",
+     "tid": "8ce8cf20-ff20-11f1-a086-dd75dda85c42",
+     "timestamp": "2026-12-04T21:29:33Z",
+     "description": "1988年底美国客机在苏格兰洛克比上空爆炸的事件",
+     "description_source": "central",
+     "coordinates": {
+      "lat": 55.11555556,
+      "lon": -3.35861111
+     },
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%85%8B%E6%AF%94%E7%A9%BA%E9%9B%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%85%8B%E6%AF%94%E7%A9%BA%E9%9B%A3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%85%8B%E6%AF%94%E7%A9%BA%E9%9B%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B4%9B%E5%85%8B%E6%AF%94%E7%A9%BA%E9%9B%A3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%85%8B%E6%AF%94%E7%A9%BA%E9%9B%A3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B4%9B%E5%85%8B%E6%AF%94%E7%A9%BA%E9%9B%A3",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E5%85%8B%E6%AF%94%E7%A9%BA%E9%9B%A3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B4%9B%E5%85%8B%E6%AF%94%E7%A9%BA%E9%9B%A3"
+      }
+     },
+     "extract": "泛美航空103号班机是泛美航空运营的定期航班，原定从法兰克福飞往底特律，途中经停伦敦和纽约市。1988年12月21日格林尼治标准时间19时刚过，执行该航班跨大西洋航段的波音747客机海之侍女号 在飞越苏格兰小镇洛克比时遭炸弹炸毁。袭击造成270人丧生，包括机上全部243名乘客、16名机组人员，以及被火灾和坠落残骸夺去生命的11名洛克比居民。洛克比空难爆炸案是英国历史上造成死亡人数最多的恐怖袭击，也是欧洲历史上死亡人数最多的恐怖袭击之一。\n",
+     "extract_html": "<p><b>泛美航空103号班机</b>是泛美航空运营的定期航班，原定从法兰克福飞往底特律，途中经停伦敦和纽约市。1988年12月21日格林尼治标准时间19时刚过，执行该航班跨大西洋航段的波音747客机<i><b>海之侍女号 </b></i>在飞越苏格兰小镇洛克比时遭炸弹炸毁。袭击造成270人丧生，包括机上全部243名乘客、16名机组人员，以及被火灾和坠落残骸夺去生命的11名洛克比居民。<b>洛克比空难爆炸案</b>是英国历史上造成死亡人数最多的恐怖袭击，也是欧洲历史上死亡人数最多的恐怖袭击之一。\n</p>",
+     "normalizedtitle": "洛克比空難"
+    },
+    {
+     "type": "standard",
+     "title": "泛美航空",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泛美航空</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q8681",
+     "titles": {
+      "canonical": "泛美航空",
+      "normalized": "泛美航空",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">泛美航空</span></span>"
+     },
+     "pageid": 86116,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Pan_Am_Logo.svg/langzh-330px-Pan_Am_Logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 328
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Pan_Am_Logo.svg/langzh-330px-Pan_Am_Logo.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 277,
+      "height": 275
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96200078",
+     "tid": "ff28baa0-ff4d-11f1-ae60-f92ea28c98bd",
+     "timestamp": "2026-12-22T18:37:21Z",
+     "description": "已結業航空公司",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%9B%E7%BE%8E%E8%88%AA%E7%A9%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%9B%E7%BE%8E%E8%88%AA%E7%A9%BA?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%9B%E7%BE%8E%E8%88%AA%E7%A9%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%9B%E7%BE%8E%E8%88%AA%E7%A9%BA"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%9B%E7%BE%8E%E8%88%AA%E7%A9%BA",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%9B%E7%BE%8E%E8%88%AA%E7%A9%BA",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%9B%E7%BE%8E%E8%88%AA%E7%A9%BA?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%9B%E7%BE%8E%E8%88%AA%E7%A9%BA"
+      }
+     },
+     "extract": "泛美世界航空 是美國一家已結業的航空公司。自1930年代至1991年倒閉前，一直是美國的主要航空公司。最初於佛羅里達州基韋斯特提供水上飛機服務，慢慢發展成一家世界知名的航空公司。泛美為航空業帶來多項突破，包括大量使用喷气式客機，率先採用波音747珍寶客機及電腦化訂位系統，機艙小姐與服務展示等等，泛美的創新為現代航空業樹立了榜樣，成為20世紀民航的象徵。雖然是過去經典文化的縮影，但其革新精神也包含未來時尚的想像，這種獨特的公司文化，在航空發展歷史中有相當的地位。\n",
+     "extract_html": "<p><b>泛美世界航空</b> 是美國一家已結業的航空公司。自1930年代至1991年倒閉前，一直是美國的主要航空公司。最初於佛羅里達州基韋斯特提供水上飛機服務，慢慢發展成一家世界知名的航空公司。泛美為航空業帶來多項突破，包括大量使用喷气式客機，率先採用波音747珍寶客機及電腦化訂位系統，機艙小姐與服務展示等等，泛美的創新為現代航空業樹立了榜樣，成為20世紀民航的象徵。雖然是過去經典文化的縮影，但其革新精神也包含未來時尚的想像，這種獨特的公司文化，在航空發展歷史中有相當的地位。\n</p>",
+     "normalizedtitle": "泛美航空"
+    }
+   ],
+   "year": 1991
+  },
+  {
+   "text": "在鼓手約翰·博納姆因為醉酒逝世後，英國搖滾樂樂團正式宣告解散。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1980年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1980年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2439",
+     "titles": {
+      "canonical": "1980年",
+      "normalized": "1980年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1980年</span></span>"
+     },
+     "pageid": 22652,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95123442",
+     "tid": "72b96b30-fddd-11f1-9d7f-0594d6aa243e",
+     "timestamp": "2026-10-17T17:00:15Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1980%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1980%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1980%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1980%E5%B9%B4"
+      }
+     },
+     "extract": "1980年是一個閏年，第一天是星期二。\n",
+     "extract_html": "<p><b>1980年</b>是一個閏年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1980年"
+    },
+    {
+     "type": "standard",
+     "title": "齐柏林飞船_(乐团)",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">齐柏林飞船 (乐团)</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2331",
+     "titles": {
+      "canonical": "齐柏林飞船_(乐团)",
+      "normalized": "齐柏林飞船 (乐团)",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">齐柏林飞船 (乐团)</span></span>"
+     },
+     "pageid": 150036,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Led_Zeppelin_-_promotional_image_%281971%29.png/330px-Led_Zeppelin_-_promotional_image_%281971%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 232
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Led_Zeppelin_-_promotional_image_%281971%29.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1816,
+      "height": 1275
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96141208",
+     "tid": "1e22c740-ffe7-11f1-a28d-55418196f718",
+     "timestamp": "2026-12-18T02:51:23Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BD%90%E6%9F%8F%E6%9E%97%E9%A3%9E%E8%88%B9_(%E4%B9%90%E5%9B%A2)",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%BD%90%E6%9F%8F%E6%9E%97%E9%A3%9E%E8%88%B9_(%E4%B9%90%E5%9B%A2)?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BD%90%E6%9F%8F%E6%9E%97%E9%A3%9E%E8%88%B9_(%E4%B9%90%E5%9B%A2)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BD%90%E6%9F%8F%E6%9E%97%E9%A3%9E%E8%88%B9_(%E4%B9%90%E5%9B%A2)"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%BD%90%E6%9F%8F%E6%9E%97%E9%A3%9E%E8%88%B9_(%E4%B9%90%E5%9B%A2)",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%BD%90%E6%9F%8F%E6%9E%97%E9%A3%9E%E8%88%B9_(%E4%B9%90%E5%9B%A2)",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%BD%90%E6%9F%8F%E6%9E%97%E9%A3%9E%E8%88%B9_(%E4%B9%90%E5%9B%A2)?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%BD%90%E6%9F%8F%E6%9E%97%E9%A3%9E%E8%88%B9_(%E4%B9%90%E5%9B%A2)"
+      }
+     },
+     "extract": "齊柏林飛船 是英國的硬式搖滾／重金屬樂團，1968年成立於英國倫敦。它的主要成員有吉米·佩奇，勞勃·普蘭特，約翰·保羅·瓊斯 和約翰·博納姆。樂團早期專輯的風格根植於藍調搖滾和迷幻搖滾。他們與黑色安息日、深紫被視為「重金屬音樂的三大元老」。\n",
+     "extract_html": "<p><b>齊柏林飛船</b> 是英國的硬式搖滾／重金屬樂團，1968年成立於英國倫敦。它的主要成員有吉米·佩奇，勞勃·普蘭特，約翰·保羅·瓊斯 和約翰·博納姆。樂團早期專輯的風格根植於藍調搖滾和迷幻搖滾。他們與黑色安息日、深紫被視為「重金屬音樂的三大元老」。\n</p>",
+     "normalizedtitle": "齐柏林飞船 (乐团)"
+    }
+   ],
+   "year": 1980
+  },
+  {
+   "text": "中非共和國總統自立為皇帝，並更改國號為中非帝國。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1976年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1976年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2480",
+     "titles": {
+      "canonical": "1976年",
+      "normalized": "1976年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1976年</span></span>"
+     },
+     "pageid": 2279,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tangshan_earthquake.jpg/330px-Tangshan_earthquake.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 218
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Tangshan_earthquake.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 756,
+      "height": 499
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94457530",
+     "tid": "c66c29b0-fe42-11f1-b538-891f45229cde",
+     "timestamp": "2026-09-20T08:09:00Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1976%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1976%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1976%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1976%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1976年"
+    },
+    {
+     "type": "standard",
+     "title": "让-贝德尔·博卡萨",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">让-贝德尔·博卡萨</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q162708",
+     "titles": {
+      "canonical": "让-贝德尔·博卡萨",
+      "normalized": "让-贝德尔·博卡萨",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">让-贝德尔·博卡萨</span></span>"
+     },
+     "pageid": 476980,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Bokassa_colored.png/330px-Bokassa_colored.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 483
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bokassa_colored.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 540,
+      "height": 790
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96032959",
+     "tid": "2b67fca0-ff14-11f1-9134-1628318cb969",
+     "timestamp": "2026-12-09T01:01:19Z",
+     "description": "中非共和國總統、中非帝國皇帝",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E8%B4%9D%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%9A%E5%8D%A1%E8%90%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E8%B4%9D%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%9A%E5%8D%A1%E8%90%A8?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E8%B4%9D%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%9A%E5%8D%A1%E8%90%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AE%A9-%E8%B4%9D%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%9A%E5%8D%A1%E8%90%A8"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E8%B4%9D%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%9A%E5%8D%A1%E8%90%A8",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E8%AE%A9-%E8%B4%9D%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%9A%E5%8D%A1%E8%90%A8",
+       "edit": "https://zh.wikipedia.org/wiki/%E8%AE%A9-%E8%B4%9D%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%9A%E5%8D%A1%E8%90%A8?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E8%AE%A9-%E8%B4%9D%E5%BE%B7%E5%B0%94%C2%B7%E5%8D%9A%E5%8D%A1%E8%90%A8"
+      }
+     },
+     "extract": "讓-巴都·博卡薩，又稱博卡薩一世或薩拉赫·埃丁·艾哈迈德·博卡薩，是中非的軍人和政治人物。他發動兵變，取代其表弟大衛·達科之政權，成為中非共和國的軍事統治者（從1966年1月1日開始執政），後來自立為帝，號稱中非帝國皇帝（1976年12月4日—1979年9月20日在位），後被法軍推翻而退位，於1996年11月3日死於心臟病。\n",
+     "extract_html": "<p><b>讓-巴都·博卡薩</b>，又稱<b>博卡薩一世</b>或<b>薩拉赫·埃丁·艾哈迈德·博卡薩</b>，是中非的軍人和政治人物。他發動兵變，取代其表弟大衛·達科之政權，成為中非共和國的軍事統治者（從1966年1月1日開始執政），後來自立為帝，號稱中非帝國皇帝（1976年12月4日—1979年9月20日在位），後被法軍推翻而退位，於1996年11月3日死於心臟病。\n</p>",
+     "normalizedtitle": "让-贝德尔·博卡萨"
+    },
+    {
+     "type": "standard",
+     "title": "皇帝",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">皇帝</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q39018",
+     "titles": {
+      "canonical": "皇帝",
+      "normalized": "皇帝",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">皇帝</span></span>"
+     },
+     "pageid": 6186,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92590680",
+     "tid": "64d74760-ff51-11f1-a018-97e0738ca241",
+     "timestamp": "2026-05-09T07:01:44Z",
+     "description": "古代中國最高統治者的稱號，近代引申至其他帝國統治者的稱號",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%B8%9D?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9A%87%E5%B8%9D"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%B8%9D",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%9A%87%E5%B8%9D",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%9A%87%E5%B8%9D?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%9A%87%E5%B8%9D"
+      }
+     },
+     "extract": "皇帝意指帝國的國家元首，是在東西方各帝國的統治者元首中佔據最高位置的君主頭銜。皇帝屬於眾多君主制的頭銜之一，在世俗方面基本上能凌駕於其他所有頭銜之上，比國王、親王、大公等頭銜都還要再高階。“皇帝”本为汉语中专制王朝君主的称号，是由秦始皇所創造，意指「德高三皇，功蓋五帝」，“皇”在中国古代部落联盟中是管理政务的职位，比如伏羲等，“帝”在部落联盟中管理军事，如黄帝等，而部落中管理祭祀的“王”后来演变成接近“皇”的头衔，但地位上较低，近代用来对译欧洲语言中「Emperor」、「Caesar」来自罗马皇帝称号的詞語，以及历史上的领土大国、普世帝国、多民族大国、殖民帝国的統治者元首。汉语中没有性别区分，男女都称皇帝（如武则天自封“圣神皇帝”），但在西方语言中，男女有别，如皇帝職位由女性擔任，則稱“Empress”（女皇、女帝），区别于男性的Emperor。中文在使用上較西方語言不愿意区别对待兩性以及\"王\"和\"帝\"的称谓，因此有時在稱呼時會將歐洲各國君主的頭銜混淆為“皇帝”，如“英女皇伊莉莎白二世”等，但嚴格來說，此為誤用，其正式頭銜應為國王（King）或女王（Queen）。而在時至今日的現代世界中，日本天皇為當今世界唯一仍使用「皇帝」（「Emperor」/「Empress」）頭銜的國家元首，以其為首的日本皇室則是現存最古老的君主制家族。\n",
+     "extract_html": "<p><b>皇帝</b>意指帝國的國家元首，是在東西方各帝國的統治者元首中佔據最高位置的君主頭銜。皇帝屬於眾多君主制的頭銜之一，在世俗方面基本上能凌駕於其他所有頭銜之上，比國王、親王、大公等頭銜都還要再高階。“皇帝”本为汉语中专制王朝君主的称号，是由秦始皇所創造，意指「德高三皇，功蓋五帝」，“皇”在中国古代部落联盟中是管理政务的职位，比如伏羲等，“帝”在部落联盟中管理军事，如黄帝等，而部落中管理祭祀的“王”后来演变成接近“皇”的头衔，但地位上较低，近代用来对译欧洲语言中「Emperor」、「Caesar」来自罗马皇帝称号的詞語，以及历史上的领土大国、普世帝国、多民族大国、殖民帝国的統治者元首。汉语中没有性别区分，男女都称皇帝（如武则天自封“圣神皇帝”），但在西方语言中，男女有别，如皇帝職位由女性擔任，則稱“Empress”（女皇、女帝），区别于男性的Emperor。中文在使用上較西方語言不愿意区别对待兩性以及\"王\"和\"帝\"的称谓，因此有時在稱呼時會將歐洲各國君主的頭銜混淆為“皇帝”，如“英女皇伊莉莎白二世”等，但嚴格來說，此為誤用，其正式頭銜應為<b>國王</b>（King）或<b>女王</b>（Queen）。而在時至今日的現代世界中，日本天皇為當今世界唯一仍使用「皇帝」（「Emperor」/「Empress」）頭銜的國家元首，以其為首的日本皇室則是現存最古老的君主制家族。\n</p>",
+     "normalizedtitle": "皇帝"
+    },
+    {
+     "type": "standard",
+     "title": "中非帝國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中非帝國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q189988",
+     "titles": {
+      "canonical": "中非帝國",
+      "normalized": "中非帝國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">中非帝國</span></span>"
+     },
+     "pageid": 190952,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Central_African_Republic.svg/langzh-330px-Flag_of_the_Central_African_Republic.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Central_African_Republic.svg/langzh-960px-Flag_of_the_Central_African_Republic.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 900,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95970402",
+     "tid": "da16fa10-fee9-11f1-85c3-728c75c1ccd8",
+     "timestamp": "2026-12-04T00:59:15Z",
+     "description": "歷史政權",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%9D%9E%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%9D%9E%E5%B8%9D%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%9D%9E%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E9%9D%9E%E5%B8%9D%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%9D%9E%E5%B8%9D%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%B8%AD%E9%9D%9E%E5%B8%9D%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%9D%9E%E5%B8%9D%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%B8%AD%E9%9D%9E%E5%B8%9D%E5%9C%8B"
+      }
+     },
+     "extract": "中非帝国 是一个短暂存在的君主专制独裁统治的帝國。它取代了中非共和国。帝国于共和国总统博卡萨1976年12月4日宣布自立为皇帝博卡萨一世时成立。博卡萨为其加冕典礼花费逾2000万美元，相当于中非政府年收入的四分之一。1979年9月21日，法国支持中非驱逐博卡萨，君主政体被废除，中非共和国得以恢复。\n",
+     "extract_html": "<p><b>中非帝国</b> 是一个短暂存在的君主专制独裁统治的帝國。它取代了中非共和国。帝国于共和国总统博卡萨1976年12月4日宣布自立为皇帝博卡萨一世时成立。博卡萨为其加冕典礼花费逾2000万美元，相当于中非政府年收入的四分之一。1979年9月21日，法国支持中非驱逐博卡萨，君主政体被废除，中非共和国得以恢复。\n</p>",
+     "normalizedtitle": "中非帝國"
+    }
+   ],
+   "year": 1976
+  },
+  {
+   "text": "英國天文學家杰雷米亚·霍罗克斯首次成功預測及觀察到金星凌日現象。（圖）",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1639年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1639年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6897",
+     "titles": {
+      "canonical": "1639年",
+      "normalized": "1639年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1639年</span></span>"
+     },
+     "pageid": 15163,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92856380",
+     "tid": "2aecc710-fef1-11f1-9005-1f02179e256b",
+     "timestamp": "2026-05-30T14:28:53Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1639%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1639%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1639%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1639%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1639%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1639%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1639%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1639%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1639年"
+    },
+    {
+     "type": "standard",
+     "title": "杰里迈亚·霍罗克斯",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">杰里迈亚·霍罗克斯</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q354631",
+     "titles": {
+      "canonical": "杰里迈亚·霍罗克斯",
+      "normalized": "杰里迈亚·霍罗克斯",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">杰里迈亚·霍罗克斯</span></span>"
+     },
+     "pageid": 670373,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/JeremiahHorrocks.jpg/330px-JeremiahHorrocks.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 234
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/cf/JeremiahHorrocks.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 400,
+      "height": 284
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94747065",
+     "tid": "f54b1370-fbb0-11f1-86f8-8a8536bcf875",
+     "timestamp": "2026-10-04T07:06:25Z",
+     "description": "英国天文学家（1618—1641）",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B0%E9%87%8C%E8%BF%88%E4%BA%9A%C2%B7%E9%9C%8D%E7%BD%97%E5%85%8B%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9D%B0%E9%87%8C%E8%BF%88%E4%BA%9A%C2%B7%E9%9C%8D%E7%BD%97%E5%85%8B%E6%96%AF?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B0%E9%87%8C%E8%BF%88%E4%BA%9A%C2%B7%E9%9C%8D%E7%BD%97%E5%85%8B%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B0%E9%87%8C%E8%BF%88%E4%BA%9A%C2%B7%E9%9C%8D%E7%BD%97%E5%85%8B%E6%96%AF"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9D%B0%E9%87%8C%E8%BF%88%E4%BA%9A%C2%B7%E9%9C%8D%E7%BD%97%E5%85%8B%E6%96%AF",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9D%B0%E9%87%8C%E8%BF%88%E4%BA%9A%C2%B7%E9%9C%8D%E7%BD%97%E5%85%8B%E6%96%AF",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9D%B0%E9%87%8C%E8%BF%88%E4%BA%9A%C2%B7%E9%9C%8D%E7%BD%97%E5%85%8B%E6%96%AF?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9D%B0%E9%87%8C%E8%BF%88%E4%BA%9A%C2%B7%E9%9C%8D%E7%BD%97%E5%85%8B%E6%96%AF"
+      }
+     },
+     "extract": "杰里迈亚·霍罗克斯，英国天文学家。他是第一位指出月球繞地球的軌道為橢圓，也是唯一預測1639年金星凌日的人，並與其友人威廉·克拉布特里成了唯二觀測並記錄這現象的人。霍罗克斯也斷言木星的加速以及土星的減速，從而展示了重力作用不限於地球月亮與太陽。霍罗克斯因其貢獻而列為英國天文學之父之一。\n",
+     "extract_html": "<p><b>杰里迈亚·霍罗克斯</b>，英国天文学家。他是第一位指出月球繞地球的軌道為橢圓，也是唯一預測1639年金星凌日的人，並與其友人<span class=\"ilh-all\"><span class=\"ilh-page\">威廉·克拉布特里</span></span>成了唯二觀測並記錄這現象的人。霍罗克斯也斷言木星的加速以及土星的減速，從而展示了重力作用不限於地球月亮與太陽。霍罗克斯因其貢獻而列為英國天文學之父之一。\n</p>",
+     "normalizedtitle": "杰里迈亚·霍罗克斯"
+    },
+    {
+     "type": "standard",
+     "title": "1639年金星凌日",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1639年金星凌日</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3537644",
+     "titles": {
+      "canonical": "1639年金星凌日",
+      "normalized": "1639年金星凌日",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1639年金星凌日</span></span>"
+     },
+     "pageid": 5534660,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Horrocks_observing_the_1639_transit_of_Venus_by_Eyre_Crowe.jpg/330px-Horrocks_observing_the_1639_transit_of_Venus_by_Eyre_Crowe.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 249
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/28/Horrocks_observing_the_1639_transit_of_Venus_by_Eyre_Crowe.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1416,
+      "height": 1068
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "91557600",
+     "tid": "2b09d710-ff14-11f1-aea8-0a3b4fdd1608",
+     "timestamp": "2026-02-16T16:45:57Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1639%E5%B9%B4%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/1639%E5%B9%B4%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1639%E5%B9%B4%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1639%E5%B9%B4%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1639%E5%B9%B4%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1639%E5%B9%B4%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5",
+       "edit": "https://zh.wikipedia.org/wiki/1639%E5%B9%B4%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1639%E5%B9%B4%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5"
+      }
+     },
+     "extract": "英国天文学家杰雷米亚·霍罗克斯及其友人威廉·克拉布特里对于1639年金星凌日的观测是已知的首次留有记录的金星凌日观测。他们在那年的12月4日（按照英格兰当时通行的儒略历是11月24日）各自独立地进行了观察：霍罗克斯是在兰开夏郡的卡尔公寓以及马驰胡尔村观测的，克拉布特里则是在曼彻斯特附近布劳顿的家中观测的。\n",
+     "extract_html": "<p>英国天文学家杰雷米亚·霍罗克斯及其友人<span class=\"ilh-all\"><span class=\"ilh-page\">威廉·克拉布特里</span></span>对于<b>1639年金星凌日</b>的观测是已知的首次留有记录的金星凌日观测。他们在那年的12月4日（按照英格兰当时通行的儒略历是11月24日）各自独立地进行了观察：霍罗克斯是在兰开夏郡的<span class=\"ilh-all\"><span class=\"ilh-page\">卡尔公寓</span></span>以及<span class=\"ilh-all\"><span class=\"ilh-page\">马驰胡尔</span></span>村观测的，克拉布特里则是在曼彻斯特附近<span class=\"ilh-all\"><span class=\"ilh-page\">布劳顿</span></span>的家中观测的。\n</p>",
+     "normalizedtitle": "1639年金星凌日"
+    },
+    {
+     "type": "standard",
+     "title": "金星凌日",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">金星凌日</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q185203",
+     "titles": {
+      "canonical": "金星凌日",
+      "normalized": "金星凌日",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">金星凌日</span></span>"
+     },
+     "pageid": 31112,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2012_Transit_of_Venus_from_SF.jpg/330px-2012_Transit_of_Venus_from_SF.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 330
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/2012_Transit_of_Venus_from_SF.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2577,
+      "height": 2577
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95957070",
+     "tid": "36c4eb70-fb4b-11f1-9783-88def537b8a9",
+     "timestamp": "2026-12-03T01:05:08Z",
+     "description": "太陽和地球之間的金星遮蔽一小部分太陽對地輻射的天文現象",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%87%91%E6%98%9F%E5%87%8C%E6%97%A5"
+      }
+     },
+     "extract": "金星凌日是指太陽和地球之間的行星金星像暗斑一样掠過太陽盘面，並且遮蔽一小部分太阳对地辐射的天文现象。這類天文现象可能会持续数小時。金星凌日的原理与月球造成的日食一樣。雖然金星的直徑幾乎是月球的3.5倍，但由于它离地球更遠，因此它遮蔽的太陽面積就非常小。科學家可以通过觀察金星凌日估算太陽和地球之間的距離。在火星、木星、土星、天王星及海王星等地外行星同樣可以觀察到行星凌日这一天文現象。\n",
+     "extract_html": "<p><b>金星凌日</b>是指太陽和地球之間的行星金星像暗斑一样掠過太陽盘面，並且遮蔽一小部分太阳对地辐射的天文现象。這類天文现象可能会持续数小時。金星凌日的原理与月球造成的日食一樣。雖然金星的直徑幾乎是月球的3.5倍，但由于它离地球更遠，因此它遮蔽的太陽面積就非常小。科學家可以通过觀察金星凌日估算太陽和地球之間的距離。在火星、木星、土星、天王星及海王星等地外行星同樣可以觀察到行星凌日这一天文現象。\n</p>",
+     "normalizedtitle": "金星凌日"
+    }
+   ],
+   "year": 1639
+  },
+  {
+   "text": "法蘭西王國在蓬瓦蘭戰役中的兩場獨立衝突擊敗英軍，並在次年收復大量領土。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1370年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1370年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6217",
+     "titles": {
+      "canonical": "1370年",
+      "normalized": "1370年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1370年</span></span>"
+     },
+     "pageid": 14892,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92832734",
+     "tid": "d650ec80-fb27-11f1-b39a-d659adf7dddb",
+     "timestamp": "2026-05-28T22:53:46Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1370%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1370%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1370%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1370%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1370%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1370%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1370%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1370%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1370年"
+    }
+   ],
+   "year": 1370
+  }
+ ]
+}

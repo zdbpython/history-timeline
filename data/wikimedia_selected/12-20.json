@@ -1,0 +1,860 @@
+{
+ "selected": [
+  {
+   "text": "美國發起軍事行動入侵巴拿馬，推翻其最高領導人。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1989年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1989年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2425",
+     "titles": {
+      "canonical": "1989年",
+      "normalized": "1989年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1989年</span></span>"
+     },
+     "pageid": 5161,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95453129",
+     "tid": "7b6e9580-ff99-11f1-837f-8b1c738c8c16",
+     "timestamp": "2026-11-08T03:26:25Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1989%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1989%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1989%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1989%E5%B9%B4"
+      }
+     },
+     "extract": "1989年是一個平年，第一天是星期日。\n",
+     "extract_html": "<p><b>1989年</b>是一個平年，第一天是星期日。\n</p>",
+     "normalizedtitle": "1989年"
+    },
+    {
+     "type": "standard",
+     "title": "美国入侵巴拿马",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国入侵巴拿马</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q459282",
+     "titles": {
+      "canonical": "美国入侵巴拿马",
+      "normalized": "美国入侵巴拿马",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国入侵巴拿马</span></span>"
+     },
+     "pageid": 1020682,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Operation_Just_Cause.png/330px-Operation_Just_Cause.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 501
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Operation_Just_Cause.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 2336,
+      "height": 3544
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96171307",
+     "tid": "ba5b1140-fcd5-11f1-8242-c502fb685208",
+     "timestamp": "2026-12-20T10:24:43Z",
+     "description": "巴拿馬戰爭",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%85%A5%E4%BE%B5%E5%B7%B4%E6%8B%BF%E9%A9%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%85%A5%E4%BE%B5%E5%B7%B4%E6%8B%BF%E9%A9%AC?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%85%A5%E4%BE%B5%E5%B7%B4%E6%8B%BF%E9%A9%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%85%A5%E4%BE%B5%E5%B7%B4%E6%8B%BF%E9%A9%AC"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%85%A5%E4%BE%B5%E5%B7%B4%E6%8B%BF%E9%A9%AC",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9B%BD%E5%85%A5%E4%BE%B5%E5%B7%B4%E6%8B%BF%E9%A9%AC",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E5%85%A5%E4%BE%B5%E5%B7%B4%E6%8B%BF%E9%A9%AC?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9B%BD%E5%85%A5%E4%BE%B5%E5%B7%B4%E6%8B%BF%E9%A9%AC"
+      }
+     },
+     "extract": "美国入侵巴拿马指的是1989年12月20日，乔治·H·W·布什担任美国总统期间。行动代号「正義事業」，旨在推翻巴拿马实际统治者曼努埃尔·诺列加将军。诺列加因涉嫌敲诈勒索和毒品走私被美国通缉。军事行动于1990年1月以诺列加投降告终，巴拿马国防军解散，吉列尔莫·恩达拉宣誓就职巴拿马总统。\n",
+     "extract_html": "<p><b>美国入侵巴拿马</b>指的是1989年12月20日，乔治·H·W·布什担任美国总统期间。行动代号「<b>正義事業</b>」，旨在推翻巴拿马实际统治者曼努埃尔·诺列加将军。诺列加因涉嫌敲诈勒索和毒品走私被美国通缉。军事行动于1990年1月以诺列加投降告终，巴拿马国防军解散，吉列尔莫·恩达拉宣誓就职巴拿马总统。\n</p>",
+     "normalizedtitle": "美国入侵巴拿马"
+    },
+    {
+     "type": "standard",
+     "title": "曼努埃尔·诺列加",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">曼努埃尔·诺列加</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q192667",
+     "titles": {
+      "canonical": "曼努埃尔·诺列加",
+      "normalized": "曼努埃尔·诺列加",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">曼努埃尔·诺列加</span></span>"
+     },
+     "pageid": 686482,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/MNoriega_1988.jpg/330px-MNoriega_1988.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 449
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/4/46/MNoriega_1988.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1098,
+      "height": 1494
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96173950",
+     "tid": "74db96a0-fdd7-11f1-a7f1-b46271ad3177",
+     "timestamp": "2026-12-20T15:35:58Z",
+     "description": "前任巴拿馬軍事領導人",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%C2%B7%E8%AF%BA%E5%88%97%E5%8A%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%C2%B7%E8%AF%BA%E5%88%97%E5%8A%A0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%C2%B7%E8%AF%BA%E5%88%97%E5%8A%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%C2%B7%E8%AF%BA%E5%88%97%E5%8A%A0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%C2%B7%E8%AF%BA%E5%88%97%E5%8A%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%C2%B7%E8%AF%BA%E5%88%97%E5%8A%A0",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%C2%B7%E8%AF%BA%E5%88%97%E5%8A%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%9B%BC%E5%8A%AA%E5%9F%83%E5%B0%94%C2%B7%E8%AF%BA%E5%88%97%E5%8A%A0"
+      }
+     },
+     "extract": "曼努埃尔·安东尼奥·諾瑞嘉·莫雷诺，前巴拿馬國防軍總司令，軍事領導人。諾瑞嘉生於巴拿馬城，畢業於秘魯喬里奧斯軍事學院、中華民國國軍政治工作幹部學校遠朋班，早年為巴拿馬國民警衛隊情報軍官出身，1983年掌握政權，1990年向美軍投降。\n",
+     "extract_html": "<p><b>曼努埃尔·安东尼奥·諾瑞嘉·莫雷诺</b>，前巴拿馬國防軍總司令，軍事領導人。諾瑞嘉生於巴拿馬城，畢業於秘魯喬里奧斯軍事學院、中華民國國軍政治工作幹部學校遠朋班，早年為巴拿馬國民警衛隊情報軍官出身，1983年掌握政權，1990年向美軍投降。\n</p>",
+     "normalizedtitle": "曼努埃尔·诺列加"
+    }
+   ],
+   "year": 1989
+  },
+  {
+   "text": "兩組法國人道援助團隊共同組成無國界醫生，並在隔年投入尼加拉瓜的醫治工作。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1971年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1971年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2475",
+     "titles": {
+      "canonical": "1971年",
+      "normalized": "1971年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1971年</span></span>"
+     },
+     "pageid": 4907,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95954781",
+     "tid": "edd54620-ff06-11f1-99a1-9e29114869ca",
+     "timestamp": "2026-12-02T19:00:34Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1971%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1971%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1971%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1971%E5%B9%B4"
+      }
+     },
+     "extract": "1971年是一个平年，第一天从星期五开始。\n",
+     "extract_html": "<p><b>1971年</b>是一个平年，第一天从星期五开始。\n</p>",
+     "normalizedtitle": "1971年"
+    },
+    {
+     "type": "standard",
+     "title": "人道援助",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">人道援助</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q826745",
+     "titles": {
+      "canonical": "人道援助",
+      "normalized": "人道援助",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">人道援助</span></span>"
+     },
+     "pageid": 1013766,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "88061744",
+     "tid": "767fd240-feff-11f1-9535-a037ce97577b",
+     "timestamp": "2025-07-03T16:15:32Z",
+     "description": "當某地區出現人道主義危機或災難之情況發生時，周邊其他國家或國際社會給予的基於國際道義上的支援協助和人道關懷",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%81%93%E6%8F%B4%E5%8A%A9",
+       "revisions": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%81%93%E6%8F%B4%E5%8A%A9?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%81%93%E6%8F%B4%E5%8A%A9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%BA%E9%81%93%E6%8F%B4%E5%8A%A9"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%81%93%E6%8F%B4%E5%8A%A9",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E4%BA%BA%E9%81%93%E6%8F%B4%E5%8A%A9",
+       "edit": "https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%81%93%E6%8F%B4%E5%8A%A9?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E4%BA%BA%E9%81%93%E6%8F%B4%E5%8A%A9"
+      }
+     },
+     "extract": "人道援助 又稱人道救援，是基於人道主義（例如出現人道危機時）而對受助者作出物資上或物流上的支援，主要目的是拯救生命，舒緩不幸狀況，以及維護人類尊嚴。 「人道援助」與「發展援助」的主要分別，在於後者是致力於解決可能導致危機或緊急局勢的潛在社會經濟因素而發。\n",
+     "extract_html": "<p><b>人道援助</b> 又稱<b>人道救援</b>，是基於人道主義（例如出現人道危機時）而對受助者作出物資上或物流上的支援，主要目的是拯救生命，舒緩不幸狀況，以及維護人類尊嚴。 「人道援助」與「發展援助」的主要分別，在於後者是致力於解決可能導致危機或緊急局勢的潛在社會經濟因素而發。\n</p>",
+     "normalizedtitle": "人道援助"
+    },
+    {
+     "type": "standard",
+     "title": "無國界醫生",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">無國界醫生</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q49330",
+     "titles": {
+      "canonical": "無國界醫生",
+      "normalized": "無國界醫生",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">無國界醫生</span></span>"
+     },
+     "pageid": 39226,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/1/1d/M%C3%A9decins_Sans_Fronti%C3%A8res.svg/langzh-330px-M%C3%A9decins_Sans_Fronti%C3%A8res.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 151
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/zh/thumb/1/1d/M%C3%A9decins_Sans_Fronti%C3%A8res.svg/langzh-330px-M%C3%A9decins_Sans_Fronti%C3%A8res.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 256,
+      "height": 117
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96173541",
+     "tid": "5b37a0a0-ff43-11f1-96e2-666ddf4d7cf6",
+     "timestamp": "2026-12-20T14:50:46Z",
+     "description": "國際人道救援組織",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%84%A1%E5%9C%8B%E7%95%8C%E9%86%AB%E7%94%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%84%A1%E5%9C%8B%E7%95%8C%E9%86%AB%E7%94%9F?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%84%A1%E5%9C%8B%E7%95%8C%E9%86%AB%E7%94%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%84%A1%E5%9C%8B%E7%95%8C%E9%86%AB%E7%94%9F"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%84%A1%E5%9C%8B%E7%95%8C%E9%86%AB%E7%94%9F",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%84%A1%E5%9C%8B%E7%95%8C%E9%86%AB%E7%94%9F",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%84%A1%E5%9C%8B%E7%95%8C%E9%86%AB%E7%94%9F?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%84%A1%E5%9C%8B%E7%95%8C%E9%86%AB%E7%94%9F"
+      }
+     },
+     "extract": "無國界醫生 是一个獨立的、从事人道救援的國際非政府组织，以在飽受戰爭或動亂摧殘的地區和貧窮國家致力協助抵抗地方疾病的計畫聞名。于1999年获得诺贝尔和平奖。\n",
+     "extract_html": "<p><b>無國界醫生</b> 是一个獨立的、从事人道救援的國際非政府组织，以在飽受戰爭或動亂摧殘的地區和貧窮國家致力協助抵抗地方疾病的計畫聞名。于1999年获得诺贝尔和平奖。\n</p>",
+     "normalizedtitle": "無國界醫生"
+    },
+    {
+     "type": "standard",
+     "title": "馬拿瓜",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">馬拿瓜</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q3274",
+     "titles": {
+      "canonical": "馬拿瓜",
+      "normalized": "馬拿瓜",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">馬拿瓜</span></span>"
+     },
+     "pageid": 804595,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95599296",
+     "tid": "eccd7880-fbe4-11f1-8df1-de2d32853f91",
+     "timestamp": "2026-11-14T22:15:24Z",
+     "description": "尼加拉瓜马那瓜省的市镇，辖区包括马那瓜湖南岸的尼加拉瓜首都，以及蒂斯卡帕和阿索索斯卡两座火山口湖",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%8B%BF%E7%93%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%8B%BF%E7%93%9C?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%8B%BF%E7%93%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%AC%E6%8B%BF%E7%93%9C"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%8B%BF%E7%93%9C",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A6%AC%E6%8B%BF%E7%93%9C",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E6%8B%BF%E7%93%9C?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A6%AC%E6%8B%BF%E7%93%9C"
+      }
+     },
+     "extract": "馬納瓜 是尼加拉瓜的首都及第一大城市，也是中美洲地區第二大城市。位於尼加拉瓜的西部以及尼加拉瓜第二大湖——馬納瓜湖的沿岸。該城在1852年被訂為尼加拉瓜的首都。\n",
+     "extract_html": "<p><b>馬納瓜</b> 是尼加拉瓜的首都及第一大城市，也是中美洲地區第二大城市。位於尼加拉瓜的西部以及尼加拉瓜第二大湖——馬納瓜湖的沿岸。該城在1852年被訂為尼加拉瓜的首都。\n</p>",
+     "normalizedtitle": "馬拿瓜"
+    }
+   ],
+   "year": 1971
+  },
+  {
+   "text": "美國波音公司研製的波音707（圖）首次飛行，為第一款獲得成功的噴氣民航客機。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1957年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1957年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5311",
+     "titles": {
+      "canonical": "1957年",
+      "normalized": "1957年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1957年</span></span>"
+     },
+     "pageid": 26424,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95571917",
+     "tid": "9d90e340-fd08-11f1-87f5-d14f01170b4c",
+     "timestamp": "2026-11-13T13:05:48Z",
+     "description": "年份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1957%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1957%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1957%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1957%E5%B9%B4"
+      }
+     },
+     "extract": "1957年是一個平年，第一天是星期二。\n",
+     "extract_html": "<p><b>1957年</b>是一個平年，第一天是星期二。\n</p>",
+     "normalizedtitle": "1957年"
+    },
+    {
+     "type": "standard",
+     "title": "波音",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波音</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q66",
+     "titles": {
+      "canonical": "波音",
+      "normalized": "波音",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波音</span></span>"
+     },
+     "pageid": 68373,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Boeing_Virginia_Headquarters_%28cropped_and_brighter%29.jpg/330px-Boeing_Virginia_Headquarters_%28cropped_and_brighter%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 165
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Boeing_Virginia_Headquarters_%28cropped_and_brighter%29.jpg/3840px-Boeing_Virginia_Headquarters_%28cropped_and_brighter%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 5472,
+      "height": 2736
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "95792463",
+     "tid": "5b32e5b0-ff43-11f1-acc2-48322efcbd6a",
+     "timestamp": "2026-11-24T06:59:49Z",
+     "description": "美國飛機製造商",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E9%9F%B3"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%A2%E9%9F%B3",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E9%9F%B3"
+      }
+     },
+     "extract": "波音公司 是美國一家開發、生產及销售固定翼飛機、旋翼机、运载火箭、导弹和人造卫星等產品，為世界最大的航天航空器製造商。於1997年併購麥克唐納-道格拉斯公司後，成為美國境內唯一製造民航用廣體客機的公司，與歐洲空中客车公司同為世界主要的兩家大型民航機製造商，彼此瓜分市場。\n",
+     "extract_html": "<p><b>波音公司</b> 是美國一家開發、生產及销售固定翼飛機、旋翼机、运载火箭、导弹和人造卫星等產品，為世界最大的航天航空器製造商。於1997年併購麥克唐納-道格拉斯公司後，成為美國境內唯一製造民航用廣體客機的公司，與歐洲空中客车公司同為世界主要的兩家大型民航機製造商，彼此瓜分市場。\n</p>",
+     "normalizedtitle": "波音"
+    },
+    {
+     "type": "standard",
+     "title": "波音707",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波音707</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q6394",
+     "titles": {
+      "canonical": "波音707",
+      "normalized": "波音707",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">波音707</span></span>"
+     },
+     "pageid": 99155,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Boeing_707-321B_N421PA_Pan_American_World_Airways_%28Pan_Am%29.jpg/330px-Boeing_707-321B_N421PA_Pan_American_World_Airways_%28Pan_Am%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 247
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Boeing_707-321B_N421PA_Pan_American_World_Airways_%28Pan_Am%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1574,
+      "height": 1180
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96199778",
+     "tid": "99769700-fe2f-11f1-98ef-bbf9005d14a6",
+     "timestamp": "2026-12-22T17:46:13Z",
+     "description": "波音公司研製的噴射機",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3707",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3707?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3707?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E9%9F%B3707"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3707",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%B3%A2%E9%9F%B3707",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E9%9F%B3707?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%B3%A2%E9%9F%B3707"
+      }
+     },
+     "extract": "波音707是美國波音公司在1950年代研發的首款四引擎噴射式單走道客機，由波音367-80設計發展，載客量為140至189人，航程為2,500至5,750海里（4,630至10,650公里）。\n",
+     "extract_html": "<p><b>波音707</b>是美國波音公司在1950年代研發的首款四引擎噴射式單走道客機，由波音367-80設計發展，載客量為140至189人，航程為2,500至5,750海里（4,630至10,650公里）。\n</p>",
+     "normalizedtitle": "波音707"
+    }
+   ],
+   "year": 1957
+  },
+  {
+   "text": "由陳納德率領的美國飛虎隊成員成功攔截試圖空襲中國昆明市的日本轟炸機機隊。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1941年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1941年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q5231",
+     "titles": {
+      "canonical": "1941年",
+      "normalized": "1941年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1941年</span></span>"
+     },
+     "pageid": 33346,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96205775",
+     "tid": "5b8b6fc0-feb0-11f1-953d-f2b8e2ddf2dd",
+     "timestamp": "2026-12-23T09:08:00Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1941%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1941%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1941%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1941%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1941年"
+    },
+    {
+     "type": "standard",
+     "title": "克萊爾·李·陳納德",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克萊爾·李·陳納德</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q468716",
+     "titles": {
+      "canonical": "克萊爾·李·陳納德",
+      "normalized": "克萊爾·李·陳納德",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">克萊爾·李·陳納德</span></span>"
+     },
+     "pageid": 110510,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Claire_L._Chennault.jpg/330px-Claire_L._Chennault.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 396
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/2/29/Claire_L._Chennault.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1000,
+      "height": 1200
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94061970",
+     "tid": "4ca92890-fb17-11f1-8f46-e0493bd979fc",
+     "timestamp": "2026-08-27T05:02:15Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E8%90%8A%E7%88%BE%C2%B7%E6%9D%8E%C2%B7%E9%99%B3%E7%B4%8D%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%85%8B%E8%90%8A%E7%88%BE%C2%B7%E6%9D%8E%C2%B7%E9%99%B3%E7%B4%8D%E5%BE%B7?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E8%90%8A%E7%88%BE%C2%B7%E6%9D%8E%C2%B7%E9%99%B3%E7%B4%8D%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E8%90%8A%E7%88%BE%C2%B7%E6%9D%8E%C2%B7%E9%99%B3%E7%B4%8D%E5%BE%B7"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%85%8B%E8%90%8A%E7%88%BE%C2%B7%E6%9D%8E%C2%B7%E9%99%B3%E7%B4%8D%E5%BE%B7",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%85%8B%E8%90%8A%E7%88%BE%C2%B7%E6%9D%8E%C2%B7%E9%99%B3%E7%B4%8D%E5%BE%B7",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%85%8B%E8%90%8A%E7%88%BE%C2%B7%E6%9D%8E%C2%B7%E9%99%B3%E7%B4%8D%E5%BE%B7?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%85%8B%E8%90%8A%E7%88%BE%C2%B7%E6%9D%8E%C2%B7%E9%99%B3%E7%B4%8D%E5%BE%B7"
+      }
+     },
+     "extract": "克萊爾·李·陳納德，美國陆军航空队中將，飛行員。陳纳德有法國裔和匈牙利裔家庭背景，是第二次世界大战中国抗日战争美國志願航空隊（飛虎隊）指揮官，有「飛虎將軍」之稱。夫人是華裔美國政治家陳香梅。\n",
+     "extract_html": "<p><b>克萊爾·李·陳納德</b>，美國陆军航空队中將，飛行員。陳纳德有法國裔和匈牙利裔家庭背景，是第二次世界大战中国抗日战争美國志願航空隊（飛虎隊）指揮官，有「飛虎將軍」之稱。夫人是華裔美國政治家陳香梅。\n</p>",
+     "normalizedtitle": "克萊爾·李·陳納德"
+    },
+    {
+     "type": "standard",
+     "title": "飛虎隊",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">飛虎隊</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q467249",
+     "titles": {
+      "canonical": "飛虎隊",
+      "normalized": "飛虎隊",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">飛虎隊</span></span>"
+     },
+     "pageid": 124770,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Flying_Tigers_blood_chit_from_ROC_National_Government%2C_provided_courtesy_of_Robert_Baldwin.jpg/330px-Flying_Tigers_blood_chit_from_ROC_National_Government%2C_provided_courtesy_of_Robert_Baldwin.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 430
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Flying_Tigers_blood_chit_from_ROC_National_Government%2C_provided_courtesy_of_Robert_Baldwin.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 1000,
+      "height": 1303
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96189087",
+     "tid": "8b987f50-fd89-11f1-a633-342204659197",
+     "timestamp": "2026-12-21T21:57:38Z",
+     "description": "二戰中美國陸軍航空軍人員組成的中華民國空軍部隊",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A3%9B%E8%99%8E%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/%E9%A3%9B%E8%99%8E%E9%9A%8A?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A3%9B%E8%99%8E%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A3%9B%E8%99%8E%E9%9A%8A"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E9%A3%9B%E8%99%8E%E9%9A%8A",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E9%A3%9B%E8%99%8E%E9%9A%8A",
+       "edit": "https://zh.wikipedia.org/wiki/%E9%A3%9B%E8%99%8E%E9%9A%8A?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E9%A3%9B%E8%99%8E%E9%9A%8A"
+      }
+     },
+     "extract": "中華民國空軍美籍志願大隊，绰号“飛虎隊 ”，是第二次世界大戰期間在中華民國成立，自美國派遣志願軍支持抗日援華，提供戰機與飛行人員組成的空軍部隊，在中國、緬甸等地對抗日本。\n",
+     "extract_html": "<p><b>中華民國空軍美籍志願大隊</b>，绰号“<b>飛虎隊</b> ”，是第二次世界大戰期間在中華民國成立，自美國派遣志願軍支持抗日援華，提供戰機與飛行人員組成的空軍部隊，在中國、緬甸等地對抗日本。\n</p>",
+     "normalizedtitle": "飛虎隊"
+    },
+    {
+     "type": "standard",
+     "title": "昆明市",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">昆明市</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q182852",
+     "titles": {
+      "canonical": "昆明市",
+      "normalized": "昆明市",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">昆明市</span></span>"
+     },
+     "pageid": 824,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%E4%BA%94%E5%8D%8E%E5%8C%BA%E4%B8%8E%E7%9B%98%E9%BE%99%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_03.jpg/330px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E4%B8%8E%E7%9B%98%E9%BE%99%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 186
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%E4%BA%94%E5%8D%8E%E5%8C%BA%E4%B8%8E%E7%9B%98%E9%BE%99%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_03.jpg/3840px-%E4%BA%94%E5%8D%8E%E5%8C%BA%E4%B8%8E%E7%9B%98%E9%BE%99%E5%8C%BA%E5%A4%A9%E9%99%85%E7%BA%BF_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_03.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 4032,
+      "height": 2268
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96101519",
+     "tid": "381326e0-ffec-11f1-a4e1-88cc6acb0e2e",
+     "timestamp": "2026-12-14T17:23:46Z",
+     "description": "中国云南省省会、地级市",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%86%E6%98%8E%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/%E6%98%86%E6%98%8E%E5%B8%82?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%86%E6%98%8E%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%86%E6%98%8E%E5%B8%82"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E6%98%86%E6%98%8E%E5%B8%82",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E6%98%86%E6%98%8E%E5%B8%82",
+       "edit": "https://zh.wikipedia.org/wiki/%E6%98%86%E6%98%8E%E5%B8%82?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E6%98%86%E6%98%8E%E5%B8%82"
+      }
+     },
+     "extract": "昆明市，简称昆，別称“春城”，是中华人民共和国云南省省会，面向南亚东南亚的区域性中心城市，国家历史文化名城，国际性综合交通枢纽城市，也是云南的政治、经济、文化、科技中心和交通枢纽。昆明素以“春城”著称，因其夏无酷暑、冬无严寒、气候宜人，具有典型的温带气候特点。昆明是国家历史文化名城，拥有世界自然遗产云南石林，国家级风景名胜区滇池，轿子山国家级自然保护区，西山国家森林公园，以及众多的全国重点文物保护单位。面积21,013平方公里，2020年总人口846.01万，市人民政府驻呈贡区。\n",
+     "extract_html": "<p><b>昆明市</b>，简称<b>昆</b>，別称“<b>春城</b>”，是中华人民共和国云南省省会，面向南亚东南亚的区域性中心城市，国家历史文化名城，国际性综合交通枢纽城市，也是云南的政治、经济、文化、科技中心和交通枢纽。昆明素以“春城”著称，因其夏无酷暑、冬无严寒、气候宜人，具有典型的温带气候特点。昆明是国家历史文化名城，拥有世界自然遗产云南石林，国家级风景名胜区滇池，轿子山国家级自然保护区，西山国家森林公园，以及众多的全国重点文物保护单位。面积21,013平方公里，2020年总人口846.01万，市人民政府驻呈贡区。\n</p>",
+     "normalizedtitle": "昆明市"
+    }
+   ],
+   "year": 1941
+  },
+  {
+   "text": "美國率先宣布退出聯邦，促成往後7個蓄奴州另外成立美利堅。",
+   "pages": [
+    {
+     "type": "standard",
+     "title": "1860年",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1860年</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q7691",
+     "titles": {
+      "canonical": "1860年",
+      "normalized": "1860年",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">1860年</span></span>"
+     },
+     "pageid": 15388,
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "92860317",
+     "tid": "29d17f70-fda6-11f1-9388-2ca65c6d94b2",
+     "timestamp": "2026-05-31T01:01:27Z",
+     "description": "年",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/1860%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/1860%E5%B9%B4?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/1860%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1860%E5%B9%B4"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/1860%E5%B9%B4",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/1860%E5%B9%B4",
+       "edit": "https://zh.wikipedia.org/wiki/1860%E5%B9%B4?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:1860%E5%B9%B4"
+      }
+     },
+     "extract": "",
+     "extract_html": "",
+     "normalizedtitle": "1860年"
+    },
+    {
+     "type": "standard",
+     "title": "南卡罗来纳州",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南卡罗来纳州</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q1456",
+     "titles": {
+      "canonical": "南卡罗来纳州",
+      "normalized": "南卡罗来纳州",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">南卡罗来纳州</span></span>"
+     },
+     "pageid": 76178,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Flag_of_South_Carolina.svg/langzh-330px-Flag_of_South_Carolina.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 220
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Flag_of_South_Carolina.svg/langzh-960px-Flag_of_South_Carolina.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 750,
+      "height": 500
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94624515",
+     "tid": "a018d110-fe91-11f1-bffd-c5410f886750",
+     "timestamp": "2026-09-28T11:58:00Z",
+     "description": "美國州份",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3%E5%B7%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3%E5%B7%9E?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3%E5%B7%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3%E5%B7%9E"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3%E5%B7%9E",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E5%8D%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3%E5%B7%9E",
+       "edit": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3%E5%B7%9E?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E5%8D%97%E5%8D%A1%E7%BD%97%E6%9D%A5%E7%BA%B3%E5%B7%9E"
+      }
+     },
+     "extract": "南卡羅來納州 是美國東南部地區的一個美國州份。它北鄰北卡羅來納州，東南臨大西洋，西部與南部隔著薩凡納河與喬治亞州相望。曾與北卡羅來納州一同構成卡羅萊納省，為美國東海岸的一部分。根據2020年美國人口普查，南卡州為第40大州、第23大人口州，登記人口為5,118,425人。截至截至2019年年，該州國內生產總值為2,134.5億美元。全州共劃分為46個縣。州府為哥倫比亞，2020年人口為136,632人；而人口最多的城市為查爾斯頓，2020年人口為150,227人。其中格林維爾－斯帕坦堡－安德森聯合統計區為州內最大聯合統計區，估計2023年人口為1,590,636人。\n",
+     "extract_html": "<p><b>南卡羅來納州</b> 是美國東南部地區的一個美國州份。它北鄰北卡羅來納州，東南臨大西洋，西部與南部隔著薩凡納河與喬治亞州相望。曾與北卡羅來納州一同構成卡羅萊納省，為美國東海岸的一部分。根據2020年美國人口普查，南卡州為第40大州、第23大人口州，登記人口為5,118,425人。截至截至2019年年，該州國內生產總值為2,134.5億美元。全州共劃分為46個縣。州府為哥倫比亞，2020年人口為136,632人；而人口最多的城市為查爾斯頓，2020年人口為150,227人。其中格林維爾－斯帕坦堡－安德森聯合統計區為州內最大聯合統計區，估計2023年人口為1,590,636人。\n</p>",
+     "normalizedtitle": "南卡罗来纳州"
+    },
+    {
+     "type": "standard",
+     "title": "美國內戰起因",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國內戰起因</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q2991747",
+     "titles": {
+      "canonical": "美國內戰起因",
+      "normalized": "美國內戰起因",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美國內戰起因</span></span>"
+     },
+     "pageid": 197951,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cotton_gin_harpers.jpg/330px-Cotton_gin_harpers.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 248
+     },
+     "originalimage": {
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Cotton_gin_harpers.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 800,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "94431594",
+     "tid": "be5755c0-fe41-11f1-9cb3-f7015ba4ac27",
+     "timestamp": "2026-09-18T22:11:21Z",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%85%A7%E6%88%B0%E8%B5%B7%E5%9B%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%85%A7%E6%88%B0%E8%B5%B7%E5%9B%A0?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%85%A7%E6%88%B0%E8%B5%B7%E5%9B%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E5%85%A7%E6%88%B0%E8%B5%B7%E5%9B%A0"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%85%A7%E6%88%B0%E8%B5%B7%E5%9B%A0",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%9C%8B%E5%85%A7%E6%88%B0%E8%B5%B7%E5%9B%A0",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9C%8B%E5%85%A7%E6%88%B0%E8%B5%B7%E5%9B%A0?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%9C%8B%E5%85%A7%E6%88%B0%E8%B5%B7%E5%9B%A0"
+      }
+     },
+     "extract": "美國內戰的爆发肇始於美國在內戰之前時期相互糾結的數項爭議，如奴隸制、領土擴張主義、區域主義、以高關稅保護美國北方工業、經濟與政黨政策等。美國在版圖急遽膨脹後，不得不面對應將新領地拓殖為「蓄奴州」或「自由州」的問題。最後終因國內的奴隸主勢力衰退、南北雙方在經濟上與社會上無法掩飾的歧異，乃至在各州是否有權退出聯邦等問題上意見相左，從而爆發內戰（1861年－1865年）。\n",
+     "extract_html": "<p><b>美國內戰</b>的爆发肇始於美國在內戰之前時期相互糾結的數項爭議，如奴隸制、領土擴張主義、區域主義、以高關稅保護美國北方工業、經濟與政黨政策等。美國在版圖急遽膨脹後，不得不面對應將新領地拓殖為「蓄奴州」或「自由州」的問題。最後終因國內的奴隸主勢力衰退、南北雙方在經濟上與社會上無法掩飾的歧異，乃至在各州是否有權退出聯邦等問題上意見相左，從而爆發內戰（1861年－1865年）。\n</p>",
+     "normalizedtitle": "美國內戰起因"
+    },
+    {
+     "type": "standard",
+     "title": "美利堅聯盟國",
+     "displaytitle": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美利堅聯盟國</span></span>",
+     "namespace": {
+      "id": 0,
+      "text": ""
+     },
+     "wikibase_item": "Q81931",
+     "titles": {
+      "canonical": "美利堅聯盟國",
+      "normalized": "美利堅聯盟國",
+      "display": "<span lang=\"zh\" dir=\"ltr\"><span class=\"mw-page-title-main\">美利堅聯盟國</span></span>"
+     },
+     "pageid": 15544,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg/langzh-330px-Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 183
+     },
+     "originalimage": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg/langzh-1280px-Flag_of_the_Confederate_States_%281861%E2%80%931863%29.svg.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 1080,
+      "height": 600
+     },
+     "lang": "zh",
+     "dir": "ltr",
+     "revision": "96175938",
+     "tid": "35560980-fd09-11f1-89d7-03933647faa5",
+     "timestamp": "2026-12-20T21:08:42Z",
+     "description": "南北戰爭期間美國南方組成的獨立國家",
+     "description_source": "central",
+     "content_urls": {
+      "desktop": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B?action=history",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B"
+      },
+      "mobile": {
+       "page": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B",
+       "revisions": "https://zh.wikipedia.org/wiki/Special:History/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B",
+       "edit": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B?action=edit",
+       "talk": "https://zh.wikipedia.org/wiki/Talk:%E7%BE%8E%E5%88%A9%E5%A0%85%E8%81%AF%E7%9B%9F%E5%9C%8B"
+      }
+     },
+     "extract": "美利坚联盟国，另稱美利坚邦联、南方邦聯或迪克西（通俗說法），簡稱聯盟國、邦聯，是自1861年至1865年由11个美国南方蓄奴州宣布从聯邦分裂而出的政权，由日後美國南部的一部分地域组成。自美利堅聯盟國單方面獨立之後短暫存在的期間内，一直與北方亚伯拉罕·林肯领導的聯邦政府進行內戰，大多處於防禦態勢，只有羅伯特·李將軍麾下的北維吉尼亞軍團曾短暫的入侵北方的聯邦陣營領土，也由于交战原因並無確切的北部邊界，其南部邊界與墨西哥北界一致，東西邊界則是墨西哥灣和大西洋。1865年联盟国在內戰中失利而滅亡，南方各州陸續重返聯邦，美國重新統一。\n",
+     "extract_html": "<p><b>美利坚联盟国</b>，另稱<b>美利坚邦联</b>、<b>南方邦聯</b>或<b>迪克西</b>（通俗說法），簡稱<b>聯盟國</b>、<b>邦聯</b>，是自1861年至1865年由11个美国南方蓄奴州宣布从聯邦分裂而出的政权，由日後美國南部的一部分地域组成。自美利堅聯盟國單方面獨立之後短暫存在的期間内，一直與北方亚伯拉罕·林肯领導的聯邦政府進行內戰，大多處於防禦態勢，只有羅伯特·李將軍麾下的北維吉尼亞軍團曾短暫的入侵北方的聯邦陣營領土，也由于交战原因並無確切的北部邊界，其南部邊界與墨西哥北界一致，東西邊界則是墨西哥灣和大西洋。1865年联盟国在內戰中失利而滅亡，南方各州陸續重返聯邦，美國重新統一。\n</p>",
+     "normalizedtitle": "美利堅聯盟國"
+    }
+   ],
+   "year": 1860
+  }
+ ]
+}
